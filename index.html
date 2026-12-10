@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FTB Command Hub — AssaultCube</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #131c31;
+      --panel-2: #19243e;
+      --border: #283655;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --yellow: #eab308;
+      --blue: #38bdf8;
+      --red: #ef4444;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .brand h1 { margin: 0; font-size: 1.5rem; letter-spacing: 0.4px; }
+    .brand .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+    .c-green { color: #22c55e; }
+    .c-yellow { color: #facc15; }
+    .c-blue { color: #38bdf8; }
+    .c-red { color: #ef4444; }
+    .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    button {
+      background: var(--accent);
+      color: #09101d;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: opacity 0.15s;
+    }
+    button:hover { opacity: 0.88; }
+    button.secondary {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #09101d;
+      border-color: var(--accent);
+    }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .srv-title { font-weight: 700; font-size: 1.05rem; }
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge.online { background: rgba(34, 197, 94, 0.15); color: var(--green); border: 1px solid var(--green); }
+    .badge.offline { background: rgba(239, 68, 68, 0.15); color: var(--red); border: 1px solid var(--red); }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      background: var(--panel-2);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      margin-bottom: 14px;
+    }
+    .meta-item span { display: block; color: var(--muted); font-size: 0.75rem; }
+    .meta-item strong { color: var(--text); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+    th { color: var(--accent); font-size: 0.78rem; text-transform: uppercase; }
+    .empty { color: var(--muted); font-size: 0.85rem; padding: 8px 0; }
+    textarea, input[type="text"], select {
+      width: 100%;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 0.88rem;
+      margin-top: 6px;
+      margin-bottom: 12px;
+    }
+    .preview-box {
+      background: #050811;
+      border: 1px solid var(--border);
+      padding: 14px;
+      border-radius: 8px;
+      font-family: Consolas, monospace;
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+    .status-bar {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>
+          <span class="c-green">FÚRIA</span>
+          <span class="c-yellow">TÁTICA</span>
+          <span class="c-blue">BRASIL</span>
+          — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
+          <span class="c-red">[UK]</span>
+        </h1>
+        <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
+      </div>
+      <div class="actions">
+        <button onclick="carregarDadosRemotos(true)">Atualizar agora</button>
+      </div>
+    </header>
+
+    <div class="status-bar">
+      <div id="info-sync">Sincronizando com dados.json...</div>
+      <div>Atualização automática na tela a cada 60s</div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="abrirAba('aba-servidores', this)">Servidores & Ranking</button>
+      <button class="tab-btn" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
+      <button class="tab-btn" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
+    </div>
+
+    <!-- ABA 1: SERVIDORES E RANKING -->
+    <div id="aba-servidores" class="tab-content active">
+      <div class="grid-2" id="cards-servidores"></div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="srv-title">Ranking Consolidado do Clã (Todos os Servidores)</div>
+        </div>
+        <div id="tabela-ranking-geral"></div>
+      </div>
+    </div>
+
+    <!-- ABA 2: LEITOR MANUAL DE LOGS -->
+    <div id="aba-logs" class="tab-content">
+      <div class="card">
+        <div class="srv-title">Testar Leitura de Log do CraftServers</div>
+        <p class="empty">Cole abaixo trechos do seu arquivo <code>serverlog</code> para testar a contagem de Kills, Deaths e Bandeiras no navegador:</p>
+        <textarea id="input-log" rows="7" placeholder="Cole aqui as linhas do log do AssaultCube..."></textarea>
+        <button onclick="processarLogManual()">Processar Log</button>
+        <div id="resultado-log-manual" style="margin-top: 14px;"></div>
+      </div>
+    </div>
+
+    <!-- ABA 3: ESTÚDIO DE CORES -->
+    <div id="aba-cores" class="tab-content">
+      <div class="card">
+        <div class="srv-title">Gerador de Nome Colorido (servercmdline.txt)</div>
+        <label>Texto com códigos (\f0 verde, \f1 azul, \f2 amarelo, \f3 vermelho, \f5 branco):</label>
+        <input type="text" id="input-cor" value='\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B \f3[UK]' oninput="atualizarPreviewCor()" />
+        <div>Pré-visualização no jogo:</div>
+        <div class="preview-box" id="preview-cor"></div>
+        <div style="margin-top: 12px;">Linha pronta para o <code>servercmdline.txt</code>:</div>
+        <div class="
