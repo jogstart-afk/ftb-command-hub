@@ -64,12 +64,12 @@ def consultar_servidor_udp(host, porta):
 
         jogadores = []
 
-        # 2) Consulta de lista de jogadores (\x00) quando houver resposta extra
+        # 2) Consulta de lista de jogadores (\x00)
         try:
             sock.sendto(b"\x00", alvo)
             p_dados, _ = sock.recvfrom(4096)
             p_pos = 1
-            _, p_pos = ler_int(p_dados, p_pos)  # tipo/ext
+            _, p_pos = ler_int(p_dados, p_pos)
             while p_pos < len(p_dados):
                 nick, p_pos = ler_string(p_dados, p_pos)
                 if not nick:
@@ -103,6 +103,7 @@ def consultar_servidor_udp(host, porta):
             "mapa": "-",
             "modo": "-",
             "jogadores_online": 0,
+            "jogadores_max": 16,
             "jogadores": []
         }
     finally:
@@ -152,24 +153,4 @@ def main():
         res = consultar_servidor_udp(host, porta)
         if res:
             srv["status"] = res["status"]
-            if res.get("nome"):
-                srv["nome"] = res["nome"]
-            srv["mapa"] = res["mapa"]
-            srv["modo"] = res["modo"]
-            srv["jogadores_online"] = res["jogadores_online"]
-            srv["jogadores_max"] = res["jogadores_max"]
-            srv["jogadores"] = res["jogadores"]
-
-    atualizar_ranking_historico(dados, dados.get("servidores", []))
-
-    fuso_br = timezone(timedelta(hours=-3))
-    dados["atualizado_em"] = datetime.now(fuso_br).strftime("%d/%m/%Y %H:%M:%S (BRT)")
-
-    with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
-        json.dump(dados, f, ensure_ascii=False, indent=2)
-
-    print("dados.json atualizado via UDP.")
-
-
-if __name__ == "__main__":
-    main()
+            if res.
