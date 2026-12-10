@@ -55,11 +55,6 @@
       transition: opacity 0.15s;
     }
     button:hover { opacity: 0.88; }
-    button.secondary {
-      background: var(--panel-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
     .tabs {
       display: flex;
       gap: 8px;
@@ -127,7 +122,7 @@
     th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
     th { color: var(--accent); font-size: 0.78rem; text-transform: uppercase; }
     .empty { color: var(--muted); font-size: 0.85rem; padding: 8px 0; }
-    textarea, input[type="text"], select {
+    textarea, input[type="text"] {
       width: 100%;
       background: var(--panel-2);
       border: 1px solid var(--border);
@@ -187,7 +182,6 @@
       <button class="tab-btn" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
     </div>
 
-    <!-- ABA 1: SERVIDORES E RANKING -->
     <div id="aba-servidores" class="tab-content active">
       <div class="grid-2" id="cards-servidores"></div>
 
@@ -199,7 +193,6 @@
       </div>
     </div>
 
-    <!-- ABA 2: LEITOR MANUAL DE LOGS -->
     <div id="aba-logs" class="tab-content">
       <div class="card">
         <div class="srv-title">Testar Leitura de Log do CraftServers</div>
@@ -210,13 +203,209 @@
       </div>
     </div>
 
-    <!-- ABA 3: ESTÚDIO DE CORES -->
     <div id="aba-cores" class="tab-content">
       <div class="card">
         <div class="srv-title">Gerador de Nome Colorido (servercmdline.txt)</div>
         <label>Texto com códigos (\f0 verde, \f1 azul, \f2 amarelo, \f3 vermelho, \f5 branco):</label>
-        <input type="text" id="input-cor" value='\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B \f3[UK]' oninput="atualizarPreviewCor()" />
+        <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B \f3[UK]" oninput="atualizarPreviewCor()" />
         <div>Pré-visualização no jogo:</div>
         <div class="preview-box" id="preview-cor"></div>
         <div style="margin-top: 12px;">Linha pronta para o <code>servercmdline.txt</code>:</div>
-        <div class="
+        <div class="preview-box" id="cmd-cor" style="font-size: 0.88rem; color: #38bdf8;"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CORES_AC = {
+      "0": "#22c55e", "1": "#38bdf8", "2": "#facc15", "3": "#ef4444",
+      "4": "#94a3b8", "5": "#f8fafc", "6": "#b45309", "7": "#991b1b",
+      "8": "#d946ef", "9": "#f97316"
+    };
+
+    function abrirAba(idAba, btn) {
+      document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
+      document.getElementById(idAba).classList.add("active");
+      btn.classList.add("active");
+    }
+
+    function escaparHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    async function carregarDadosRemotos(manual = false) {
+      const infoEl = document.getElementById("info-sync");
+      if (manual) infoEl.textContent = "Buscando dados atualizados...";
+
+      try {
+        const res = await fetch(`dados.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Arquivo dados.json não encontrado");
+        const dados = await res.json();
+
+        infoEl.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
+        renderizarServidores(dados.servidores || []);
+        renderizarRankingGeral(dados.servidores || []);
+      } catch (err) {
+        infoEl.textContent = "Aviso: Não foi possível carregar dados.json ainda.";
+      }
+    }
+
+    function renderizarServidores(servidores) {
+      const container = document.getElementById("cards-servidores");
+      if (!servidores.length) {
+        container.innerHTML = `<div class="card"><div class="empty">Nenhum servidor configurado em dados.json.</div></div>`;
+        return;
+      }
+
+      container.innerHTML = servidores.map(srv => {
+        const online = String(srv.status).toLowerCase() === "online";
+        const jogadores = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+
+        const tabelaJogadores = jogadores.length
+          ? `
+            <table>
+              <thead>
+                <tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr>
+              </thead>
+              <tbody>
+                ${jogadores.map(j => {
+                  const kd = j.deaths > 0 ? (j.kills / j.deaths).toFixed(2) : Number(j.kills || 0).toFixed(2);
+                  return `
+                    <tr>
+                      <td><strong>${escaparHtml(j.nick)}</strong></td>
+                      <td>${j.kills ?? 0}</td>
+                      <td>${j.deaths ?? 0}</td>
+                      <td>${kd}</td>
+                      <td>${j.bandeiras ?? 0}</td>
+                    </tr>
+                  `;
+                }).join("")}
+              </tbody>
+            </table>
+          `
+          : `<div class="empty">Sem registros de jogadores nesta rodada.</div>`;
+
+        return `
+          <div class="card">
+            <div class="card-header">
+              <div class="srv-title">${escaparHtml(srv.nome)}</div>
+              <span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span>
+            </div>
+            <div class="meta-grid">
+              <div class="meta-item"><span>Endereço IP</span><strong>${escaparHtml(srv.ip)}:${escaparHtml(srv.porta)}</strong></div>
+              <div class="meta-item"><span>Jogadores</span><strong>${srv.jogadores_online ?? 0} / ${srv.jogadores_max ?? 16}</strong></div>
+              <div class="meta-item"><span>Mapa Atual</span><strong>${escaparHtml(srv.mapa || "-")}</strong></div>
+              <div class="meta-item"><span>Modo de Jogo</span><strong>${escaparHtml(srv.modo || "-")}</strong></div>
+            </div>
+            ${tabelaJogadores}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderizarRankingGeral(servidores) {
+      const mapa = {};
+      servidores.forEach(srv => {
+        (srv.jogadores || []).forEach(j => {
+          const nick = (j.nick || "").trim();
+          if (!nick) return;
+          if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0 };
+          mapa[nick].kills += Number(j.kills || 0);
+          mapa[nick].deaths += Number(j.deaths || 0);
+          mapa[nick].bandeiras += Number(j.bandeiras || 0);
+        });
+      });
+
+      const lista = Object.values(mapa).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras);
+      const alvo = document.getElementById("tabela-ranking-geral");
+
+      if (!lista.length) {
+        alvo.innerHTML = `<div class="empty">Ainda não há estatísticas acumuladas. Assim que o robô coletar dados dos servidores, o ranking aparecerá aqui.</div>`;
+        return;
+      }
+
+      alvo.innerHTML = `
+        <table>
+          <thead>
+            <tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Bandeiras</th></tr>
+          </thead>
+          <tbody>
+            ${lista.map((j, idx) => {
+              const kd = j.deaths > 0 ? (j.kills / j.deaths).toFixed(2) : j.kills.toFixed(2);
+              return `
+                <tr>
+                  <td>${idx + 1}º</td>
+                  <td><strong>${escaparHtml(j.nick)}</strong></td>
+                  <td>${j.kills}</td>
+                  <td>${j.deaths}</td>
+                  <td>${kd}</td>
+                  <td>${j.bandeiras}</td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function processarLogManual() {
+      const texto = document.getElementById("input-log").value;
+      const linhas = texto.split(/\r?\n/);
+      const stats = {};
+      const getPlayer = (n) => (stats[n] = stats[n] || { nick: n, kills: 0, deaths: 0, bandeiras: 0 });
+
+      linhas.forEach(linha => {
+        const mFrag = linha.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
+        if (mFrag) {
+          if (mFrag[1] !== mFrag[2]) getPlayer(mFrag[1]).kills++;
+          getPlayer(mFrag[2]).deaths++;
+          return;
+        }
+        const mFlag = linha.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
+        if (mFlag) getPlayer(mFlag[1]).bandeiras++;
+      });
+
+      const lista = Object.values(stats).sort((a, b) => b.kills - a.kills);
+      const out = document.getElementById("resultado-log-manual");
+      if (!lista.length) {
+        out.innerHTML = `<div class="empty">Nenhum evento de frag ou bandeira reconhecido nessas linhas.</div>`;
+        return;
+      }
+      out.innerHTML = `
+        <table>
+          <thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>Bandeiras</th></tr></thead>
+          <tbody>
+            ${lista.map(j => `<tr><td>${escaparHtml(j.nick)}</td><td>${j.kills}</td><td>${j.deaths}</td><td>${j.bandeiras}</td></tr>`).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function atualizarPreviewCor() {
+      const raw = document.getElementById("input-cor").value;
+      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
+      const partes = raw.split(/(\\f[0-9r])/g);
+      let corAtual = "#f8fafc";
+      let html = "";
+      partes.forEach(p => {
+        if (/^\\f[0-9]$/.test(p)) {
+          corAtual = CORES_AC[p[2]] || "#f8fafc";
+        } else if (p === "\\fr") {
+          corAtual = "#f8fafc";
+        } else {
+          html += `<span style="color:${corAtual}">${escaparHtml(p)}</span>`;
+        }
+      });
+      document.getElementById("preview-cor").innerHTML = html;
+    }
+
+    atualizarPreviewCor();
+    carregarDadosRemotos();
+    setInterval(() => carregarDadosRemotos(false), 60000);
+  </script>
+</body>
+</html>
