@@ -1,0 +1,40 @@
+name: Atualizar FTB Command Hub
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ftb-hub-sync
+  cancel-in-progress: true
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Executar coletor
+        run: python scripts/atualizar.py
+
+      - name: Salvar alterações no dados.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: atualiza dados.json"
+            git push
+          else
+            echo "Sem mudanças para commitar."
+          fi
