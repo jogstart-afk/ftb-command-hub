@@ -50,21 +50,19 @@ def consultar_servidor_udp(host, porta):
     sock.settimeout(2.5)
 
     try:
-        # 1) Consulta básica de status (\x01)
         sock.sendto(b"\x01", alvo)
         dados, _ = sock.recvfrom(4096)
         pos = 1
-        _, pos = ler_int(dados, pos)       # protocolo
+        _, pos = ler_int(dados, pos)
         modo_id, pos = ler_int(dados, pos)
         online, pos = ler_int(dados, pos)
-        _, pos = ler_int(dados, pos)       # tempo restante
+        _, pos = ler_int(dados, pos)
         mapa, pos = ler_string(dados, pos)
         desc, pos = ler_string(dados, pos)
         max_jog, pos = ler_int(dados, pos)
 
         jogadores = []
 
-        # 2) Consulta de lista de jogadores (\x00)
         try:
             sock.sendto(b"\x00", alvo)
             p_dados, _ = sock.recvfrom(4096)
@@ -74,8 +72,8 @@ def consultar_servidor_udp(host, porta):
                 nick, p_pos = ler_string(p_dados, p_pos)
                 if not nick:
                     break
-                _, p_pos = ler_int(p_dados, p_pos)     # ping
-                _, p_pos = ler_int(p_dados, p_pos)     # equipe
+                _, p_pos = ler_int(p_dados, p_pos)
+                _, p_pos = ler_int(p_dados, p_pos)
                 kills, p_pos = ler_int(p_dados, p_pos)
                 bandeiras, p_pos = ler_int(p_dados, p_pos)
                 deaths, p_pos = ler_int(p_dados, p_pos)
@@ -153,4 +151,24 @@ def main():
         res = consultar_servidor_udp(host, porta)
         if res:
             srv["status"] = res["status"]
-            if res.
+            if res.get("nome"):
+                srv["nome"] = res["nome"]
+            srv["mapa"] = res["mapa"]
+            srv["modo"] = res["modo"]
+            srv["jogadores_online"] = res["jogadores_online"]
+            srv["jogadores_max"] = res.get("jogadores_max", srv.get("jogadores_max", 16))
+            srv["jogadores"] = res.get("jogadores", [])
+
+    atualizar_ranking_historico(dados, dados.get("servidores", []))
+
+    fuso_br = timezone(timedelta(hours=-3))
+    dados["atualizado_em"] = datetime.now(fuso_br).strftime("%d/%m/%Y %H:%M:%S (BRT)")
+
+    with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=2)
+
+    print("dados.json atualizado via UDP.")
+
+
+if __name__ == "__main__":
+    main()
