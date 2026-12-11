@@ -38,11 +38,10 @@ def limpar_texto_ac(texto):
         if code == 0x0C:
             i += 2
             continue
-        # Ignora caracteres de controle (0x00-0x1F, 0x7F) e extensões inválidas (0x80-0x9F)
+        # Ignora caracteres de controle e códigos não imprimíveis
         if code < 0x20 or (0x7F <= code <= 0x9F):
             i += 1
             continue
-        # Mantém caracteres ASCII imprimíveis e acentos latinos comuns (0xA0-0xFF)
         if 0x20 <= code <= 0x7E or 0xA0 <= code <= 0xFF:
             limpo.append(ch)
         i += 1
@@ -66,6 +65,7 @@ def consultar_servidor_udp(host, porta):
     sock.settimeout(5.0)
 
     try:
+        # 1) Consulta básica de status (\x01)
         sock.sendto(b"\x01", alvo)
         dados, _ = sock.recvfrom(4096)
         pos = 1
@@ -78,30 +78,38 @@ def consultar_servidor_udp(host, porta):
         max_jog, pos = ler_int(dados, pos)
 
         jogadores = []
+        bytes_jogadores = 0
 
+        # 2) Consulta de lista de jogadores (\x00)
         try:
             sock.sendto(b"\x00", alvo)
             p_dados, _ = sock.recvfrom(4096)
+            bytes_jogadores = len(p_dados)
             p_pos = 1
             _, p_pos = ler_int(p_dados, p_pos)
             while p_pos < len(p_dados):
                 nick, p_pos = ler_string(p_dados, p_pos)
                 if not nick:
                     break
-                _, p_pos = ler_int(p_dados, p_pos)
-                _, p_pos = ler_int(p_dados, p_pos)
+                _, p_pos = ler_int(p_dados, p_pos)     # ping
+                _, p_pos = ler_int(p_dados, p_pos)     # equipe
                 kills, p_pos = ler_int(p_dados, p_pos)
                 bandeiras, p_pos = ler_int(p_dados, p_pos)
                 deaths, p_pos = ler_int(p_dados, p_pos)
-                if nick:
-                    jogadores.append({
-                        "nick": nick,
-                        "kills": max(0, int(kills)),
-                        "deaths": max(0, int(deaths)),
-                        "bandeiras": max(0, int(bandeiras))
-                    })
-        except Exception:
-            pass
+                jogadores.append({
+                    "nick": nick,
+                    "kills": max(0, int(kills)),
+                    "deaths": max(0, int(deaths)),
+                    "bandeiras": max(0, int(bandeiras))
+                })
+        except Exception as e:
+            print(f"[UDP \\x00] Sem resposta extra em {alvo}: {e}")
+
+        print(
+            f"[UDP] {alvo} -> online={online}, mapa={mapa or '-'}, "
+            f"modo={MODOS.get(modo_id, f'Modo {modo_id}')}, "
+            f"bytes_jog={bytes_jogadores}, jog_lidos={len(jogadores)}"
+        )
 
         return {
             "status": "online",
@@ -112,7 +120,8 @@ def consultar_servidor_udp(host, porta):
             "jogadores_max": max(1, int(max_jog)) if max_jog else 16,
             "jogadores": jogadores
         }
-    except Exception:
+    except Exception as e:
+        print(f"[UDP] Falha ao consultar {alvo}: {e}")
         return {
             "status": "offline",
             "mapa": "-",
@@ -127,26 +136,36 @@ def consultar_servidor_udp(host, porta):
 
 def atualizar_ranking_historico(dados, servidores_atuais):
     acumulado = {}
+
+    # Mantém apenas jogadores com alguma estatística registrada (> 0)
     for item in dados.get("ranking_historico", []):
         nick = limpar_texto_ac(item.get("nick") or "")
-        if nick:
+        kills = int(item.get("kills", 0))
+        deaths = int(item.get("deaths", 0))
+        bandeiras = int(item.get("bandeiras", 0))
+        if nick and (kills > 0 or deaths > 0 or bandeiras > 0):
             acumulado[nick] = {
                 "nick": nick,
-                "kills": int(item.get("kills", 0)),
-                "deaths": int(item.get("deaths", 0)),
-                "bandeiras": int(item.get("bandeiras", 0))
+                "kills": kills,
+                "deaths": deaths,
+                "bandeiras": bandeiras
             }
 
     for srv in servidores_atuais:
         for j in srv.get("jogadores", []):
             nick = limpar_texto_ac(j.get("nick") or "")
+            kills = max(0, int(j.get("kills", 0)))
+            deaths = max(0, int(j.get("deaths", 0)))
+            bandeiras = max(0, int(j.get("bandeiras", 0)))
             if not nick:
+                continue
+            if kills == 0 and deaths == 0 and bandeiras == 0 and nick not in acumulado:
                 continue
             if nick not in acumulado:
                 acumulado[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
-            acumulado[nick]["kills"] = max(acumulado[nick]["kills"], int(j.get("kills", 0)))
-            acumulado[nick]["deaths"] = max(acumulado[nick]["deaths"], int(j.get("deaths", 0)))
-            acumulado[nick]["bandeiras"] = max(acumulado[nick]["bandeiras"], int(j.get("bandeiras", 0)))
+            acumulado[nick]["kills"] = max(acumulado[nick]["kills"], kills)
+            acumulado[nick]["deaths"] = max(acumulado[nick]["deaths"], deaths)
+            acumulado[nick]["bandeiras"] = max(acumulado[nick]["bandeiras"], bandeiras)
 
     dados["ranking_historico"] = sorted(
         acumulado.values(),
