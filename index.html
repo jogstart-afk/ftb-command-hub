@@ -165,8 +165,21 @@
       margin-bottom: 16px;
       display: flex;
       justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
       gap: 8px;
+    }
+    .countdown-pill {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .countdown-pill strong {
+      color: var(--accent);
     }
     .feed-lista {
       display: flex;
@@ -229,7 +242,7 @@
 
     <div class="status-bar">
       <div id="info-sync">Sincronizando com dados.json...</div>
-      <div>Atualização automática na tela a cada 60s</div>
+      <div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
     </div>
 
     <div class="tabs">
@@ -280,6 +293,9 @@
   </div>
 
   <script>
+    const INTERVALO_TELA_SEGUNDOS = 60;
+    let segundosRestantes = INTERVALO_TELA_SEGUNDOS;
+
     const CORES_AC = {
       "0": "#22c55e", "1": "#38bdf8", "2": "#facc15", "3": "#ef4444",
       "4": "#94a3b8", "5": "#f8fafc", "6": "#b45309", "7": "#991b1b",
@@ -296,6 +312,16 @@
       saida: "SAIU",
       death: "STATUS"
     };
+
+    function atualizarTextoContador() {
+      const el = document.getElementById("contador-proxima");
+      if (!el) return;
+      if (segundosRestantes <= 0) {
+        el.innerHTML = `Próxima atualização: <strong>atualizando...</strong>`;
+      } else {
+        el.innerHTML = `Próxima atualização: <strong>${segundosRestantes}s</strong>`;
+      }
+    }
 
     function abrirAba(idAba, btn) {
       document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
@@ -314,6 +340,8 @@
     async function carregarDadosRemotos(manual = false) {
       const infoEl = document.getElementById("info-sync");
       if (manual) infoEl.textContent = "Buscando dados atualizados...";
+      segundosRestantes = 0;
+      atualizarTextoContador();
 
       try {
         const res = await fetch(`dados.json?t=${Date.now()}`);
@@ -326,6 +354,9 @@
         renderizarFeedEventos(dados.eventos || []);
       } catch (err) {
         infoEl.textContent = "Aviso: Não foi possível carregar dados.json ainda.";
+      } finally {
+        segundosRestantes = INTERVALO_TELA_SEGUNDOS;
+        atualizarTextoContador();
       }
     }
 
@@ -521,7 +552,15 @@
 
     atualizarPreviewCor();
     carregarDadosRemotos();
-    setInterval(() => carregarDadosRemotos(false), 60000);
+
+    setInterval(() => {
+      segundosRestantes--;
+      if (segundosRestantes <= 0) {
+        carregarDadosRemotos(false);
+      } else {
+        atualizarTextoContador();
+      }
+    }, 1000);
   </script>
 </body>
 </html>
