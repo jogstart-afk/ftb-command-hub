@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FTB Command Hub — AssaultCube</title>
+  <link rel="icon" type="image/jpeg" href="logo-ftb.jpeg" />
   <style>
     :root {
       --bg: #0b1120;
@@ -35,6 +36,20 @@
       padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
       margin-bottom: 20px;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .clan-logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      flex-shrink: 0;
     }
     .brand h1 { margin: 0; font-size: 1.5rem; letter-spacing: 0.4px; }
     .brand .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
@@ -195,14 +210,17 @@
 <body>
   <div class="container">
     <header>
-      <div class="brand">
-        <h1>
-          <span class="c-green">FÚRIA</span>
-          <span class="c-yellow">TÁTICA</span>
-          <span class="c-blue">BRASIL</span>
-          — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
-        </h1>
-        <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
+      <div class="brand-wrap">
+        <img src="logo-ftb.jpeg" alt="Logo Fúria Tática Brasil" class="clan-logo" />
+        <div class="brand">
+          <h1>
+            <span class="c-green">FÚRIA</span>
+            <span class="c-yellow">TÁTICA</span>
+            <span class="c-blue">BRASIL</span>
+            — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
+          </h1>
+          <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
+        </div>
       </div>
       <div class="actions">
         <button onclick="carregarDadosRemotos(true)">Atualizar agora</button>
@@ -252,7 +270,7 @@
       <div class="card">
         <div class="srv-title">Gerador de Nome Colorido (servercmdline.txt)</div>
         <label>Texto com códigos (\f0 verde, \f1 azul, \f2 amarelo, \f3 vermelho, \f5 branco):</label>
-        <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B \f3[UK]" oninput="atualizarPreviewCor()" />
+        <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
         <div>Pré-visualização no jogo:</div>
         <div class="preview-box" id="preview-cor"></div>
         <div style="margin-top: 12px;">Linha pronta para o <code>servercmdline.txt</code>:</div>
