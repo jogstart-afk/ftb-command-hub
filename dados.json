@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:17:18 (BRT)",
+  "atualizado_em": "11/12/2026 17:18:20 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -31,24 +31,11 @@
       "ip": "151.242.142.75",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "LSS",
-      "jogadores_online": 2,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "nick": "Fennel",
-          "kills": 6,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        {
-          "nick": "SteveRoger=zZz=",
-          "kills": 16,
-          "deaths": 6,
-          "bandeiras": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "ranking_historico": [
@@ -78,6 +65,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "11/12 17:18",
+      "tipo": "saida",
+      "texto": "Fennel encerrou a sessão em [srv-3] (6K / 14D / 0F)."
+    },
+    {
+      "hora": "11/12 17:18",
+      "tipo": "saida",
+      "texto": "SteveRoger=zZz= encerrou a sessão em [srv-3] (16K / 6D / 0F)."
+    },
     {
       "hora": "11/12 17:17",
       "tipo": "death",
@@ -192,16 +189,6 @@
       "hora": "11/12 17:09",
       "tipo": "entrada",
       "texto": "SteveRoger=zZz= entrou em ac_douze no servidor [srv-3]."
-    },
-    {
-      "hora": "11/12 17:09",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= está com 2 kill(s) em [srv-3]."
-    },
-    {
-      "hora": "11/12 17:09",
-      "tipo": "ranking",
-      "texto": "SteveRoger=zZz= assumiu a liderança do Ranking Consolidado!"
     }
   ]
 }
