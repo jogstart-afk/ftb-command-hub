@@ -1,7 +1,6 @@
 import json
 import os
 import socket
-import struct
 from datetime import datetime, timezone, timedelta
 
 ARQUIVO_DADOS = "dados.json"
@@ -12,6 +11,7 @@ SERVIDORES = [
         "nome": "|FURIA TATICA BRASIL |FTB| - [USA]",
         "ip": "furia-tatica-brasil-ftb-usa.mcsvr.io",
         "porta": 28067,
+        "portas_consulta": [28068, 28067],
         "jogadores_max": 16,
     },
     {
@@ -19,6 +19,7 @@ SERVIDORES = [
         "nome": "|FURIA TATICA BRASIL|FTB|-[UK]",
         "ip": "warden.craftyservers.com",
         "porta": 28607,
+        "portas_consulta": [28608, 28607],
         "jogadores_max": 16,
     },
     {
@@ -26,6 +27,7 @@ SERVIDORES = [
         "nome": "FURIA TATICA BRASIL - BR",
         "ip": "151.242.142.75",
         "porta": 2312,
+        "portas_consulta": [2313, 2312],
         "jogadores_max": 16,
     },
 ]
@@ -50,108 +52,157 @@ MODOS_AC = {
 }
 
 
-def ler_cstring(buf: bytes, pos: int):
-    if pos >= len(buf):
-        return "", pos
-    tamanho = buf[pos]
-    pos += 1
-    fim = min(len(buf), pos + tamanho)
-    texto = buf[pos:fim].decode("latin-1", errors="ignore").strip()
-    return texto, fim
+class PacketReader:
+    def __init__(self, buf: bytes, pos: int = 0):
+        self.buf = buf
+        self.pos = pos
+
+    def remaining(self) -> int:
+        return len(self.buf) - self.pos
+
+    def getbyte(self) -> int:
+        if self.pos >= len(self.buf):
+            return 0
+        b = self.buf[self.pos]
+        self.pos += 1
+        return b
+
+    def getint(self) -> int:
+        c = self.getbyte()
+        if c == 0x80:
+            if self.pos + 2 > len(self.buf):
+                self.pos = len(self.buf)
+                return 0
+            val = int.from_bytes(self.buf[self.pos:self.pos + 2], "little", signed=True)
+            self.pos += 2
+            return val
+        if c == 0x81:
+            if self.pos + 4 > len(self.buf):
+                self.pos = len(self.buf)
+                return 0
+            val = int.from_bytes(self.buf[self.pos:self.pos + 4], "little", signed=True)
+            self.pos += 4
+            return val
+        return c - 256 if c >= 128 else c
+
+    def getstring(self) -> str:
+        chars = []
+        while self.pos < len(self.buf):
+            c = self.getbyte()
+            if c == 0:
+                break
+            chars.append(c)
+        raw = bytes(chars).decode("latin-1", errors="ignore")
+        # Remove códigos de cor \f0..\f9 do AssaultCube
+        limpo = []
+        i = 0
+        while i < len(raw):
+            if raw[i] == "\x0c" and i + 1 < len(raw):
+                i += 2
+            else:
+                limpo.append(raw[i])
+                i += 1
+        return "".join(limpo).strip()
 
 
-def ler_int(buf: bytes, pos: int):
-    if pos + 4 > len(buf):
-        return 0, len(buf)
-    valor = struct.unpack_from("<i", buf, pos)[0]
-    return valor, pos + 4
+def consultar_servidor_ac(cfg: dict, timeout: float = 2.5) -> dict:
+    ip = cfg["ip"]
+    porta_principal = cfg["porta"]
+    portas_consulta = cfg.get("portas_consulta", [porta_principal + 1, porta_principal])
 
-
-def consultar_servidor_ac(ip: str, porta: int, timeout: float = 2.5):
     resultado = {
         "status": "offline",
         "ip": ip,
-        "porta": porta,
+        "porta": porta_principal,
         "jogadores_online": 0,
-        "jogadores_max": 16,
+        "jogadores_max": cfg.get("jogadores_max", 16),
         "mapa": "-",
         "modo": "-",
         "jogadores": [],
     }
 
     try:
-        alvo = (socket.gethostbyname(ip), porta + 1)
+        host_ip = socket.gethostbyname(ip)
     except socket.gaierror:
         return resultado
 
-    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-    sock.settimeout(timeout)
+    for porta_udp in portas_consulta:
+        sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        sock.settimeout(timeout)
+        try:
+            alvo = (host_ip, porta_udp)
+            sock.sendto(b"\x01\x00", alvo)
+            dados_info, _ = sock.recvfrom(4096)
+            if not dados_info:
+                continue
 
-    try:
-        # Ping básico de informação do AssaultCube (\x01)
-        sock.sendto(b"\x01", alvo)
-        dados_info, _ = sock.recvfrom(4096)
-        if not dados_info:
-            return resultado
+            resultado["status"] = "online"
+            r = PacketReader(dados_info, 0)
+            tag = r.getint()
+            if tag == 1:
+                _ = r.getint()  # eco do byte 0x00
+            protocolo = r.getint()
+            modo_id = r.getint()
+            num_jogadores = r.getint()
+            _minutos_restantes = r.getint()
+            mapa = r.getstring()
+            _descricao = r.getstring()
+            max_jogadores = r.getint()
 
-        resultado["status"] = "online"
-
-        pos = 1
-        if len(dados_info) >= 5 and dados_info[0] == 0x01:
-            _, pos = ler_int(dados_info, 1)
-            modo_id, pos = ler_int(dados_info, pos)
-            num_jogadores, pos = ler_int(dados_info, pos)
-            _, pos = ler_int(dados_info, pos)
-            mapa, pos = ler_cstring(dados_info, pos)
-            _, pos = ler_cstring(dados_info, pos)
-            max_jogadores, _ = ler_int(dados_info, pos)
-
-            resultado["modo"] = MODOS_AC.get(modo_id, f"Modo {modo_id}" if modo_id >= 0 else "-")
-            resultado["jogadores_online"] = max(0, num_jogadores)
-            if max_jogadores > 0:
+            if 0 <= modo_id <= 30:
+                resultado["modo"] = MODOS_AC.get(modo_id, f"Modo {modo_id}")
+            if 0 <= num_jogadores <= 64:
+                resultado["jogadores_online"] = num_jogadores
+            if 1 <= max_jogadores <= 64:
                 resultado["jogadores_max"] = max_jogadores
             if mapa:
                 resultado["mapa"] = mapa
 
-        # Consulta de estatísticas estendidas de jogadores (extinfo \x00\x01)
-        if resultado["jogadores_online"] > 0:
+            # Consulta de jogadores individuais via extinfo (\x00\x01\xff)
             try:
-                sock.sendto(b"\x00\x01", alvo)
+                sock.sendto(b"\x00\x01\xff", alvo)
                 dados_ext, _ = sock.recvfrom(8192)
-                if len(dados_ext) > 7 and dados_ext[:5] == b"\x00\x01\xf8\x01\x00":
-                    p = 7
-                    jogadores = []
-                    while p < len(dados_ext):
-                        cn, p = ler_int(dados_ext, p)
-                        ping, p = ler_int(dados_ext, p)
-                        nick, p = ler_cstring(dados_ext, p)
-                        team, p = ler_int(dados_ext, p)
-                        frags, p = ler_int(dados_ext, p)
-                        flags, p = ler_int(dados_ext, p)
-                        deaths, p = ler_int(dados_ext, p)
-                        tks, p = ler_int(dados_ext, p)
-                        state, p = ler_int(dados_ext, p)
-                        if nick:
-                            jogadores.append({
-                                "nick": nick,
-                                "kills": max(0, frags),
-                                "deaths": max(0, deaths),
-                                "bandeiras": max(0, flags),
-                            })
-                    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
-                    resultado["jogadores"] = jogadores
+                if len(dados_ext) > 7 and dados_ext[:4] == b"\x00\x01\xff\x01":
+                    er = PacketReader(dados_ext, 4)
+                    ack = er.getint()
+                    ver = er.getint()
+                    err = er.getint()
+                    if ack == -1 and err == 0:
+                        jogadores = []
+                        while er.remaining() > 0:
+                            cn = er.getint()
+                            ping = er.getint()
+                            nick = er.getstring()
+                            team = er.getint()
+                            frags = er.getint()
+                            flags = er.getint()
+                            deaths = er.getint()
+                            tks = er.getint()
+                            state = er.getint()
+                            if nick:
+                                jogadores.append({
+                                    "nick": nick,
+                                    "kills": max(0, frags),
+                                    "deaths": max(0, deaths),
+                                    "bandeiras": max(0, flags),
+                                })
+                        jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+                        resultado["jogadores"] = jogadores
+                        if jogadores and resultado["jogadores_online"] == 0:
+                            resultado["jogadores_online"] = len(jogadores)
             except socket.timeout:
                 pass
 
-    except (socket.timeout, OSError):
-        resultado["status"] = "offline"
-    finally:
-        sock.close()
+            return resultado
+        except (socket.timeout, OSError):
+            continue
+        finally:
+            sock.close()
 
     return resultado
 
 
-def carregar_dados_anteriores():
+def carregar_dados_anteriores() -> dict:
     if not os.path.exists(ARQUIVO_DADOS):
         return {"ranking_historico": [], "eventos": [], "servidores": []}
     try:
@@ -184,9 +235,8 @@ def main():
             }
 
     for cfg in SERVIDORES:
-        srv = consultar_servidor_ac(cfg["ip"], cfg["porta"])
+        srv = consultar_servidor_ac(cfg)
         srv["nome"] = cfg["nome"]
-        srv["jogadores_max"] = cfg.get("jogadores_max", srv["jogadores_max"])
         servidores_atuais.append(srv)
 
         srv_ant = servidores_anteriores.get(cfg["nome"])
