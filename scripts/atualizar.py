@@ -9,9 +9,9 @@ SERVIDORES = [
     {
         "id": "usa",
         "nome": "|FURIA TATICA BRASIL |FTB| - [USA]",
-        "ip": "furia-tatica-brasil-ftb-usa.mcsvr.io",
-        "porta": 28067,
-        "portas_consulta": [28068, 28067],
+        "ip": "diamond.craftyservers.com",
+        "porta": 30557,
+        "portas_consulta": [30558, 30557],
         "jogadores_max": 16,
     },
     {
@@ -125,7 +125,6 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
     except socket.gaierror:
         return resultado
 
-    # Testa pacotes padrão do AssaultCube (1 byte \x01 e 2 bytes \x01\x00)
     pacotes_ping = [b"\x01", b"\x01\x00"]
 
     for porta_udp in portas_consulta:
@@ -143,8 +142,8 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
                 r = PacketReader(dados_info, 0)
                 tag = r.getint()
                 if len(pkt) == 2 and tag == 1:
-                    _ = r.getint()  # eco do segundo byte do ping
-                protocolo = r.getint()
+                    _ = r.getint()
+                _protocolo = r.getint()
                 modo_id = r.getint()
                 num_jogadores = r.getint()
                 _minutos_restantes = r.getint()
@@ -161,27 +160,26 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
                 if mapa:
                     resultado["mapa"] = mapa
 
-                # Consulta de estatísticas individuais via extinfo (\x00\x01\xff)
                 try:
                     sock.sendto(b"\x00\x01\xff", alvo)
                     dados_ext, _ = sock.recvfrom(8192)
                     if len(dados_ext) > 7 and dados_ext[:4] == b"\x00\x01\xff\x01":
                         er = PacketReader(dados_ext, 4)
                         ack = er.getint()
-                        ver = er.getint()
+                        _ver = er.getint()
                         err = er.getint()
                         if ack == -1 and err == 0:
                             jogadores = []
                             while er.remaining() > 0:
-                                cn = er.getint()
-                                ping = er.getint()
+                                _cn = er.getint()
+                                _ping = er.getint()
                                 nick = er.getstring()
-                                team = er.getint()
+                                _team = er.getint()
                                 frags = er.getint()
                                 flags = er.getint()
                                 deaths = er.getint()
-                                tks = er.getint()
-                                state = er.getint()
+                                _tks = er.getint()
+                                _state = er.getint()
                                 if nick:
                                     jogadores.append({
                                         "nick": nick,
