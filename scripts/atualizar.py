@@ -93,7 +93,6 @@ class PacketReader:
                 break
             chars.append(c)
         raw = bytes(chars).decode("latin-1", errors="ignore")
-        # Remove códigos de cor \f0..\f9 do AssaultCube
         limpo = []
         i = 0
         while i < len(raw):
@@ -105,7 +104,7 @@ class PacketReader:
         return "".join(limpo).strip()
 
 
-def consultar_servidor_ac(cfg: dict, timeout: float = 2.5) -> dict:
+def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
     ip = cfg["ip"]
     porta_principal = cfg["porta"]
     portas_consulta = cfg.get("portas_consulta", [porta_principal + 1, porta_principal])
@@ -126,78 +125,82 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 2.5) -> dict:
     except socket.gaierror:
         return resultado
 
+    # Testa pacotes padrão do AssaultCube (1 byte \x01 e 2 bytes \x01\x00)
+    pacotes_ping = [b"\x01", b"\x01\x00"]
+
     for porta_udp in portas_consulta:
-        sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        sock.settimeout(timeout)
-        try:
-            alvo = (host_ip, porta_udp)
-            sock.sendto(b"\x01\x00", alvo)
-            dados_info, _ = sock.recvfrom(4096)
-            if not dados_info:
-                continue
-
-            resultado["status"] = "online"
-            r = PacketReader(dados_info, 0)
-            tag = r.getint()
-            if tag == 1:
-                _ = r.getint()  # eco do byte 0x00
-            protocolo = r.getint()
-            modo_id = r.getint()
-            num_jogadores = r.getint()
-            _minutos_restantes = r.getint()
-            mapa = r.getstring()
-            _descricao = r.getstring()
-            max_jogadores = r.getint()
-
-            if 0 <= modo_id <= 30:
-                resultado["modo"] = MODOS_AC.get(modo_id, f"Modo {modo_id}")
-            if 0 <= num_jogadores <= 64:
-                resultado["jogadores_online"] = num_jogadores
-            if 1 <= max_jogadores <= 64:
-                resultado["jogadores_max"] = max_jogadores
-            if mapa:
-                resultado["mapa"] = mapa
-
-            # Consulta de jogadores individuais via extinfo (\x00\x01\xff)
+        for pkt in pacotes_ping:
+            sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+            sock.settimeout(timeout)
             try:
-                sock.sendto(b"\x00\x01\xff", alvo)
-                dados_ext, _ = sock.recvfrom(8192)
-                if len(dados_ext) > 7 and dados_ext[:4] == b"\x00\x01\xff\x01":
-                    er = PacketReader(dados_ext, 4)
-                    ack = er.getint()
-                    ver = er.getint()
-                    err = er.getint()
-                    if ack == -1 and err == 0:
-                        jogadores = []
-                        while er.remaining() > 0:
-                            cn = er.getint()
-                            ping = er.getint()
-                            nick = er.getstring()
-                            team = er.getint()
-                            frags = er.getint()
-                            flags = er.getint()
-                            deaths = er.getint()
-                            tks = er.getint()
-                            state = er.getint()
-                            if nick:
-                                jogadores.append({
-                                    "nick": nick,
-                                    "kills": max(0, frags),
-                                    "deaths": max(0, deaths),
-                                    "bandeiras": max(0, flags),
-                                })
-                        jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
-                        resultado["jogadores"] = jogadores
-                        if jogadores and resultado["jogadores_online"] == 0:
-                            resultado["jogadores_online"] = len(jogadores)
-            except socket.timeout:
-                pass
+                alvo = (host_ip, porta_udp)
+                sock.sendto(pkt, alvo)
+                dados_info, _ = sock.recvfrom(4096)
+                if not dados_info:
+                    continue
 
-            return resultado
-        except (socket.timeout, OSError):
-            continue
-        finally:
-            sock.close()
+                resultado["status"] = "online"
+                r = PacketReader(dados_info, 0)
+                tag = r.getint()
+                if len(pkt) == 2 and tag == 1:
+                    _ = r.getint()  # eco do segundo byte do ping
+                protocolo = r.getint()
+                modo_id = r.getint()
+                num_jogadores = r.getint()
+                _minutos_restantes = r.getint()
+                mapa = r.getstring()
+                _descricao = r.getstring()
+                max_jogadores = r.getint()
+
+                if 0 <= modo_id <= 30:
+                    resultado["modo"] = MODOS_AC.get(modo_id, f"Modo {modo_id}")
+                if 0 <= num_jogadores <= 64:
+                    resultado["jogadores_online"] = num_jogadores
+                if 1 <= max_jogadores <= 64:
+                    resultado["jogadores_max"] = max_jogadores
+                if mapa:
+                    resultado["mapa"] = mapa
+
+                # Consulta de estatísticas individuais via extinfo (\x00\x01\xff)
+                try:
+                    sock.sendto(b"\x00\x01\xff", alvo)
+                    dados_ext, _ = sock.recvfrom(8192)
+                    if len(dados_ext) > 7 and dados_ext[:4] == b"\x00\x01\xff\x01":
+                        er = PacketReader(dados_ext, 4)
+                        ack = er.getint()
+                        ver = er.getint()
+                        err = er.getint()
+                        if ack == -1 and err == 0:
+                            jogadores = []
+                            while er.remaining() > 0:
+                                cn = er.getint()
+                                ping = er.getint()
+                                nick = er.getstring()
+                                team = er.getint()
+                                frags = er.getint()
+                                flags = er.getint()
+                                deaths = er.getint()
+                                tks = er.getint()
+                                state = er.getint()
+                                if nick:
+                                    jogadores.append({
+                                        "nick": nick,
+                                        "kills": max(0, frags),
+                                        "deaths": max(0, deaths),
+                                        "bandeiras": max(0, flags),
+                                    })
+                            jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+                            resultado["jogadores"] = jogadores
+                            if jogadores and resultado["jogadores_online"] == 0:
+                                resultado["jogadores_online"] = len(jogadores)
+                except socket.timeout:
+                    pass
+
+                return resultado
+            except (socket.timeout, OSError):
+                continue
+            finally:
+                sock.close()
 
     return resultado
 
