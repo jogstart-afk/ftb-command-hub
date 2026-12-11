@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:08:12 (BRT)",
+  "atualizado_em": "11/12/2026 17:09:14 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -33,12 +33,18 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "LSS",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "nick": "Fennel",
           "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
+          "nick": "SteveRoger=zZz=",
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0
         }
@@ -47,13 +53,45 @@
   ],
   "ranking_historico": [
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 2,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "FTB|Mcjef",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0
+    },
+    {
+      "nick": "Fennel",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0
     }
   ],
   "eventos": [
+    {
+      "hora": "11/12 17:09",
+      "tipo": "death",
+      "texto": "Fennel sofreu +1 death(s) em [srv-3]."
+    },
+    {
+      "hora": "11/12 17:09",
+      "tipo": "entrada",
+      "texto": "SteveRoger=zZz= entrou em ac_douze no servidor [srv-3]."
+    },
+    {
+      "hora": "11/12 17:09",
+      "tipo": "frag",
+      "texto": "SteveRoger=zZz= está com 2 kill(s) em [srv-3]."
+    },
+    {
+      "hora": "11/12 17:09",
+      "tipo": "ranking",
+      "texto": "SteveRoger=zZz= assumiu a liderança do Ranking Consolidado!"
+    },
     {
       "hora": "11/12 17:08",
       "tipo": "mapa",
