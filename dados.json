@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:16:18 (BRT)",
+  "atualizado_em": "11/12/2026 17:17:18 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -39,12 +39,12 @@
         {
           "nick": "Fennel",
           "kills": 6,
-          "deaths": 13,
+          "deaths": 14,
           "bandeiras": 0
         },
         {
           "nick": "SteveRoger=zZz=",
-          "kills": 14,
+          "kills": 16,
           "deaths": 6,
           "bandeiras": 0
         }
@@ -54,14 +54,14 @@
   "ranking_historico": [
     {
       "nick": "SteveRoger=zZz=",
-      "kills": 14,
+      "kills": 16,
       "deaths": 6,
       "bandeiras": 0
     },
     {
       "nick": "Fennel",
       "kills": 6,
-      "deaths": 13,
+      "deaths": 14,
       "bandeiras": 0
     },
     {
@@ -78,6 +78,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "11/12 17:17",
+      "tipo": "death",
+      "texto": "Fennel sofreu +1 death(s) em [srv-3]."
+    },
+    {
+      "hora": "11/12 17:17",
+      "tipo": "frag",
+      "texto": "SteveRoger=zZz= fez +2 kill(s) em [srv-3] (total na rodada: 16)."
+    },
     {
       "hora": "11/12 17:16",
       "tipo": "frag",
@@ -192,16 +202,6 @@
       "hora": "11/12 17:09",
       "tipo": "ranking",
       "texto": "SteveRoger=zZz= assumiu a liderança do Ranking Consolidado!"
-    },
-    {
-      "hora": "11/12 17:08",
-      "tipo": "mapa",
-      "texto": "Mapa alterado para ac_douze (LSS) em [srv-3]."
-    },
-    {
-      "hora": "11/12 17:08",
-      "tipo": "entrada",
-      "texto": "Fennel entrou em ac_douze no servidor [srv-3]."
     }
   ]
 }
