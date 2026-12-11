@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:10:12 (BRT)",
+  "atualizado_em": "11/12/2026 17:11:16 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -37,14 +37,14 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "nick": "SteveRoger=zZz=",
-          "kills": 3,
-          "deaths": 2,
+          "nick": "Fennel",
+          "kills": 2,
+          "deaths": 5,
           "bandeiras": 0
         },
         {
-          "nick": "Fennel",
-          "kills": 2,
+          "nick": "SteveRoger=zZz=",
+          "kills": 6,
           "deaths": 2,
           "bandeiras": 0
         }
@@ -54,14 +54,14 @@
   "ranking_historico": [
     {
       "nick": "SteveRoger=zZz=",
-      "kills": 3,
+      "kills": 6,
       "deaths": 2,
       "bandeiras": 0
     },
     {
       "nick": "Fennel",
       "kills": 2,
-      "deaths": 2,
+      "deaths": 5,
       "bandeiras": 0
     },
     {
@@ -72,6 +72,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "11/12 17:11",
+      "tipo": "death",
+      "texto": "Fennel sofreu +3 death(s) em [srv-3]."
+    },
+    {
+      "hora": "11/12 17:11",
+      "tipo": "frag",
+      "texto": "SteveRoger=zZz= fez +3 kill(s) em [srv-3] (total na rodada: 6)."
+    },
     {
       "hora": "11/12 17:10",
       "tipo": "frag",
