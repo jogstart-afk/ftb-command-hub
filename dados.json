@@ -1,41 +1,38 @@
 {
-  "atualizado_em": "11/12/2026 17:19:28 (BRT)",
+  "atualizado_em": "11/12/2026 17:39:29 (BRT)",
   "servidores": [
     {
-      "id": "srv-1",
-      "nome": "|FURIA TATICA BRASIL |FTB| - [USA]",
-      "ip": "fox.craftyservers.com",
-      "porta": 30557,
       "status": "offline",
+      "ip": "furia-tatica-brasil-ftb-usa.mcsvr.io",
+      "porta": 28067,
+      "jogadores_online": 0,
+      "jogadores_max": 16,
       "mapa": "-",
       "modo": "-",
-      "jogadores_online": 0,
-      "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [],
+      "nome": "|FURIA TATICA BRASIL |FTB| - [USA]"
     },
     {
-      "id": "srv-2",
-      "nome": "|FURIA TATICA BRASIL|FTB|-[UK]",
+      "status": "offline",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": []
+      "mapa": "-",
+      "modo": "-",
+      "jogadores": [],
+      "nome": "|FURIA TATICA BRASIL|FTB|-[UK]"
     },
     {
-      "id": "srv-3",
-      "nome": "FURIA TATICA BRASIL - BR",
+      "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "jogadores_online": 1381320245,
       "jogadores_max": 16,
-      "jogadores": []
+      "mapa": "TICA BRASIL - \f0B\f2R\u0000\u0010\u0000",
+      "modo": "Modo 201329152",
+      "jogadores": [],
+      "nome": "FURIA TATICA BRASIL - BR"
     }
   ],
   "ranking_historico": [
@@ -65,6 +62,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:39:29",
+      "tipo": "server",
+      "texto": "|FURIA TATICA BRASIL|FTB|-[UK] mudou para OFFLINE."
+    },
     {
       "hora": "11/12 17:18",
       "tipo": "saida",
