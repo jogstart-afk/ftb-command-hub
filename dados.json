@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 14:21:21 (BRT)",
+  "atualizado_em": "11/12/2026 14:53:13 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -27,12 +27,12 @@
     },
     {
       "id": "srv-3",
-      "nome": "|FURIA TATICA BRASIL|FTB|-[BR]",
+      "nome": "FURIA TATICA BRASIL - BR",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -46,5 +46,11 @@
       "bandeiras": 0
     }
   ],
-  "eventos": []
+  "eventos": [
+    {
+      "hora": "11/12 14:53",
+      "tipo": "server",
+      "texto": "Servidor [srv-3] ficou ONLINE (TDM)."
+    }
+  ]
 }
