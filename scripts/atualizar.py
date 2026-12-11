@@ -47,7 +47,7 @@ def consultar_servidor_udp(host, porta):
 
     alvo = (host, int(porta) + 1)
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-    sock.settimeout(2.5)
+    sock.settimeout(5.0)
 
     try:
         sock.sendto(b"\x01", alvo)
