@@ -248,7 +248,7 @@
 
         infoEl.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
         renderizarServidores(dados.servidores || []);
-        renderizarRankingGeral(dados.servidores || []);
+        renderizarRankingGeral(dados.ranking_historico || [], dados.servidores || []);
       } catch (err) {
         infoEl.textContent = "Aviso: Não foi possível carregar dados.json ainda.";
       }
@@ -307,20 +307,37 @@
       }).join("");
     }
 
-    function renderizarRankingGeral(servidores) {
+    function renderizarRankingGeral(rankingHistorico, servidores = []) {
       const mapa = {};
-      servidores.forEach(srv => {
+
+      (rankingHistorico || []).forEach(j => {
+        const nick = (j.nick || "").trim();
+        if (!nick) return;
+        const kills = Number(j.kills || 0);
+        const deaths = Number(j.deaths || 0);
+        const bandeiras = Number(j.bandeiras || 0);
+        if (kills === 0 && deaths === 0 && bandeiras === 0) return;
+        mapa[nick] = { nick, kills, deaths, bandeiras };
+      });
+
+      (servidores || []).forEach(srv => {
         (srv.jogadores || []).forEach(j => {
           const nick = (j.nick || "").trim();
           if (!nick) return;
+          const kills = Number(j.kills || 0);
+          const deaths = Number(j.deaths || 0);
+          const bandeiras = Number(j.bandeiras || 0);
+          if (kills === 0 && deaths === 0 && bandeiras === 0 && !mapa[nick]) return;
           if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0 };
-          mapa[nick].kills += Number(j.kills || 0);
-          mapa[nick].deaths += Number(j.deaths || 0);
-          mapa[nick].bandeiras += Number(j.bandeiras || 0);
+          mapa[nick].kills = Math.max(mapa[nick].kills, kills);
+          mapa[nick].deaths = Math.max(mapa[nick].deaths, deaths);
+          mapa[nick].bandeiras = Math.max(mapa[nick].bandeiras, bandeiras);
         });
       });
 
-      const lista = Object.values(mapa).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras);
+      const lista = Object.values(mapa).sort(
+        (a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths
+      );
       const alvo = document.getElementById("tabela-ranking-geral");
 
       if (!lista.length) {
