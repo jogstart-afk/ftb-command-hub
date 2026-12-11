@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 14:46:30 (BRT)",
+  "atualizado_em": "11/12/2026 14:21:21 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -24,6 +24,18 @@
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
+    },
+    {
+      "id": "srv-3",
+      "nome": "|FURIA TATICA BRASIL|FTB|-[BR]",
+      "ip": "151.242.142.75",
+      "porta": 2312,
+      "status": "offline",
+      "mapa": "-",
+      "modo": "-",
+      "jogadores_online": 0,
+      "jogadores_max": 16,
+      "jogadores": []
     }
   ],
   "ranking_historico": [
@@ -34,11 +46,5 @@
       "bandeiras": 0
     }
   ],
-  "eventos": [
-    {
-      "hora": "11/12 14:46",
-      "tipo": "server",
-      "texto": "Boletim automático do clã FTB ativado e monitorando servidores."
-    }
-  ]
+  "eventos": []
 }
