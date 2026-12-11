@@ -34,11 +34,9 @@ def limpar_texto_ac(texto):
     while i < n:
         ch = texto[i]
         code = ord(ch)
-        # Remove sequências de cor do AssaultCube (\x0c + código de cor)
         if code == 0x0C:
             i += 2
             continue
-        # Ignora caracteres de controle e códigos não imprimíveis
         if code < 0x20 or (0x7F <= code <= 0x9F):
             i += 1
             continue
@@ -78,37 +76,54 @@ def consultar_servidor_udp(host, porta):
         max_jog, pos = ler_int(dados, pos)
 
         jogadores = []
-        bytes_jogadores = 0
 
-        # 2) Consulta de lista de jogadores (\x00)
-        try:
-            sock.sendto(b"\x00", alvo)
-            p_dados, _ = sock.recvfrom(4096)
-            bytes_jogadores = len(p_dados)
-            p_pos = 1
-            _, p_pos = ler_int(p_dados, p_pos)
-            while p_pos < len(p_dados):
-                nick, p_pos = ler_string(p_dados, p_pos)
-                if not nick:
-                    break
-                _, p_pos = ler_int(p_dados, p_pos)     # ping
-                _, p_pos = ler_int(p_dados, p_pos)     # equipe
-                kills, p_pos = ler_int(p_dados, p_pos)
-                bandeiras, p_pos = ler_int(p_dados, p_pos)
-                deaths, p_pos = ler_int(p_dados, p_pos)
-                jogadores.append({
-                    "nick": nick,
-                    "kills": max(0, int(kills)),
-                    "deaths": max(0, int(deaths)),
-                    "bandeiras": max(0, int(bandeiras))
-                })
-        except Exception as e:
-            print(f"[UDP \\x00] Sem resposta extra em {alvo}: {e}")
+        # 2) Consulta extinfo de todos os jogadores (\x00\x01\xff)
+        if online > 0:
+            try:
+                sock.sendto(b"\x00\x01\xff", alvo)
+                sock.settimeout(1.5)
+                vistos_cn = set()
+                while True:
+                    p_dados, _ = sock.recvfrom(4096)
+                    # Pacote de resposta de jogador tem prefixo \x00\x01\xff e byte de erro == 0
+                    if len(p_dados) < 8 or p_dados[0:3] != b"\x00\x01\xff":
+                        continue
+                    p_pos = 3
+                    ack, p_pos = ler_int(p_dados, p_pos)
+                    ver, p_pos = ler_int(p_dados, p_pos)
+                    err, p_pos = ler_int(p_dados, p_pos)
+                    if err != 0:
+                        continue
+                    resp_tipo, p_pos = ler_int(p_dados, p_pos)
+                    if resp_tipo != -11:  # EXT_PLAYERSTATS_RESP_STATS = -11
+                        continue
+
+                    cn, p_pos = ler_int(p_dados, p_pos)
+                    ping, p_pos = ler_int(p_dados, p_pos)
+                    nick, p_pos = ler_string(p_dados, p_pos)
+                    equipe, p_pos = ler_string(p_dados, p_pos)
+                    kills, p_pos = ler_int(p_dados, p_pos)
+                    bandeiras, p_pos = ler_int(p_dados, p_pos)
+                    deaths, p_pos = ler_int(p_dados, p_pos)
+
+                    if nick and cn not in vistos_cn:
+                        vistos_cn.add(cn)
+                        jogadores.append({
+                            "nick": nick,
+                            "kills": max(0, int(kills)),
+                            "deaths": max(0, int(deaths)),
+                            "bandeiras": max(0, int(bandeiras))
+                        })
+                    if len(jogadores) >= online:
+                        break
+            except socket.timeout:
+                pass
+            except Exception as e:
+                print(f"[UDP extinfo] Erro em {alvo}: {e}")
 
         print(
             f"[UDP] {alvo} -> online={online}, mapa={mapa or '-'}, "
-            f"modo={MODOS.get(modo_id, f'Modo {modo_id}')}, "
-            f"bytes_jog={bytes_jogadores}, jog_lidos={len(jogadores)}"
+            f"modo={MODOS.get(modo_id, f'Modo {modo_id}')}, jog_lidos={len(jogadores)}"
         )
 
         return {
@@ -137,7 +152,6 @@ def consultar_servidor_udp(host, porta):
 def atualizar_ranking_historico(dados, servidores_atuais):
     acumulado = {}
 
-    # Mantém apenas jogadores com alguma estatística registrada (> 0)
     for item in dados.get("ranking_historico", []):
         nick = limpar_texto_ac(item.get("nick") or "")
         kills = int(item.get("kills", 0))
