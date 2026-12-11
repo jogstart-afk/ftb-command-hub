@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 01:42:20 (BRT)",
+  "atualizado_em": "11/12/2026 01:45:45 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -7,8 +7,20 @@
       "ip": "fox.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_origin",
-      "modo": "DM",
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
+      "jogadores_max": 16,
+      "jogadores": []
+    },
+    {
+      "id": "srv-2",
+      "nome": "|FURIA TATICA BRASIL|FTB|-[UK]",
+      "ip": "warden.craftyservers.com",
+      "porta": 28607,
+      "status": "online",
+      "mapa": "ac_terros",
+      "modo": "KTF",
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
@@ -19,18 +31,6 @@
           "bandeiras": 0
         }
       ]
-    },
-    {
-      "id": "srv-2",
-      "nome": "|FURIA TATICA BRASIL|FTB|-[UK]",
-      "ip": "warden.craftyservers.com",
-      "porta": 28607,
-      "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
-      "jogadores_max": 16,
-      "jogadores": []
     }
   ],
   "ranking_historico": [
