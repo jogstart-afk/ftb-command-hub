@@ -87,7 +87,9 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 18px;
+      margin-bottom: 20px;
     }
+    .grid-2 .card { margin-bottom: 0; }
     .card-header {
       display: flex;
       justify-content: space-between;
@@ -151,6 +153,43 @@
       flex-wrap: wrap;
       gap: 8px;
     }
+    .feed-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 320px;
+      overflow-y: auto;
+    }
+    .feed-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.86rem;
+    }
+    .feed-hora {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-family: Consolas, monospace;
+      white-space: nowrap;
+    }
+    .feed-tag {
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .tag-frag { background: rgba(34, 197, 94, 0.16); color: #22c55e; }
+    .tag-flag { background: rgba(250, 204, 21, 0.16); color: #facc15; }
+    .tag-ranking { background: rgba(56, 189, 248, 0.18); color: #38bdf8; }
+    .tag-mapa, .tag-server { background: rgba(148, 163, 184, 0.18); color: #cbd5e1; }
+    .tag-entrada { background: rgba(34, 197, 94, 0.12); color: #86efac; }
+    .tag-saida, .tag-death { background: rgba(239, 68, 68, 0.15); color: #fca5a5; }
   </style>
 </head>
 <body>
@@ -191,6 +230,13 @@
         </div>
         <div id="tabela-ranking-geral"></div>
       </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="srv-title">Boletim Automático do Clã (Feed de Eventos)</div>
+        </div>
+        <div id="lista-eventos-feed"></div>
+      </div>
     </div>
 
     <div id="aba-logs" class="tab-content">
@@ -223,6 +269,17 @@
       "8": "#d946ef", "9": "#f97316"
     };
 
+    const ROTULOS_EVENTO = {
+      frag: "FRAG",
+      flag: "FLAG",
+      ranking: "LÍDER",
+      mapa: "MAPA",
+      server: "SERVER",
+      entrada: "ENTROU",
+      saida: "SAIU",
+      death: "STATUS"
+    };
+
     function abrirAba(idAba, btn) {
       document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
       document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
@@ -249,6 +306,7 @@
         infoEl.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
         renderizarServidores(dados.servidores || []);
         renderizarRankingGeral(dados.ranking_historico || [], dados.servidores || []);
+        renderizarFeedEventos(dados.eventos || []);
       } catch (err) {
         infoEl.textContent = "Aviso: Não foi possível carregar dados.json ainda.";
       }
@@ -366,6 +424,30 @@
             }).join("")}
           </tbody>
         </table>
+      `;
+    }
+
+    function renderizarFeedEventos(eventos) {
+      const alvo = document.getElementById("lista-eventos-feed");
+      if (!Array.isArray(eventos) || !eventos.length) {
+        alvo.innerHTML = `<div class="empty">Nenhum evento registrado ainda. Assim que houver movimentação entre coletas, as manchetes aparecerão aqui.</div>`;
+        return;
+      }
+
+      alvo.innerHTML = `
+        <div class="feed-lista">
+          ${eventos.map(ev => {
+            const tipo = String(ev.tipo || "server").toLowerCase();
+            const rotulo = ROTULOS_EVENTO[tipo] || "INFO";
+            return `
+              <div class="feed-item">
+                <span class="feed-hora">${escaparHtml(ev.hora || "")}</span>
+                <span class="feed-tag tag-${escaparHtml(tipo)}">${escaparHtml(rotulo)}</span>
+                <span>${escaparHtml(ev.texto || "")}</span>
+              </div>
+            `;
+          }).join("")}
+        </div>
       `;
     }
 
