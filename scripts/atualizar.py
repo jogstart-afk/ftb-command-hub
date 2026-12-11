@@ -2,362 +2,225 @@ import json
 import os
 import socket
 import struct
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone, timedelta
 
 ARQUIVO_DADOS = "dados.json"
-MAX_EVENTOS = 25
 
-MODOS = {
-    0: "TDM", 1: "COOP", 2: "DM", 3: "SURV", 4: "TSURV", 5: "CTF",
-    6: "PF", 7: "BTDM", 8: "BDM", 9: "LSS", 10: "OSOK", 11: "TOSOK",
-    12: "BOSOK", 13: "HTF", 14: "TKTF", 15: "KTF", 16: "TPF", 17: "TLSS",
-    18: "BPF", 19: "BLSS", 20: "BTSURV", 21: "BTOSOK"
+SERVIDORES = [
+    {
+        "id": "usa",
+        "nome": "|FURIA TATICA BRASIL |FTB| - [USA]",
+        "ip": "furia-tatica-brasil-ftb-usa.mcsvr.io",
+        "porta": 28067,
+        "jogadores_max": 16,
+    },
+    {
+        "id": "uk",
+        "nome": "|FURIA TATICA BRASIL|FTB|-[UK]",
+        "ip": "warden.craftyservers.com",
+        "porta": 28607,
+        "jogadores_max": 16,
+    },
+    {
+        "id": "br",
+        "nome": "FURIA TATICA BRASIL - BR",
+        "ip": "151.242.142.75",
+        "porta": 2312,
+        "jogadores_max": 16,
+    },
+]
+
+MODOS_AC = {
+    0: "TDM",
+    1: "Co-op",
+    2: "DM",
+    3: "SURV",
+    4: "CTF",
+    5: "PF",
+    6: "LSS",
+    7: "OSOK",
+    8: "TOSOK",
+    9: "HOBBY",
+    10: "BOT TDM",
+    11: "BOT LSS",
+    12: "BOT DM",
+    13: "TOSOK TEAM",
+    14: "LSS TEAM",
+    15: "CTF TEAM",
 }
 
 
-def ler_int(buf, pos):
+def ler_cstring(buf: bytes, pos: int):
     if pos >= len(buf):
-        return 0, pos
-    b = buf[pos]
-    if b == 0x80 and pos + 3 <= len(buf):
-        return struct.unpack_from("<h", buf, pos + 1)[0], pos + 3
-    if b == 0x81 and pos + 5 <= len(buf):
-        return struct.unpack_from("<i", buf, pos + 1)[0], pos + 5
-    return struct.unpack_from("<b", buf, pos)[0], pos + 1
+        return "", pos
+    tamanho = buf[pos]
+    pos += 1
+    fim = min(len(buf), pos + tamanho)
+    texto = buf[pos:fim].decode("latin-1", errors="ignore").strip()
+    return texto, fim
 
 
-def limpar_texto_ac(texto):
-    if not texto:
-        return ""
-    limpo = []
-    i = 0
-    n = len(texto)
-    while i < n:
-        ch = texto[i]
-        code = ord(ch)
-        if code == 0x0C:
-            i += 2
-            continue
-        if code < 0x20 or (0x7F <= code <= 0x9F):
-            i += 1
-            continue
-        if 0x20 <= code <= 0x7E or 0xA0 <= code <= 0xFF:
-            limpo.append(ch)
-        i += 1
-    return " ".join("".join(limpo).split()).strip()
+def ler_int(buf: bytes, pos: int):
+    if pos + 4 > len(buf):
+        return 0, len(buf)
+    valor = struct.unpack_from("<i", buf, pos)[0]
+    return valor, pos + 4
 
 
-def ler_string(buf, pos):
-    fim = buf.find(b"\x00", pos)
-    if fim == -1:
-        return "", len(buf)
-    bruto = buf[pos:fim].decode("latin1", errors="ignore")
-    return limpar_texto_ac(bruto), fim + 1
-
-
-def tag_servidor(nome_srv, srv_id):
-    nome = (nome_srv or "").upper()
-    if "[USA]" in nome or srv_id == "srv-1":
-        return "[USA]"
-    if "[UK]" in nome or srv_id == "srv-2":
-        return "[UK]"
-    return f"[{srv_id}]"
-
-
-def consultar_servidor_udp(host, porta):
-    if not host or str(host).startswith("SEU_IP_"):
-        return None
-
-    alvo = (host, int(porta) + 1)
-    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-    sock.settimeout(5.0)
+def consultar_servidor_ac(ip: str, porta: int, timeout: float = 2.5):
+    resultado = {
+        "status": "offline",
+        "ip": ip,
+        "porta": porta,
+        "jogadores_online": 0,
+        "jogadores_max": 16,
+        "mapa": "-",
+        "modo": "-",
+        "jogadores": [],
+    }
 
     try:
+        alvo = (socket.gethostbyname(ip), porta + 1)
+    except socket.gaierror:
+        return resultado
+
+    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    sock.settimeout(timeout)
+
+    try:
+        # Ping básico de informação do AssaultCube (\x01)
         sock.sendto(b"\x01", alvo)
-        dados, _ = sock.recvfrom(4096)
+        dados_info, _ = sock.recvfrom(4096)
+        if not dados_info:
+            return resultado
+
+        resultado["status"] = "online"
+
         pos = 1
-        _, pos = ler_int(dados, pos)
-        modo_id, pos = ler_int(dados, pos)
-        online, pos = ler_int(dados, pos)
-        _, pos = ler_int(dados, pos)
-        mapa, pos = ler_string(dados, pos)
-        desc, pos = ler_string(dados, pos)
-        max_jog, pos = ler_int(dados, pos)
+        if len(dados_info) >= 5 and dados_info[0] == 0x01:
+            _, pos = ler_int(dados_info, 1)
+            modo_id, pos = ler_int(dados_info, pos)
+            num_jogadores, pos = ler_int(dados_info, pos)
+            _, pos = ler_int(dados_info, pos)
+            mapa, pos = ler_cstring(dados_info, pos)
+            _, pos = ler_cstring(dados_info, pos)
+            max_jogadores, _ = ler_int(dados_info, pos)
 
-        jogadores = []
+            resultado["modo"] = MODOS_AC.get(modo_id, f"Modo {modo_id}" if modo_id >= 0 else "-")
+            resultado["jogadores_online"] = max(0, num_jogadores)
+            if max_jogadores > 0:
+                resultado["jogadores_max"] = max_jogadores
+            if mapa:
+                resultado["mapa"] = mapa
 
-        if online > 0:
+        # Consulta de estatísticas estendidas de jogadores (extinfo \x00\x01)
+        if resultado["jogadores_online"] > 0:
             try:
-                sock.sendto(b"\x00\x01\xff", alvo)
-                sock.settimeout(1.5)
-                vistos_cn = set()
-                while True:
-                    p_dados, _ = sock.recvfrom(4096)
-                    if len(p_dados) < 8 or p_dados[0:3] != b"\x00\x01\xff":
-                        continue
-                    p_pos = 3
-                    _, p_pos = ler_int(p_dados, p_pos)
-                    _, p_pos = ler_int(p_dados, p_pos)
-                    err, p_pos = ler_int(p_dados, p_pos)
-                    if err != 0:
-                        continue
-                    resp_tipo, p_pos = ler_int(p_dados, p_pos)
-                    if resp_tipo != -11:
-                        continue
-
-                    cn, p_pos = ler_int(p_dados, p_pos)
-                    _, p_pos = ler_int(p_dados, p_pos)
-                    nick, p_pos = ler_string(p_dados, p_pos)
-                    _, p_pos = ler_string(p_dados, p_pos)
-                    kills, p_pos = ler_int(p_dados, p_pos)
-                    bandeiras, p_pos = ler_int(p_dados, p_pos)
-                    deaths, p_pos = ler_int(p_dados, p_pos)
-
-                    if nick and cn not in vistos_cn:
-                        vistos_cn.add(cn)
-                        jogadores.append({
-                            "nick": nick,
-                            "kills": max(0, int(kills)),
-                            "deaths": max(0, int(deaths)),
-                            "bandeiras": max(0, int(bandeiras))
-                        })
-                    if len(jogadores) >= online:
-                        break
+                sock.sendto(b"\x00\x01", alvo)
+                dados_ext, _ = sock.recvfrom(8192)
+                if len(dados_ext) > 7 and dados_ext[:5] == b"\x00\x01\xf8\x01\x00":
+                    p = 7
+                    jogadores = []
+                    while p < len(dados_ext):
+                        cn, p = ler_int(dados_ext, p)
+                        ping, p = ler_int(dados_ext, p)
+                        nick, p = ler_cstring(dados_ext, p)
+                        team, p = ler_int(dados_ext, p)
+                        frags, p = ler_int(dados_ext, p)
+                        flags, p = ler_int(dados_ext, p)
+                        deaths, p = ler_int(dados_ext, p)
+                        tks, p = ler_int(dados_ext, p)
+                        state, p = ler_int(dados_ext, p)
+                        if nick:
+                            jogadores.append({
+                                "nick": nick,
+                                "kills": max(0, frags),
+                                "deaths": max(0, deaths),
+                                "bandeiras": max(0, flags),
+                            })
+                    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+                    resultado["jogadores"] = jogadores
             except socket.timeout:
                 pass
-            except Exception as e:
-                print(f"[UDP extinfo] Erro em {alvo}: {e}")
 
-        print(
-            f"[UDP] {alvo} -> online={online}, mapa={mapa or '-'}, "
-            f"modo={MODOS.get(modo_id, f'Modo {modo_id}')}, jog_lidos={len(jogadores)}"
-        )
-
-        return {
-            "status": "online",
-            "nome": desc if desc else None,
-            "mapa": mapa if mapa else "-",
-            "modo": MODOS.get(modo_id, f"Modo {modo_id}"),
-            "jogadores_online": max(0, int(online)),
-            "jogadores_max": max(1, int(max_jog)) if max_jog else 16,
-            "jogadores": jogadores
-        }
-    except Exception as e:
-        print(f"[UDP] Falha ao consultar {alvo}: {e}")
-        return {
-            "status": "offline",
-            "mapa": "-",
-            "modo": "-",
-            "jogadores_online": 0,
-            "jogadores_max": 16,
-            "jogadores": []
-        }
+    except (socket.timeout, OSError):
+        resultado["status"] = "offline"
     finally:
         sock.close()
 
-
-def gerar_novos_eventos(estado_anterior, servidores_atuais, lider_anterior, lider_atual, hora_str):
-    novos = []
-
-    def add_evento(tipo, texto):
-        novos.append({
-            "hora": hora_str,
-            "tipo": tipo,
-            "texto": texto
-        })
-
-    for srv in servidores_atuais:
-        sid = srv.get("id", "")
-        tag = tag_servidor(srv.get("nome"), sid)
-        ant = estado_anterior.get(sid)
-
-        status_atual = srv.get("status", "offline")
-        mapa_atual = srv.get("mapa", "-")
-        modo_atual = srv.get("modo", "-")
-
-        if ant:
-            status_ant = ant.get("status", "offline")
-            mapa_ant = ant.get("mapa", "-")
-            modo_ant = ant.get("modo", "-")
-
-            if status_ant != status_atual:
-                if status_atual == "online":
-                    add_evento("server", f"Servidor {tag} ficou ONLINE ({modo_atual}).")
-                else:
-                    add_evento("server", f"Servidor {tag} ficou OFFLINE.")
-            elif status_atual == "online":
-                if mapa_atual != "-" and mapa_atual != mapa_ant:
-                    add_evento("mapa", f"Mapa alterado para {mapa_atual} ({modo_atual}) em {tag}.")
-                elif modo_atual != "-" and modo_atual != modo_ant and mapa_atual != "-":
-                    add_evento("mapa", f"Modo alterado para {modo_atual} em {tag} ({mapa_atual}).")
-
-        jog_ant = (ant or {}).get("jogadores", {})
-        jog_atuais = {}
-        for j in srv.get("jogadores", []):
-            nick = limpar_texto_ac(j.get("nick") or "")
-            if not nick:
-                continue
-            jog_atuais[nick] = {
-                "kills": int(j.get("kills", 0)),
-                "deaths": int(j.get("deaths", 0)),
-                "bandeiras": int(j.get("bandeiras", 0))
-            }
-
-        for nick, st in jog_atuais.items():
-            if nick not in jog_ant:
-                local = f"em {mapa_atual} " if mapa_atual and mapa_atual != "-" else ""
-                add_evento("entrada", f"{nick} entrou {local}no servidor {tag}.")
-                if st["bandeiras"] > 0:
-                    add_evento("flag", f"{nick} já soma {st['bandeiras']} bandeira(s) em {tag}!")
-                if st["kills"] > 0:
-                    add_evento("frag", f"{nick} está com {st['kills']} kill(s) em {tag}.")
-            else:
-                st_ant = jog_ant[nick]
-                dk = st["kills"] - st_ant.get("kills", 0)
-                df = st["bandeiras"] - st_ant.get("bandeiras", 0)
-                dd = st["deaths"] - st_ant.get("deaths", 0)
-
-                if df > 0:
-                    add_evento("flag", f"{nick} pontuou +{df} bandeira(s) em {tag}!")
-                if dk > 0:
-                    add_evento("frag", f"{nick} fez +{dk} kill(s) em {tag} (total na rodada: {st['kills']}).")
-                elif dd > 0 and dk == 0 and df == 0:
-                    add_evento("death", f"{nick} sofreu +{dd} death(s) em {tag}.")
-
-        for nick, st_ant in jog_ant.items():
-            if nick not in jog_atuais:
-                k_fin = st_ant.get("kills", 0)
-                d_fin = st_ant.get("deaths", 0)
-                f_fin = st_ant.get("bandeiras", 0)
-                if k_fin > 0 or d_fin > 0 or f_fin > 0:
-                    add_evento(
-                        "saida",
-                        f"{nick} encerrou a sessão em {tag} ({k_fin}K / {d_fin}D / {f_fin}F)."
-                    )
-                else:
-                    add_evento("saida", f"{nick} saiu do servidor {tag}.")
-
-    if lider_atual and lider_atual != lider_anterior:
-        add_evento("ranking", f"{lider_atual} assumiu a liderança do Ranking Consolidado!")
-
-    return novos
+    return resultado
 
 
-def atualizar_ranking_historico(dados, servidores_atuais):
-    acumulado = {}
-
-    for item in dados.get("ranking_historico", []):
-        nick = limpar_texto_ac(item.get("nick") or "")
-        kills = int(item.get("kills", 0))
-        deaths = int(item.get("deaths", 0))
-        bandeiras = int(item.get("bandeiras", 0))
-        if nick and (kills > 0 or deaths > 0 or bandeiras > 0):
-            acumulado[nick] = {
-                "nick": nick,
-                "kills": kills,
-                "deaths": deaths,
-                "bandeiras": bandeiras
-            }
-
-    for srv in servidores_atuais:
-        for j in srv.get("jogadores", []):
-            nick = limpar_texto_ac(j.get("nick") or "")
-            kills = max(0, int(j.get("kills", 0)))
-            deaths = max(0, int(j.get("deaths", 0)))
-            bandeiras = max(0, int(j.get("bandeiras", 0)))
-            if not nick:
-                continue
-            if kills == 0 and deaths == 0 and bandeiras == 0 and nick not in acumulado:
-                continue
-            if nick not in acumulado:
-                acumulado[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
-            acumulado[nick]["kills"] = max(acumulado[nick]["kills"], kills)
-            acumulado[nick]["deaths"] = max(acumulado[nick]["deaths"], deaths)
-            acumulado[nick]["bandeiras"] = max(acumulado[nick]["bandeiras"], bandeiras)
-
-    dados["ranking_historico"] = sorted(
-        acumulado.values(),
-        key=lambda x: (x["kills"], x["bandeiras"], -x["deaths"]),
-        reverse=True
-    )
+def carregar_dados_anteriores():
+    if not os.path.exists(ARQUIVO_DADOS):
+        return {"ranking_historico": [], "eventos": [], "servidores": []}
+    try:
+        with open(ARQUIVO_DADOS, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return {"ranking_historico": [], "eventos": [], "servidores": []}
 
 
 def main():
-    if os.path.exists(ARQUIVO_DADOS):
-        with open(ARQUIVO_DADOS, "r", encoding="utf-8") as f:
-            dados = json.load(f)
-    else:
-        dados = {"servidores": [], "ranking_historico": [], "eventos": []}
+    anterior = carregar_dados_anteriores()
+    tz_br = timezone(timedelta(hours=-3))
+    agora = datetime.now(tz_br)
+    agora_str = agora.strftime("%d/%m/%Y %H:%M:%S (BRT)")
+    hora_curta = agora.strftime("%H:%M:%S")
 
-    # Snapshot anterior para comparação
-    estado_anterior = {}
-    for srv in dados.get("servidores", []):
-        sid = srv.get("id", "")
-        jog_map = {}
-        for j in srv.get("jogadores", []):
-            nick = limpar_texto_ac(j.get("nick") or "")
-            if nick:
-                jog_map[nick] = {
-                    "kills": int(j.get("kills", 0)),
-                    "deaths": int(j.get("deaths", 0)),
-                    "bandeiras": int(j.get("bandeiras", 0))
-                }
-        estado_anterior[sid] = {
-            "status": srv.get("status", "offline"),
-            "mapa": srv.get("mapa", "-"),
-            "modo": srv.get("modo", "-"),
-            "jogadores": jog_map
-        }
+    servidores_anteriores = {s.get("nome"): s for s in anterior.get("servidores", [])}
+    servidores_atuais = []
+    eventos = list(anterior.get("eventos", []))
 
-    ranking_ant = dados.get("ranking_historico", [])
-    lider_anterior = ranking_ant[0]["nick"] if ranking_ant else None
+    historico_map = {}
+    for item in anterior.get("ranking_historico", []):
+        nick = (item.get("nick") or "").strip()
+        if nick:
+            historico_map[nick] = {
+                "nick": nick,
+                "kills": int(item.get("kills", 0)),
+                "deaths": int(item.get("deaths", 0)),
+                "bandeiras": int(item.get("bandeiras", 0)),
+            }
 
-    for srv in dados.get("servidores", []):
-        host = srv.get("ip", "")
-        porta = int(srv.get("porta", 28763))
-        res = consultar_servidor_udp(host, porta)
-        if res:
-            srv["status"] = res["status"]
-            if res.get("nome"):
-                srv["nome"] = res["nome"]
-            srv["mapa"] = res["mapa"]
-            srv["modo"] = res["modo"]
-            srv["jogadores_online"] = res["jogadores_online"]
-            srv["jogadores_max"] = res.get("jogadores_max", srv.get("jogadores_max", 16))
-            srv["jogadores"] = res.get("jogadores", [])
+    for cfg in SERVIDORES:
+        srv = consultar_servidor_ac(cfg["ip"], cfg["porta"])
+        srv["nome"] = cfg["nome"]
+        srv["jogadores_max"] = cfg.get("jogadores_max", srv["jogadores_max"])
+        servidores_atuais.append(srv)
 
-    atualizar_ranking_historico(dados, dados.get("servidores", []))
+        srv_ant = servidores_anteriores.get(cfg["nome"])
+        if srv_ant and srv_ant.get("status") != srv["status"]:
+            eventos.insert(0, {
+                "hora": hora_curta,
+                "tipo": "server",
+                "texto": f"{cfg['nome']} mudou para {srv['status'].upper()}.",
+            })
 
-    ranking_novo = dados.get("ranking_historico", [])
-    lider_atual = ranking_novo[0]["nick"] if ranking_novo else None
+        for j in srv["jogadores"]:
+            nick = j["nick"].strip()
+            if not nick:
+                continue
+            if nick not in historico_map:
+                historico_map[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
+            historico_map[nick]["kills"] = max(historico_map[nick]["kills"], int(j["kills"]))
+            historico_map[nick]["deaths"] = max(historico_map[nick]["deaths"], int(j["deaths"]))
+            historico_map[nick]["bandeiras"] = max(historico_map[nick]["bandeiras"], int(j["bandeiras"]))
 
-    fuso_br = timezone(timedelta(hours=-3))
-    agora = datetime.now(fuso_br)
-    hora_curta = agora.strftime("%d/%m %H:%M")
-    dados["atualizado_em"] = agora.strftime("%d/%m/%Y %H:%M:%S (BRT)")
-
-    novos_eventos = gerar_novos_eventos(
-        estado_anterior,
-        dados.get("servidores", []),
-        lider_anterior,
-        lider_atual,
-        hora_curta
+    ranking_historico = sorted(
+        historico_map.values(),
+        key=lambda x: (-x["kills"], -x["bandeiras"], x["deaths"]),
     )
 
-    eventos_existentes = dados.get("eventos", [])
-    if not eventos_existentes and not novos_eventos:
-        novos_eventos.append({
-            "hora": hora_curta,
-            "tipo": "server",
-            "texto": "Boletim automático do clã FTB ativado e monitorando servidores."
-        })
-
-    dados["eventos"] = (novos_eventos + eventos_existentes)[:MAX_EVENTOS]
+    dados_finais = {
+        "atualizado_em": agora_str,
+        "servidores": servidores_atuais,
+        "ranking_historico": ranking_historico,
+        "eventos": eventos[:40],
+    }
 
     with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
-        json.dump(dados, f, ensure_ascii=False, indent=2)
-
-    print(f"dados.json atualizado via UDP ({len(novos_eventos)} novo(s) evento(s)).")
+        json.dump(dados_finais, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
