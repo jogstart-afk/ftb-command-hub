@@ -25,20 +25,36 @@ def ler_int(buf, pos):
     return struct.unpack_from("<b", buf, pos)[0], pos + 1
 
 
+def limpar_texto_ac(texto):
+    if not texto:
+        return ""
+    limpo = []
+    i = 0
+    n = len(texto)
+    while i < n:
+        ch = texto[i]
+        code = ord(ch)
+        # Remove sequências de cor do AssaultCube (\x0c + código de cor)
+        if code == 0x0C:
+            i += 2
+            continue
+        # Ignora caracteres de controle (0x00-0x1F, 0x7F) e extensões inválidas (0x80-0x9F)
+        if code < 0x20 or (0x7F <= code <= 0x9F):
+            i += 1
+            continue
+        # Mantém caracteres ASCII imprimíveis e acentos latinos comuns (0xA0-0xFF)
+        if 0x20 <= code <= 0x7E or 0xA0 <= code <= 0xFF:
+            limpo.append(ch)
+        i += 1
+    return " ".join("".join(limpo).split()).strip()
+
+
 def ler_string(buf, pos):
     fim = buf.find(b"\x00", pos)
     if fim == -1:
         return "", len(buf)
     bruto = buf[pos:fim].decode("latin1", errors="ignore")
-    limpo = []
-    i = 0
-    while i < len(bruto):
-        if bruto[i] == "\x0c" and i + 1 < len(bruto):
-            i += 2
-        else:
-            limpo.append(bruto[i])
-            i += 1
-    return "".join(limpo).strip(), fim + 1
+    return limpar_texto_ac(bruto), fim + 1
 
 
 def consultar_servidor_udp(host, porta):
@@ -77,12 +93,13 @@ def consultar_servidor_udp(host, porta):
                 kills, p_pos = ler_int(p_dados, p_pos)
                 bandeiras, p_pos = ler_int(p_dados, p_pos)
                 deaths, p_pos = ler_int(p_dados, p_pos)
-                jogadores.append({
-                    "nick": nick,
-                    "kills": max(0, int(kills)),
-                    "deaths": max(0, int(deaths)),
-                    "bandeiras": max(0, int(bandeiras))
-                })
+                if nick:
+                    jogadores.append({
+                        "nick": nick,
+                        "kills": max(0, int(kills)),
+                        "deaths": max(0, int(deaths)),
+                        "bandeiras": max(0, int(bandeiras))
+                    })
         except Exception:
             pass
 
@@ -111,7 +128,7 @@ def consultar_servidor_udp(host, porta):
 def atualizar_ranking_historico(dados, servidores_atuais):
     acumulado = {}
     for item in dados.get("ranking_historico", []):
-        nick = (item.get("nick") or "").strip()
+        nick = limpar_texto_ac(item.get("nick") or "")
         if nick:
             acumulado[nick] = {
                 "nick": nick,
@@ -122,7 +139,7 @@ def atualizar_ranking_historico(dados, servidores_atuais):
 
     for srv in servidores_atuais:
         for j in srv.get("jogadores", []):
-            nick = (j.get("nick") or "").strip()
+            nick = limpar_texto_ac(j.get("nick") or "")
             if not nick:
                 continue
             if nick not in acumulado:
