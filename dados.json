@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:15:18 (BRT)",
+  "atualizado_em": "11/12/2026 17:16:18 (BRT)",
   "servidores": [
     {
       "id": "srv-1",
@@ -33,25 +33,19 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "LSS",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "nick": "SteveRoger=zZz=",
-          "kills": 13,
-          "deaths": 5,
-          "bandeiras": 0
-        },
-        {
           "nick": "Fennel",
-          "kills": 4,
-          "deaths": 12,
+          "kills": 6,
+          "deaths": 13,
           "bandeiras": 0
         },
         {
-          "nick": "g'|-i2RNbEe'^A7",
-          "kills": 1,
-          "deaths": 1,
+          "nick": "SteveRoger=zZz=",
+          "kills": 14,
+          "deaths": 6,
           "bandeiras": 0
         }
       ]
@@ -60,14 +54,14 @@
   "ranking_historico": [
     {
       "nick": "SteveRoger=zZz=",
-      "kills": 13,
-      "deaths": 5,
+      "kills": 14,
+      "deaths": 6,
       "bandeiras": 0
     },
     {
       "nick": "Fennel",
-      "kills": 4,
-      "deaths": 12,
+      "kills": 6,
+      "deaths": 13,
       "bandeiras": 0
     },
     {
@@ -84,6 +78,21 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "11/12 17:16",
+      "tipo": "frag",
+      "texto": "Fennel fez +2 kill(s) em [srv-3] (total na rodada: 6)."
+    },
+    {
+      "hora": "11/12 17:16",
+      "tipo": "frag",
+      "texto": "SteveRoger=zZz= fez +1 kill(s) em [srv-3] (total na rodada: 14)."
+    },
+    {
+      "hora": "11/12 17:16",
+      "tipo": "saida",
+      "texto": "g'|-i2RNbEe'^A7 encerrou a sessão em [srv-3] (1K / 1D / 0F)."
+    },
     {
       "hora": "11/12 17:15",
       "tipo": "frag",
@@ -193,16 +202,6 @@
       "hora": "11/12 17:08",
       "tipo": "entrada",
       "texto": "Fennel entrou em ac_douze no servidor [srv-3]."
-    },
-    {
-      "hora": "11/12 16:34",
-      "tipo": "server",
-      "texto": "Servidor [USA] ficou OFFLINE."
-    },
-    {
-      "hora": "11/12 14:53",
-      "tipo": "server",
-      "texto": "Servidor [srv-3] ficou ONLINE (TDM)."
     }
   ]
 }
