@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 19:39:46 (BRT)",
+  "atualizado_em": "12/12/2026 19:40:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,18 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_gothic",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "victor",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -415,6 +422,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "victor",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -446,6 +459,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "19:40:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] victor entrou na partida."
+    },
     {
       "hora": "19:08:52",
       "tipo": "saida",
@@ -640,11 +658,6 @@
       "hora": "17:29:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +1 frag(s) (total: 8)."
-    },
-    {
-      "hora": "17:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +5 frag(s) (total: 13)."
     }
   ]
 }
