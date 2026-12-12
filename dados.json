@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 22:30:52 (BRT)",
+  "atualizado_em": "11/12/2026 22:34:05 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -18,9 +18,16 @@
       "porta": 28607,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_desert2",
-      "modo": "DM",
-      "jogadores": [],
+      "mapa": "ac_arctic2",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "f",
+          "kills": 86,
+          "deaths": 70,
+          "bandeiras": 83
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -38,6 +45,12 @@
   "ranking_historico": [
     {
       "nick": "ef",
+      "kills": 86,
+      "deaths": 70,
+      "bandeiras": 83
+    },
+    {
+      "nick": "f",
       "kills": 86,
       "deaths": 70,
       "bandeiras": 83
@@ -68,6 +81,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:34:05",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] f entrou na partida."
+    },
+    {
+      "hora": "22:34:05",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_arctic2."
+    },
     {
       "hora": "22:20:57",
       "tipo": "saida",
