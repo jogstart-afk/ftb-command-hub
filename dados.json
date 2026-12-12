@@ -1,31 +1,19 @@
 {
-  "atualizado_em": "12/12/2026 17:33:46 (BRT)",
+  "atualizado_em": "12/12/2026 17:34:46 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_power",
       "modo": "TDM",
       "jogadores": [
         {
-          "nick": "DiamondJoe",
-          "kills": 15,
-          "deaths": 15,
-          "bandeiras": 0
-        },
-        {
           "nick": "Trip",
           "kills": 6,
           "deaths": 10,
-          "bandeiras": 0
-        },
-        {
-          "nick": "ShotGunWillie",
-          "kills": 4,
-          "deaths": 9,
           "bandeiras": 0
         }
       ],
@@ -454,6 +442,16 @@
   ],
   "eventos": [
     {
+      "hora": "17:34:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie saiu da partida."
+    },
+    {
+      "hora": "17:34:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe saiu da partida."
+    },
+    {
       "hora": "17:33:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO saiu da partida."
@@ -642,16 +640,6 @@
       "hora": "17:27:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] RyansPrivates saiu da partida."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +2 frag(s) (total: 2)."
     }
   ]
 }
