@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "12/12/2026 20:06:48 (BRT)",
+  "atualizado_em": "12/12/2026 20:07:52 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_douze_2026",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "TukuloSakayama",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -466,6 +459,11 @@
   ],
   "eventos": [
     {
+      "hora": "20:07:52",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TukuloSakayama saiu da partida."
+    },
+    {
       "hora": "20:05:47",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze_2026."
@@ -659,11 +657,6 @@
       "hora": "17:29:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] mimi saiu da partida."
-    },
-    {
-      "hora": "17:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +1 frag(s) (total: 4)."
     }
   ]
 }
