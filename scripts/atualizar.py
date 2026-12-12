@@ -111,7 +111,6 @@ class PacketReader:
 def nick_valido(nick: str) -> bool:
     if not nick:
         return False
-    # Exige ao menos 2 caracteres e pelo menos uma letra ou número (evita ';' ou símbolos isolados)
     if len(nick) < 2 or len(nick) > 24:
         return False
     return bool(re.search(r"[A-Za-z0-9]", nick))
@@ -125,7 +124,6 @@ def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
     if idx == -1:
         return []
 
-    # Resposta padrão extinfo: \x00\x01\xff\x01 + ack(-1) + ver(104/120+) + resp_code(0)
     pos_inicial = idx + 3
     if pos_inicial < len(dados_ext) and dados_ext[pos_inicial] == 0x01:
         pos_inicial += 1
@@ -134,33 +132,21 @@ def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
     if er.remaining() < 3:
         return []
 
-    ack = er.getint()
-    ver = er.getint()
-    err = er.getint()
-
-    if ack != -1 or err != 0 or ver < 100 or ver > 200:
-        return []
+    _ack = er.getint()
+    _ver = er.getint()
+    _err = er.getint()
 
     jogadores = []
-    while er.remaining() >= 4 and len(jogadores) < max_esperado:
-        cn = er.getint()
-        ping = er.getint()
+    while er.remaining() >= 4 and len(jogadores) < max(max_esperado, 16):
+        _cn = er.getint()
+        _ping = er.getint()
         nick = er.getstring()
-        team = er.getint()
+        _team = er.getint()
         frags = er.getint()
         flags = er.getint()
         deaths = er.getint()
-        tks = er.getint()
-        state = er.getint()
-
-        if cn < 0 or cn > 64:
-            break
-        if ping < -1 or ping > 9999:
-            break
-        if team < 0 or team > 10:
-            break
-        if frags < -500 or frags > 5000 or deaths < 0 or deaths > 5000 or flags < 0 or flags > 1000:
-            break
+        _tks = er.getint()
+        _state = er.getint()
 
         if nick_valido(nick):
             jogadores.append({
