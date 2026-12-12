@@ -6,6 +6,10 @@ from datetime import datetime, timezone, timedelta
 
 ARQUIVO_DADOS = "dados.json"
 
+# Coloque True para imprimir o pacote extinfo bruto no log do GitHub Actions.
+# Útil para ajustar o parser se os dados ainda vierem estranhos.
+DEBUG_RAW = True
+
 SERVIDORES = [
     {
         "id": "usa",
@@ -55,6 +59,18 @@ MODOS_AC = {
     15: "CTF TEAM",
 }
 
+# Layouts possíveis dos campos que vêm DEPOIS de "teamkills" em cada jogador.
+# (quantidade de inteiros extras, bytes extras no final, descrição)
+#  - layout longo (AssaultCube padrão): acc, health, armour, gun, priv, state + 3 bytes de IP
+#  - variações mais curtas, caso o servidor seja diferente
+LAYOUTS_JOGADOR = [
+    (6, 3),
+    (6, 0),
+    (5, 3),
+    (5, 0),
+    (1, 0),
+]
+
 
 class PacketReader:
     def __init__(self, buf: bytes, pos: int = 0):
@@ -100,6 +116,7 @@ class PacketReader:
         limpo = []
         i = 0
         while i < len(raw):
+            # remove códigos de cor do AssaultCube (\f + caractere)
             if raw[i] == "\x0c" and i + 1 < len(raw):
                 i += 2
             else:
@@ -109,20 +126,29 @@ class PacketReader:
 
 
 def nick_valido(nick: str) -> bool:
-    if not nick or len(nick) < 2 or len(nick) > 24:
+    """Aceita nicks de 1 a 24 caracteres imprimíveis (inclusive 1 letra ou símbolo)."""
+    if not nick:
         return False
-    return bool(re.search(r"[A-Za-z0-9]", nick))
+    nick = nick.strip()
+    if not nick or len(nick) > 24:
+        return False
+    return all(c.isprintable() for c in nick)
 
 
-def _tentar_ler_bloco_ext(dados_ext: bytes, pos_inicial: int, max_esperado: int) -> list:
+def _tentar_ler_bloco_ext(dados_ext: bytes, pos_inicial: int, max_esperado: int,
+                          extras_int: int, extras_bytes: int):
+    """Tenta ler a lista de jogadores a partir de pos_inicial usando um layout.
+    Retorna (lista_jogadores, posicao_final)."""
     if pos_inicial < 0 or pos_inicial >= len(dados_ext):
-        return []
+        return [], pos_inicial
 
     er = PacketReader(dados_ext, pos_inicial)
     jogadores = []
     limite = max(max_esperado, 16)
 
     while er.remaining() >= 4 and len(jogadores) < limite:
+        inicio = er.pos
+
         cn = er.getint()
         ping = er.getint()
         nick = er.getstring()
@@ -131,26 +157,34 @@ def _tentar_ler_bloco_ext(dados_ext: bytes, pos_inicial: int, max_esperado: int)
         flags = er.getint()
         deaths = er.getint()
         _tks = er.getint()
-        _state = er.getint()
+        for _ in range(extras_int):
+            er.getint()
+        er.pos = min(len(dados_ext), er.pos + extras_bytes)
 
         if cn < 0 or cn > 64:
+            er.pos = inicio
             break
         if ping < -2 or ping > 9999:
+            er.pos = inicio
             break
         if team < 0 or team > 10:
+            er.pos = inicio
             break
         if frags < -200 or frags > 2000 or deaths < 0 or deaths > 2000 or flags < 0 or flags > 200:
+            er.pos = inicio
+            break
+        if not nick_valido(nick):
+            er.pos = inicio
             break
 
-        if nick_valido(nick):
-            jogadores.append({
-                "nick": nick,
-                "kills": max(0, frags),
-                "deaths": max(0, deaths),
-                "bandeiras": max(0, flags),
-            })
+        jogadores.append({
+            "nick": nick,
+            "kills": max(0, frags),
+            "deaths": max(0, deaths),
+            "bandeiras": max(0, flags),
+        })
 
-    return jogadores
+    return jogadores, er.pos
 
 
 def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
@@ -159,24 +193,30 @@ def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
 
     idx = dados_ext.find(b"\x00\x01\xff")
     if idx == -1:
+        # alguns servidores respondem sem esse marcador; tenta a partir do início
+        idx = -3
+
+    candidatos = []
+    for base in range(max(0, idx + 3), min(idx + 14, len(dados_ext))):
+        for extras_int, extras_bytes in LAYOUTS_JOGADOR:
+            lista, pos_final = _tentar_ler_bloco_ext(
+                dados_ext, base, max_esperado, extras_int, extras_bytes
+            )
+            if not lista:
+                continue
+            consumiu_tudo = 1 if pos_final >= len(dados_ext) - 1 else 0
+            candidatos.append((lista, consumiu_tudo))
+
+    if not candidatos:
         return []
 
-    # Testa diferentes deslocamentos após \x00\x01\xff para encontrar o alinhamento real
-    melhores = []
-    for base in range(idx + 3, min(idx + 12, len(dados_ext))):
-        lista = _tentar_ler_bloco_ext(dados_ext, base, max_esperado)
-        if lista:
-            melhores.append(lista)
-
-    if not melhores:
-        return []
-
-    escolhida = max(
-        melhores,
-        key=lambda lst: (
-            1 if abs(len(lst) - max_esperado) == 0 else 0,
-            -abs(len(lst) - max_esperado),
-            len(lst),
+    escolhida, _ = max(
+        candidatos,
+        key=lambda c: (
+            1 if len(c[0]) == max_esperado else 0,   # quantidade bate com o "online"
+            c[1],                                    # leu o pacote até o fim
+            -abs(len(c[0]) - max_esperado),
+            len(c[0]),
         ),
     )
     escolhida.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
@@ -246,6 +286,11 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
                         try:
                             sock.sendto(req_ext, alvo)
                             dados_ext, _ = sock.recvfrom(8192)
+                            if DEBUG_RAW:
+                                print(
+                                    f"[{cfg['nome']}] EXT RAW ({len(dados_ext)} bytes): "
+                                    f"{dados_ext.hex(' ')}"
+                                )
                             jogadores_ext = parsear_jogadores_extinfo(
                                 dados_ext,
                                 max_esperado=resultado["jogadores_online"],
