@@ -1,15 +1,40 @@
 {
-  "atualizado_em": "12/12/2026 15:24:47 (BRT)",
+  "atualizado_em": "12/12/2026 15:25:54 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 4,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|CAMILO",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|TATU",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -91,6 +116,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "FTB|Mcjef",
+      "kills": 1,
+      "deaths": 3,
+      "bandeiras": 0
+    },
+    {
       "nick": "Striker",
       "kills": 0,
       "deaths": 0,
@@ -139,13 +170,33 @@
       "bandeiras": 0
     },
     {
-      "nick": "FTB|Mcjef",
+      "nick": "FTB|M4Tr!X",
       "kills": 0,
-      "deaths": 3,
+      "deaths": 1,
       "bandeiras": 0
     }
   ],
   "eventos": [
+    {
+      "hora": "15:25:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "15:25:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|TATU entrou na partida."
+    },
+    {
+      "hora": "15:25:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO entrou na partida."
+    },
+    {
+      "hora": "15:25:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef entrou na partida."
+    },
     {
       "hora": "15:13:55",
       "tipo": "saida",
@@ -325,26 +376,6 @@
       "hora": "00:25:04",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
-    },
-    {
-      "hora": "00:24:00",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kidchob saiu da partida."
-    },
-    {
-      "hora": "00:24:00",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:24:00",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 entrou na partida."
-    },
-    {
-      "hora": "00:24:00",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arid."
     }
   ]
 }
