@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 09:47:46 (BRT)",
+  "atualizado_em": "12/12/2026 09:48:53 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -24,13 +24,13 @@
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
-      "status": "offline",
+      "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
@@ -122,6 +122,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "09:48:53",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
     {
       "hora": "09:47:46",
       "tipo": "server",
@@ -316,11 +321,6 @@
       "hora": "00:19:59",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] winter entrou na partida."
-    },
-    {
-      "hora": "00:19:59",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
     }
   ]
 }
