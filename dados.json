@@ -1,49 +1,55 @@
 {
-  "atualizado_em": "12/12/2026 17:30:46 (BRT)",
+  "atualizado_em": "12/12/2026 17:31:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 7,
+      "jogadores_online": 8,
       "jogadores_max": 16,
       "mapa": "ac_power",
       "modo": "TDM",
       "jogadores": [
         {
           "nick": "WhyMad",
-          "kills": 22,
-          "deaths": 18,
+          "kills": 30,
+          "deaths": 19,
           "bandeiras": 0
         },
         {
           "nick": "unarmedd",
-          "kills": 20,
-          "deaths": 11,
+          "kills": 22,
+          "deaths": 13,
           "bandeiras": 0
         },
         {
           "nick": "DiamondJoe",
-          "kills": 10,
-          "deaths": 9,
+          "kills": 12,
+          "deaths": 12,
           "bandeiras": 0
         },
         {
           "nick": "FTB|CAMILO",
-          "kills": 5,
-          "deaths": 4,
+          "kills": 8,
+          "deaths": 7,
           "bandeiras": 0
         },
         {
           "nick": "Trip",
           "kills": 5,
-          "deaths": 5,
+          "deaths": 7,
           "bandeiras": 0
         },
         {
           "nick": "ShotGunWillie",
           "kills": 4,
-          "deaths": 6,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        {
+          "nick": "$sNaggeD#",
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
@@ -81,20 +87,20 @@
   "ranking_historico": [
     {
       "nick": "WhyMad",
-      "kills": 495,
-      "deaths": 224,
+      "kills": 503,
+      "deaths": 225,
       "bandeiras": 12
     },
     {
       "nick": "unarmedd",
-      "kills": 458,
-      "deaths": 190,
+      "kills": 460,
+      "deaths": 192,
       "bandeiras": 3
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 406,
-      "deaths": 353,
+      "kills": 409,
+      "deaths": 356,
       "bandeiras": 15
     },
     {
@@ -141,8 +147,8 @@
     },
     {
       "nick": "DiamondJoe",
-      "kills": 99,
-      "deaths": 165,
+      "kills": 101,
+      "deaths": 168,
       "bandeiras": 2
     },
     {
@@ -316,7 +322,7 @@
     {
       "nick": "ShotGunWillie",
       "kills": 7,
-      "deaths": 67,
+      "deaths": 69,
       "bandeiras": 0
     },
     {
@@ -352,7 +358,7 @@
     {
       "nick": "Trip",
       "kills": 5,
-      "deaths": 5,
+      "deaths": 7,
       "bandeiras": 0
     },
     {
@@ -399,6 +405,12 @@
     },
     {
       "nick": "g'|-i2RNbEe'^A7",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0
+    },
+    {
+      "nick": "$sNaggeD#",
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0
@@ -471,6 +483,31 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:31:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] $sNaggeD# entrou na partida."
+    },
+    {
+      "hora": "17:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +3 frag(s) (total: 8)."
+    },
+    {
+      "hora": "17:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 12)."
+    },
+    {
+      "hora": "17:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +2 frag(s) (total: 22)."
+    },
+    {
+      "hora": "17:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +8 frag(s) (total: 30)."
+    },
     {
       "hora": "17:30:46",
       "tipo": "frag",
@@ -645,31 +682,6 @@
       "hora": "17:25:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] Trip entrou na partida."
-    },
-    {
-      "hora": "17:25:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] MFR fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "17:25:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +2 frag(s) (total: 3)."
-    },
-    {
-      "hora": "17:25:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 32)."
-    },
-    {
-      "hora": "17:25:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +3 frag(s) (total: 32)."
-    },
-    {
-      "hora": "17:25:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] musician fez +3 frag(s) (total: 32)."
     }
   ]
 }
