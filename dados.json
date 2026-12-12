@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 10:37:47 (BRT)",
+  "atualizado_em": "12/12/2026 10:38:46 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -29,7 +29,7 @@
       "porta": 2312,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_coal",
+      "mapa": "ac_douze",
       "modo": "DM",
       "jogadores": [
         {
@@ -141,6 +141,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:38:46",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
     {
       "hora": "10:37:47",
       "tipo": "entrada",
@@ -335,11 +340,6 @@
       "hora": "00:21:52",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer saiu da partida."
-    },
-    {
-      "hora": "00:21:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] winter fez +1 frag(s) (total: 3)."
     }
   ]
 }
