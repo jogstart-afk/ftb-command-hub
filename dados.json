@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:25:57 (BRT)",
+  "atualizado_em": "12/12/2026 00:26:56 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -34,26 +34,26 @@
       "jogadores": [
         {
           "nick": "SoF.Joga.01",
-          "kills": 4,
+          "kills": 7,
           "deaths": 0,
-          "bandeiras": 1
+          "bandeiras": 2
         },
         {
-          "nick": "winter",
+          "nick": "FTB|CAMILO",
           "kills": 1,
-          "deaths": 2,
+          "deaths": 3,
           "bandeiras": 0
         },
         {
-          "nick": "FTB|Mcjef",
+          "nick": "unarme",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "FTB|CAMILO",
+          "nick": "winter",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 5,
           "bandeiras": 0
         }
       ],
@@ -75,14 +75,20 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 12,
-      "deaths": 5,
+      "kills": 13,
+      "deaths": 6,
       "bandeiras": 0
+    },
+    {
+      "nick": "SoF.Joga.01",
+      "kills": 8,
+      "deaths": 2,
+      "bandeiras": 2
     },
     {
       "nick": "winter",
       "kills": 7,
-      "deaths": 11,
+      "deaths": 14,
       "bandeiras": 0
     },
     {
@@ -90,12 +96,6 @@
       "kills": 6,
       "deaths": 14,
       "bandeiras": 0
-    },
-    {
-      "nick": "SoF.Joga.01",
-      "kills": 5,
-      "deaths": 2,
-      "bandeiras": 1
     },
     {
       "nick": "zaoyuan",
@@ -128,6 +128,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "unarme",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0
+    },
+    {
       "nick": "FTB|Mcjef",
       "kills": 0,
       "deaths": 3,
@@ -135,6 +141,31 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:26:56",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Mcjef saiu da partida."
+    },
+    {
+      "hora": "00:26:56",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
+    },
+    {
+      "hora": "00:26:56",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "00:26:56",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:26:56",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +3 frag(s) (total: 7)."
+    },
     {
       "hora": "00:25:57",
       "tipo": "frag",
@@ -309,31 +340,6 @@
       "hora": "22:34:05",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [UK]] f entrou na partida."
-    },
-    {
-      "hora": "22:34:05",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_arctic2."
-    },
-    {
-      "hora": "22:20:57",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [UK]] ; saiu da partida."
-    },
-    {
-      "hora": "22:20:57",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [UK]] ef saiu da partida."
-    },
-    {
-      "hora": "22:14:17",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] ; entrou na partida."
-    },
-    {
-      "hora": "22:14:17",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] ef entrou na partida."
     }
   ]
 }
