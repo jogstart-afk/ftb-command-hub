@@ -1,15 +1,22 @@
 {
-  "atualizado_em": "12/12/2026 10:26:48 (BRT)",
+  "atualizado_em": "12/12/2026 10:27:46 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|Scda",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -103,6 +110,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "FTB|Scda",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -122,6 +135,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:27:46",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Scda entrou na partida."
+    },
     {
       "hora": "10:08:47",
       "tipo": "server",
@@ -316,11 +334,6 @@
       "hora": "00:20:53",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan entrou na partida."
-    },
-    {
-      "hora": "00:20:53",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +1 frag(s) (total: 1)."
     }
   ]
 }
