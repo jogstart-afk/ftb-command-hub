@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:20:53 (BRT)",
+  "atualizado_em": "12/12/2026 00:21:52 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,43 +27,25 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 6,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_toxic",
       "modo": "DM",
       "jogadores": [
         {
           "nick": "FTB|CAMILO",
-          "kills": 7,
+          "kills": 10,
           "deaths": 2,
           "bandeiras": 0
         },
         {
           "nick": "winter",
-          "kills": 2,
-          "deaths": 4,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Wy6!Emoposer",
-          "kills": 1,
-          "deaths": 3,
-          "bandeiras": 0
-        },
-        {
-          "nick": "zaoyuan",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 8,
           "bandeiras": 0
         },
         {
           "nick": "FTB|Mcjef",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        {
-          "nick": "dex-chan",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
@@ -87,7 +69,7 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 7,
+      "kills": 10,
       "deaths": 2,
       "bandeiras": 0
     },
@@ -99,8 +81,8 @@
     },
     {
       "nick": "winter",
-      "kills": 2,
-      "deaths": 4,
+      "kills": 3,
+      "deaths": 8,
       "bandeiras": 0
     },
     {
@@ -135,6 +117,31 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:21:52",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] dex-chan saiu da partida."
+    },
+    {
+      "hora": "00:21:52",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan saiu da partida."
+    },
+    {
+      "hora": "00:21:52",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer saiu da partida."
+    },
+    {
+      "hora": "00:21:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] winter fez +1 frag(s) (total: 3)."
+    },
+    {
+      "hora": "00:21:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +3 frag(s) (total: 10)."
+    },
     {
       "hora": "00:20:53",
       "tipo": "entrada",
@@ -309,31 +316,6 @@
       "hora": "11/12 17:16",
       "tipo": "saida",
       "texto": "g'|-i2RNbEe'^A7 encerrou a sessão em [srv-3] (1K / 1D / 0F)."
-    },
-    {
-      "hora": "11/12 17:15",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= fez +1 kill(s) em [srv-3] (total na rodada: 13)."
-    },
-    {
-      "hora": "11/12 17:15",
-      "tipo": "frag",
-      "texto": "Fennel fez +1 kill(s) em [srv-3] (total na rodada: 4)."
-    },
-    {
-      "hora": "11/12 17:15",
-      "tipo": "frag",
-      "texto": "g'|-i2RNbEe'^A7 fez +1 kill(s) em [srv-3] (total na rodada: 1)."
-    },
-    {
-      "hora": "11/12 17:14",
-      "tipo": "frag",
-      "texto": "Fennel fez +1 kill(s) em [srv-3] (total na rodada: 3)."
-    },
-    {
-      "hora": "11/12 17:14",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= fez +3 kill(s) em [srv-3] (total na rodada: 12)."
     }
   ]
 }
