@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 19:07:47 (BRT)",
+  "atualizado_em": "12/12/2026 19:08:52 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "swat_camper_2",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "mio",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -454,6 +447,11 @@
   ],
   "eventos": [
     {
+      "hora": "19:08:52",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] mio saiu da partida."
+    },
+    {
       "hora": "19:04:54",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] mio entrou na partida."
@@ -647,11 +645,6 @@
       "hora": "17:29:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +5 frag(s) (total: 13)."
-    },
-    {
-      "hora": "17:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +4 frag(s) (total: 16)."
     }
   ]
 }
