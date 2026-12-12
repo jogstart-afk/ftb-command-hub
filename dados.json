@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 16:08:46 (BRT)",
+  "atualizado_em": "12/12/2026 16:09:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,32 +7,26 @@
       "porta": 30557,
       "jogadores_online": 7,
       "jogadores_max": 16,
-      "mapa": "ac_gothic",
-      "modo": "LSS TEAM",
+      "mapa": "ac_village",
+      "modo": "PF",
       "jogadores": [
         {
-          "nick": "FTB|Mcjef",
-          "kills": 3,
-          "deaths": 1,
+          "nick": "FTB|CAMILO",
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "shubmangill",
-          "kills": 3,
-          "deaths": 4,
-          "bandeiras": 0
-        },
-        {
-          "nick": "dom",
           "kills": 1,
-          "deaths": 3,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "beratkral31",
+          "nick": "FTB|Mcjef",
           "kills": 0,
-          "deaths": 1,
-          "bandeiras": 1
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "Wallp@!Wy6",
@@ -41,13 +35,19 @@
           "bandeiras": 0
         },
         {
-          "nick": "FTB|CAMILO",
+          "nick": "dom",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "FTB|M4Tr!X",
+          "nick": "beratkral31",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
@@ -81,14 +81,14 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 185,
+      "kills": 187,
       "deaths": 138,
       "bandeiras": 5
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 178,
-      "deaths": 144,
+      "deaths": 145,
       "bandeiras": 5
     },
     {
@@ -134,15 +134,15 @@
       "bandeiras": 83
     },
     {
-      "nick": "CMPTHA-KA3HA",
-      "kills": 23,
-      "deaths": 34,
+      "nick": "shubmangill",
+      "kills": 24,
+      "deaths": 71,
       "bandeiras": 0
     },
     {
-      "nick": "shubmangill",
+      "nick": "CMPTHA-KA3HA",
       "kills": 23,
-      "deaths": 70,
+      "deaths": 34,
       "bandeiras": 0
     },
     {
@@ -244,7 +244,7 @@
     {
       "nick": "beratkral31",
       "kills": 0,
-      "deaths": 1,
+      "deaths": 2,
       "bandeiras": 1
     },
     {
@@ -285,6 +285,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:09:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "16:09:47",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_village."
+    },
     {
       "hora": "16:08:46",
       "tipo": "flag",
@@ -474,16 +484,6 @@
       "hora": "16:04:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 fez +3 frag(s) (total: 49)."
-    },
-    {
-      "hora": "16:04:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +6 frag(s) (total: 50)."
-    },
-    {
-      "hora": "16:04:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +3 frag(s) (total: 50)."
     }
   ]
 }
