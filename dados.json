@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 10:36:47 (BRT)",
+  "atualizado_em": "12/12/2026 10:37:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,18 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_coal",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|buga",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -109,6 +116,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "FTB|buga",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -128,6 +141,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:37:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
+    },
     {
       "hora": "10:34:47",
       "tipo": "saida",
@@ -322,11 +340,6 @@
       "hora": "00:21:52",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] winter fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "00:21:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +3 frag(s) (total: 10)."
     }
   ]
 }
