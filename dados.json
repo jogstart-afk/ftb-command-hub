@@ -1,85 +1,79 @@
 {
-  "atualizado_em": "12/12/2026 15:50:52 (BRT)",
+  "atualizado_em": "12/12/2026 15:51:46 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 12,
+      "jogadores_online": 11,
       "jogadores_max": 16,
-      "mapa": "ac_syria_3.0",
+      "mapa": "ac_lotus",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "unarmedd",
-          "kills": 92,
-          "deaths": 28,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|M4Tr!X",
-          "kills": 68,
-          "deaths": 36,
-          "bandeiras": 3
-        },
-        {
-          "nick": "FTB|Mcjef",
-          "kills": 49,
-          "deaths": 28,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|TATU",
-          "kills": 41,
-          "deaths": 43,
-          "bandeiras": 1
-        },
-        {
           "nick": "Hobbit",
-          "kills": 37,
-          "deaths": 42,
-          "bandeiras": 2
-        },
-        {
-          "nick": "Wallp@!Wy6",
-          "kills": 34,
-          "deaths": 29,
-          "bandeiras": 2
-        },
-        {
-          "nick": "vurdumlan",
-          "kills": 25,
-          "deaths": 34,
-          "bandeiras": 3
-        },
-        {
-          "nick": "Putko",
-          "kills": 9,
-          "deaths": 42,
+          "kills": 3,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
-          "nick": "bc789",
-          "kills": 7,
-          "deaths": 24,
+          "nick": "unarmedd",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
+          "nick": "vurdumlan",
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "Leonardo",
-          "kills": 6,
-          "deaths": 26,
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "NetBSD",
-          "kills": 5,
-          "deaths": 8,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "shubmangill",
-          "kills": 2,
-          "deaths": 19,
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|TATU",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Wallp@!Wy6",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
+          "nick": "bc789",
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -111,8 +105,8 @@
   "ranking_historico": [
     {
       "nick": "unarmedd",
-      "kills": 168,
-      "deaths": 64,
+      "kills": 170,
+      "deaths": 65,
       "bandeiras": 1
     },
     {
@@ -130,12 +124,12 @@
     {
       "nick": "FTB|Mcjef",
       "kills": 96,
-      "deaths": 82,
+      "deaths": 83,
       "bandeiras": 1
     },
     {
       "nick": "Hobbit",
-      "kills": 91,
+      "kills": 94,
       "deaths": 100,
       "bandeiras": 2
     },
@@ -148,18 +142,18 @@
     {
       "nick": "FTB|TATU",
       "kills": 77,
-      "deaths": 89,
+      "deaths": 90,
       "bandeiras": 1
     },
     {
       "nick": "Wallp@!Wy6",
       "kills": 70,
-      "deaths": 59,
+      "deaths": 60,
       "bandeiras": 2
     },
     {
       "nick": "vurdumlan",
-      "kills": 64,
+      "kills": 65,
       "deaths": 54,
       "bandeiras": 3
     },
@@ -202,7 +196,19 @@
     {
       "nick": "bc789",
       "kills": 7,
-      "deaths": 24,
+      "deaths": 25,
+      "bandeiras": 0
+    },
+    {
+      "nick": "Leonardo",
+      "kills": 7,
+      "deaths": 26,
+      "bandeiras": 0
+    },
+    {
+      "nick": "NetBSD",
+      "kills": 6,
+      "deaths": 9,
       "bandeiras": 0
     },
     {
@@ -218,27 +224,15 @@
       "bandeiras": 0
     },
     {
-      "nick": "Leonardo",
-      "kills": 6,
-      "deaths": 26,
-      "bandeiras": 0
-    },
-    {
-      "nick": "NetBSD",
-      "kills": 5,
-      "deaths": 8,
+      "nick": "shubmangill",
+      "kills": 3,
+      "deaths": 21,
       "bandeiras": 0
     },
     {
       "nick": "unarmed",
       "kills": 2,
       "deaths": 2,
-      "bandeiras": 0
-    },
-    {
-      "nick": "shubmangill",
-      "kills": 2,
-      "deaths": 19,
       "bandeiras": 0
     },
     {
@@ -303,6 +297,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:51:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Putko saiu da partida."
+    },
+    {
+      "hora": "15:51:46",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_lotus."
+    },
     {
       "hora": "15:50:52",
       "tipo": "frag",
@@ -492,16 +496,6 @@
       "hora": "15:47:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Putko fez +2 frag(s) (total: 9)."
-    },
-    {
-      "hora": "15:47:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] vurdumlan fez +1 frag(s) (total: 23)."
-    },
-    {
-      "hora": "15:47:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 pontuou +1 bandeira(s)!"
     }
   ]
 }
