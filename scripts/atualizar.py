@@ -315,6 +315,16 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
     return resultado
 
 
+def calcular_delta(atual: int, anterior: int, mapa_mudou: bool) -> int:
+    """Quanto o jogador ganhou desde a coleta anterior.
+
+    Os contadores do AssaultCube zeram a cada mapa. Se o mapa mudou ou o valor
+    caiu, o valor atual já é tudo o que foi feito desde o reset."""
+    if mapa_mudou or atual < anterior:
+        return max(0, atual)
+    return atual - anterior
+
+
 def carregar_dados_anteriores() -> dict:
     if not os.path.exists(ARQUIVO_DADOS):
         return {"ranking_historico": [], "eventos": [], "servidores": []}
@@ -354,7 +364,27 @@ def main():
         servidores_atuais.append(srv)
 
         srv_ant = servidores_anteriores.get(cfg["nome"])
+
+        jog_ant_map = {}
+        baseline_ok = False   # a coleta anterior é confiável para calcular diferenças?
+        mapa_mudou = False
+
         if srv_ant:
+            jog_ant_map = {
+                (j.get("nick") or "").strip(): j
+                for j in srv_ant.get("jogadores", [])
+                if nick_valido((j.get("nick") or "").strip())
+            }
+            ant_online = int(srv_ant.get("jogadores_online") or 0)
+            # confiável: servidor estava online e, se havia gente, veio a lista nominal
+            baseline_ok = srv_ant.get("status") == "online" and (ant_online == 0 or bool(jog_ant_map))
+            mapa_ant = srv_ant.get("mapa")
+            mapa_mudou = (
+                mapa_ant not in (None, "", "-")
+                and srv["mapa"] not in (None, "", "-")
+                and mapa_ant != srv["mapa"]
+            )
+
             if srv_ant.get("status") != srv["status"]:
                 eventos.insert(0, {
                     "hora": hora_curta,
@@ -374,11 +404,6 @@ def main():
                     "texto": f"[{nome_exibicao}] Mapa alterado para {srv['mapa']}.",
                 })
 
-            jog_ant_map = {
-                (j.get("nick") or "").strip(): j
-                for j in srv_ant.get("jogadores", [])
-                if nick_valido((j.get("nick") or "").strip())
-            }
             jog_atu_map = {
                 (j.get("nick") or "").strip(): j
                 for j in srv["jogadores"]
@@ -423,9 +448,20 @@ def main():
                 continue
             if nick not in historico_map:
                 historico_map[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
-            historico_map[nick]["kills"] = max(historico_map[nick]["kills"], int(j["kills"]))
-            historico_map[nick]["deaths"] = max(historico_map[nick]["deaths"], int(j["deaths"]))
-            historico_map[nick]["bandeiras"] = max(historico_map[nick]["bandeiras"], int(j["bandeiras"]))
+
+            # sem coleta anterior confiável não dá para saber o que é novo;
+            # só registra o jogador e passa a contar a partir da próxima rodada
+            if not baseline_ok:
+                continue
+
+            j_ant = jog_ant_map.get(nick)
+            for campo in ("kills", "deaths", "bandeiras"):
+                atual = int(j.get(campo, 0))
+                if j_ant is None:
+                    delta = atual  # jogador novo neste servidor
+                else:
+                    delta = calcular_delta(atual, int(j_ant.get(campo, 0)), mapa_mudou)
+                historico_map[nick][campo] += delta
 
     ranking_historico = sorted(
         historico_map.values(),
