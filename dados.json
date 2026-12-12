@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 15:12:47 (BRT)",
+  "atualizado_em": "12/12/2026 15:13:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,24 +27,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 2,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_desert2",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "FTB|TATU",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -159,6 +146,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:13:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU saiu da partida."
+    },
+    {
+      "hora": "15:13:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed saiu da partida."
+    },
     {
       "hora": "15:12:47",
       "tipo": "entrada",
@@ -348,16 +345,6 @@
       "hora": "00:24:00",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arid."
-    },
-    {
-      "hora": "00:22:54",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kidchob entrou na partida."
-    },
-    {
-      "hora": "00:22:54",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan entrou na partida."
     }
   ]
 }
