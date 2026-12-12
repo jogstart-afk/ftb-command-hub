@@ -1,61 +1,55 @@
 {
-  "atualizado_em": "12/12/2026 16:39:46 (BRT)",
+  "atualizado_em": "12/12/2026 16:40:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 8,
+      "jogadores_online": 7,
       "jogadores_max": 16,
-      "mapa": "ac_shine",
+      "mapa": "ac_desert3",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "WhyMad",
-          "kills": 75,
-          "deaths": 46,
+          "kills": 4,
+          "deaths": 2,
           "bandeiras": 1
-        },
-        {
-          "nick": "kiteless",
-          "kills": 52,
-          "deaths": 28,
-          "bandeiras": 5
         },
         {
           "nick": "Wallp@!Wy6",
-          "kills": 44,
-          "deaths": 47,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|CAMILO",
-          "kills": 40,
-          "deaths": 36,
-          "bandeiras": 2
-        },
-        {
-          "nick": "FTB|Mcjef",
-          "kills": 31,
-          "deaths": 35,
-          "bandeiras": 4
-        },
-        {
-          "nick": "MCNNM|ElviS",
-          "kills": 25,
-          "deaths": 46,
-          "bandeiras": 1
-        },
-        {
-          "nick": "unarmedd",
-          "kills": 5,
+          "kills": 3,
           "deaths": 2,
           "bandeiras": 0
         },
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 0,
+          "nick": "FTB|CAMILO",
+          "kills": 2,
           "deaths": 0,
+          "bandeiras": 1
+        },
+        {
+          "nick": "kiteless",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
+          "nick": "unarmedd",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        {
+          "nick": "MCNNM|ElviS",
+          "kills": 0,
+          "deaths": 3,
           "bandeiras": 0
         }
       ],
@@ -87,21 +81,27 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 255,
+      "kills": 257,
       "deaths": 212,
-      "bandeiras": 11
+      "bandeiras": 12
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 216,
-      "deaths": 200,
+      "kills": 217,
+      "deaths": 203,
       "bandeiras": 7
     },
     {
       "nick": "Wallp@!Wy6",
-      "kills": 208,
-      "deaths": 172,
+      "kills": 211,
+      "deaths": 174,
       "bandeiras": 6
+    },
+    {
+      "nick": "WhyMad",
+      "kills": 194,
+      "deaths": 71,
+      "bandeiras": 7
     },
     {
       "nick": "FTB|M4Tr!X",
@@ -110,15 +110,9 @@
       "bandeiras": 7
     },
     {
-      "nick": "WhyMad",
-      "kills": 190,
-      "deaths": 69,
-      "bandeiras": 6
-    },
-    {
       "nick": "unarmedd",
-      "kills": 175,
-      "deaths": 67,
+      "kills": 177,
+      "deaths": 69,
       "bandeiras": 1
     },
     {
@@ -147,8 +141,8 @@
     },
     {
       "nick": "kiteless",
-      "kills": 55,
-      "deaths": 34,
+      "kills": 57,
+      "deaths": 36,
       "bandeiras": 5
     },
     {
@@ -160,7 +154,7 @@
     {
       "nick": "MCNNM|ElviS",
       "kills": 26,
-      "deaths": 50,
+      "deaths": 53,
       "bandeiras": 1
     },
     {
@@ -345,6 +339,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:40:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "16:40:48",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_desert3."
+    },
     {
       "hora": "16:39:46",
       "tipo": "saida",
@@ -534,16 +538,6 @@
       "hora": "16:35:52",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +2 frag(s) (total: 20)."
-    },
-    {
-      "hora": "16:35:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +2 frag(s) (total: 23)."
-    },
-    {
-      "hora": "16:35:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] kiteless fez +3 frag(s) (total: 32)."
     }
   ]
 }
