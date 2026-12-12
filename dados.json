@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 10:41:47 (BRT)",
+  "atualizado_em": "12/12/2026 10:42:46 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "FTB|buga",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -141,6 +134,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:42:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
     {
       "hora": "10:38:46",
       "tipo": "mapa",
@@ -335,11 +333,6 @@
       "hora": "00:21:52",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan saiu da partida."
-    },
-    {
-      "hora": "00:21:52",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer saiu da partida."
     }
   ]
 }
