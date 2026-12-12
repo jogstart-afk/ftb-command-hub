@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:22:54 (BRT)",
+  "atualizado_em": "12/12/2026 00:24:00 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -29,37 +29,37 @@
       "porta": 2312,
       "jogadores_online": 5,
       "jogadores_max": 16,
-      "mapa": "ac_toxic",
-      "modo": "DM",
+      "mapa": "ac_arid",
+      "modo": "PF",
       "jogadores": [
         {
-          "nick": "FTB|CAMILO",
-          "kills": 11,
-          "deaths": 2,
-          "bandeiras": 0
-        },
-        {
           "nick": "winter",
-          "kills": 4,
-          "deaths": 9,
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
-          "nick": "zaoyuan",
+          "nick": "FTB|CAMILO",
           "kills": 1,
           "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "kidchob",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "SoF.Joga.01",
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
+        },
+        {
+          "nick": "zaoyuan",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 1
         },
         {
           "nick": "FTB|Mcjef",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -81,8 +81,14 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 11,
-      "deaths": 2,
+      "kills": 12,
+      "deaths": 3,
+      "bandeiras": 0
+    },
+    {
+      "nick": "winter",
+      "kills": 6,
+      "deaths": 9,
       "bandeiras": 0
     },
     {
@@ -92,10 +98,10 @@
       "bandeiras": 0
     },
     {
-      "nick": "winter",
-      "kills": 4,
-      "deaths": 9,
-      "bandeiras": 0
+      "nick": "zaoyuan",
+      "kills": 1,
+      "deaths": 2,
+      "bandeiras": 1
     },
     {
       "nick": "g'|-i2RNbEe'^A7",
@@ -104,9 +110,9 @@
       "bandeiras": 0
     },
     {
-      "nick": "zaoyuan",
+      "nick": "SoF.Joga.01",
       "kills": 1,
-      "deaths": 1,
+      "deaths": 2,
       "bandeiras": 0
     },
     {
@@ -135,6 +141,26 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:24:00",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kidchob saiu da partida."
+    },
+    {
+      "hora": "00:24:00",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:24:00",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 entrou na partida."
+    },
+    {
+      "hora": "00:24:00",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arid."
+    },
     {
       "hora": "00:22:54",
       "tipo": "entrada",
@@ -314,26 +340,6 @@
       "hora": "20:41:42",
       "tipo": "server",
       "texto": "|FURIA TATICA BRASIL|FTB|-[UK] mudou para ONLINE."
-    },
-    {
-      "hora": "17:39:29",
-      "tipo": "server",
-      "texto": "|FURIA TATICA BRASIL|FTB|-[UK] mudou para OFFLINE."
-    },
-    {
-      "hora": "11/12 17:18",
-      "tipo": "saida",
-      "texto": "Fennel encerrou a sessão em [srv-3] (6K / 14D / 0F)."
-    },
-    {
-      "hora": "11/12 17:18",
-      "tipo": "saida",
-      "texto": "SteveRoger=zZz= encerrou a sessão em [srv-3] (16K / 6D / 0F)."
-    },
-    {
-      "hora": "11/12 17:17",
-      "tipo": "death",
-      "texto": "Fennel sofreu +1 death(s) em [srv-3]."
     }
   ]
 }
