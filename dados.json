@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 10:07:54 (BRT)",
+  "atualizado_em": "12/12/2026 10:08:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -24,13 +24,13 @@
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
-      "status": "offline",
+      "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
@@ -122,6 +122,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:08:47",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
     {
       "hora": "10:07:54",
       "tipo": "server",
@@ -316,11 +321,6 @@
       "hora": "00:20:53",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "00:20:53",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] winter fez +2 frag(s) (total: 2)."
     }
   ]
 }
