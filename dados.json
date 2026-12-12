@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:17:54 (BRT)",
+  "atualizado_em": "12/12/2026 00:18:53 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,17 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_toxic",
       "modo": "DM",
       "jogadores": [
+        {
+          "nick": "dex-chan",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         {
           "nick": "FTB|Mcjef",
           "kills": 0,
@@ -68,6 +74,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "dex-chan",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "FTB|Mcjef",
       "kills": 0,
       "deaths": 2,
@@ -75,6 +87,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:18:53",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] dex-chan entrou na partida."
+    },
     {
       "hora": "00:13:36",
       "tipo": "entrada",
@@ -269,11 +286,6 @@
       "hora": "11/12 17:12",
       "tipo": "frag",
       "texto": "SteveRoger=zZz= fez +2 kill(s) em [srv-3] (total na rodada: 8)."
-    },
-    {
-      "hora": "11/12 17:11",
-      "tipo": "death",
-      "texto": "Fennel sofreu +3 death(s) em [srv-3]."
     }
   ]
 }
