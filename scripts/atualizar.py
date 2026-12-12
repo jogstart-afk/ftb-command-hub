@@ -6,8 +6,8 @@ from datetime import datetime, timezone, timedelta
 
 ARQUIVO_DADOS = "dados.json"
 
-# Coloque True para imprimir o pacote extinfo bruto no log do GitHub Actions.
-# Útil para ajustar o parser se os dados ainda vierem estranhos.
+# True = imprime os pacotes extinfo brutos no log do GitHub Actions.
+# Depois que tudo estiver funcionando, pode trocar para False.
 DEBUG_RAW = True
 
 SERVIDORES = [
@@ -59,17 +59,10 @@ MODOS_AC = {
     15: "CTF TEAM",
 }
 
-# Layouts possíveis dos campos que vêm DEPOIS de "teamkills" em cada jogador.
-# (quantidade de inteiros extras, bytes extras no final, descrição)
-#  - layout longo (AssaultCube padrão): acc, health, armour, gun, priv, state + 3 bytes de IP
-#  - variações mais curtas, caso o servidor seja diferente
-LAYOUTS_JOGADOR = [
-    (6, 3),
-    (6, 0),
-    (5, 3),
-    (5, 0),
-    (1, 0),
-]
+# No extinfo do AssaultCube, cada jogador vem em um registro que começa com
+# este byte (-11 em complemento de dois). O servidor também envia um pacote
+# só com os números dos jogadores (marca 0xF6), que é ignorado aqui.
+MARCA_STATS = 0xF5
 
 
 class PacketReader:
@@ -135,92 +128,112 @@ def nick_valido(nick: str) -> bool:
     return all(c.isprintable() for c in nick)
 
 
-def _tentar_ler_bloco_ext(dados_ext: bytes, pos_inicial: int, max_esperado: int,
-                          extras_int: int, extras_bytes: int):
-    """Tenta ler a lista de jogadores a partir de pos_inicial usando um layout.
-    Retorna (lista_jogadores, posicao_final)."""
-    if pos_inicial < 0 or pos_inicial >= len(dados_ext):
-        return [], pos_inicial
+def parsear_pacote_stats(dados: bytes) -> list:
+    """Lê os registros de jogadores de UM pacote extinfo.
 
-    er = PacketReader(dados_ext, pos_inicial)
+    Formato de cada registro (AssaultCube):
+      0xF5 | cn | ping | nome (texto) | equipe (texto: CLA/RVSF/...) |
+      frags | flags | deaths | teamkills | precisão | vida | armadura |
+      arma | privilégio | estado | 3 bytes de IP
+    """
     jogadores = []
-    limite = max(max_esperado, 16)
+    if not dados or len(dados) < 8:
+        return jogadores
 
-    while er.remaining() >= 4 and len(jogadores) < limite:
-        inicio = er.pos
+    pos = 0
+    while pos < len(dados):
+        if dados[pos] != MARCA_STATS:
+            pos += 1
+            continue
 
-        cn = er.getint()
-        ping = er.getint()
-        nick = er.getstring()
-        team = er.getint()
-        frags = er.getint()
-        flags = er.getint()
-        deaths = er.getint()
-        _tks = er.getint()
-        for _ in range(extras_int):
-            er.getint()
-        er.pos = min(len(dados_ext), er.pos + extras_bytes)
+        r = PacketReader(dados, pos + 1)
+        cn = r.getint()
+        ping = r.getint()
+        nick = r.getstring()
+        equipe = r.getstring()
+        frags = r.getint()
+        flags = r.getint()
+        deaths = r.getint()
+        tks = r.getint()
+        _precisao = r.getint()
+        _vida = r.getint()
+        _armadura = r.getint()
+        _arma = r.getint()
+        _priv = r.getint()
+        _estado = r.getint()
+        r.pos = min(len(dados), r.pos + 3)  # 3 bytes do IP
 
-        if cn < 0 or cn > 64:
-            er.pos = inicio
-            break
-        if ping < -2 or ping > 9999:
-            er.pos = inicio
-            break
-        if team < 0 or team > 10:
-            er.pos = inicio
-            break
-        if frags < -200 or frags > 2000 or deaths < 0 or deaths > 2000 or flags < 0 or flags > 200:
-            er.pos = inicio
-            break
-        if not nick_valido(nick):
-            er.pos = inicio
-            break
+        valido = (
+            0 <= cn <= 64
+            and -2 <= ping <= 9999
+            and nick_valido(nick)
+            and 1 <= len(equipe) <= 12
+            and equipe.isprintable()
+            and -200 <= frags <= 2000
+            and 0 <= flags <= 200
+            and 0 <= deaths <= 2000
+            and 0 <= tks <= 2000
+        )
+
+        if not valido:
+            pos += 1
+            continue
 
         jogadores.append({
+            "cn": cn,
             "nick": nick,
             "kills": max(0, frags),
             "deaths": max(0, deaths),
             "bandeiras": max(0, flags),
         })
+        pos = r.pos
 
-    return jogadores, er.pos
+    return jogadores
 
 
-def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
-    if not dados_ext or len(dados_ext) < 8:
-        return []
+def _coletar_pacotes(sock, alvo, requisicao: bytes, espera: float = 0.8) -> list:
+    """Envia a requisição e lê TODOS os pacotes de resposta (o servidor pode
+    mandar um pacote por jogador)."""
+    pacotes = []
+    try:
+        sock.sendto(requisicao, alvo)
+    except OSError:
+        return pacotes
 
-    idx = dados_ext.find(b"\x00\x01\xff")
-    if idx == -1:
-        # alguns servidores respondem sem esse marcador; tenta a partir do início
-        idx = -3
+    sock.settimeout(espera)
+    while len(pacotes) < 40:
+        try:
+            dados, _ = sock.recvfrom(8192)
+        except (socket.timeout, OSError):
+            break
+        pacotes.append(dados)
+    return pacotes
 
-    candidatos = []
-    for base in range(max(0, idx + 3), min(idx + 14, len(dados_ext))):
-        for extras_int, extras_bytes in LAYOUTS_JOGADOR:
-            lista, pos_final = _tentar_ler_bloco_ext(
-                dados_ext, base, max_esperado, extras_int, extras_bytes
-            )
-            if not lista:
-                continue
-            consumiu_tudo = 1 if pos_final >= len(dados_ext) - 1 else 0
-            candidatos.append((lista, consumiu_tudo))
 
-    if not candidatos:
-        return []
+def consultar_jogadores_extinfo(sock, alvo, nome_log: str, online: int) -> list:
+    por_cn = {}
 
-    escolhida, _ = max(
-        candidatos,
-        key=lambda c: (
-            1 if len(c[0]) == max_esperado else 0,   # quantidade bate com o "online"
-            c[1],                                    # leu o pacote até o fim
-            -abs(len(c[0]) - max_esperado),
-            len(c[0]),
-        ),
-    )
-    escolhida.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
-    return escolhida
+    for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
+        pacotes = _coletar_pacotes(sock, alvo, req_ext)
+        for dados_ext in pacotes:
+            if DEBUG_RAW:
+                print(f"[{nome_log}] EXT RAW ({len(dados_ext)} bytes): {dados_ext.hex(' ')}")
+            for j in parsear_pacote_stats(dados_ext):
+                por_cn[j["cn"]] = j
+        if online > 0 and len(por_cn) >= online:
+            break
+
+    jogadores = [
+        {
+            "nick": j["nick"],
+            "kills": j["kills"],
+            "deaths": j["deaths"],
+            "bandeiras": j["bandeiras"],
+        }
+        for j in por_cn.values()
+    ]
+    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+    return jogadores
 
 
 def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
@@ -282,23 +295,9 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
 
                 jogadores_ext = []
                 if resultado["jogadores_online"] > 0:
-                    for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
-                        try:
-                            sock.sendto(req_ext, alvo)
-                            dados_ext, _ = sock.recvfrom(8192)
-                            if DEBUG_RAW:
-                                print(
-                                    f"[{cfg['nome']}] EXT RAW ({len(dados_ext)} bytes): "
-                                    f"{dados_ext.hex(' ')}"
-                                )
-                            jogadores_ext = parsear_jogadores_extinfo(
-                                dados_ext,
-                                max_esperado=resultado["jogadores_online"],
-                            )
-                            if jogadores_ext:
-                                break
-                        except socket.timeout:
-                            continue
+                    jogadores_ext = consultar_jogadores_extinfo(
+                        sock, alvo, cfg["nome"], resultado["jogadores_online"]
+                    )
 
                 resultado["jogadores"] = jogadores_ext
                 print(
