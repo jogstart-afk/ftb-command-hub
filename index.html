@@ -103,6 +103,8 @@
       border-radius: 12px;
       padding: 18px;
       margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
     }
     .grid-2 .card { margin-bottom: 0; }
     .card-ftb {
@@ -195,33 +197,46 @@
     .countdown-pill strong {
       color: var(--accent);
     }
+    .srv-feed-box {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .srv-feed-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
     .feed-lista {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      max-height: 320px;
+      gap: 7px;
+      max-height: 190px;
       overflow-y: auto;
     }
     .feed-item {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       background: var(--panel-2);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 9px 12px;
-      font-size: 0.86rem;
+      padding: 7px 10px;
+      font-size: 0.82rem;
     }
     .feed-hora {
       color: var(--muted);
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-family: Consolas, monospace;
       white-space: nowrap;
     }
     .feed-tag {
-      padding: 2px 7px;
+      padding: 2px 6px;
       border-radius: 6px;
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       font-weight: 800;
       text-transform: uppercase;
       white-space: nowrap;
@@ -260,14 +275,17 @@
     </div>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="abrirAba('aba-servidores', this)">Servidores & Ranking</button>
+      <button class="tab-btn active" onclick="abrirAba('aba-servidores', this)">Servidores</button>
+      <button class="tab-btn" onclick="abrirAba('aba-ranking', this)">Ranking</button>
       <button class="tab-btn" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
       <button class="tab-btn" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
     </div>
 
     <div id="aba-servidores" class="tab-content active">
       <div class="grid-2" id="cards-servidores"></div>
+    </div>
 
+    <div id="aba-ranking" class="tab-content">
       <div class="grid-2">
         <div class="card card-ftb">
           <div class="card-header">
@@ -283,13 +301,6 @@
           </div>
           <div id="tabela-ranking-geral"></div>
         </div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <div class="srv-title">Boletim Automático do Clã (Feed de Eventos)</div>
-        </div>
-        <div id="lista-eventos-feed"></div>
       </div>
     </div>
 
@@ -343,39 +354,24 @@
       if (segundosRestantes <= 0) {
         el.innerHTML = `Próxima atualização: <strong>atualizando...</strong>`;
       } else {
-        el.innerHTML = `Próxima atualização: <strong>${segundosRestantes}s</strong>`;
+        el.innerHTML = `Próxima atualização: <strong>${segundosRestantes}s</strong>`; } }  function abrirAba(idAba, btn) { document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active")); document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active")); document.getElementById(idAba).classList.add("active"); btn.classList.add("active"); }  function escaparHtml(str) { return String(str ?? "") .replace(/&/g, "&amp;") .replace(/</g, "&lt;") .replace(/>/g, "&gt;"); }  function ehMembroFTB(nick) { return /\bftb\b\vert{}ftb[\vert{}\-_.\s/\]]/i.test(String(nick \vert{}\vert{} "")); }  function identificarRegiaoServidor(nome, ip, porta) { const chave = `${nome || ""} ${ip \vert{}\vert{} ""} ${porta || ""}`.toLowerCase();
+      if (chave.includes("usa") || chave.includes("diamond") || String(porta) === "30557" || /\bserv(?:idor)?\s*1\b/i.test(chave)) {
+        return "usa";
       }
-    }
-
-    function abrirAba(idAba, btn) {
-      document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
-      document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
-      document.getElementById(idAba).classList.add("active");
-      btn.classList.add("active");
-    }
-
-    function escaparHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;");
-    }
-
-    function ehMembroFTB(nick) {
-      return /\bftb\b|ftb[|\-_.\s/\]]/i.test(String(nick || ""));
+      if (chave.includes("uk") || chave.includes("warden") || String(porta) === "28607" || /\bserv(?:idor)?\s*2\b/i.test(chave)) {
+        return "uk";
+      }
+      if (chave.includes("br") || chave.includes("151.242.142.75") || String(porta) === "2312" || /\bserv(?:idor)?\s*3\b/i.test(chave)) {
+        return "br";
+      }
+      return "outro";
     }
 
     function normalizarTituloServidor(nome, ip, porta) {
-      const chave = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-      if (chave.includes("usa") || chave.includes("diamond") || String(porta) === "30557") {
-        return "FURIA TATICA BRASIL - [USA]";
-      }
-      if (chave.includes("uk") || chave.includes("warden") || String(porta) === "28607") {
-        return "FURIA TATICA BRASIL - [UK]";
-      }
-      if (chave.includes("br") || chave.includes("151.242.142.75") || String(porta) === "2312") {
-        return "FURIA TATICA BRASIL - [BR]";
-      }
+      const regiao = identificarRegiaoServidor(nome, ip, porta);
+      if (regiao === "usa") return "FURIA TATICA BRASIL - [USA]";
+      if (regiao === "uk") return "FURIA TATICA BRASIL - [UK]";
+      if (regiao === "br") return "FURIA TATICA BRASIL - [BR]";
       return nome || "Servidor";
     }
 
@@ -387,6 +383,51 @@
         .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA]")
         .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
         .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
+    }
+
+    function eventoPertenceAoServidor(ev, regiaoSrv, tituloSrv) {
+      const textoFormatado = formatarTextoEvento(ev.texto || "");
+      const textoLower = textoFormatado.toLowerCase();
+
+      if (ev.servidor) {
+        const regEv = identificarRegiaoServidor(ev.servidor, "", "");
+        if (regEv !== "outro") return regEv === regiaoSrv;
+      }
+
+      if (textoLower.includes("[usa]") || textoLower.includes("diamond.craftyservers.com") || textoLower.includes("30557")) {
+        return regiaoSrv === "usa";
+      }
+      if (textoLower.includes("[uk]") || textoLower.includes("warden.craftyservers.com") || textoLower.includes("28607")) {
+        return regiaoSrv === "uk";
+      }
+      if (textoLower.includes("[br]") || textoLower.includes("151.242.142.75") || textoLower.includes("2312")) {
+        return regiaoSrv === "br";
+      }
+
+      return textoLower.includes(tituloSrv.toLowerCase());
+    }
+
+    function montarFeedHtml(eventosFiltrados) {
+      if (!eventosFiltrados.length) {
+        return `<div class="empty">Nenhum evento recente neste servidor.</div>`;
+      }
+
+      return `
+        <div class="feed-lista">
+          ${eventosFiltrados.map(ev => {
+            const tipo = String(ev.tipo || "server").toLowerCase();
+            const rotulo = ROTULOS_EVENTO[tipo] || "INFO";
+            const textoFormatado = formatarTextoEvento(ev.texto || "");
+            return `
+              <div class="feed-item">
+                <span class="feed-hora">${escaparHtml(ev.hora || "")}</span>
+                <span class="feed-tag tag-${escaparHtml(tipo)}">${escaparHtml(rotulo)}</span>
+                <span>${escaparHtml(textoFormatado)}</span>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
     }
 
     async function carregarDadosRemotos(manual = false) {
@@ -401,9 +442,8 @@
         const dados = await res.json();
 
         infoEl.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
-        renderizarServidores(dados.servidores || []);
+        renderizarServidores(dados.servidores || [], dados.eventos || []);
         renderizarRankings(dados.ranking_historico || [], dados.servidores || []);
-        renderizarFeedEventos(dados.eventos || []);
       } catch (err) {
         infoEl.textContent = "Aviso: Não foi possível carregar dados.json ainda.";
       } finally {
@@ -412,7 +452,7 @@
       }
     }
 
-    function renderizarServidores(servidores) {
+    function renderizarServidores(servidores, eventos = []) {
       const container = document.getElementById("cards-servidores");
       if (!servidores.length) {
         container.innerHTML = `<div class="card"><div class="empty">Nenhum servidor configurado em dados.json.</div></div>`;
@@ -422,7 +462,12 @@
       container.innerHTML = servidores.map(srv => {
         const online = String(srv.status).toLowerCase() === "online";
         const jogadores = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+        const regiaoSrv = identificarRegiaoServidor(srv.nome, srv.ip, srv.porta);
         const tituloCard = normalizarTituloServidor(srv.nome, srv.ip, srv.porta);
+
+        const eventosDoServidor = (Array.isArray(eventos) ? eventos : []).filter(ev =>
+          eventoPertenceAoServidor(ev, regiaoSrv, tituloCard)
+        );
 
         const tabelaJogadores = jogadores.length
           ? `
@@ -442,190 +487,3 @@
                       <td>${j.bandeiras ?? 0}</td>
                     </tr>
                   `;
-                }).join("")}
-              </tbody>
-            </table>
-          `
-          : `<div class="empty">Sem registros de jogadores nesta rodada.</div>`;
-
-        return `
-          <div class="card">
-            <div class="card-header">
-              <div class="srv-title">${escaparHtml(tituloCard)}</div>
-              <span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span>
-            </div>
-            <div class="meta-grid">
-              <div class="meta-item"><span>Endereço IP</span><strong>${escaparHtml(srv.ip)}:${escaparHtml(srv.porta)}</strong></div>
-              <div class="meta-item"><span>Jogadores</span><strong>${srv.jogadores_online ?? 0} / ${srv.jogadores_max ?? 16}</strong></div>
-              <div class="meta-item"><span>Mapa Atual</span><strong>${escaparHtml(srv.mapa || "-")}</strong></div>
-              <div class="meta-item"><span>Modo de Jogo</span><strong>${escaparHtml(srv.modo || "-")}</strong></div>
-            </div>
-            ${tabelaJogadores}
-          </div>
-        `;
-      }).join("");
-    }
-
-    function montarTabelaRanking(lista, mensagemVazia) {
-      if (!lista.length) {
-        return `<div class="empty">${escaparHtml(mensagemVazia)}</div>`;
-      }
-
-      return `
-        <table>
-          <thead>
-            <tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Bandeiras</th></tr>
-          </thead>
-          <tbody>
-            ${lista.map((j, idx) => {
-              const kd = j.deaths > 0 ? (j.kills / j.deaths).toFixed(2) : j.kills.toFixed(2);
-              return `
-                <tr>
-                  <td>${idx + 1}º</td>
-                  <td><strong>${escaparHtml(j.nick)}</strong></td>
-                  <td>${j.kills}</td>
-                  <td>${j.deaths}</td>
-                  <td>${kd}</td>
-                  <td>${j.bandeiras}</td>
-                </tr>
-              `;
-            }).join("")}
-          </tbody>
-        </table>
-      `;
-    }
-
-    function renderizarRankings(rankingHistorico, servidores = []) {
-      const mapa = {};
-
-      (rankingHistorico || []).forEach(j => {
-        const nick = (j.nick || "").trim();
-        if (!nick) return;
-        const kills = Number(j.kills || 0);
-        const deaths = Number(j.deaths || 0);
-        const bandeiras = Number(j.bandeiras || 0);
-        if (kills === 0 && deaths === 0 && bandeiras === 0) return;
-        mapa[nick] = { nick, kills, deaths, bandeiras };
-      });
-
-      (servidores || []).forEach(srv => {
-        (srv.jogadores || []).forEach(j => {
-          const nick = (j.nick || "").trim();
-          if (!nick) return;
-          const kills = Number(j.kills || 0);
-          const deaths = Number(j.deaths || 0);
-          const bandeiras = Number(j.bandeiras || 0);
-          if (kills === 0 && deaths === 0 && bandeiras === 0 && !mapa[nick]) return;
-          if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0 };
-          mapa[nick].kills = Math.max(mapa[nick].kills, kills);
-          mapa[nick].deaths = Math.max(mapa[nick].deaths, deaths);
-          mapa[nick].bandeiras = Math.max(mapa[nick].bandeiras, bandeiras);
-        });
-      });
-
-      const listaGeral = Object.values(mapa).sort(
-        (a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths
-      );
-      const listaFTB = listaGeral.filter(j => ehMembroFTB(j.nick));
-
-      document.getElementById("tabela-ranking-geral").innerHTML = montarTabelaRanking(
-        listaGeral,
-        "Ainda não há estatísticas acumuladas. Assim que o robô coletar dados dos servidores, o ranking aparecerá aqui."
-      );
-
-      document.getElementById("tabela-ranking-ftb").innerHTML = montarTabelaRanking(
-        listaFTB,
-        "Nenhum membro com tag FTB registrado nas estatísticas até o momento."
-      );
-    }
-
-    function renderizarFeedEventos(eventos) {
-      const alvo = document.getElementById("lista-eventos-feed");
-      if (!Array.isArray(eventos) || !eventos.length) {
-        alvo.innerHTML = `<div class="empty">Nenhum evento registrado ainda. Assim que houver movimentação entre coletas, as manchetes aparecerão aqui.</div>`;
-        return;
-      }
-
-      alvo.innerHTML = `
-        <div class="feed-lista">
-          ${eventos.map(ev => {
-            const tipo = String(ev.tipo || "server").toLowerCase();
-            const rotulo = ROTULOS_EVENTO[tipo] || "INFO";
-            const textoFormatado = formatarTextoEvento(ev.texto || "");
-            return `
-              <div class="feed-item">
-                <span class="feed-hora">${escaparHtml(ev.hora || "")}</span>
-                <span class="feed-tag tag-${escaparHtml(tipo)}">${escaparHtml(rotulo)}</span>
-                <span>${escaparHtml(textoFormatado)}</span>
-              </div>
-            `;
-          }).join("")}
-        </div>
-      `;
-    }
-
-    function processarLogManual() {
-      const texto = document.getElementById("input-log").value;
-      const linhas = texto.split(/\r?\n/);
-      const stats = {};
-      const getPlayer = (n) => (stats[n] = stats[n] || { nick: n, kills: 0, deaths: 0, bandeiras: 0 });
-
-      linhas.forEach(linha => {
-        const mFrag = linha.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
-        if (mFrag) {
-          if (mFrag[1] !== mFrag[2]) getPlayer(mFrag[1]).kills++;
-          getPlayer(mFrag[2]).deaths++;
-          return;
-        }
-        const mFlag = linha.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
-        if (mFlag) getPlayer(mFlag[1]).bandeiras++;
-      });
-
-      const lista = Object.values(stats).sort((a, b) => b.kills - a.kills);
-      const out = document.getElementById("resultado-log-manual");
-      if (!lista.length) {
-        out.innerHTML = `<div class="empty">Nenhum evento de frag ou bandeira reconhecido nessas linhas.</div>`;
-        return;
-      }
-      out.innerHTML = `
-        <table>
-          <thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>Bandeiras</th></tr></thead>
-          <tbody>
-            ${lista.map(j => `<tr><td>${escaparHtml(j.nick)}</td><td>${j.kills}</td><td>${j.deaths}</td><td>${j.bandeiras}</td></tr>`).join("")}
-          </tbody>
-        </table>
-      `;
-    }
-
-    function atualizarPreviewCor() {
-      const raw = document.getElementById("input-cor").value;
-      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
-      const partes = raw.split(/(\\f[0-9r])/g);
-      let corAtual = "#f8fafc";
-      let html = "";
-      partes.forEach(p => {
-        if (/^\\f[0-9]$/.test(p)) {
-          corAtual = CORES_AC[p[2]] || "#f8fafc";
-        } else if (p === "\\fr") {
-          corAtual = "#f8fafc";
-        } else {
-          html += `<span style="color:${corAtual}">${escaparHtml(p)}</span>`;
-        }
-      });
-      document.getElementById("preview-cor").innerHTML = html;
-    }
-
-    atualizarPreviewCor();
-    carregarDadosRemotos();
-
-    setInterval(() => {
-      segundosRestantes--;
-      if (segundosRestantes <= 0) {
-        carregarDadosRemotos(false);
-      } else {
-        atualizarTextoContador();
-      }
-    }, 1000);
-  </script>
-</body>
-</html>
