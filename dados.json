@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 23:40:14 (BRT)",
+  "atualizado_em": "11/12/2026 23:55:22 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -18,9 +18,16 @@
       "porta": 28607,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_gothic",
+      "mapa": "ac_arctic",
       "modo": "DM",
-      "jogadores": [],
+      "jogadores": [
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -68,6 +75,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:55:22",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] FTB|Mcjef entrou na partida."
+    },
+    {
+      "hora": "23:55:22",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_arctic."
+    },
     {
       "hora": "23:40:14",
       "tipo": "mapa",
@@ -257,11 +274,6 @@
       "hora": "11/12 17:09",
       "tipo": "death",
       "texto": "Fennel sofreu +1 death(s) em [srv-3]."
-    },
-    {
-      "hora": "11/12 17:09",
-      "tipo": "entrada",
-      "texto": "SteveRoger=zZz= entrou em ac_douze no servidor [srv-3]."
     }
   ]
 }
