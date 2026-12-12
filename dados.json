@@ -1,15 +1,22 @@
 {
-  "atualizado_em": "12/12/2026 17:38:47 (BRT)",
+  "atualizado_em": "12/12/2026 17:39:45 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_depot",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -435,6 +442,11 @@
   ],
   "eventos": [
     {
+      "hora": "17:39:45",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef entrou na partida."
+    },
+    {
       "hora": "17:35:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Trip saiu da partida."
@@ -628,11 +640,6 @@
       "hora": "17:28:51",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +5 frag(s) (total: 8)."
-    },
-    {
-      "hora": "17:28:51",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +3 frag(s) (total: 12)."
     }
   ]
 }
