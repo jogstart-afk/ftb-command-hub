@@ -1,394 +1,326 @@
-import json
-import os
-import re
-import socket
-from datetime import datetime, timezone, timedelta
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FTB Command Hub — AssaultCube</title>
+  <link rel="icon" type="image/jpeg" href="logo-ftb.jpeg" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #131c31;
+      --panel-2: #19243e;
+      --border: #283655;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --yellow: #eab308;
+      --blue: #38bdf8;
+      --red: #ef4444;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 20px; }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 14px; padding-bottom: 18px;
+      border-bottom: 1px solid var(--border); margin-bottom: 20px;
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 14px; }
+    .clan-logo {
+      width: 58px; height: 58px; border-radius: 12px; object-fit: cover;
+      border: 1px solid var(--border); background: var(--panel); flex-shrink: 0;
+    }
+    .brand h1 { margin: 0; font-size: 1.5rem; }
+    .brand .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+    .c-green { color: #22c55e; }
+    .c-yellow { color: #facc15; }
+    .c-blue { color: #38bdf8; }
+    button {
+      background: var(--accent); color: #09101d; border: none;
+      padding: 9px 15px; border-radius: 8px; font-weight: 700; cursor: pointer;
+    }
+    .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+    .tab-btn {
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      padding: 9px 16px; border-radius: 8px; font-weight: 600;
+    }
+    .tab-btn.active { background: var(--accent); color: #09101d; border-color: var(--accent); }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; margin-bottom: 22px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px; display: flex; flex-direction: column;
+    }
+    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .srv-title { font-weight: 700; font-size: 1.05rem; }
+    .badge { padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
+    .badge.online { background: rgba(34, 197, 94, 0.15); color: var(--green); border: 1px solid var(--green); }
+    .badge.offline { background: rgba(239, 68, 68, 0.15); color: var(--red); border: 1px solid var(--red); }
+    .meta-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+      background: var(--panel-2); padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; margin-bottom: 14px;
+    }
+    .meta-item span { display: block; color: var(--muted); font-size: 0.75rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+    th { color: var(--accent); font-size: 0.78rem; text-transform: uppercase; }
+    .empty { color: var(--muted); font-size: 0.85rem; padding: 8px 0; }
+    .status-bar {
+      font-size: 0.82rem; color: var(--muted); margin-bottom: 16px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    }
+    .countdown-pill {
+      background: var(--panel); border: 1px solid var(--border); color: var(--text);
+      padding: 4px 10px; border-radius: 999px; font-size: 0.78rem;
+    }
+    .countdown-pill strong { color: var(--accent); }
+    .srv-feed-box { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .srv-feed-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .feed-lista { display: flex; flex-direction: column; gap: 7px; max-height: 380px; overflow-y: auto; }
+    .feed-item {
+      display: flex; align-items: center; gap: 8px; background: var(--panel-2);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.83rem;
+    }
+    .feed-hora { color: var(--muted); font-size: 0.74rem; font-family: Consolas, monospace; }
+    textarea, input[type="text"] {
+      width: 100%; background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
+      border-radius: 8px; padding: 10px; margin-top: 6px; margin-bottom: 12px;
+    }
+    .preview-box {
+      background: #050811; border: 1px solid var(--border); padding: 14px;
+      border-radius: 8px; font-family: Consolas, monospace; margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-wrap">
+        <img src="logo-ftb.jpeg" alt="Logo Fúria Tática Brasil" class="clan-logo" />
+        <div class="brand">
+          <h1>
+            <span class="c-green">FÚRIA</span>
+            <span class="c-yellow">TÁTICA</span>
+            <span class="c-blue">BRASIL</span>
+            — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
+          </h1>
+          <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
+        </div>
+      </div>
+      <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
+    </header>
 
-ARQUIVO_DADOS = "dados.json"
+    <div class="status-bar">
+      <div id="info-sync">A carregar dados.json...</div>
+      <div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
+    </div>
 
-SERVIDORES = [
-    {
-        "id": "usa",
-        "nome": "FURIA TATICA BRASIL - [USA]",
-        "nome_feed": "FURIA TATICA BRASIL - [USA]",
-        "ip": "diamond.craftyservers.com",
-        "porta": 30557,
-        "portas_consulta": [30558, 30557],
-        "jogadores_max": 16,
-    },
-    {
-        "id": "uk",
-        "nome": "FURIA TATICA BRASIL - [UK]",
-        "nome_feed": "FURIA TATICA BRASIL - [UK]",
-        "ip": "warden.craftyservers.com",
-        "porta": 28607,
-        "portas_consulta": [28608, 28607],
-        "jogadores_max": 16,
-    },
-    {
-        "id": "br",
-        "nome": "FURIA TATICA BRASIL - [BR]",
-        "nome_feed": "FURIA TATICA BRASIL - [BR]",
-        "ip": "151.242.142.75",
-        "porta": 2312,
-        "portas_consulta": [2313, 2312],
-        "jogadores_max": 16,
-    },
-]
+    <div class="tabs">
+      <button class="tab-btn active" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
+    </div>
 
-MODOS_AC = {
-    0: "TDM",
-    1: "Co-op",
-    2: "DM",
-    3: "SURV",
-    4: "CTF",
-    5: "PF",
-    6: "LSS",
-    7: "OSOK",
-    8: "TOSOK",
-    9: "HOBBY",
-    10: "BOT TDM",
-    11: "BOT LSS",
-    12: "BOT DM",
-    13: "TOSOK TEAM",
-    14: "LSS TEAM",
-    15: "CTF TEAM",
-}
+    <div id="aba-servidores" class="tab-content active">
+      <div class="grid-2" id="cards-servidores"></div>
+    </div>
 
+    <div id="aba-ranking" class="tab-content">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header"><div class="srv-title">Ranking Membros FTB</div></div>
+          <div id="tabela-ranking-ftb"></div>
+        </div>
+        <div class="card">
+          <div class="card-header"><div class="srv-title">Ranking Geral</div></div>
+          <div id="tabela-ranking-geral"></div>
+        </div>
+      </div>
+    </div>
 
-class PacketReader:
-    def __init__(self, buf: bytes, pos: int = 0):
-        self.buf = buf
-        self.pos = pos
+    <div id="aba-logs" class="tab-content">
+      <div class="card">
+        <div class="srv-title">Leitor Manual de Logs</div>
+        <textarea id="input-log" rows="6" placeholder="Cole linhas do log..."></textarea>
+        <button type="button" onclick="processarLogManual()">Processar Log</button>
+        <div id="resultado-log-manual" style="margin-top:12px;"></div>
+      </div>
+    </div>
 
-    def remaining(self) -> int:
-        return len(self.buf) - self.pos
+    <div id="aba-cores" class="tab-content">
+      <div class="card">
+        <div class="srv-title">Estúdio de Cores (\f)</div>
+        <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
+        <div class="preview-box" id="preview-cor"></div>
+        <div class="preview-box" id="cmd-cor" style="color:#38bdf8;"></div>
+      </div>
+    </div>
+  </div>
 
-    def getbyte(self) -> int:
-        if self.pos >= len(self.buf):
-            return 0
-        b = self.buf[self.pos]
-        self.pos += 1
-        return b
+  <script>
+    let restantes = 60;
+    const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
 
-    def getint(self) -> int:
-        c = self.getbyte()
-        if c == 0x80:
-            if self.pos + 2 > len(self.buf):
-                self.pos = len(self.buf)
-                return 0
-            val = int.from_bytes(self.buf[self.pos:self.pos + 2], "little", signed=True)
-            self.pos += 2
-            return val
-        if c == 0x81:
-            if self.pos + 4 > len(self.buf):
-                self.pos = len(self.buf)
-                return 0
-            val = int.from_bytes(self.buf[self.pos:self.pos + 4], "little", signed=True)
-            self.pos += 4
-            return val
-        return c - 256 if c >= 128 else c
-
-    def getstring(self) -> str:
-        chars = []
-        while self.pos < len(self.buf):
-            c = self.getbyte()
-            if c == 0:
-                break
-            chars.append(c)
-        raw = bytes(chars).decode("latin-1", errors="ignore")
-        limpo = []
-        i = 0
-        while i < len(raw):
-            if raw[i] == "\x0c" and i + 1 < len(raw):
-                i += 2
-            else:
-                limpo.append(raw[i])
-                i += 1
-        return "".join(limpo).strip()
-
-
-def nick_valido(nick: str) -> bool:
-    if not nick:
-        return False
-    # Exige ao menos 2 caracteres e pelo menos uma letra ou número (evita ';' ou símbolos isolados)
-    if len(nick) < 2 or len(nick) > 24:
-        return False
-    return bool(re.search(r"[A-Za-z0-9]", nick))
-
-
-def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
-    if not dados_ext or len(dados_ext) < 8:
-        return []
-
-    idx = dados_ext.find(b"\x00\x01\xff")
-    if idx == -1:
-        return []
-
-    # Resposta padrão extinfo: \x00\x01\xff\x01 + ack(-1) + ver(104/120+) + resp_code(0)
-    pos_inicial = idx + 3
-    if pos_inicial < len(dados_ext) and dados_ext[pos_inicial] == 0x01:
-        pos_inicial += 1
-
-    er = PacketReader(dados_ext, pos_inicial)
-    if er.remaining() < 3:
-        return []
-
-    ack = er.getint()
-    ver = er.getint()
-    err = er.getint()
-
-    if ack != -1 or err != 0 or ver < 100 or ver > 200:
-        return []
-
-    jogadores = []
-    while er.remaining() >= 4 and len(jogadores) < max_esperado:
-        cn = er.getint()
-        ping = er.getint()
-        nick = er.getstring()
-        team = er.getint()
-        frags = er.getint()
-        flags = er.getint()
-        deaths = er.getint()
-        tks = er.getint()
-        state = er.getint()
-
-        if cn < 0 or cn > 64:
-            break
-        if ping < -1 or ping > 9999:
-            break
-        if team < 0 or team > 10:
-            break
-        if frags < -500 or frags > 5000 or deaths < 0 or deaths > 5000 or flags < 0 or flags > 1000:
-            break
-
-        if nick_valido(nick):
-            jogadores.append({
-                "nick": nick,
-                "kills": max(0, frags),
-                "deaths": max(0, deaths),
-                "bandeiras": max(0, flags),
-            })
-
-    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
-    return jogadores
-
-
-def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
-    ip = cfg["ip"]
-    porta_principal = cfg["porta"]
-    portas_consulta = cfg.get("portas_consulta", [porta_principal + 1, porta_principal])
-
-    resultado = {
-        "status": "offline",
-        "ip": ip,
-        "porta": porta_principal,
-        "jogadores_online": 0,
-        "jogadores_max": cfg.get("jogadores_max", 16),
-        "mapa": "-",
-        "modo": "-",
-        "jogadores": [],
+    function esc(v) {
+      return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
     }
 
-    try:
-        host_ip = socket.gethostbyname(ip)
-    except socket.gaierror:
-        print(f"[{cfg['nome']}] Falha DNS para {ip}")
-        return resultado
-
-    pacotes_ping = [b"\x01", b"\x01\x00"]
-
-    for porta_udp in portas_consulta:
-        for pkt in pacotes_ping:
-            sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-            sock.settimeout(timeout)
-            try:
-                alvo = (host_ip, porta_udp)
-                sock.sendto(pkt, alvo)
-                dados_info, _ = sock.recvfrom(4096)
-                if not dados_info:
-                    continue
-
-                resultado["status"] = "online"
-                r = PacketReader(dados_info, 0)
-                tag = r.getint()
-                if len(pkt) == 2 and tag == 1:
-                    _ = r.getint()
-                _protocolo = r.getint()
-                modo_id = r.getint()
-                num_jogadores = r.getint()
-                _minutos_restantes = r.getint()
-                mapa = r.getstring()
-                _descricao = r.getstring()
-                max_jogadores = r.getint()
-
-                if 0 <= modo_id <= 30:
-                    resultado["modo"] = MODOS_AC.get(modo_id, f"Modo {modo_id}")
-                if 0 <= num_jogadores <= 64:
-                    resultado["jogadores_online"] = num_jogadores
-                if 1 <= max_jogadores <= 64:
-                    resultado["jogadores_max"] = max_jogadores
-                if mapa:
-                    resultado["mapa"] = mapa
-
-                jogadores_ext = []
-                if resultado["jogadores_online"] > 0:
-                    for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
-                        try:
-                            sock.sendto(req_ext, alvo)
-                            dados_ext, _ = sock.recvfrom(8192)
-                            jogadores_ext = parsear_jogadores_extinfo(
-                                dados_ext,
-                                max_esperado=resultado["jogadores_online"],
-                            )
-                            if jogadores_ext:
-                                break
-                        except socket.timeout:
-                            continue
-
-                resultado["jogadores"] = jogadores_ext
-                print(
-                    f"[{cfg['nome']}] ONLINE na porta UDP {porta_udp} | "
-                    f"mapa={resultado['mapa']} | modo={resultado['modo']} | "
-                    f"online={resultado['jogadores_online']} | extinfo_jogadores={len(jogadores_ext)}"
-                )
-                return resultado
-            except (socket.timeout, OSError):
-                continue
-            finally:
-                sock.close()
-
-    print(f"[{cfg['nome']}] OFFLINE nas portas {portas_consulta}")
-    return resultado
-
-
-def carregar_dados_anteriores() -> dict:
-    if not os.path.exists(ARQUIVO_DADOS):
-        return {"ranking_historico": [], "eventos": [], "servidores": []}
-    try:
-        with open(ARQUIVO_DADOS, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, json.JSONDecodeError):
-        return {"ranking_historico": [], "eventos": [], "servidores": []}
-
-
-def main():
-    anterior = carregar_dados_anteriores()
-    tz_br = timezone(timedelta(hours=-3))
-    agora = datetime.now(tz_br)
-    agora_str = agora.strftime("%d/%m/%Y %H:%M:%S (BRT)")
-    hora_curta = agora.strftime("%H:%M:%S")
-
-    servidores_anteriores = {s.get("nome"): s for s in anterior.get("servidores", [])}
-    servidores_atuais = []
-    eventos = list(anterior.get("eventos", []))
-
-    historico_map = {}
-    for item in anterior.get("ranking_historico", []):
-        nick = (item.get("nick") or "").strip()
-        if nick_valido(nick):
-            historico_map[nick] = {
-                "nick": nick,
-                "kills": int(item.get("kills", 0)),
-                "deaths": int(item.get("deaths", 0)),
-                "bandeiras": int(item.get("bandeiras", 0)),
-            }
-
-    for cfg in SERVIDORES:
-        srv = consultar_servidor_ac(cfg)
-        srv["nome"] = cfg["nome"]
-        nome_exibicao = cfg.get("nome_feed", cfg["nome"])
-        servidores_atuais.append(srv)
-
-        srv_ant = servidores_anteriores.get(cfg["nome"])
-        if srv_ant:
-            if srv_ant.get("status") != srv["status"]:
-                eventos.insert(0, {
-                    "hora": hora_curta,
-                    "tipo": "server",
-                    "texto": f"[{nome_exibicao}] Servidor ficou {srv['status'].upper()}.",
-                })
-
-            if (
-                srv["status"] == "online"
-                and srv_ant.get("mapa") not in (None, "", "-")
-                and srv["mapa"] not in (None, "", "-")
-                and srv_ant.get("mapa") != srv["mapa"]
-            ):
-                eventos.insert(0, {
-                    "hora": hora_curta,
-                    "tipo": "mapa",
-                    "texto": f"[{nome_exibicao}] Mapa alterado para {srv['mapa']}.",
-                })
-
-            jog_ant_map = {
-                (j.get("nick") or "").strip(): j
-                for j in srv_ant.get("jogadores", [])
-                if nick_valido((j.get("nick") or "").strip())
-            }
-            jog_atu_map = {
-                (j.get("nick") or "").strip(): j
-                for j in srv["jogadores"]
-                if nick_valido((j.get("nick") or "").strip())
-            }
-
-            for nick, j_atu in jog_atu_map.items():
-                if nick not in jog_ant_map:
-                    eventos.insert(0, {
-                        "hora": hora_curta,
-                        "tipo": "entrada",
-                        "texto": f"[{nome_exibicao}] {nick} entrou na partida.",
-                    })
-                else:
-                    j_ant = jog_ant_map[nick]
-                    diff_kills = int(j_atu.get("kills", 0)) - int(j_ant.get("kills", 0))
-                    diff_flags = int(j_atu.get("bandeiras", 0)) - int(j_ant.get("bandeiras", 0))
-                    if diff_kills > 0:
-                        eventos.insert(0, {
-                            "hora": hora_curta,
-                            "tipo": "frag",
-                            "texto": f"[{nome_exibicao}] {nick} fez +{diff_kills} frag(s) (total: {j_atu['kills']}).",
-                        })
-                    if diff_flags > 0:
-                        eventos.insert(0, {
-                            "hora": hora_curta,
-                            "tipo": "flag",
-                            "texto": f"[{nome_exibicao}] {nick} pontuou +{diff_flags} bandeira(s)!",
-                        })
-
-            for nick in jog_ant_map:
-                if nick not in jog_atu_map:
-                    eventos.insert(0, {
-                        "hora": hora_curta,
-                        "tipo": "saida",
-                        "texto": f"[{nome_exibicao}] {nick} saiu da partida.",
-                    })
-
-        for j in srv["jogadores"]:
-            nick = j["nick"].strip()
-            if not nick_valido(nick):
-                continue
-            if nick not in historico_map:
-                historico_map[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
-            historico_map[nick]["kills"] = max(historico_map[nick]["kills"], int(j["kills"]))
-            historico_map[nick]["deaths"] = max(historico_map[nick]["deaths"], int(j["deaths"]))
-            historico_map[nick]["bandeiras"] = max(historico_map[nick]["bandeiras"], int(j["bandeiras"]))
-
-    ranking_historico = sorted(
-        historico_map.values(),
-        key=lambda x: (-x["kills"], -x["bandeiras"], x["deaths"]),
-    )
-
-    dados_finais = {
-        "atualizado_em": agora_str,
-        "servidores": servidores_atuais,
-        "ranking_historico": ranking_historico,
-        "eventos": eventos[:40],
+    function abrirAba(id, btn) {
+      document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      btn.classList.add("active");
     }
 
-    with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
-        json.dump(dados_finais, f, ensure_ascii=False, indent=2)
+    function tituloSrv(nome, ip, porta) {
+      const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA]";
+      if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
+      if (s.includes("br") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
+      return nome || "Servidor";
+    }
 
+    function regiaoSrv(nome, ip, porta) {
+      const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
+      if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
+      if (s.includes("br") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
+      return "outro";
+    }
 
-if __name__ == "__main__":
-    main()
+    function limparTexto(t) {
+      return String(t ?? "")
+        .replace(/\bserv(?:idor)?\s*1\b/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
+        .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
+        .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
+        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
+    }
+
+    function eventoDoServidor(ev, reg, tit) {
+      const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
+      if (reg === "usa") return txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557");
+      if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
+      if (reg === "br") return txt.includes("[br]") || txt.includes("151.242.142.75") || txt.includes("2312");
+      return txt.includes(tit.toLowerCase());
+    }
+
+    function tabelaRank(lista, vazio) {
+      if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
+      return `<table><thead><tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+        lista.map((j, i) => {
+          const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+          const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+          return `<tr><td>${i + 1}º</td><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+        }).join("") + `</tbody></table>`;
+    }
+
+    function renderizar(dados) {
+      const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
+      const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
+      const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
+
+      document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
+        const online = String(srv.status || "").toLowerCase() === "online";
+        const tit = tituloSrv(srv.nome, srv.ip, srv.porta);
+        const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
+        const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+        const qOnline = Number(srv.jogadores_online ?? 0);
+        const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
+
+        const tabJogs = jogs.length
+          ? `<table><thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+            jogs.map(j => {
+              const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+              const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+              return `<tr><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+            }).join("") + `</tbody></table>`
+          : `<div class="empty">${online && qOnline > 0 ? `Há ${qOnline} jogador(es) online (extinfo sem lista nominal nesta coleta).` : "Sem registros de jogadores nesta rodada."}</div>`;
+
+        const feedHtml = evs.length
+          ? `<div class="feed-lista">` + evs.map(e => `<div class="feed-item"><span class="feed-hora">${esc(e.hora || "")}</span><span>${esc(limparTexto(e.texto || ""))}</span></div>`).join("") + `</div>`
+          : `<div class="empty">Nenhum evento recente neste servidor.</div>`;
+
+        return `<div class="card">
+          <div class="card-header"><div class="srv-title">${esc(tit)}</div><span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span></div>
+          <div class="meta-grid">
+            <div class="meta-item"><span>Endereço IP</span><strong>${esc(srv.ip)}:${esc(srv.porta)}</strong></div>
+            <div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
+            <div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
+            <div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
+          </div>
+          ${tabJogs}
+          <div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
+        </div>`;
+      }).join("");
+
+      const mapa = {};
+      historico.forEach(j => {
+        const nick = String(j.nick || "").trim();
+        if (!nick) return;
+        mapa[nick] = { nick, kills: Number(j.kills || 0), deaths: Number(j.deaths || 0), bandeiras: Number(j.bandeiras || 0) };
+      });
+      const geral = Object.values(mapa).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths);
+      const ftb = geral.filter(j => j.nick.toLowerCase().includes("ftb"));
+
+      document.getElementById("tabela-ranking-geral").innerHTML = tabelaRank(geral, "Sem estatísticas acumuladas ainda.");
+      document.getElementById("tabela-ranking-ftb").innerHTML = tabelaRank(ftb, "Nenhum membro com tag FTB registado ainda.");
+    }
+
+    async function carregarDados(manual = false) {
+      const info = document.getElementById("info-sync");
+      if (manual) info.textContent = "A atualizar...";
+      try {
+        const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const dados = await r.json();
+        renderizar(dados);
+        info.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
+      } catch (err) {
+        info.textContent = `Erro ao ler dados.json: ${err.message}`;
+      } finally {
+        restantes = 60;
+        document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+      }
+    }
+
+    function processarLogManual() {
+      const linhas = document.getElementById("input-log").value.split(/\r?\n/);
+      const stats = {};
+      const getP = n => (stats[n] = stats[n] || { nick: n, kills: 0, deaths: 0, bandeiras: 0 });
+      linhas.forEach(l => {
+        const mF = l.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
+        if (mF) { if (mF[1] !== mF[2]) getP(mF[1]).kills++; getP(mF[2]).deaths++; return; }
+        const mB = l.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
+        if (mB) getP(mB[1]).bandeiras++;
+      });
+      document.getElementById("resultado-log-manual").innerHTML = tabelaRank(Object.values(stats), "Nada encontrado.");
+    }
+
+    function atualizarPreviewCor() {
+      const raw = document.getElementById("input-cor").value;
+      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
+      let cor = "#f8fafc", html = "";
+      raw.split(/(\\f[0-9r])/g).forEach(p => {
+        if (/^\\f[0-9]$/.test(p)) cor = CORES[p[2]] || "#f8fafc";
+        else if (p === "\\fr") cor = "#f8fafc";
+        else html += `<span style="color:${cor}">${esc(p)}</span>`;
+      });
+      document.getElementById("preview-cor").innerHTML = html;
+    }
+
+    atualizarPreviewCor();
+    carregarDados();
+    setInterval(() => {
+      restantes--;
+      if (restantes <= 0) carregarDados(false);
+      else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+    }, 1000);
+  </script>
+</body>
+</html>
