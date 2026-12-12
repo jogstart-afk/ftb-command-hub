@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 14:26:48 (BRT)",
+  "atualizado_em": "12/12/2026 14:27:46 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "BOT TDM",
-      "jogadores": [
-        {
-          "nick": "Fennel",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -141,6 +134,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "14:27:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Fennel saiu da partida."
+    },
     {
       "hora": "14:25:49",
       "tipo": "entrada",
@@ -335,11 +333,6 @@
       "hora": "00:22:54",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +1 frag(s) (total: 11)."
-    },
-    {
-      "hora": "00:21:52",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] dex-chan saiu da partida."
     }
   ]
 }
