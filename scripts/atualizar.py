@@ -109,42 +109,38 @@ class PacketReader:
 
 
 def nick_valido(nick: str) -> bool:
-    if not nick or len(nick) > 24:
+    if not nick or len(nick) < 2 or len(nick) > 24:
         return False
     return bool(re.search(r"[A-Za-z0-9]", nick))
 
 
-def parsear_jogadores_extinfo(dados_ext: bytes) -> list:
-    if not dados_ext or len(dados_ext) < 8:
+def _tentar_ler_bloco_ext(dados_ext: bytes, pos_inicial: int, max_esperado: int) -> list:
+    if pos_inicial < 0 or pos_inicial >= len(dados_ext):
         return []
-
-    idx = dados_ext.find(b"\x00\x01\xff")
-    if idx == -1:
-        return []
-
-    pos_inicial = idx + 3
-    if pos_inicial < len(dados_ext) and dados_ext[pos_inicial] == 0x01:
-        pos_inicial += 1
 
     er = PacketReader(dados_ext, pos_inicial)
-    if er.remaining() < 3:
-        return []
-
-    _ack = er.getint()
-    _ver = er.getint()
-    _err = er.getint()
-
     jogadores = []
-    while er.remaining() >= 4:
-        _cn = er.getint()
-        _ping = er.getint()
+    limite = max(max_esperado, 16)
+
+    while er.remaining() >= 4 and len(jogadores) < limite:
+        cn = er.getint()
+        ping = er.getint()
         nick = er.getstring()
-        _team = er.getint()
+        team = er.getint()
         frags = er.getint()
         flags = er.getint()
         deaths = er.getint()
         _tks = er.getint()
         _state = er.getint()
+
+        if cn < 0 or cn > 64:
+            break
+        if ping < -2 or ping > 9999:
+            break
+        if team < 0 or team > 10:
+            break
+        if frags < -200 or frags > 2000 or deaths < 0 or deaths > 2000 or flags < 0 or flags > 200:
+            break
 
         if nick_valido(nick):
             jogadores.append({
@@ -154,8 +150,37 @@ def parsear_jogadores_extinfo(dados_ext: bytes) -> list:
                 "bandeiras": max(0, flags),
             })
 
-    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
     return jogadores
+
+
+def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
+    if not dados_ext or len(dados_ext) < 8:
+        return []
+
+    idx = dados_ext.find(b"\x00\x01\xff")
+    if idx == -1:
+        return []
+
+    # Testa diferentes deslocamentos após \x00\x01\xff para encontrar o alinhamento real
+    melhores = []
+    for base in range(idx + 3, min(idx + 12, len(dados_ext))):
+        lista = _tentar_ler_bloco_ext(dados_ext, base, max_esperado)
+        if lista:
+            melhores.append(lista)
+
+    if not melhores:
+        return []
+
+    escolhida = max(
+        melhores,
+        key=lambda lst: (
+            1 if abs(len(lst) - max_esperado) == 0 else 0,
+            -abs(len(lst) - max_esperado),
+            len(lst),
+        ),
+    )
+    escolhida.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+    return escolhida
 
 
 def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
@@ -216,20 +241,21 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
                     resultado["mapa"] = mapa
 
                 jogadores_ext = []
-                for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
-                    try:
-                        sock.sendto(req_ext, alvo)
-                        dados_ext, _ = sock.recvfrom(8192)
-                        jogadores_ext = parsear_jogadores_extinfo(dados_ext)
-                        if jogadores_ext:
-                            break
-                    except socket.timeout:
-                        continue
+                if resultado["jogadores_online"] > 0:
+                    for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
+                        try:
+                            sock.sendto(req_ext, alvo)
+                            dados_ext, _ = sock.recvfrom(8192)
+                            jogadores_ext = parsear_jogadores_extinfo(
+                                dados_ext,
+                                max_esperado=resultado["jogadores_online"],
+                            )
+                            if jogadores_ext:
+                                break
+                        except socket.timeout:
+                            continue
 
                 resultado["jogadores"] = jogadores_ext
-                if jogadores_ext and resultado["jogadores_online"] == 0:
-                    resultado["jogadores_online"] = len(jogadores_ext)
-
                 print(
                     f"[{cfg['nome']}] ONLINE na porta UDP {porta_udp} | "
                     f"mapa={resultado['mapa']} | modo={resultado['modo']} | "
