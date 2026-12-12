@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:27:55 (BRT)",
+  "atualizado_em": "12/12/2026 00:28:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_casa",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "FTB|CAMILO",
-          "kills": 3,
-          "deaths": 4,
-          "bandeiras": 1
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -123,6 +116,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:28:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
+    },
     {
       "hora": "00:27:55",
       "tipo": "saida",
@@ -317,11 +315,6 @@
       "hora": "23:57:08",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [UK]] FTB|Mcjef saiu da partida."
-    },
-    {
-      "hora": "23:57:08",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef entrou na partida."
     }
   ]
 }
