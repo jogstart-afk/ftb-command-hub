@@ -107,6 +107,47 @@ class PacketReader:
         return "".join(limpo).strip()
 
 
+def parsear_jogadores_extinfo(dados_ext: bytes) -> list:
+    if not dados_ext or len(dados_ext) < 8:
+        return []
+
+    # Procura assinatura \x00\x01\xff em qualquer offset inicial pequeno
+    idx = dados_ext.find(b"\x00\x01\xff")
+    if idx == -1:
+        return []
+
+    er = PacketReader(dados_ext, idx + 3)
+    if er.remaining() < 3:
+        return []
+
+    _resp_type = er.getint()
+    _ack = er.getint()
+    _ver = er.getint()
+
+    jogadores = []
+    while er.remaining() >= 4:
+        _cn = er.getint()
+        _ping = er.getint()
+        nick = er.getstring()
+        _team = er.getint()
+        frags = er.getint()
+        flags = er.getint()
+        deaths = er.getint()
+        _tks = er.getint()
+        _state = er.getint()
+
+        if nick and len(nick) <= 32 and -1000 <= frags <= 10000 and 0 <= deaths <= 10000:
+            jogadores.append({
+                "nick": nick,
+                "kills": max(0, frags),
+                "deaths": max(0, deaths),
+                "bandeiras": max(0, flags),
+            })
+
+    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+    return jogadores
+
+
 def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
     ip = cfg["ip"]
     porta_principal = cfg["porta"]
@@ -126,6 +167,7 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
     try:
         host_ip = socket.gethostbyname(ip)
     except socket.gaierror:
+        print(f"[{cfg['nome']}] Falha DNS para {ip}")
         return resultado
 
     pacotes_ping = [b"\x01", b"\x01\x00"]
@@ -163,46 +205,34 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
                 if mapa:
                     resultado["mapa"] = mapa
 
-                try:
-                    sock.sendto(b"\x00\x01\xff", alvo)
-                    dados_ext, _ = sock.recvfrom(8192)
-                    if len(dados_ext) > 7 and dados_ext[:4] == b"\x00\x01\xff\x01":
-                        er = PacketReader(dados_ext, 4)
-                        ack = er.getint()
-                        _ver = er.getint()
-                        err = er.getint()
-                        if ack == -1 and err == 0:
-                            jogadores = []
-                            while er.remaining() > 0:
-                                _cn = er.getint()
-                                _ping = er.getint()
-                                nick = er.getstring()
-                                _team = er.getint()
-                                frags = er.getint()
-                                flags = er.getint()
-                                deaths = er.getint()
-                                _tks = er.getint()
-                                _state = er.getint()
-                                if nick:
-                                    jogadores.append({
-                                        "nick": nick,
-                                        "kills": max(0, frags),
-                                        "deaths": max(0, deaths),
-                                        "bandeiras": max(0, flags),
-                                    })
-                            jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
-                            resultado["jogadores"] = jogadores
-                            if jogadores and resultado["jogadores_online"] == 0:
-                                resultado["jogadores_online"] = len(jogadores)
-                except socket.timeout:
-                    pass
+                # Consulta extinfo de jogadores
+                jogadores_ext = []
+                for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
+                    try:
+                        sock.sendto(req_ext, alvo)
+                        dados_ext, _ = sock.recvfrom(8192)
+                        jogadores_ext = parsear_jogadores_extinfo(dados_ext)
+                        if jogadores_ext:
+                            break
+                    except socket.timeout:
+                        continue
 
+                resultado["jogadores"] = jogadores_ext
+                if jogadores_ext and resultado["jogadores_online"] == 0:
+                    resultado["jogadores_online"] = len(jogadores_ext)
+
+                print(
+                    f"[{cfg['nome']}] ONLINE na porta UDP {porta_udp} | "
+                    f"mapa={resultado['mapa']} | modo={resultado['modo']} | "
+                    f"online={resultado['jogadores_online']} | extinfo_jogadores={len(jogadores_ext)}"
+                )
                 return resultado
             except (socket.timeout, OSError):
                 continue
             finally:
                 sock.close()
 
+    print(f"[{cfg['nome']}] OFFLINE nas portas {portas_consulta}")
     return resultado
 
 
@@ -241,15 +271,72 @@ def main():
     for cfg in SERVIDORES:
         srv = consultar_servidor_ac(cfg)
         srv["nome"] = cfg["nome"]
+        nome_exibicao = cfg.get("nome_feed", cfg["nome"])
         servidores_atuais.append(srv)
 
         srv_ant = servidores_anteriores.get(cfg["nome"])
-        if srv_ant and srv_ant.get("status") != srv["status"]:
-            eventos.insert(0, {
-                "hora": hora_curta,
-                "tipo": "server",
-                "texto": f"{cfg['nome']} mudou para {srv['status'].upper()}.",
-            })
+        if srv_ant:
+            if srv_ant.get("status") != srv["status"]:
+                eventos.insert(0, {
+                    "hora": hora_curta,
+                    "tipo": "server",
+                    "texto": f"[{nome_exibicao}] Servidor ficou {srv['status'].upper()}.",
+                })
+
+            if (
+                srv["status"] == "online"
+                and srv_ant.get("mapa") not in (None, "", "-")
+                and srv["mapa"] not in (None, "", "-")
+                and srv_ant.get("mapa") != srv["mapa"]
+            ):
+                eventos.insert(0, {
+                    "hora": hora_curta,
+                    "tipo": "mapa",
+                    "texto": f"[{nome_exibicao}] Mapa alterado para {srv['mapa']}.",
+                })
+
+            jog_ant_map = {
+                (j.get("nick") or "").strip(): j
+                for j in srv_ant.get("jogadores", [])
+                if (j.get("nick") or "").strip()
+            }
+            jog_atu_map = {
+                (j.get("nick") or "").strip(): j
+                for j in srv["jogadores"]
+                if (j.get("nick") or "").strip()
+            }
+
+            for nick, j_atu in jog_atu_map.items():
+                if nick not in jog_ant_map:
+                    eventos.insert(0, {
+                        "hora": hora_curta,
+                        "tipo": "entrada",
+                        "texto": f"[{nome_exibicao}] {nick} entrou na partida.",
+                    })
+                else:
+                    j_ant = jog_ant_map[nick]
+                    diff_kills = int(j_atu.get("kills", 0)) - int(j_ant.get("kills", 0))
+                    diff_flags = int(j_atu.get("bandeiras", 0)) - int(j_ant.get("bandeiras", 0))
+                    if diff_kills > 0:
+                        eventos.insert(0, {
+                            "hora": hora_curta,
+                            "tipo": "frag",
+                            "texto": f"[{nome_exibicao}] {nick} fez +{diff_kills} frag(s) (total: {j_atu['kills']}).",
+                        })
+                    if diff_flags > 0:
+                        eventos.insert(0, {
+                            "hora": hora_curta,
+                            "tipo": "flag",
+                            "texto": f"[{nome_exibicao}] {nick} pontuou +{diff_flags} bandeira(s)!",
+                        })
+
+            for nick in jog_ant_map:
+                if nick not in jog_atu_map:
+                    eventos.insert(0, {
+                        "hora": hora_curta,
+                        "tipo": "saida",
+                        "texto": f"[{nome_exibicao}] {nick} saiu da partida.",
+                    })
 
         for j in srv["jogadores"]:
             nick = j["nick"].strip()
