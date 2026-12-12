@@ -116,17 +116,9 @@ def nick_valido(nick: str) -> bool:
     return bool(re.search(r"[A-Za-z0-9]", nick))
 
 
-def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
-    if not dados_ext or len(dados_ext) < 8:
+def _ler_jogadores_a_partir(dados_ext: bytes, pos_inicial: int, max_esperado: int) -> list:
+    if pos_inicial < 0 or pos_inicial >= len(dados_ext):
         return []
-
-    idx = dados_ext.find(b"\x00\x01\xff")
-    if idx == -1:
-        return []
-
-    pos_inicial = idx + 3
-    if pos_inicial < len(dados_ext) and dados_ext[pos_inicial] == 0x01:
-        pos_inicial += 1
 
     er = PacketReader(dados_ext, pos_inicial)
     if er.remaining() < 3:
@@ -137,7 +129,8 @@ def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
     _err = er.getint()
 
     jogadores = []
-    while er.remaining() >= 4 and len(jogadores) < max(max_esperado, 16):
+    limite = max(max_esperado, 16)
+    while er.remaining() >= 4 and len(jogadores) < limite:
         _cn = er.getint()
         _ping = er.getint()
         nick = er.getstring()
@@ -156,8 +149,33 @@ def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
                 "bandeiras": max(0, flags),
             })
 
-    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
     return jogadores
+
+
+def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
+    if not dados_ext or len(dados_ext) < 8:
+        return []
+
+    idx = dados_ext.find(b"\x00\x01\xff")
+    if idx == -1:
+        return []
+
+    candidatos = []
+    for offset in (idx + 4, idx + 3):
+        lista = _ler_jogadores_a_partir(dados_ext, offset, max_esperado)
+        if lista:
+            candidatos.append(lista)
+
+    if not candidatos:
+        return []
+
+    # Prefere a leitura com mais jogadores válidos (e mais próxima da contagem online)
+    melhor = max(
+        candidatos,
+        key=lambda lst: (len(lst), -abs(len(lst) - max_esperado)),
+    )
+    melhor.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
+    return melhor
 
 
 def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
