@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 08:21:53 (BRT)",
+  "atualizado_em": "12/12/2026 08:22:45 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_venison",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "Striker",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 5
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -129,6 +122,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "08:22:45",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Striker saiu da partida."
+    },
     {
       "hora": "08:21:53",
       "tipo": "flag",
@@ -323,11 +321,6 @@
       "hora": "00:18:53",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] dex-chan entrou na partida."
-    },
-    {
-      "hora": "00:13:36",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Mcjef entrou na partida."
     }
   ]
 }
