@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "12/12/2026 17:53:46 (BRT)",
+  "atualizado_em": "12/12/2026 17:54:50 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_swamp",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -442,6 +435,11 @@
   ],
   "eventos": [
     {
+      "hora": "17:54:50",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
+    },
+    {
       "hora": "17:53:46",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
@@ -635,11 +633,6 @@
       "hora": "17:28:51",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "17:28:51",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Trip fez +1 frag(s) (total: 3)."
     }
   ]
 }
