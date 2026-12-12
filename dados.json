@@ -1,49 +1,31 @@
 {
-  "atualizado_em": "12/12/2026 17:32:46 (BRT)",
+  "atualizado_em": "12/12/2026 17:33:46 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 6,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_power",
       "modo": "TDM",
       "jogadores": [
         {
-          "nick": "WhyMad",
-          "kills": 36,
-          "deaths": 20,
-          "bandeiras": 0
-        },
-        {
-          "nick": "unarmedd",
-          "kills": 27,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        {
           "nick": "DiamondJoe",
-          "kills": 13,
+          "kills": 15,
           "deaths": 15,
           "bandeiras": 0
         },
         {
-          "nick": "FTB|CAMILO",
-          "kills": 9,
-          "deaths": 9,
-          "bandeiras": 0
-        },
-        {
           "nick": "Trip",
-          "kills": 5,
-          "deaths": 8,
+          "kills": 6,
+          "deaths": 10,
           "bandeiras": 0
         },
         {
           "nick": "ShotGunWillie",
           "kills": 4,
-          "deaths": 8,
+          "deaths": 9,
           "bandeiras": 0
         }
       ],
@@ -135,7 +117,7 @@
     },
     {
       "nick": "DiamondJoe",
-      "kills": 102,
+      "kills": 104,
       "deaths": 171,
       "bandeiras": 2
     },
@@ -310,7 +292,7 @@
     {
       "nick": "ShotGunWillie",
       "kills": 7,
-      "deaths": 69,
+      "deaths": 70,
       "bandeiras": 0
     },
     {
@@ -332,6 +314,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "Trip",
+      "kills": 6,
+      "deaths": 10,
+      "bandeiras": 0
+    },
+    {
       "nick": "Fennel",
       "kills": 6,
       "deaths": 14,
@@ -341,12 +329,6 @@
       "nick": "daniojelen",
       "kills": 6,
       "deaths": 20,
-      "bandeiras": 0
-    },
-    {
-      "nick": "Trip",
-      "kills": 5,
-      "deaths": 8,
       "bandeiras": 0
     },
     {
@@ -471,6 +453,31 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:33:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO saiu da partida."
+    },
+    {
+      "hora": "17:33:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd saiu da partida."
+    },
+    {
+      "hora": "17:33:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad saiu da partida."
+    },
+    {
+      "hora": "17:33:46",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Trip fez +1 frag(s) (total: 6)."
+    },
+    {
+      "hora": "17:33:46",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 15)."
+    },
     {
       "hora": "17:32:46",
       "tipo": "saida",
@@ -645,31 +652,6 @@
       "hora": "17:27:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Trip fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +2 frag(s) (total: 3)."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "17:27:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mocium_Pan fez +4 frag(s) (total: 7)."
     }
   ]
 }
