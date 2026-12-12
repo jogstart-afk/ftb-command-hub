@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 22:01:13 (BRT)",
+  "atualizado_em": "11/12/2026 22:09:14 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_industrial",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "ef",
-          "kills": 76,
-          "deaths": 0,
-          "bandeiras": 65
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -75,6 +68,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:09:14",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] ef saiu da partida."
+    },
     {
       "hora": "21:55:31",
       "tipo": "entrada",
