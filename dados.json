@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 15:11:53 (BRT)",
+  "atualizado_em": "12/12/2026 15:12:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,13 +27,19 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_desert2",
       "modo": "DM",
       "jogadores": [
         {
           "nick": "unarmed",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|TATU",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -128,6 +134,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "FTB|TATU",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -147,6 +159,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:12:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU entrou na partida."
+    },
     {
       "hora": "15:11:53",
       "tipo": "entrada",
@@ -341,11 +358,6 @@
       "hora": "00:22:54",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan entrou na partida."
-    },
-    {
-      "hora": "00:22:54",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] winter fez +1 frag(s) (total: 4)."
     }
   ]
 }
