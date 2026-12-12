@@ -337,6 +337,30 @@
         .replace(/>/g, "&gt;");
     }
 
+    function normalizarTituloServidor(nome, ip, porta) {
+      const chave = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+      if (chave.includes("usa") || chave.includes("diamond") || String(porta) === "30557") {
+        return "FURIA TATICA BRASIL - [USA]";
+      }
+      if (chave.includes("uk") || chave.includes("warden") || String(porta) === "28607") {
+        return "FURIA TATICA BRASIL - [UK]";
+      }
+      if (chave.includes("br") || chave.includes("151.242.142.75") || String(porta) === "2312") {
+        return "FURIA TATICA BRASIL - [BR]";
+      }
+      return nome || "Servidor";
+    }
+
+    function formatarTextoEvento(texto) {
+      return String(texto ?? "")
+        .replace(/\bserv(?:idor)?\s*1\b/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
+        .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
+        .replace(/\|FURIA TATICA BRASIL \|FTB\| - [USA]/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\|FURIA TATICA BRASIL\|FTB\|-[UK]/gi, "FURIA TATICA BRASIL - [UK]")
+        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*[BR])/gi, "FURIA TATICA BRASIL - [BR]");
+    }
+
     async function carregarDadosRemotos(manual = false) {
       const infoEl = document.getElementById("info-sync");
       if (manual) infoEl.textContent = "Buscando dados atualizados...";
@@ -370,6 +394,7 @@
       container.innerHTML = servidores.map(srv => {
         const online = String(srv.status).toLowerCase() === "online";
         const jogadores = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+        const tituloCard = normalizarTituloServidor(srv.nome, srv.ip, srv.porta);
 
         const tabelaJogadores = jogadores.length
           ? `
@@ -398,7 +423,7 @@
         return `
           <div class="card">
             <div class="card-header">
-              <div class="srv-title">${escaparHtml(srv.nome)}</div>
+              <div class="srv-title">${escaparHtml(tituloCard)}</div>
               <span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span>
             </div>
             <div class="meta-grid">
@@ -487,11 +512,12 @@
           ${eventos.map(ev => {
             const tipo = String(ev.tipo || "server").toLowerCase();
             const rotulo = ROTULOS_EVENTO[tipo] || "INFO";
+            const textoFormatado = formatarTextoEvento(ev.texto || "");
             return `
               <div class="feed-item">
                 <span class="feed-hora">${escaparHtml(ev.hora || "")}</span>
                 <span class="feed-tag tag-${escaparHtml(tipo)}">${escaparHtml(rotulo)}</span>
-                <span>${escaparHtml(ev.texto || "")}</span>
+                <span>${escaparHtml(textoFormatado)}</span>
               </div>
             `;
           }).join("")}
@@ -512,55 +538,4 @@
           getPlayer(mFrag[2]).deaths++;
           return;
         }
-        const mFlag = linha.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
-        if (mFlag) getPlayer(mFlag[1]).bandeiras++;
-      });
-
-      const lista = Object.values(stats).sort((a, b) => b.kills - a.kills);
-      const out = document.getElementById("resultado-log-manual");
-      if (!lista.length) {
-        out.innerHTML = `<div class="empty">Nenhum evento de frag ou bandeira reconhecido nessas linhas.</div>`;
-        return;
-      }
-      out.innerHTML = `
-        <table>
-          <thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>Bandeiras</th></tr></thead>
-          <tbody>
-            ${lista.map(j => `<tr><td>${escaparHtml(j.nick)}</td><td>${j.kills}</td><td>${j.deaths}</td><td>${j.bandeiras}</td></tr>`).join("")}
-          </tbody>
-        </table>
-      `;
-    }
-
-    function atualizarPreviewCor() {
-      const raw = document.getElementById("input-cor").value;
-      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
-      const partes = raw.split(/(\\f[0-9r])/g);
-      let corAtual = "#f8fafc";
-      let html = "";
-      partes.forEach(p => {
-        if (/^\\f[0-9]$/.test(p)) {
-          corAtual = CORES_AC[p[2]] || "#f8fafc";
-        } else if (p === "\\fr") {
-          corAtual = "#f8fafc";
-        } else {
-          html += `<span style="color:${corAtual}">${escaparHtml(p)}</span>`;
-        }
-      });
-      document.getElementById("preview-cor").innerHTML = html;
-    }
-
-    atualizarPreviewCor();
-    carregarDadosRemotos();
-
-    setInterval(() => {
-      segundosRestantes--;
-      if (segundosRestantes <= 0) {
-        carregarDadosRemotos(false);
-      } else {
-        atualizarTextoContador();
-      }
-    }, 1000);
-  </script>
-</body>
-</html>
+        const mFlag = linha.
