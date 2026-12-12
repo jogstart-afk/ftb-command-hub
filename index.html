@@ -266,7 +266,7 @@
         </div>
       </div>
       <div class="actions">
-        <button onclick="carregarDadosRemotos(true)">Atualizar agora</button>
+        <button id="btn-atualizar-agora" type="button" onclick="carregarDadosRemotos(true)">Atualizar agora</button>
       </div>
     </header>
 
@@ -276,10 +276,10 @@
     </div>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="abrirAba('aba-servidores', this)">Servidores</button>
-      <button class="tab-btn" onclick="abrirAba('aba-ranking', this)">Ranking</button>
-      <button class="tab-btn" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
-      <button class="tab-btn" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
+      <button class="tab-btn active" type="button" data-aba="aba-servidores" onclick="abrirAba('aba-servidores', this)">Servidores</button>
+      <button class="tab-btn" type="button" data-aba="aba-ranking" onclick="abrirAba('aba-ranking', this)">Ranking</button>
+      <button class="tab-btn" type="button" data-aba="aba-logs" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
+      <button class="tab-btn" type="button" data-aba="aba-cores" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
     </div>
 
     <div id="aba-servidores" class="tab-content active">
@@ -310,7 +310,7 @@
         <div class="srv-title">Testar Leitura de Log do CraftServers</div>
         <p class="empty">Cole abaixo trechos do seu arquivo <code>serverlog</code> para testar a contagem de Kills, Deaths e Bandeiras no navegador:</p>
         <textarea id="input-log" rows="7" placeholder="Cole aqui as linhas do log do AssaultCube..."></textarea>
-        <button onclick="processarLogManual()">Processar Log</button>
+        <button id="btn-processar-log" type="button" onclick="processarLogManual()">Processar Log</button>
         <div id="resultado-log-manual" style="margin-top: 14px;"></div>
       </div>
     </div>
@@ -318,7 +318,7 @@
     <div id="aba-cores" class="tab-content">
       <div class="card">
         <div class="srv-title">Gerador de Nome Colorido (servercmdline.txt)</div>
-        <label>Texto com códigos (\f0 verde, \f1 azul, \f2 amarelo, \f3 vermelho, \f5 branco):</label>
+        <label for="input-cor">Texto com códigos (\f0 verde, \f1 azul, \f2 amarelo, \f3 vermelho, \f5 branco):</label>
         <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
         <div>Pré-visualização no jogo:</div>
         <div class="preview-box" id="preview-cor"></div>
@@ -362,8 +362,9 @@
     function abrirAba(idAba, btn) {
       document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
       document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
-      document.getElementById(idAba).classList.add("active");
-      btn.classList.add("active");
+      const alvo = document.getElementById(idAba);
+      if (alvo) alvo.classList.add("active");
+      if (btn) btn.classList.add("active");
     }
 
     function escaparHtml(str) {
@@ -374,7 +375,7 @@
     }
 
     function ehMembroFTB(nick) {
-      return /\bftb\b|ftb[|\-_. /]/i.test(String(nick || ""));
+      return String(nick || "").toLowerCase().includes("ftb");
     }
 
     function identificarRegiaoServidor(nome, ip, porta) {
@@ -410,15 +411,12 @@
     }
 
     function eventoPertenceAoServidor(ev, regiaoSrv, tituloSrv) {
-      const textoFormatado = formatarTextoEvento(ev.texto || "");
+      const textoFormatado = formatarTextoEvento(ev && ev.texto ? ev.texto : "");
       const textoLower = textoFormatado.toLowerCase();
 
-      if (ev.servidor) {
+      if (ev && ev.servidor) {
         const regEv = identificarRegiaoServidor(ev.servidor, "", "");
         if (regEv !== "outro") return regEv === regiaoSrv;
       }
 
-      if (textoLower.includes("[usa]") || textoLower.includes("diamond.craftyservers.com") || textoLower.includes("30557")) {
-        return regiaoSrv === "usa";
-      }
-      if (textoLower.includes("[uk]") || textoLower.includes("warden.craftyservers.com") || textoLower.includes("28
+      if (textoLower.includes("[usa]") || textoLower.includes("diamond
