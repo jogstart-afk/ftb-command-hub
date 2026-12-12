@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:19:59 (BRT)",
+  "atualizado_em": "12/12/2026 00:20:53 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,37 +27,43 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 5,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "mapa": "ac_toxic",
       "modo": "DM",
       "jogadores": [
         {
-          "nick": "dex-chan",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
           "nick": "FTB|CAMILO",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 7,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
           "nick": "winter",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 4,
           "bandeiras": 0
         },
         {
           "nick": "Wy6!Emoposer",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        {
+          "nick": "zaoyuan",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
+          "nick": "dex-chan",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
@@ -80,9 +86,21 @@
       "bandeiras": 0
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 7,
+      "deaths": 2,
+      "bandeiras": 0
+    },
+    {
       "nick": "Fennel",
       "kills": 6,
       "deaths": 14,
+      "bandeiras": 0
+    },
+    {
+      "nick": "winter",
+      "kills": 2,
+      "deaths": 4,
       "bandeiras": 0
     },
     {
@@ -92,27 +110,21 @@
       "bandeiras": 0
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 1,
+      "deaths": 3,
+      "bandeiras": 0
+    },
+    {
+      "nick": "zaoyuan",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0
-    },
-    {
-      "nick": "FTB|CAMILO",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0
-    },
-    {
-      "nick": "winter",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 0,
-      "deaths": 0,
+      "deaths": 1,
       "bandeiras": 0
     },
     {
@@ -123,6 +135,26 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:20:53",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan entrou na partida."
+    },
+    {
+      "hora": "00:20:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "00:20:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] winter fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "00:20:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +7 frag(s) (total: 7)."
+    },
     {
       "hora": "00:19:59",
       "tipo": "entrada",
@@ -302,26 +334,6 @@
       "hora": "11/12 17:14",
       "tipo": "frag",
       "texto": "SteveRoger=zZz= fez +3 kill(s) em [srv-3] (total na rodada: 12)."
-    },
-    {
-      "hora": "11/12 17:14",
-      "tipo": "entrada",
-      "texto": "g'|-i2RNbEe'^A7 entrou em ac_douze no servidor [srv-3]."
-    },
-    {
-      "hora": "11/12 17:14",
-      "tipo": "saida",
-      "texto": "FTB|CAMILO saiu do servidor [srv-3]."
-    },
-    {
-      "hora": "11/12 17:13",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= fez +1 kill(s) em [srv-3] (total na rodada: 9)."
-    },
-    {
-      "hora": "11/12 17:13",
-      "tipo": "death",
-      "texto": "Fennel sofreu +1 death(s) em [srv-3]."
     }
   ]
 }
