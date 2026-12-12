@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 18:16:51 (BRT)",
+  "atualizado_em": "12/12/2026 18:17:54 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,11 +16,18 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_desert3",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "mohamed",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -403,6 +410,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "mohamed",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -434,6 +447,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:17:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] mohamed entrou na partida."
+    },
     {
       "hora": "17:54:50",
       "tipo": "saida",
@@ -628,11 +646,6 @@
       "hora": "17:28:51",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mocium_Pan saiu da partida."
-    },
-    {
-      "hora": "17:28:51",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +1 frag(s) (total: 3)."
     }
   ]
 }
