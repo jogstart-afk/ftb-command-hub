@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:26:56 (BRT)",
+  "atualizado_em": "12/12/2026 00:27:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,34 +27,16 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 4,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_casa",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "SoF.Joga.01",
-          "kills": 7,
-          "deaths": 0,
-          "bandeiras": 2
-        },
-        {
           "nick": "FTB|CAMILO",
-          "kills": 1,
-          "deaths": 3,
-          "bandeiras": 0
-        },
-        {
-          "nick": "unarme",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        {
-          "nick": "winter",
-          "kills": 0,
-          "deaths": 5,
-          "bandeiras": 0
+          "kills": 3,
+          "deaths": 4,
+          "bandeiras": 1
         }
       ],
       "nome": "FURIA TATICA BRASIL - [BR]"
@@ -75,9 +57,9 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 13,
-      "deaths": 6,
-      "bandeiras": 0
+      "kills": 15,
+      "deaths": 7,
+      "bandeiras": 1
     },
     {
       "nick": "SoF.Joga.01",
@@ -141,6 +123,31 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:27:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] winter saiu da partida."
+    },
+    {
+      "hora": "00:27:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarme saiu da partida."
+    },
+    {
+      "hora": "00:27:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 saiu da partida."
+    },
+    {
+      "hora": "00:27:55",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:27:55",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +2 frag(s) (total: 3)."
+    },
     {
       "hora": "00:26:56",
       "tipo": "saida",
@@ -315,31 +322,6 @@
       "hora": "23:57:08",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef entrou na partida."
-    },
-    {
-      "hora": "23:55:22",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] FTB|Mcjef entrou na partida."
-    },
-    {
-      "hora": "23:55:22",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_arctic."
-    },
-    {
-      "hora": "23:40:14",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_gothic."
-    },
-    {
-      "hora": "23:29:06",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_keller."
-    },
-    {
-      "hora": "22:34:05",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] f entrou na partida."
     }
   ]
 }
