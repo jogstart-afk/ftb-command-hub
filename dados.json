@@ -1,15 +1,22 @@
 {
-  "atualizado_em": "12/12/2026 20:03:49 (BRT)",
+  "atualizado_em": "12/12/2026 20:04:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_africa",
+      "modo": "TOSOK TEAM",
+      "jogadores": [
+        {
+          "nick": "TukuloSakayama",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -421,6 +428,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "TukuloSakayama",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -452,6 +465,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "20:04:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TukuloSakayama entrou na partida."
+    },
     {
       "hora": "19:41:52",
       "tipo": "saida",
@@ -646,11 +664,6 @@
       "hora": "17:29:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Trip fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "17:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +2 frag(s) (total: 4)."
     }
   ]
 }
