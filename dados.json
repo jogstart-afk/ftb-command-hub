@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 19:03:46 (BRT)",
+  "atualizado_em": "12/12/2026 19:04:54 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,18 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "swat_camper_2",
+      "modo": "PF",
+      "jogadores": [
+        {
+          "nick": "mio",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -409,6 +416,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "mio",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -440,6 +453,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "19:04:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] mio entrou na partida."
+    },
     {
       "hora": "18:18:46",
       "tipo": "saida",
@@ -634,11 +652,6 @@
       "hora": "17:29:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +4 frag(s) (total: 16)."
-    },
-    {
-      "hora": "17:28:51",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 saiu da partida."
     }
   ]
 }
