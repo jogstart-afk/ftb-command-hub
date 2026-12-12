@@ -105,14 +105,28 @@
       margin-bottom: 20px;
     }
     .grid-2 .card { margin-bottom: 0; }
+    .card-ftb {
+      border-color: rgba(34, 197, 94, 0.45);
+    }
     .card-header {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
+      align-items: center;
       gap: 10px;
       margin-bottom: 12px;
+      flex-wrap: wrap;
     }
     .srv-title { font-weight: 700; font-size: 1.05rem; }
+    .tag-ftb-pill {
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--green);
+      border: 1px solid rgba(34, 197, 94, 0.5);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
     .badge {
       padding: 4px 10px;
       border-radius: 999px;
@@ -254,11 +268,21 @@
     <div id="aba-servidores" class="tab-content active">
       <div class="grid-2" id="cards-servidores"></div>
 
-      <div class="card">
-        <div class="card-header">
-          <div class="srv-title">Ranking Consolidado do Clã (Todos os Servidores)</div>
+      <div class="grid-2">
+        <div class="card card-ftb">
+          <div class="card-header">
+            <div class="srv-title">Ranking Membros FTB</div>
+            <span class="tag-ftb-pill">TAG FTB</span>
+          </div>
+          <div id="tabela-ranking-ftb"></div>
         </div>
-        <div id="tabela-ranking-geral"></div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="srv-title">Ranking Geral (Todos os Jogadores)</div>
+          </div>
+          <div id="tabela-ranking-geral"></div>
+        </div>
       </div>
 
       <div class="card">
@@ -337,6 +361,10 @@
         .replace(/>/g, "&gt;");
     }
 
+    function ehMembroFTB(nick) {
+      return /\bftb\b|ftb[|\-_.\s/\]]/i.test(String(nick || ""));
+    }
+
     function normalizarTituloServidor(nome, ip, porta) {
       const chave = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
       if (chave.includes("usa") || chave.includes("diamond") || String(porta) === "30557") {
@@ -356,9 +384,9 @@
         .replace(/\bserv(?:idor)?\s*1\b/gi, "FURIA TATICA BRASIL - [USA]")
         .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
         .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
-        .replace(/\|FURIA TATICA BRASIL \|FTB\| - [USA]/gi, "FURIA TATICA BRASIL - [USA]")
-        .replace(/\|FURIA TATICA BRASIL\|FTB\|-[UK]/gi, "FURIA TATICA BRASIL - [UK]")
-        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*[BR])/gi, "FURIA TATICA BRASIL - [BR]");
+        .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
+        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
     }
 
     async function carregarDadosRemotos(manual = false) {
@@ -374,7 +402,7 @@
 
         infoEl.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
         renderizarServidores(dados.servidores || []);
-        renderizarRankingGeral(dados.ranking_historico || [], dados.servidores || []);
+        renderizarRankings(dados.ranking_historico || [], dados.servidores || []);
         renderizarFeedEventos(dados.eventos || []);
       } catch (err) {
         infoEl.textContent = "Aviso: Não foi possível carregar dados.json ainda.";
@@ -438,7 +466,36 @@
       }).join("");
     }
 
-    function renderizarRankingGeral(rankingHistorico, servidores = []) {
+    function montarTabelaRanking(lista, mensagemVazia) {
+      if (!lista.length) {
+        return `<div class="empty">${escaparHtml(mensagemVazia)}</div>`;
+      }
+
+      return `
+        <table>
+          <thead>
+            <tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Bandeiras</th></tr>
+          </thead>
+          <tbody>
+            ${lista.map((j, idx) => {
+              const kd = j.deaths > 0 ? (j.kills / j.deaths).toFixed(2) : j.kills.toFixed(2);
+              return `
+                <tr>
+                  <td>${idx + 1}º</td>
+                  <td><strong>${escaparHtml(j.nick)}</strong></td>
+                  <td>${j.kills}</td>
+                  <td>${j.deaths}</td>
+                  <td>${kd}</td>
+                  <td>${j.bandeiras}</td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function renderizarRankings(rankingHistorico, servidores = []) {
       const mapa = {};
 
       (rankingHistorico || []).forEach(j => {
@@ -466,38 +523,20 @@
         });
       });
 
-      const lista = Object.values(mapa).sort(
+      const listaGeral = Object.values(mapa).sort(
         (a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths
       );
-      const alvo = document.getElementById("tabela-ranking-geral");
+      const listaFTB = listaGeral.filter(j => ehMembroFTB(j.nick));
 
-      if (!lista.length) {
-        alvo.innerHTML = `<div class="empty">Ainda não há estatísticas acumuladas. Assim que o robô coletar dados dos servidores, o ranking aparecerá aqui.</div>`;
-        return;
-      }
+      document.getElementById("tabela-ranking-geral").innerHTML = montarTabelaRanking(
+        listaGeral,
+        "Ainda não há estatísticas acumuladas. Assim que o robô coletar dados dos servidores, o ranking aparecerá aqui."
+      );
 
-      alvo.innerHTML = `
-        <table>
-          <thead>
-            <tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Bandeiras</th></tr>
-          </thead>
-          <tbody>
-            ${lista.map((j, idx) => {
-              const kd = j.deaths > 0 ? (j.kills / j.deaths).toFixed(2) : j.kills.toFixed(2);
-              return `
-                <tr>
-                  <td>${idx + 1}º</td>
-                  <td><strong>${escaparHtml(j.nick)}</strong></td>
-                  <td>${j.kills}</td>
-                  <td>${j.deaths}</td>
-                  <td>${kd}</td>
-                  <td>${j.bandeiras}</td>
-                </tr>
-              `;
-            }).join("")}
-          </tbody>
-        </table>
-      `;
+      document.getElementById("tabela-ranking-ftb").innerHTML = montarTabelaRanking(
+        listaFTB,
+        "Nenhum membro com tag FTB registrado nas estatísticas até o momento."
+      );
     }
 
     function renderizarFeedEventos(eventos) {
@@ -538,4 +577,55 @@
           getPlayer(mFrag[2]).deaths++;
           return;
         }
-        const mFlag = linha.
+        const mFlag = linha.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
+        if (mFlag) getPlayer(mFlag[1]).bandeiras++;
+      });
+
+      const lista = Object.values(stats).sort((a, b) => b.kills - a.kills);
+      const out = document.getElementById("resultado-log-manual");
+      if (!lista.length) {
+        out.innerHTML = `<div class="empty">Nenhum evento de frag ou bandeira reconhecido nessas linhas.</div>`;
+        return;
+      }
+      out.innerHTML = `
+        <table>
+          <thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>Bandeiras</th></tr></thead>
+          <tbody>
+            ${lista.map(j => `<tr><td>${escaparHtml(j.nick)}</td><td>${j.kills}</td><td>${j.deaths}</td><td>${j.bandeiras}</td></tr>`).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function atualizarPreviewCor() {
+      const raw = document.getElementById("input-cor").value;
+      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
+      const partes = raw.split(/(\\f[0-9r])/g);
+      let corAtual = "#f8fafc";
+      let html = "";
+      partes.forEach(p => {
+        if (/^\\f[0-9]$/.test(p)) {
+          corAtual = CORES_AC[p[2]] || "#f8fafc";
+        } else if (p === "\\fr") {
+          corAtual = "#f8fafc";
+        } else {
+          html += `<span style="color:${corAtual}">${escaparHtml(p)}</span>`;
+        }
+      });
+      document.getElementById("preview-cor").innerHTML = html;
+    }
+
+    atualizarPreviewCor();
+    carregarDadosRemotos();
+
+    setInterval(() => {
+      segundosRestantes--;
+      if (segundosRestantes <= 0) {
+        carregarDadosRemotos(false);
+      } else {
+        atualizarTextoContador();
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
