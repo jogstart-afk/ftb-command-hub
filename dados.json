@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 22:09:14 (BRT)",
+  "atualizado_em": "11/12/2026 22:14:17 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,11 +16,24 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_outpost",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "ef",
+          "kills": 86,
+          "deaths": 70,
+          "bandeiras": 83
+        },
+        {
+          "nick": ";",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -38,9 +51,9 @@
   "ranking_historico": [
     {
       "nick": "ef",
-      "kills": 76,
-      "deaths": 0,
-      "bandeiras": 65
+      "kills": 86,
+      "deaths": 70,
+      "bandeiras": 83
     },
     {
       "nick": "SteveRoger=zZz=",
@@ -61,6 +74,12 @@
       "bandeiras": 0
     },
     {
+      "nick": ";",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "FTB|Mcjef",
       "kills": 0,
       "deaths": 1,
@@ -68,6 +87,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:14:17",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] ; entrou na partida."
+    },
+    {
+      "hora": "22:14:17",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] ef entrou na partida."
+    },
     {
       "hora": "22:09:14",
       "tipo": "saida",
