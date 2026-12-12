@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import socket
 from datetime import datetime, timezone, timedelta
 
@@ -107,36 +108,61 @@ class PacketReader:
         return "".join(limpo).strip()
 
 
-def parsear_jogadores_extinfo(dados_ext: bytes) -> list:
+def nick_valido(nick: str) -> bool:
+    if not nick:
+        return False
+    # Exige ao menos 2 caracteres e pelo menos uma letra ou número (evita ';' ou símbolos isolados)
+    if len(nick) < 2 or len(nick) > 24:
+        return False
+    return bool(re.search(r"[A-Za-z0-9]", nick))
+
+
+def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
     if not dados_ext or len(dados_ext) < 8:
         return []
 
-    # Procura assinatura \x00\x01\xff em qualquer offset inicial pequeno
     idx = dados_ext.find(b"\x00\x01\xff")
     if idx == -1:
         return []
 
-    er = PacketReader(dados_ext, idx + 3)
+    # Resposta padrão extinfo: \x00\x01\xff\x01 + ack(-1) + ver(104/120+) + resp_code(0)
+    pos_inicial = idx + 3
+    if pos_inicial < len(dados_ext) and dados_ext[pos_inicial] == 0x01:
+        pos_inicial += 1
+
+    er = PacketReader(dados_ext, pos_inicial)
     if er.remaining() < 3:
         return []
 
-    _resp_type = er.getint()
-    _ack = er.getint()
-    _ver = er.getint()
+    ack = er.getint()
+    ver = er.getint()
+    err = er.getint()
+
+    if ack != -1 or err != 0 or ver < 100 or ver > 200:
+        return []
 
     jogadores = []
-    while er.remaining() >= 4:
-        _cn = er.getint()
-        _ping = er.getint()
+    while er.remaining() >= 4 and len(jogadores) < max_esperado:
+        cn = er.getint()
+        ping = er.getint()
         nick = er.getstring()
-        _team = er.getint()
+        team = er.getint()
         frags = er.getint()
         flags = er.getint()
         deaths = er.getint()
-        _tks = er.getint()
-        _state = er.getint()
+        tks = er.getint()
+        state = er.getint()
 
-        if nick and len(nick) <= 32 and -1000 <= frags <= 10000 and 0 <= deaths <= 10000:
+        if cn < 0 or cn > 64:
+            break
+        if ping < -1 or ping > 9999:
+            break
+        if team < 0 or team > 10:
+            break
+        if frags < -500 or frags > 5000 or deaths < 0 or deaths > 5000 or flags < 0 or flags > 1000:
+            break
+
+        if nick_valido(nick):
             jogadores.append({
                 "nick": nick,
                 "kills": max(0, frags),
@@ -205,22 +231,22 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
                 if mapa:
                     resultado["mapa"] = mapa
 
-                # Consulta extinfo de jogadores
                 jogadores_ext = []
-                for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
-                    try:
-                        sock.sendto(req_ext, alvo)
-                        dados_ext, _ = sock.recvfrom(8192)
-                        jogadores_ext = parsear_jogadores_extinfo(dados_ext)
-                        if jogadores_ext:
-                            break
-                    except socket.timeout:
-                        continue
+                if resultado["jogadores_online"] > 0:
+                    for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
+                        try:
+                            sock.sendto(req_ext, alvo)
+                            dados_ext, _ = sock.recvfrom(8192)
+                            jogadores_ext = parsear_jogadores_extinfo(
+                                dados_ext,
+                                max_esperado=resultado["jogadores_online"],
+                            )
+                            if jogadores_ext:
+                                break
+                        except socket.timeout:
+                            continue
 
                 resultado["jogadores"] = jogadores_ext
-                if jogadores_ext and resultado["jogadores_online"] == 0:
-                    resultado["jogadores_online"] = len(jogadores_ext)
-
                 print(
                     f"[{cfg['nome']}] ONLINE na porta UDP {porta_udp} | "
                     f"mapa={resultado['mapa']} | modo={resultado['modo']} | "
@@ -260,7 +286,7 @@ def main():
     historico_map = {}
     for item in anterior.get("ranking_historico", []):
         nick = (item.get("nick") or "").strip()
-        if nick:
+        if nick_valido(nick):
             historico_map[nick] = {
                 "nick": nick,
                 "kills": int(item.get("kills", 0)),
@@ -298,12 +324,12 @@ def main():
             jog_ant_map = {
                 (j.get("nick") or "").strip(): j
                 for j in srv_ant.get("jogadores", [])
-                if (j.get("nick") or "").strip()
+                if nick_valido((j.get("nick") or "").strip())
             }
             jog_atu_map = {
                 (j.get("nick") or "").strip(): j
                 for j in srv["jogadores"]
-                if (j.get("nick") or "").strip()
+                if nick_valido((j.get("nick") or "").strip())
             }
 
             for nick, j_atu in jog_atu_map.items():
@@ -340,7 +366,7 @@ def main():
 
         for j in srv["jogadores"]:
             nick = j["nick"].strip()
-            if not nick:
+            if not nick_valido(nick):
                 continue
             if nick not in historico_map:
                 historico_map[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
