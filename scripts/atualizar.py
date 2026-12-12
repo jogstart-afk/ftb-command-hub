@@ -109,16 +109,22 @@ class PacketReader:
 
 
 def nick_valido(nick: str) -> bool:
-    if not nick:
-        return False
-    if len(nick) < 2 or len(nick) > 24:
+    if not nick or len(nick) > 24:
         return False
     return bool(re.search(r"[A-Za-z0-9]", nick))
 
 
-def _ler_jogadores_a_partir(dados_ext: bytes, pos_inicial: int, max_esperado: int) -> list:
-    if pos_inicial < 0 or pos_inicial >= len(dados_ext):
+def parsear_jogadores_extinfo(dados_ext: bytes) -> list:
+    if not dados_ext or len(dados_ext) < 8:
         return []
+
+    idx = dados_ext.find(b"\x00\x01\xff")
+    if idx == -1:
+        return []
+
+    pos_inicial = idx + 3
+    if pos_inicial < len(dados_ext) and dados_ext[pos_inicial] == 0x01:
+        pos_inicial += 1
 
     er = PacketReader(dados_ext, pos_inicial)
     if er.remaining() < 3:
@@ -129,8 +135,7 @@ def _ler_jogadores_a_partir(dados_ext: bytes, pos_inicial: int, max_esperado: in
     _err = er.getint()
 
     jogadores = []
-    limite = max(max_esperado, 16)
-    while er.remaining() >= 4 and len(jogadores) < limite:
+    while er.remaining() >= 4:
         _cn = er.getint()
         _ping = er.getint()
         nick = er.getstring()
@@ -149,36 +154,11 @@ def _ler_jogadores_a_partir(dados_ext: bytes, pos_inicial: int, max_esperado: in
                 "bandeiras": max(0, flags),
             })
 
+    jogadores.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
     return jogadores
 
 
-def parsear_jogadores_extinfo(dados_ext: bytes, max_esperado: int = 16) -> list:
-    if not dados_ext or len(dados_ext) < 8:
-        return []
-
-    idx = dados_ext.find(b"\x00\x01\xff")
-    if idx == -1:
-        return []
-
-    candidatos = []
-    for offset in (idx + 4, idx + 3):
-        lista = _ler_jogadores_a_partir(dados_ext, offset, max_esperado)
-        if lista:
-            candidatos.append(lista)
-
-    if not candidatos:
-        return []
-
-    # Prefere a leitura com mais jogadores válidos (e mais próxima da contagem online)
-    melhor = max(
-        candidatos,
-        key=lambda lst: (len(lst), -abs(len(lst) - max_esperado)),
-    )
-    melhor.sort(key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"]))
-    return melhor
-
-
-def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
+def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
     ip = cfg["ip"]
     porta_principal = cfg["porta"]
     portas_consulta = cfg.get("portas_consulta", [porta_principal + 1, porta_principal])
@@ -236,21 +216,20 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 3.0) -> dict:
                     resultado["mapa"] = mapa
 
                 jogadores_ext = []
-                if resultado["jogadores_online"] > 0:
-                    for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
-                        try:
-                            sock.sendto(req_ext, alvo)
-                            dados_ext, _ = sock.recvfrom(8192)
-                            jogadores_ext = parsear_jogadores_extinfo(
-                                dados_ext,
-                                max_esperado=resultado["jogadores_online"],
-                            )
-                            if jogadores_ext:
-                                break
-                        except socket.timeout:
-                            continue
+                for req_ext in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
+                    try:
+                        sock.sendto(req_ext, alvo)
+                        dados_ext, _ = sock.recvfrom(8192)
+                        jogadores_ext = parsear_jogadores_extinfo(dados_ext)
+                        if jogadores_ext:
+                            break
+                    except socket.timeout:
+                        continue
 
                 resultado["jogadores"] = jogadores_ext
+                if jogadores_ext and resultado["jogadores_online"] == 0:
+                    resultado["jogadores_online"] = len(jogadores_ext)
+
                 print(
                     f"[{cfg['nome']}] ONLINE na porta UDP {porta_udp} | "
                     f"mapa={resultado['mapa']} | modo={resultado['modo']} | "
