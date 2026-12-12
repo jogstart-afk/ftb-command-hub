@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 16:30:46 (BRT)",
+  "atualizado_em": "12/12/2026 16:31:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,44 +12,44 @@
       "jogadores": [
         {
           "nick": "WhyMad",
-          "kills": 29,
-          "deaths": 17,
+          "kills": 31,
+          "deaths": 21,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Wallp@!Wy6",
+          "kills": 25,
+          "deaths": 23,
           "bandeiras": 0
         },
         {
           "nick": "kiteless",
-          "kills": 20,
+          "kills": 23,
           "deaths": 6,
           "bandeiras": 4
         },
         {
-          "nick": "Wallp@!Wy6",
-          "kills": 20,
-          "deaths": 22,
-          "bandeiras": 0
+          "nick": "FTB|CAMILO",
+          "kills": 14,
+          "deaths": 15,
+          "bandeiras": 1
         },
         {
-          "nick": "FTB|CAMILO",
+          "nick": "MCNNM|ElviS",
           "kills": 12,
-          "deaths": 13,
+          "deaths": 21,
           "bandeiras": 1
         },
         {
           "nick": "FTB|Mcjef",
-          "kills": 11,
-          "deaths": 14,
+          "kills": 12,
+          "deaths": 15,
           "bandeiras": 0
         },
         {
-          "nick": "MCNNM|ElviS",
-          "kills": 9,
-          "deaths": 16,
-          "bandeiras": 1
-        },
-        {
           "nick": "fron9et",
-          "kills": 5,
-          "deaths": 14,
+          "kills": 6,
+          "deaths": 17,
           "bandeiras": 0
         },
         {
@@ -87,14 +87,14 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 227,
-      "deaths": 189,
+      "kills": 229,
+      "deaths": 191,
       "bandeiras": 10
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 196,
-      "deaths": 179,
+      "kills": 197,
+      "deaths": 180,
       "bandeiras": 3
     },
     {
@@ -105,8 +105,8 @@
     },
     {
       "nick": "Wallp@!Wy6",
-      "kills": 184,
-      "deaths": 147,
+      "kills": 189,
+      "deaths": 148,
       "bandeiras": 5
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "nick": "WhyMad",
-      "kills": 144,
-      "deaths": 40,
+      "kills": 146,
+      "deaths": 44,
       "bandeiras": 5
     },
     {
@@ -152,16 +152,16 @@
       "bandeiras": 6
     },
     {
+      "nick": "kiteless",
+      "kills": 26,
+      "deaths": 12,
+      "bandeiras": 4
+    },
+    {
       "nick": "shubmangill",
       "kills": 25,
       "deaths": 77,
       "bandeiras": 0
-    },
-    {
-      "nick": "kiteless",
-      "kills": 23,
-      "deaths": 12,
-      "bandeiras": 4
     },
     {
       "nick": "CMPTHA-KA3HA",
@@ -194,16 +194,16 @@
       "bandeiras": 0
     },
     {
+      "nick": "MCNNM|ElviS",
+      "kills": 12,
+      "deaths": 21,
+      "bandeiras": 1
+    },
+    {
       "nick": "Sunclass",
       "kills": 10,
       "deaths": 12,
       "bandeiras": 0
-    },
-    {
-      "nick": "MCNNM|ElviS",
-      "kills": 9,
-      "deaths": 16,
-      "bandeiras": 1
     },
     {
       "nick": "sanclore",
@@ -242,15 +242,15 @@
       "bandeiras": 0
     },
     {
-      "nick": "daniojelen",
+      "nick": "fron9et",
       "kills": 6,
-      "deaths": 20,
+      "deaths": 17,
       "bandeiras": 0
     },
     {
-      "nick": "fron9et",
-      "kills": 5,
-      "deaths": 14,
+      "nick": "daniojelen",
+      "kills": 6,
+      "deaths": 20,
       "bandeiras": 0
     },
     {
@@ -333,6 +333,41 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] fron9et fez +1 frag(s) (total: 6)."
+    },
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +1 frag(s) (total: 12)."
+    },
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] MCNNM|ElviS fez +3 frag(s) (total: 12)."
+    },
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +2 frag(s) (total: 14)."
+    },
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] kiteless fez +3 frag(s) (total: 23)."
+    },
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 fez +5 frag(s) (total: 25)."
+    },
+    {
+      "hora": "16:31:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +2 frag(s) (total: 31)."
+    },
     {
       "hora": "16:30:46",
       "tipo": "frag",
@@ -497,41 +532,6 @@
       "hora": "16:27:48",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] kiteless pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "16:27:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] kiteless fez +4 frag(s) (total: 9)."
-    },
-    {
-      "hora": "16:27:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +4 frag(s) (total: 12)."
-    },
-    {
-      "hora": "16:26:47",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] fron9et entrou na partida."
-    },
-    {
-      "hora": "16:26:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] .Dark fez +2 frag(s) (total: 3)."
-    },
-    {
-      "hora": "16:26:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] sanclore fez +3 frag(s) (total: 3)."
-    },
-    {
-      "hora": "16:26:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "16:26:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 fez +4 frag(s) (total: 5)."
     }
   ]
 }
