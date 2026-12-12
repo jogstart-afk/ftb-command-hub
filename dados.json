@@ -1,65 +1,71 @@
 {
-  "atualizado_em": "12/12/2026 15:34:54 (BRT)",
+  "atualizado_em": "12/12/2026 15:35:53 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 9,
+      "jogadores_online": 10,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_keller",
+      "modo": "PF",
       "jogadores": [
         {
-          "nick": "unarmedd",
-          "kills": 76,
-          "deaths": 36,
-          "bandeiras": 0
-        },
-        {
           "nick": "FTB|CAMILO",
-          "kills": 61,
-          "deaths": 62,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Hobbit",
-          "kills": 54,
-          "deaths": 58,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 53,
-          "deaths": 61,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|Mcjef",
-          "kills": 47,
-          "deaths": 51,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Wallp@!Wy6",
-          "kills": 36,
-          "deaths": 30,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|TATU",
-          "kills": 36,
-          "deaths": 46,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
-          "nick": "vurdumlan",
-          "kills": 13,
-          "deaths": 20,
+          "nick": "Wallp@!Wy6",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Hobbit",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "unarmedd",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "iOD|Slip4ever",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "vurdumlan",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Putko",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -230,6 +236,12 @@
       "bandeiras": 0
     },
     {
+      "nick": "Putko",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -243,6 +255,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:35:53",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Putko entrou na partida."
+    },
+    {
+      "hora": "15:35:53",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_keller."
+    },
     {
       "hora": "15:34:54",
       "tipo": "entrada",
@@ -432,16 +454,6 @@
       "hora": "15:30:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|TATU fez +3 frag(s) (total: 14)."
-    },
-    {
-      "hora": "15:30:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +8 frag(s) (total: 25)."
-    },
-    {
-      "hora": "15:30:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Hobbit fez +8 frag(s) (total: 26)."
     }
   ]
 }
