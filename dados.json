@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:18:53 (BRT)",
+  "atualizado_em": "12/12/2026 00:19:59 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,13 +27,31 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 2,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_toxic",
       "modo": "DM",
       "jogadores": [
         {
           "nick": "dex-chan",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|CAMILO",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "winter",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Wy6!Emoposer",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -80,6 +98,24 @@
       "bandeiras": 0
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
+      "nick": "winter",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
+      "nick": "Wy6!Emoposer",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0
+    },
+    {
       "nick": "FTB|Mcjef",
       "kills": 0,
       "deaths": 2,
@@ -87,6 +123,21 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:19:59",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer entrou na partida."
+    },
+    {
+      "hora": "00:19:59",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] winter entrou na partida."
+    },
+    {
+      "hora": "00:19:59",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
     {
       "hora": "00:18:53",
       "tipo": "entrada",
@@ -271,21 +322,6 @@
       "hora": "11/12 17:13",
       "tipo": "death",
       "texto": "Fennel sofreu +1 death(s) em [srv-3]."
-    },
-    {
-      "hora": "11/12 17:13",
-      "tipo": "entrada",
-      "texto": "FTB|CAMILO entrou em ac_douze no servidor [srv-3]."
-    },
-    {
-      "hora": "11/12 17:12",
-      "tipo": "death",
-      "texto": "Fennel sofreu +2 death(s) em [srv-3]."
-    },
-    {
-      "hora": "11/12 17:12",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= fez +2 kill(s) em [srv-3] (total na rodada: 8)."
     }
   ]
 }
