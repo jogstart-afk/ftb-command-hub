@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "12/12/2026 10:33:47 (BRT)",
+  "atualizado_em": "12/12/2026 10:34:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "FTB|Scda",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -135,6 +128,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:34:47",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Scda saiu da partida."
+    },
     {
       "hora": "10:27:46",
       "tipo": "entrada",
@@ -329,11 +327,6 @@
       "hora": "00:21:52",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +3 frag(s) (total: 10)."
-    },
-    {
-      "hora": "00:20:53",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan entrou na partida."
     }
   ]
 }
