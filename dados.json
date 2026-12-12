@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 21:49:33 (BRT)",
+  "atualizado_em": "11/12/2026 21:55:31 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,11 +16,18 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "ac_alcove",
-      "modo": "CTF TEAM",
-      "jogadores": [],
+      "mapa": "ac_industrial",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "ef",
+          "kills": 76,
+          "deaths": 0,
+          "bandeiras": 65
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -36,6 +43,12 @@
     }
   ],
   "ranking_historico": [
+    {
+      "nick": "ef",
+      "kills": 76,
+      "deaths": 0,
+      "bandeiras": 65
+    },
     {
       "nick": "SteveRoger=zZz=",
       "kills": 16,
@@ -62,6 +75,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "21:55:31",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] ef entrou na partida."
+    },
+    {
+      "hora": "21:55:31",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_industrial."
+    },
     {
       "hora": "20:46:30",
       "tipo": "server",
