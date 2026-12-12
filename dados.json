@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 00:24:00 (BRT)",
+  "atualizado_em": "12/12/2026 00:25:04 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,39 +27,33 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
-      "mapa": "ac_arid",
+      "mapa": "ac_casa",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "winter",
-          "kills": 2,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "FTB|CAMILO",
-          "kills": 1,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        {
           "nick": "SoF.Joga.01",
           "kills": 1,
-          "deaths": 2,
+          "deaths": 0,
           "bandeiras": 0
-        },
-        {
-          "nick": "zaoyuan",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 1
         },
         {
           "nick": "FTB|Mcjef",
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|CAMILO",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "winter",
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -88,13 +82,19 @@
     {
       "nick": "winter",
       "kills": 6,
-      "deaths": 9,
+      "deaths": 10,
       "bandeiras": 0
     },
     {
       "nick": "Fennel",
       "kills": 6,
       "deaths": 14,
+      "bandeiras": 0
+    },
+    {
+      "nick": "SoF.Joga.01",
+      "kills": 2,
+      "deaths": 2,
       "bandeiras": 0
     },
     {
@@ -107,12 +107,6 @@
       "nick": "g'|-i2RNbEe'^A7",
       "kills": 1,
       "deaths": 1,
-      "bandeiras": 0
-    },
-    {
-      "nick": "SoF.Joga.01",
-      "kills": 1,
-      "deaths": 2,
       "bandeiras": 0
     },
     {
@@ -141,6 +135,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:25:04",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] zaoyuan saiu da partida."
+    },
+    {
+      "hora": "00:25:04",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
+    },
     {
       "hora": "00:24:00",
       "tipo": "saida",
@@ -330,16 +334,6 @@
       "hora": "21:55:31",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_industrial."
-    },
-    {
-      "hora": "20:46:30",
-      "tipo": "server",
-      "texto": "|FURIA TATICA BRASIL |FTB| - [USA] mudou para ONLINE."
-    },
-    {
-      "hora": "20:41:42",
-      "tipo": "server",
-      "texto": "|FURIA TATICA BRASIL|FTB|-[UK] mudou para ONLINE."
     }
   ]
 }
