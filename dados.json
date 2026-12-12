@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 17:44:47 (BRT)",
+  "atualizado_em": "12/12/2026 17:45:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,8 +7,8 @@
       "porta": 30557,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_depot",
-      "modo": "CTF TEAM",
+      "mapa": "ac_arctic",
+      "modo": "DM",
       "jogadores": [
         {
           "nick": "FTB|Mcjef",
@@ -442,6 +442,11 @@
   ],
   "eventos": [
     {
+      "hora": "17:45:47",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_arctic."
+    },
+    {
       "hora": "17:39:45",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef entrou na partida."
@@ -635,11 +640,6 @@
       "hora": "17:28:51",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 7)."
-    },
-    {
-      "hora": "17:28:51",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +5 frag(s) (total: 8)."
     }
   ]
 }
