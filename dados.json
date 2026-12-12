@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 15:54:46 (BRT)",
+  "atualizado_em": "12/12/2026 15:55:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,62 +12,62 @@
       "jogadores": [
         {
           "nick": "FTB|M4Tr!X",
+          "kills": 18,
+          "deaths": 11,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 14,
+          "deaths": 13,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Hobbit",
+          "kills": 13,
+          "deaths": 12,
+          "bandeiras": 1
+        },
+        {
+          "nick": "vurdumlan",
+          "kills": 13,
+          "deaths": 13,
+          "bandeiras": 1
+        },
+        {
+          "nick": "FTB|CAMILO",
           "kills": 12,
           "deaths": 8,
           "bandeiras": 0
         },
         {
-          "nick": "Hobbit",
-          "kills": 11,
-          "deaths": 8,
-          "bandeiras": 1
-        },
-        {
-          "nick": "vurdumlan",
-          "kills": 10,
-          "deaths": 8,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|Mcjef",
-          "kills": 10,
+          "nick": "FTB|TATU",
+          "kills": 12,
           "deaths": 9,
           "bandeiras": 0
         },
         {
           "nick": "Wallp@!Wy6",
-          "kills": 9,
-          "deaths": 7,
-          "bandeiras": 0
-        },
-        {
-          "nick": "FTB|CAMILO",
-          "kills": 7,
-          "deaths": 7,
-          "bandeiras": 0
-        },
-        {
-          "nick": "FTB|TATU",
-          "kills": 7,
-          "deaths": 7,
+          "kills": 12,
+          "deaths": 10,
           "bandeiras": 0
         },
         {
           "nick": "shubmangill",
-          "kills": 2,
-          "deaths": 7,
+          "kills": 4,
+          "deaths": 8,
           "bandeiras": 0
         },
         {
           "nick": "bc789",
           "kills": 2,
-          "deaths": 8,
+          "deaths": 11,
           "bandeiras": 0
         },
         {
           "nick": "Leonardo",
           "kills": 0,
-          "deaths": 11,
+          "deaths": 15,
           "bandeiras": 0
         }
       ],
@@ -97,7 +97,7 @@
           "nick": "unarmed",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 4
         }
       ],
       "nome": "FURIA TATICA BRASIL - [BR]"
@@ -112,27 +112,33 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 133,
-      "deaths": 105,
+      "kills": 139,
+      "deaths": 108,
       "bandeiras": 3
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 131,
-      "deaths": 110,
+      "kills": 136,
+      "deaths": 111,
       "bandeiras": 1
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 106,
-      "deaths": 92,
+      "kills": 110,
+      "deaths": 96,
       "bandeiras": 1
     },
     {
       "nick": "Hobbit",
-      "kills": 105,
-      "deaths": 108,
+      "kills": 107,
+      "deaths": 112,
       "bandeiras": 3
+    },
+    {
+      "nick": "FTB|TATU",
+      "kills": 89,
+      "deaths": 99,
+      "bandeiras": 1
     },
     {
       "nick": "ef",
@@ -141,21 +147,15 @@
       "bandeiras": 83
     },
     {
-      "nick": "FTB|TATU",
-      "kills": 84,
-      "deaths": 97,
-      "bandeiras": 1
-    },
-    {
       "nick": "Wallp@!Wy6",
-      "kills": 79,
-      "deaths": 67,
+      "kills": 82,
+      "deaths": 70,
       "bandeiras": 2
     },
     {
       "nick": "vurdumlan",
-      "kills": 75,
-      "deaths": 62,
+      "kills": 78,
+      "deaths": 67,
       "bandeiras": 4
     },
     {
@@ -185,7 +185,7 @@
     {
       "nick": "bc789",
       "kills": 9,
-      "deaths": 33,
+      "deaths": 36,
       "bandeiras": 0
     },
     {
@@ -201,9 +201,15 @@
       "bandeiras": 0
     },
     {
+      "nick": "shubmangill",
+      "kills": 7,
+      "deaths": 29,
+      "bandeiras": 0
+    },
+    {
       "nick": "Leonardo",
       "kills": 7,
-      "deaths": 37,
+      "deaths": 41,
       "bandeiras": 0
     },
     {
@@ -225,16 +231,10 @@
       "bandeiras": 0
     },
     {
-      "nick": "shubmangill",
-      "kills": 5,
-      "deaths": 28,
-      "bandeiras": 0
-    },
-    {
       "nick": "unarmed",
       "kills": 2,
       "deaths": 2,
-      "bandeiras": 0
+      "bandeiras": 4
     },
     {
       "nick": "zaoyuan",
@@ -298,6 +298,51 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:55:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed pontuou +4 bandeira(s)!"
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] shubmangill fez +2 frag(s) (total: 4)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 fez +3 frag(s) (total: 12)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|TATU fez +5 frag(s) (total: 12)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +5 frag(s) (total: 12)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] vurdumlan fez +3 frag(s) (total: 13)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Hobbit fez +2 frag(s) (total: 13)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +4 frag(s) (total: 14)."
+    },
+    {
+      "hora": "15:55:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +6 frag(s) (total: 18)."
+    },
     {
       "hora": "15:54:46",
       "tipo": "frag",
@@ -452,51 +497,6 @@
       "hora": "15:51:46",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_lotus."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] NetBSD fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] bc789 fez +1 frag(s) (total: 7)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 fez +4 frag(s) (total: 34)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Hobbit pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Hobbit fez +3 frag(s) (total: 37)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|TATU fez +1 frag(s) (total: 41)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +6 frag(s) (total: 49)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +5 frag(s) (total: 68)."
-    },
-    {
-      "hora": "15:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +4 frag(s) (total: 92)."
     }
   ]
 }
