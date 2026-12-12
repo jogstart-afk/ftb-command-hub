@@ -20,234 +20,79 @@
       --accent: #38bdf8;
     }
     * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      padding: 20px;
-    }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 20px; }
     .container { max-width: 1120px; margin: 0 auto; }
     header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 20px;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 14px; padding-bottom: 18px;
+      border-bottom: 1px solid var(--border); margin-bottom: 20px;
     }
-    .brand-wrap {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
+    .brand-wrap { display: flex; align-items: center; gap: 14px; }
     .clan-logo {
-      width: 58px;
-      height: 58px;
-      border-radius: 12px;
-      object-fit: cover;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      flex-shrink: 0;
+      width: 58px; height: 58px; border-radius: 12px; object-fit: cover;
+      border: 1px solid var(--border); background: var(--panel); flex-shrink: 0;
     }
-    .brand h1 { margin: 0; font-size: 1.5rem; letter-spacing: 0.4px; }
+    .brand h1 { margin: 0; font-size: 1.5rem; }
     .brand .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
     .c-green { color: #22c55e; }
     .c-yellow { color: #facc15; }
     .c-blue { color: #38bdf8; }
-    .c-red { color: #ef4444; }
-    .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
     button {
-      background: var(--accent);
-      color: #09101d;
-      border: none;
-      padding: 9px 15px;
-      border-radius: 8px;
-      font-weight: 700;
-      cursor: pointer;
-      font-size: 0.85rem;
-      transition: opacity 0.15s;
+      background: var(--accent); color: #09101d; border: none;
+      padding: 9px 15px; border-radius: 8px; font-weight: 700; cursor: pointer;
     }
-    button:hover { opacity: 0.88; }
-    .tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
+    .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
     .tab-btn {
-      background: var(--panel);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-weight: 600;
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      padding: 9px 16px; border-radius: 8px; font-weight: 600;
     }
-    .tab-btn.active {
-      background: var(--accent);
-      color: #09101d;
-      border-color: var(--accent);
-    }
+    .tab-btn.active { background: var(--accent); color: #09101d; border-color: var(--accent); }
     .tab-content { display: none; }
     .tab-content.active { display: block; }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 18px;
-      margin-bottom: 22px;
-    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; margin-bottom: 22px; }
     .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-      margin-bottom: 20px;
-      display: flex;
-      flex-direction: column;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px; display: flex; flex-direction: column;
     }
-    .grid-2 .card { margin-bottom: 0; }
-    .card-ftb {
-      border-color: rgba(34, 197, 94, 0.45);
-    }
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
-    }
+    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
     .srv-title { font-weight: 700; font-size: 1.05rem; }
-    .tag-ftb-pill {
-      background: rgba(34, 197, 94, 0.15);
-      color: var(--green);
-      border: 1px solid rgba(34, 197, 94, 0.5);
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.4px;
-    }
-    .badge {
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
+    .badge { padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
     .badge.online { background: rgba(34, 197, 94, 0.15); color: var(--green); border: 1px solid var(--green); }
     .badge.offline { background: rgba(239, 68, 68, 0.15); color: var(--red); border: 1px solid var(--red); }
     .meta-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-      background: var(--panel-2);
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-size: 0.84rem;
-      margin-bottom: 14px;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+      background: var(--panel-2); padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; margin-bottom: 14px;
     }
     .meta-item span { display: block; color: var(--muted); font-size: 0.75rem; }
-    .meta-item strong { color: var(--text); }
     table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
     th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
     th { color: var(--accent); font-size: 0.78rem; text-transform: uppercase; }
     .empty { color: var(--muted); font-size: 0.85rem; padding: 8px 0; }
-    textarea, input[type="text"] {
-      width: 100%;
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      color: var(--text);
-      border-radius: 8px;
-      padding: 10px;
-      font-size: 0.88rem;
-      margin-top: 6px;
-      margin-bottom: 12px;
-    }
-    .preview-box {
-      background: #050811;
-      border: 1px solid var(--border);
-      padding: 14px;
-      border-radius: 8px;
-      font-family: Consolas, monospace;
-      font-size: 1rem;
-      margin-top: 10px;
-    }
     .status-bar {
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-bottom: 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
+      font-size: 0.82rem; color: var(--muted); margin-bottom: 16px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
     }
     .countdown-pill {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-variant-numeric: tabular-nums;
+      background: var(--panel); border: 1px solid var(--border); color: var(--text);
+      padding: 4px 10px; border-radius: 999px; font-size: 0.78rem;
     }
-    .countdown-pill strong {
-      color: var(--accent);
-    }
-    .srv-feed-box {
-      margin-top: 16px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-    .srv-feed-title {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      color: var(--muted);
-      margin-bottom: 8px;
-    }
-    .feed-lista {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      max-height: 380px;
-      overflow-y: auto;
-      padding-right: 4px;
-    }
+    .countdown-pill strong { color: var(--accent); }
+    .srv-feed-box { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .srv-feed-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .feed-lista { display: flex; flex-direction: column; gap: 7px; max-height: 380px; overflow-y: auto; }
     .feed-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      font-size: 0.83rem;
+      display: flex; align-items: center; gap: 8px; background: var(--panel-2);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.83rem;
     }
-    .feed-hora {
-      color: var(--muted);
-      font-size: 0.74rem;
-      font-family: Consolas, monospace;
-      white-space: nowrap;
+    .feed-hora { color: var(--muted); font-size: 0.74rem; font-family: Consolas, monospace; }
+    textarea, input[type="text"] {
+      width: 100%; background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
+      border-radius: 8px; padding: 10px; margin-top: 6px; margin-bottom: 12px;
     }
-    .feed-tag {
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 0.66rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      white-space: nowrap;
+    .preview-box {
+      background: #050811; border: 1px solid var(--border); padding: 14px;
+      border-radius: 8px; font-family: Consolas, monospace; margin-top: 10px;
     }
-    .tag-frag { background: rgba(34, 197, 94, 0.16); color: #22c55e; }
-    .tag-flag { background: rgba(250, 204, 21, 0.16); color: #facc15; }
-    .tag-ranking { background: rgba(56, 189, 248, 0.18); color: #38bdf8; }
-    .tag-mapa, .tag-server { background: rgba(148, 163, 184, 0.18); color: #cbd5e1; }
-    .tag-entrada { background: rgba(34, 197, 94, 0.12); color: #86efac; }
-    .tag-saida, .tag-death { background: rgba(239, 68, 68, 0.15); color: #fca5a5; }
   </style>
 </head>
 <body>
@@ -265,21 +110,19 @@
           <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
         </div>
       </div>
-      <div class="actions">
-        <button id="btn-atualizar-agora" type="button" onclick="carregarDadosRemotos(true)">Atualizar agora</button>
-      </div>
+      <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
     </header>
 
     <div class="status-bar">
-      <div id="info-sync">Sincronizando com dados.json...</div>
+      <div id="info-sync">A carregar dados.json...</div>
       <div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
     </div>
 
     <div class="tabs">
-      <button class="tab-btn active" type="button" data-aba="aba-servidores" onclick="abrirAba('aba-servidores', this)">Servidores</button>
-      <button class="tab-btn" type="button" data-aba="aba-ranking" onclick="abrirAba('aba-ranking', this)">Ranking</button>
-      <button class="tab-btn" type="button" data-aba="aba-logs" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
-      <button class="tab-btn" type="button" data-aba="aba-cores" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
+      <button class="tab-btn active" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
     </div>
 
     <div id="aba-servidores" class="tab-content active">
@@ -288,18 +131,12 @@
 
     <div id="aba-ranking" class="tab-content">
       <div class="grid-2">
-        <div class="card card-ftb">
-          <div class="card-header">
-            <div class="srv-title">Ranking Membros FTB</div>
-            <span class="tag-ftb-pill">TAG FTB</span>
-          </div>
+        <div class="card">
+          <div class="card-header"><div class="srv-title">Ranking Membros FTB</div></div>
           <div id="tabela-ranking-ftb"></div>
         </div>
-
         <div class="card">
-          <div class="card-header">
-            <div class="srv-title">Ranking Geral (Todos os Jogadores)</div>
-          </div>
+          <div class="card-header"><div class="srv-title">Ranking Geral</div></div>
           <div id="tabela-ranking-geral"></div>
         </div>
       </div>
@@ -307,116 +144,183 @@
 
     <div id="aba-logs" class="tab-content">
       <div class="card">
-        <div class="srv-title">Testar Leitura de Log do CraftServers</div>
-        <p class="empty">Cole abaixo trechos do seu arquivo <code>serverlog</code> para testar a contagem de Kills, Deaths e Bandeiras no navegador:</p>
-        <textarea id="input-log" rows="7" placeholder="Cole aqui as linhas do log do AssaultCube..."></textarea>
-        <button id="btn-processar-log" type="button" onclick="processarLogManual()">Processar Log</button>
-        <div id="resultado-log-manual" style="margin-top: 14px;"></div>
+        <div class="srv-title">Leitor Manual de Logs</div>
+        <textarea id="input-log" rows="6" placeholder="Cole linhas do log..."></textarea>
+        <button type="button" onclick="processarLogManual()">Processar Log</button>
+        <div id="resultado-log-manual" style="margin-top:12px;"></div>
       </div>
     </div>
 
     <div id="aba-cores" class="tab-content">
       <div class="card">
-        <div class="srv-title">Gerador de Nome Colorido (servercmdline.txt)</div>
-        <label for="input-cor">Texto com códigos (\f0 verde, \f1 azul, \f2 amarelo, \f3 vermelho, \f5 branco):</label>
+        <div class="srv-title">Estúdio de Cores (\f)</div>
         <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
-        <div>Pré-visualização no jogo:</div>
         <div class="preview-box" id="preview-cor"></div>
-        <div style="margin-top: 12px;">Linha pronta para o <code>servercmdline.txt</code>:</div>
-        <div class="preview-box" id="cmd-cor" style="font-size: 0.88rem; color: #38bdf8;"></div>
+        <div class="preview-box" id="cmd-cor" style="color:#38bdf8;"></div>
       </div>
     </div>
   </div>
 
   <script>
-    const INTERVALO_TELA_SEGUNDOS = 60;
-    let segundosRestantes = INTERVALO_TELA_SEGUNDOS;
+    let restantes = 60;
+    const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
 
-    const CORES_AC = {
-      "0": "#22c55e", "1": "#38bdf8", "2": "#facc15", "3": "#ef4444",
-      "4": "#94a3b8", "5": "#f8fafc", "6": "#b45309", "7": "#991b1b",
-      "8": "#d946ef", "9": "#f97316"
-    };
-
-    const ROTULOS_EVENTO = {
-      frag: "FRAG",
-      flag: "FLAG",
-      ranking: "LÍDER",
-      mapa: "MAPA",
-      server: "SERVER",
-      entrada: "ENTROU",
-      saida: "SAIU",
-      death: "STATUS"
-    };
-
-    function atualizarTextoContador() {
-      const el = document.getElementById("contador-proxima");
-      if (!el) return;
-      if (segundosRestantes <= 0) {
-        el.innerHTML = "Próxima atualização: <strong>atualizando...</strong>";
-      } else {
-        el.innerHTML = "Próxima atualização: <strong>" + segundosRestantes + "s</strong>";
-      }
+    function esc(v) {
+      return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
     }
 
-    function abrirAba(idAba, btn) {
-      document.querySelectorAll(".tab-content").forEach(el => el.classList.remove("active"));
-      document.querySelectorAll(".tab-btn").forEach(el => el.classList.remove("active"));
-      const alvo = document.getElementById(idAba);
-      if (alvo) alvo.classList.add("active");
-      if (btn) btn.classList.add("active");
+    function abrirAba(id, btn) {
+      document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
+      document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      btn.classList.add("active");
     }
 
-    function escaparHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;");
-    }
-
-    function ehMembroFTB(nick) {
-      return String(nick || "").toLowerCase().includes("ftb");
-    }
-
-    function identificarRegiaoServidor(nome, ip, porta) {
-      const chave = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-      if (chave.includes("usa") || chave.includes("diamond") || String(porta) === "30557" || /\bserv(?:idor)?\s*1\b/i.test(chave)) {
-        return "usa";
-      }
-      if (chave.includes("uk") || chave.includes("warden") || String(porta) === "28607" || /\bserv(?:idor)?\s*2\b/i.test(chave)) {
-        return "uk";
-      }
-      if (chave.includes("br") || chave.includes("151.242.142.75") || String(porta) === "2312" || /\bserv(?:idor)?\s*3\b/i.test(chave)) {
-        return "br";
-      }
-      return "outro";
-    }
-
-    function normalizarTituloServidor(nome, ip, porta) {
-      const regiao = identificarRegiaoServidor(nome, ip, porta);
-      if (regiao === "usa") return "FURIA TATICA BRASIL - [USA]";
-      if (regiao === "uk") return "FURIA TATICA BRASIL - [UK]";
-      if (regiao === "br") return "FURIA TATICA BRASIL - [BR]";
+    function tituloSrv(nome, ip, porta) {
+      const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA]";
+      if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
+      if (s.includes("br") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
       return nome || "Servidor";
     }
 
-    function formatarTextoEvento(texto) {
-      return String(texto ?? "")
+    function regiaoSrv(nome, ip, porta) {
+      const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
+      if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
+      if (s.includes("br") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
+      return "outro";
+    }
+
+    function limparTexto(t) {
+      return String(t ?? "")
         .replace(/\bserv(?:idor)?\s*1\b/gi, "FURIA TATICA BRASIL - [USA]")
         .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
         .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
-        .replace(/\|FURIA TATICA BRASIL \|FTB\| - [USA]/gi, "FURIA TATICA BRASIL - [USA]")
-        .replace(/\|FURIA TATICA BRASIL\|FTB\|-[UK]/gi, "FURIA TATICA BRASIL - [UK]")
-        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*[BR])/gi, "FURIA TATICA BRASIL - [BR]");
+        .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
+        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
     }
 
-    function eventoPertenceAoServidor(ev, regiaoSrv, tituloSrv) {
-      const textoFormatado = formatarTextoEvento(ev && ev.texto ? ev.texto : "");
-      const textoLower = textoFormatado.toLowerCase();
+    function eventoDoServidor(ev, reg, tit) {
+      const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
+      if (reg === "usa") return txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557");
+      if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
+      if (reg === "br") return txt.includes("[br]") || txt.includes("151.242.142.75") || txt.includes("2312");
+      return txt.includes(tit.toLowerCase());
+    }
 
-      if (ev && ev.servidor) {
-        const regEv = identificarRegiaoServidor(ev.servidor, "", "");
-        if (regEv !== "outro") return regEv === regiaoSrv;
+    function tabelaRank(lista, vazio) {
+      if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
+      return `<table><thead><tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+        lista.map((j, i) => {
+          const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+          const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+          return `<tr><td>${i + 1}º</td><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+        }).join("") + `</tbody></table>`;
+    }
+
+    function renderizar(dados) {
+      const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
+      const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
+      const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
+
+      document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
+        const online = String(srv.status || "").toLowerCase() === "online";
+        const tit = tituloSrv(srv.nome, srv.ip, srv.porta);
+        const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
+        const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+        const qOnline = Number(srv.jogadores_online ?? 0);
+        const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
+
+        const tabJogs = jogs.length
+          ? `<table><thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+            jogs.map(j => {
+              const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+              const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+              return `<tr><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+            }).join("") + `</tbody></table>`
+          : `<div class="empty">${online && qOnline > 0 ? `Há ${qOnline} jogador(es) online (extinfo sem lista nominal nesta coleta).` : "Sem registros de jogadores nesta rodada."}</div>`;
+
+        const feedHtml = evs.length
+          ? `<div class="feed-lista">` + evs.map(e => `<div class="feed-item"><span class="feed-hora">${esc(e.hora || "")}</span><span>${esc(limparTexto(e.texto || ""))}</span></div>`).join("") + `</div>`
+          : `<div class="empty">Nenhum evento recente neste servidor.</div>`;
+
+        return `<div class="card">
+          <div class="card-header"><div class="srv-title">${esc(tit)}</div><span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span></div>
+          <div class="meta-grid">
+            <div class="meta-item"><span>Endereço IP</span><strong>${esc(srv.ip)}:${esc(srv.porta)}</strong></div>
+            <div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
+            <div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
+            <div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
+          </div>
+          ${tabJogs}
+          <div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
+        </div>`;
+      }).join("");
+
+      const mapa = {};
+      historico.forEach(j => {
+        const nick = String(j.nick || "").trim();
+        if (!nick) return;
+        mapa[nick] = { nick, kills: Number(j.kills || 0), deaths: Number(j.deaths || 0), bandeiras: Number(j.bandeiras || 0) };
+      });
+      const geral = Object.values(mapa).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths);
+      const ftb = geral.filter(j => j.nick.toLowerCase().includes("ftb"));
+
+      document.getElementById("tabela-ranking-geral").innerHTML = tabelaRank(geral, "Sem estatísticas acumuladas ainda.");
+      document.getElementById("tabela-ranking-ftb").innerHTML = tabelaRank(ftb, "Nenhum membro com tag FTB registado ainda.");
+    }
+
+    async function carregarDados(manual = false) {
+      const info = document.getElementById("info-sync");
+      if (manual) info.textContent = "A atualizar...";
+      try {
+        const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const dados = await r.json();
+        renderizar(dados);
+        info.textContent = `Última coleta automática: ${dados.atualizado_em || "Desconhecida"}`;
+      } catch (err) {
+        info.textContent = `Erro ao ler dados.json: ${err.message}`;
+      } finally {
+        restantes = 60;
+        document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
       }
+    }
 
-      if (textoLower.includes("[usa]") || textoLower.includes("diamond
+    function processarLogManual() {
+      const linhas = document.getElementById("input-log").value.split(/\r?\n/);
+      const stats = {};
+      const getP = n => (stats[n] = stats[n] || { nick: n, kills: 0, deaths: 0, bandeiras: 0 });
+      linhas.forEach(l => {
+        const mF = l.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
+        if (mF) { if (mF[1] !== mF[2]) getP(mF[1]).kills++; getP(mF[2]).deaths++; return; }
+        const mB = l.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
+        if (mB) getP(mB[1]).bandeiras++;
+      });
+      document.getElementById("resultado-log-manual").innerHTML = tabelaRank(Object.values(stats), "Nada encontrado.");
+    }
+
+    function atualizarPreviewCor() {
+      const raw = document.getElementById("input-cor").value;
+      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
+      let cor = "#f8fafc", html = "";
+      raw.split(/(\\f[0-9r])/g).forEach(p => {
+        if (/^\\f[0-9]$/.test(p)) cor = CORES[p[2]] || "#f8fafc";
+        else if (p === "\\fr") cor = "#f8fafc";
+        else html += `<span style="color:${cor}">${esc(p)}</span>`;
+      });
+      document.getElementById("preview-cor").innerHTML = html;
+    }
+
+    atualizarPreviewCor();
+    carregarDados();
+    setInterval(() => {
+      restantes--;
+      if (restantes <= 0) carregarDados(false);
+      else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+    }, 1000);
+  </script>
+</body>
+</html>
