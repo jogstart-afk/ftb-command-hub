@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 18:17:54 (BRT)",
+  "atualizado_em": "12/12/2026 18:18:46 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_desert3",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "mohamed",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -448,6 +441,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:18:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] mohamed saiu da partida."
+    },
+    {
       "hora": "18:17:54",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [UK]] mohamed entrou na partida."
@@ -641,11 +639,6 @@
       "hora": "17:28:51",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Wallp@!Wy6 saiu da partida."
-    },
-    {
-      "hora": "17:28:51",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mocium_Pan saiu da partida."
     }
   ]
 }
