@@ -1,55 +1,61 @@
 {
-  "atualizado_em": "12/12/2026 15:27:49 (BRT)",
+  "atualizado_em": "12/12/2026 15:28:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 7,
+      "jogadores_online": 8,
       "jogadores_max": 16,
       "mapa": "ac_douze",
       "modo": "DM",
       "jogadores": [
         {
+          "nick": "unarmedd",
+          "kills": 20,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        {
           "nick": "FTB|CAMILO",
-          "kills": 12,
-          "deaths": 10,
+          "kills": 16,
+          "deaths": 16,
           "bandeiras": 0
         },
         {
           "nick": "FTB|Mcjef",
-          "kills": 10,
-          "deaths": 10,
+          "kills": 13,
+          "deaths": 13,
           "bandeiras": 0
         },
         {
           "nick": "Hobbit",
-          "kills": 10,
-          "deaths": 10,
-          "bandeiras": 0
-        },
-        {
-          "nick": "unarmedd",
-          "kills": 9,
-          "deaths": 3,
+          "kills": 13,
+          "deaths": 18,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 6,
-          "deaths": 11,
+          "kills": 12,
+          "deaths": 14,
           "bandeiras": 0
         },
         {
           "nick": "FTB|TATU",
-          "kills": 4,
-          "deaths": 6,
+          "kills": 7,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        {
+          "nick": "CMPTHA-KA3HA",
+          "kills": 3,
+          "deaths": 4,
           "bandeiras": 0
         },
         {
           "nick": "Wallp@!Wy6",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 3,
           "bandeiras": 0
         }
       ],
@@ -87,9 +93,15 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 27,
-      "deaths": 17,
+      "kills": 31,
+      "deaths": 23,
       "bandeiras": 1
+    },
+    {
+      "nick": "unarmedd",
+      "kills": 20,
+      "deaths": 8,
+      "bandeiras": 0
     },
     {
       "nick": "SteveRoger=zZz=",
@@ -98,21 +110,21 @@
       "bandeiras": 0
     },
     {
-      "nick": "Hobbit",
-      "kills": 10,
-      "deaths": 10,
-      "bandeiras": 0
-    },
-    {
       "nick": "FTB|Mcjef",
-      "kills": 10,
-      "deaths": 13,
+      "kills": 13,
+      "deaths": 16,
       "bandeiras": 0
     },
     {
-      "nick": "unarmedd",
-      "kills": 9,
-      "deaths": 3,
+      "nick": "Hobbit",
+      "kills": 13,
+      "deaths": 18,
+      "bandeiras": 0
+    },
+    {
+      "nick": "FTB|M4Tr!X",
+      "kills": 12,
+      "deaths": 14,
       "bandeiras": 0
     },
     {
@@ -122,15 +134,15 @@
       "bandeiras": 2
     },
     {
-      "nick": "winter",
+      "nick": "FTB|TATU",
       "kills": 7,
-      "deaths": 14,
+      "deaths": 8,
       "bandeiras": 0
     },
     {
-      "nick": "FTB|M4Tr!X",
-      "kills": 6,
-      "deaths": 11,
+      "nick": "winter",
+      "kills": 7,
+      "deaths": 14,
       "bandeiras": 0
     },
     {
@@ -140,9 +152,9 @@
       "bandeiras": 0
     },
     {
-      "nick": "FTB|TATU",
-      "kills": 4,
-      "deaths": 6,
+      "nick": "CMPTHA-KA3HA",
+      "kills": 3,
+      "deaths": 4,
       "bandeiras": 0
     },
     {
@@ -194,12 +206,6 @@
       "bandeiras": 0
     },
     {
-      "nick": "Wallp@!Wy6",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0
-    },
-    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -210,9 +216,50 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0
+    },
+    {
+      "nick": "Wallp@!Wy6",
+      "kills": 0,
+      "deaths": 3,
+      "bandeiras": 0
     }
   ],
   "eventos": [
+    {
+      "hora": "15:28:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] CMPTHA-KA3HA entrou na partida."
+    },
+    {
+      "hora": "15:28:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|TATU fez +3 frag(s) (total: 7)."
+    },
+    {
+      "hora": "15:28:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +6 frag(s) (total: 12)."
+    },
+    {
+      "hora": "15:28:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Hobbit fez +3 frag(s) (total: 13)."
+    },
+    {
+      "hora": "15:28:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +3 frag(s) (total: 13)."
+    },
+    {
+      "hora": "15:28:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +4 frag(s) (total: 16)."
+    },
+    {
+      "hora": "15:28:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +11 frag(s) (total: 20)."
+    },
     {
       "hora": "15:27:49",
       "tipo": "frag",
@@ -377,41 +424,6 @@
       "hora": "09:47:46",
       "tipo": "server",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "08:22:45",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Striker saiu da partida."
-    },
-    {
-      "hora": "08:21:53",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Striker pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "08:20:51",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Striker entrou na partida."
-    },
-    {
-      "hora": "00:28:55",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "00:27:55",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] winter saiu da partida."
-    },
-    {
-      "hora": "00:27:55",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarme saiu da partida."
-    },
-    {
-      "hora": "00:27:55",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 saiu da partida."
     }
   ]
 }
