@@ -8,7 +8,8 @@ ARQUIVO_DADOS = "dados.json"
 SERVIDORES = [
     {
         "id": "usa",
-        "nome": "|FURIA TATICA BRASIL |FTB| - [USA]",
+        "nome": "FURIA TATICA BRASIL - [USA]",
+        "nome_feed": "FURIA TATICA BRASIL - [USA]",
         "ip": "diamond.craftyservers.com",
         "porta": 30557,
         "portas_consulta": [30558, 30557],
@@ -16,7 +17,8 @@ SERVIDORES = [
     },
     {
         "id": "uk",
-        "nome": "|FURIA TATICA BRASIL|FTB|-[UK]",
+        "nome": "FURIA TATICA BRASIL - [UK]",
+        "nome_feed": "FURIA TATICA BRASIL - [UK]",
         "ip": "warden.craftyservers.com",
         "porta": 28607,
         "portas_consulta": [28608, 28607],
@@ -24,7 +26,8 @@ SERVIDORES = [
     },
     {
         "id": "br",
-        "nome": "FURIA TATICA BRASIL - BR",
+        "nome": "FURIA TATICA BRASIL - [BR]",
+        "nome_feed": "FURIA TATICA BRASIL - [BR]",
         "ip": "151.242.142.75",
         "porta": 2312,
         "portas_consulta": [2313, 2312],
