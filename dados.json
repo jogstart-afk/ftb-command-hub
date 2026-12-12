@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "11/12/2026 23:57:08 (BRT)",
+  "atualizado_em": "12/12/2026 00:13:36 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_arid",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "FTB|Mcjef",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -34,11 +27,18 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_toxic",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -70,11 +70,21 @@
     {
       "nick": "FTB|Mcjef",
       "kills": 0,
-      "deaths": 1,
+      "deaths": 2,
       "bandeiras": 0
     }
   ],
   "eventos": [
+    {
+      "hora": "00:13:36",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Mcjef entrou na partida."
+    },
+    {
+      "hora": "00:13:36",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef saiu da partida."
+    },
     {
       "hora": "23:57:08",
       "tipo": "saida",
@@ -264,16 +274,6 @@
       "hora": "11/12 17:11",
       "tipo": "death",
       "texto": "Fennel sofreu +3 death(s) em [srv-3]."
-    },
-    {
-      "hora": "11/12 17:11",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= fez +3 kill(s) em [srv-3] (total na rodada: 6)."
-    },
-    {
-      "hora": "11/12 17:10",
-      "tipo": "frag",
-      "texto": "SteveRoger=zZz= fez +1 kill(s) em [srv-3] (total na rodada: 3)."
     }
   ]
 }
