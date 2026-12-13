@@ -5,6 +5,7 @@ import socket
 from datetime import datetime, timezone, timedelta
 
 ARQUIVO_DADOS = "dados.json"
+ARQUIVO_RETROATIVO = "retroativo.json"  # totais de logs antigos (somados uma única vez)
 
 # True = imprime os pacotes extinfo brutos no log do GitHub Actions.
 # Depois que tudo estiver funcionando, pode trocar para False.
@@ -335,6 +336,39 @@ def carregar_dados_anteriores() -> dict:
         return {"ranking_historico": [], "eventos": [], "servidores": []}
 
 
+def aplicar_retroativo(historico_map: dict, aplicados: list) -> None:
+    """Soma UMA vez ao ranking os totais de logs antigos (retroativo.json).
+    O 'id' do arquivo fica registrado em dados.json para não somar de novo."""
+    if not os.path.exists(ARQUIVO_RETROATIVO):
+        return
+    try:
+        with open(ARQUIVO_RETROATIVO, "r", encoding="utf-8") as f:
+            retro = json.load(f)
+    except (OSError, json.JSONDecodeError):
+        print("retroativo.json ilegível; ignorado.")
+        return
+
+    rid = str(retro.get("id") or "")
+    if not rid or rid in aplicados:
+        return
+
+    soma = 0
+    for item in retro.get("jogadores", []):
+        nick = (item.get("nick") or "").strip()
+        if not nick_valido(nick):
+            continue
+        reg = historico_map.setdefault(
+            nick, {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
+        )
+        reg["kills"] += int(item.get("kills", 0))
+        reg["deaths"] += int(item.get("deaths", 0))
+        reg["bandeiras"] += int(item.get("bandeiras", 0))
+        soma += 1
+
+    aplicados.append(rid)
+    print(f"Retroativo {rid} aplicado: {soma} jogador(es) somados ao ranking.")
+
+
 def main():
     anterior = carregar_dados_anteriores()
     tz_br = timezone(timedelta(hours=-3))
@@ -356,6 +390,9 @@ def main():
                 "deaths": int(item.get("deaths", 0)),
                 "bandeiras": int(item.get("bandeiras", 0)),
             }
+
+    retroativos_aplicados = list(anterior.get("retroativos_aplicados", []))
+    aplicar_retroativo(historico_map, retroativos_aplicados)
 
     for cfg in SERVIDORES:
         srv = consultar_servidor_ac(cfg)
@@ -473,6 +510,7 @@ def main():
         "servidores": servidores_atuais,
         "ranking_historico": ranking_historico,
         "eventos": eventos[:40],
+        "retroativos_aplicados": retroativos_aplicados,
     }
 
     with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
