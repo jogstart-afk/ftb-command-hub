@@ -41,6 +41,15 @@
       background: var(--accent); color: #09101d; border: none;
       padding: 9px 15px; border-radius: 8px; font-weight: 700; cursor: pointer;
     }
+    button:hover { filter: brightness(1.06); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    button.btn-secondary {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+    }
+    button.btn-success {
+      background: var(--green); color: #062111;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
     .tab-btn {
       background: var(--panel); color: var(--muted); border: 1px solid var(--border);
@@ -54,7 +63,7 @@
       background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
       padding: 18px; display: flex; flex-direction: column;
     }
-    .card-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .card-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
     .srv-title { font-weight: 700; font-size: 1.05rem; }
     .badge { padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
     .badge.online { background: rgba(34, 197, 94, 0.15); color: var(--green); border: 1px solid var(--green); }
@@ -67,6 +76,50 @@
     table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
     th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
     th { color: var(--accent); font-size: 0.78rem; text-transform: uppercase; }
+    th.sortable {
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+    th.sortable:hover { color: #f8fafc; }
+    th.sortable.active-sort { color: #facc15; }
+    .sort-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .sort-chip {
+      background: var(--panel-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .sort-chip:hover { color: var(--text); border-color: var(--accent); }
+    .sort-chip.active {
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .rank-scroll-geral {
+      max-height: 752px; /* Cabeçalho + exatamente 20 linhas visíveis */
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .rank-scroll-geral thead th {
+      position: sticky;
+      top: 0;
+      background: var(--panel);
+      z-index: 2;
+    }
+    .rank-scroll-geral::-webkit-scrollbar { width: 7px; }
+    .rank-scroll-geral::-webkit-scrollbar-track { background: var(--panel-2); border-radius: 6px; }
+    .rank-scroll-geral::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
+    .rank-scroll-geral::-webkit-scrollbar-thumb:hover { background: var(--accent); }
     .empty { color: var(--muted); font-size: 0.85rem; padding: 8px 0; }
     .status-bar {
       font-size: 0.82rem; color: var(--muted); margin-bottom: 16px;
@@ -85,10 +138,28 @@
       border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.83rem;
     }
     .feed-hora { color: var(--muted); font-size: 0.74rem; font-family: Consolas, monospace; }
-    textarea, input[type="text"] {
+    textarea, input[type="text"], input[type="password"] {
       width: 100%; background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
       border-radius: 8px; padding: 10px; margin-top: 6px; margin-bottom: 12px;
     }
+    label { font-size: 0.82rem; color: var(--muted); font-weight: 600; display: block; }
+    .helper { font-size: 0.78rem; color: var(--muted); line-height: 1.45; margin-top: -6px; margin-bottom: 12px; }
+    .resumo-box {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px;
+      padding: 10px 12px; font-size: 0.82rem; color: var(--muted); margin-bottom: 12px;
+    }
+    .resumo-box strong { color: var(--text); }
+    .migrar-box {
+      margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);
+    }
+    .gh-config {
+      margin-top: 12px; background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 12px; display: none;
+    }
+    .gh-config.open { display: block; }
+    .msg-feedback { margin-top: 10px; font-size: 0.83rem; line-height: 1.4; }
+    .msg-ok { color: var(--green); }
+    .msg-err { color: var(--red); }
     .preview-box {
       background: #050811; border: 1px solid var(--border); padding: 14px;
       border-radius: 8px; font-family: Consolas, monospace; margin-top: 10px;
@@ -132,22 +203,77 @@
     <div id="aba-ranking" class="tab-content">
       <div class="grid-2">
         <div class="card">
-          <div class="card-header"><div class="srv-title">Ranking Membros FTB</div></div>
+          <div class="card-header">
+            <div class="srv-title">Ranking Membros FTB</div>
+            <div class="sort-bar" id="sort-bar-ftb"></div>
+          </div>
           <div id="tabela-ranking-ftb"></div>
         </div>
         <div class="card">
-          <div class="card-header"><div class="srv-title">Ranking Geral</div></div>
-          <div id="tabela-ranking-geral"></div>
+          <div class="card-header">
+            <div class="srv-title">Ranking Geral</div>
+            <div class="sort-bar" id="sort-bar-geral"></div>
+          </div>
+          <div class="rank-scroll-geral" id="tabela-ranking-geral"></div>
         </div>
       </div>
     </div>
 
     <div id="aba-logs" class="tab-content">
       <div class="card">
-        <div class="srv-title">Leitor Manual de Logs</div>
-        <textarea id="input-log" rows="6" placeholder="Cole linhas do log..."></textarea>
-        <button type="button" onclick="processarLogManual()">Processar Log</button>
-        <div id="resultado-log-manual" style="margin-top:12px;"></div>
+        <div class="srv-title">Leitor Manual de Logs & Migração para o Ranking</div>
+        <p class="helper" style="margin-top:6px;">
+          Cole trechos ou arquivos de log do servidor (quadros de pontuação com cabeçalho <code>cn name ... frag death</code>). O leitor usa o último quadro de cada jogador por partida e soma partidas diferentes.
+        </p>
+
+        <label for="input-ignorar">Nicks ignorados (separados por vírgula ou espaço)</label>
+        <input type="text" id="input-ignorar" value="unarmed" />
+
+        <label for="input-log">Conteúdo do log</label>
+        <textarea id="input-log" rows="8" placeholder="Cole aqui as linhas do serverlog_*.txt..."></textarea>
+
+        <div class="btn-row">
+          <button type="button" onclick="processarLogManual()">Processar Log</button>
+          <button type="button" class="btn-secondary" onclick="limparLogManual()">Limpar</button>
+        </div>
+
+        <div id="resultado-log-manual" style="margin-top:16px;"></div>
+
+        <div class="migrar-box" id="box-migrar-rank" style="display:none;">
+          <div class="srv-title" style="margin-bottom:8px;">Migrar Dados Lidos para o Ranking</div>
+          <p class="helper">
+            Como o site é estático no GitHub Pages, baixe o <strong>retroativo.json</strong> e envie na raiz do repositório (junto ao <code>dados.json</code>) para o <code>atualizar.py</code> somar uma única vez, ou dispare o workflow direto via token.
+          </p>
+          <div class="btn-row">
+            <button type="button" id="btn-migrar-rank" class="btn-success" onclick="migrarParaRanking()">
+              Migrar para o Ranking (Baixar retroativo.json)
+            </button>
+            <button type="button" class="btn-secondary" onclick="alternarConfigGitHub()">
+              Configurar disparo automático via GitHub API
+            </button>
+          </div>
+
+          <div class="gh-config" id="gh-config-box">
+            <label for="gh-repo">Repositório (usuário/repo)</label>
+            <input type="text" id="gh-repo" placeholder="jogstart-afk/ftb-command-hub" />
+
+            <label for="gh-workflow">Arquivo do workflow</label>
+            <input type="text" id="gh-workflow" value="atualizar.yml" />
+
+            <label for="gh-token">Fine-Grained Token (Actions: Read and write)</label>
+            <input type="password" id="gh-token" placeholder="github_pat_..." />
+
+            <div class="btn-row">
+              <button type="button" onclick="dispararWorkflowGitHub()">Disparar atualização no GitHub</button>
+              <button type="button" class="btn-secondary" onclick="esquecerTokenGitHub()">Limpar token salvo</button>
+            </div>
+            <div class="helper" style="margin-top:8px; margin-bottom:0;">
+              Dica: primeiro suba o <code>retroativo.json</code> na raiz do repositório e depois clique em <strong>Disparar atualização no GitHub</strong>. O token fica apenas no <code>localStorage</code> deste navegador.
+            </div>
+          </div>
+
+          <div id="feedback-migracao" class="msg-feedback"></div>
+        </div>
       </div>
     </div>
 
@@ -163,10 +289,28 @@
 
   <script>
     let restantes = 60;
+    let ultimoLogProcessado = [];
+    let listaRankGeral = [];
+    let listaRankFtb = [];
+    const estadoOrdenacao = {
+      ftb: { campo: "kills", dir: "desc" },
+      geral: { campo: "kills", dir: "desc" },
+    };
     const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
+    const RENOMEAR_RANKING = {
+      "ftb|gil-2sgt'": "FTB|Gil/Brasil",
+      "ftb|1cap": "1Cap",
+      "ftb|noobinho": "Noobinho",
+    };
 
     function esc(v) {
       return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function aplicarRenomeioNick(nick) {
+      const limpo = String(nick || "").trim();
+      if (!limpo) return "";
+      return RENOMEAR_RANKING[limpo.toLowerCase()] || limpo;
     }
 
     function abrirAba(id, btn) {
@@ -210,14 +354,85 @@
       return txt.includes(tit.toLowerCase());
     }
 
-    function tabelaRank(lista, vazio) {
+    function valorMetricas(j, campo) {
+      const k = Number(j.kills || 0);
+      const d = Number(j.deaths || 0);
+      const f = Number(j.bandeiras || 0);
+      if (campo === "deaths") return d;
+      if (campo === "kd") return d > 0 ? k / d : k;
+      if (campo === "bandeiras") return f;
+      return k;
+    }
+
+    function ordenarListaRanking(lista, campo, dir) {
+      const mult = dir === "asc" ? 1 : -1;
+      return [...lista].sort((a, b) => {
+        const va = valorMetricas(a, campo);
+        const vb = valorMetricas(b, campo);
+        if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
+        // Desempate padrão: mais kills, mais flags, menos deaths
+        return (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
+      });
+    }
+
+    function alternarOrdenacao(tipo, campo) {
+      const atual = estadoOrdenacao[tipo];
+      if (!atual) return;
+      if (atual.campo === campo) {
+        atual.dir = atual.dir === "desc" ? "asc" : "desc";
+      } else {
+        atual.campo = campo;
+        atual.dir = "desc";
+      }
+      renderizarRankings();
+    }
+
+    function renderizarBotoesSort(tipo, containerId) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      const atual = estadoOrdenacao[tipo];
+      const opcoes = [
+        { campo: "kills", rotulo: "Kills" },
+        { campo: "deaths", rotulo: "Deaths" },
+        { campo: "kd", rotulo: "K/D" },
+        { campo: "bandeiras", rotulo: "Flags" },
+      ];
+      el.innerHTML = opcoes.map(op => {
+        const ativo = atual.campo === op.campo;
+        const seta = ativo ? (atual.dir === "desc" ? " ▼" : " ▲") : "";
+        return `<button type="button" class="sort-chip ${ativo ? "active" : ""}" onclick="alternarOrdenacao('${tipo}', '${op.campo}')">${op.rotulo}${seta}</button>`;
+      }).join("");
+    }
+
+    function tabelaRank(lista, vazio, tipoSort = null) {
       if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
-      return `<table><thead><tr><th>#</th><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+      const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
+      const thSort = (campo, label) => {
+        if (!sort) return `<th>${label}</th>`;
+        const ativo = sort.campo === campo;
+        const seta = ativo ? (sort.dir === "desc" ? " ▼" : " ▲") : "";
+        return `<th class="sortable ${ativo ? "active-sort" : ""}" onclick="alternarOrdenacao('${tipoSort}', '${campo}')" title="Ordenar por ${label}">${label}${seta}</th>`;
+      };
+
+      return `<table><thead><tr><th>#</th><th>Jogador</th>${thSort("kills", "Kills")}${thSort("deaths", "Deaths")}${thSort("kd", "K/D")}${thSort("bandeiras", "Flags")}</tr></thead><tbody>` +
         lista.map((j, i) => {
           const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
           const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
           return `<tr><td>${i + 1}º</td><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
         }).join("") + `</tbody></table>`;
+    }
+
+    function renderizarRankings() {
+      renderizarBotoesSort("ftb", "sort-bar-ftb");
+      renderizarBotoesSort("geral", "sort-bar-geral");
+
+      const ftbOrdenado = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir);
+      const geralOrdenado = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir);
+
+      document.getElementById("tabela-ranking-ftb").innerHTML =
+        tabelaRank(ftbOrdenado, "Nenhum membro com tag FTB registado ainda.", "ftb");
+      document.getElementById("tabela-ranking-geral").innerHTML =
+        tabelaRank(geralOrdenado, "Sem estatísticas acumuladas ainda.", "geral");
     }
 
     function renderizar(dados) {
@@ -261,15 +476,20 @@
 
       const mapa = {};
       historico.forEach(j => {
-        const nick = String(j.nick || "").trim();
-        if (!nick) return;
-        mapa[nick] = { nick, kills: Number(j.kills || 0), deaths: Number(j.deaths || 0), bandeiras: Number(j.bandeiras || 0) };
+        const nickBruto = String(j.nick || "").trim();
+        if (!nickBruto) return;
+        const nickFinal = aplicarRenomeioNick(nickBruto);
+        if (!mapa[nickFinal]) {
+          mapa[nickFinal] = { nick: nickFinal, kills: 0, deaths: 0, bandeiras: 0 };
+        }
+        mapa[nickFinal].kills += Number(j.kills || 0);
+        mapa[nickFinal].deaths += Number(j.deaths || 0);
+        mapa[nickFinal].bandeiras += Number(j.bandeiras || 0);
       });
-      const geral = Object.values(mapa).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths);
-      const ftb = geral.filter(j => j.nick.toLowerCase().includes("ftb"));
 
-      document.getElementById("tabela-ranking-geral").innerHTML = tabelaRank(geral, "Sem estatísticas acumuladas ainda.");
-      document.getElementById("tabela-ranking-ftb").innerHTML = tabelaRank(ftb, "Nenhum membro com tag FTB registado ainda.");
+      listaRankGeral = Object.values(mapa);
+      listaRankFtb = listaRankGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
+      renderizarRankings();
     }
 
     async function carregarDados(manual = false) {
@@ -289,17 +509,284 @@
       }
     }
 
+    function limparCorAC(str) {
+      return String(str || "")
+        .replace(/[\x0c\u000c].?/g, "")
+        .replace(/\\f[0-9r]/gi, "")
+        .replace(/[\x00-\x1f\x7f]/g, "")
+        .trim();
+    }
+
+    function obterNicksIgnorados() {
+      const raw = document.getElementById("input-ignorar").value || "";
+      return new Set(
+        raw.split(/[\s,;]+/).map(s => limparCorAC(s).toLowerCase()).filter(Boolean)
+      );
+    }
+
+    function detectarCabecalhoTabela(tokens) {
+      const lower = tokens.map(t => t.toLowerCase());
+      const idxCn = lower.indexOf("cn");
+      const idxName = lower.indexOf("name") !== -1 ? lower.indexOf("name") : lower.indexOf("nick");
+      const idxFrag = lower.indexOf("frag") !== -1 ? lower.indexOf("frag") : lower.indexOf("frags");
+      const idxDeath = lower.indexOf("death") !== -1 ? lower.indexOf("death") : lower.indexOf("deaths");
+      if (idxCn === -1 || idxName === -1 || idxFrag === -1 || idxDeath === -1) return null;
+
+      const idxTeam = lower.indexOf("team");
+      const idxFlag = lower.indexOf("flag") !== -1 ? lower.indexOf("flag") : lower.indexOf("flags");
+      const colsAposName = tokens.length - (idxName + 1);
+      if (colsAposName < 2) return null;
+
+      return { idxCn, idxName, idxTeam, idxFlag, idxFrag, idxDeath, colsAposName };
+    }
+
+    function parsearLinhaTabela(tokens, cab) {
+      if (tokens.length < cab.idxName + 1 + cab.colsAposName) return null;
+      const cn = Number(tokens[cab.idxCn]);
+      if (!Number.isInteger(cn) || cn < 0 || cn > 64) return null;
+
+      const nameStart = cab.idxName;
+      const nameEndExclusive = tokens.length - cab.colsAposName;
+      if (nameEndExclusive <= nameStart) return null;
+
+      const nick = limparCorAC(tokens.slice(nameStart, nameEndExclusive).join(" "));
+      if (!nick || nick.length > 24) return null;
+
+      const posBase = nameEndExclusive - (cab.idxName + 1);
+      const getCol = (idx) => idx === -1 ? 0 : Number(tokens[idx + posBase]);
+
+      const frag = getCol(cab.idxFrag);
+      const death = getCol(cab.idxDeath);
+      const flag = cab.idxFlag === -1 ? 0 : getCol(cab.idxFlag);
+
+      if (!Number.isFinite(frag) || !Number.isFinite(death) || !Number.isFinite(flag)) return null;
+      if (frag < -200 || frag > 2000 || death < 0 || death > 2000 || flag < 0 || flag > 200) return null;
+
+      return {
+        cn,
+        nick,
+        kills: Math.max(0, Math.trunc(frag)),
+        deaths: Math.max(0, Math.trunc(death)),
+        bandeiras: Math.max(0, Math.trunc(flag)),
+      };
+    }
+
+    function extrairEstatisticasLog(textoLog, ignoradosSet) {
+      const linhas = String(textoLog || "").split(/\r?\n/);
+      let cabAtual = null;
+      let quadroAtual = new Map();
+      const quadros = [];
+      let totalQuadros = 0;
+
+      function fecharQuadro() {
+        if (quadroAtual.size > 0) {
+          quadros.push(Array.from(quadroAtual.values()));
+          totalQuadros++;
+        }
+        cabAtual = null;
+        quadroAtual = new Map();
+      }
+
+      for (const linhaBruta of linhas) {
+        const linha = linhaBruta.trim();
+        if (!linha) {
+          if (cabAtual) fecharQuadro();
+          continue;
+        }
+
+        if (/^team\s+[a-z0-9_-]+\s*:/i.test(linha)) {
+          continue;
+        }
+
+        const semPrefixo = linha.replace(/^\[[^\]]+\]\s*|\b(info|status|game status)\s*:\s*/gi, "").trim();
+        const tokens = semPrefixo.split(/\s+/).filter(Boolean);
+
+        const cabDetectado = detectarCabecalhoTabela(tokens);
+        if (cabDetectado) {
+          if (cabAtual && quadroAtual.size > 0) fecharQuadro();
+          cabAtual = cabDetectado;
+          quadroAtual = new Map();
+          continue;
+        }
+
+        if (cabAtual) {
+          const parsed = parsearLinhaTabela(tokens, cabAtual);
+          if (parsed) {
+            if (ignoradosSet.has(parsed.nick.toLowerCase())) continue;
+            quadroAtual.set(parsed.nick, {
+              nick: parsed.nick,
+              kills: parsed.kills,
+              deaths: parsed.deaths,
+              bandeiras: parsed.bandeiras,
+            });
+            continue;
+          }
+        }
+
+        const mF = linha.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
+        if (mF) {
+          const kNick = limparCorAC(mF[1]);
+          const dNick = limparCorAC(mF[2]);
+          if (kNick && !ignoradosSet.has(kNick.toLowerCase())) {
+            const atual = quadroAtual.get(kNick) || { nick: kNick, kills: 0, deaths: 0, bandeiras: 0 };
+            if (kNick !== dNick) atual.kills += 1;
+            quadroAtual.set(kNick, atual);
+          }
+          if (dNick && !ignoradosSet.has(dNick.toLowerCase())) {
+            const atualD = quadroAtual.get(dNick) || { nick: dNick, kills: 0, deaths: 0, bandeiras: 0 };
+            atualD.deaths += 1;
+            quadroAtual.set(dNick, atualD);
+          }
+        }
+      }
+
+      if (quadroAtual.size > 0) fecharQuadro();
+
+      const acumulado = new Map();
+      for (const listaQuadro of quadros) {
+        for (const jog of listaQuadro) {
+          const prev = acumulado.get(jog.nick) || {
+            nick: jog.nick,
+            kills: 0,
+            deaths: 0,
+            bandeiras: 0,
+          };
+          prev.kills += jog.kills;
+          prev.deaths += jog.deaths;
+          prev.bandeiras += jog.bandeiras;
+          acumulado.set(jog.nick, prev);
+        }
+      }
+
+      const lista = Array.from(acumulado.values()).sort(
+        (a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths
+      );
+
+      return { lista, totalQuadros };
+    }
+
     function processarLogManual() {
-      const linhas = document.getElementById("input-log").value.split(/\r?\n/);
-      const stats = {};
-      const getP = n => (stats[n] = stats[n] || { nick: n, kills: 0, deaths: 0, bandeiras: 0 });
-      linhas.forEach(l => {
-        const mF = l.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
-        if (mF) { if (mF[1] !== mF[2]) getP(mF[1]).kills++; getP(mF[2]).deaths++; return; }
-        const mB = l.match(/([^\s]+)\s+.*?(?:scored|captured|returned).*?flag/i);
-        if (mB) getP(mB[1]).bandeiras++;
-      });
-      document.getElementById("resultado-log-manual").innerHTML = tabelaRank(Object.values(stats), "Nada encontrado.");
+      const texto = document.getElementById("input-log").value;
+      const ignorados = obterNicksIgnorados();
+      const { lista, totalQuadros } = extrairEstatisticasLog(texto, ignorados);
+
+      ultimoLogProcessado = lista;
+      document.getElementById("feedback-migracao").innerHTML = "";
+
+      const boxMigrar = document.getElementById("box-migrar-rank");
+      if (!lista.length) {
+        ultimoLogProcessado = [];
+        boxMigrar.style.display = "none";
+        document.getElementById("resultado-log-manual").innerHTML =
+          `<div class="empty">Nenhum quadro ou estatística reconhecida no log informado.</div>`;
+        return;
+      }
+
+      boxMigrar.style.display = "block";
+      document.getElementById("resultado-log-manual").innerHTML =
+        `<div class="resumo-box">Quadros/blocos lidos: <strong>${totalQuadros}</strong> · Jogadores encontrados: <strong>${lista.length}</strong></div>` +
+        tabelaRank(lista, "Nada encontrado.");
+    }
+
+    function limparLogManual() {
+      document.getElementById("input-log").value = "";
+      document.getElementById("resultado-log-manual").innerHTML = "";
+      document.getElementById("feedback-migracao").innerHTML = "";
+      document.getElementById("box-migrar-rank").style.display = "none";
+      ultimoLogProcessado = [];
+    }
+
+    function gerarPayloadRetroativo() {
+      const agora = new Date();
+      const stamp = agora.toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
+      const rand = Math.random().toString(36).slice(2, 7);
+      return {
+        import_id: `manual-${stamp}-${rand}`,
+        gerado_em: agora.toISOString(),
+        jogadores: ultimoLogProcessado.map(j => ({
+          nick: j.nick,
+          kills: Number(j.kills || 0),
+          deaths: Number(j.deaths || 0),
+          bandeiras: Number(j.bandeiras || 0),
+        })),
+      };
+    }
+
+    function migrarParaRanking() {
+      const fb = document.getElementById("feedback-migracao");
+      if (!ultimoLogProcessado.length) {
+        fb.innerHTML = `<span class="msg-err">Processe um log válido antes de migrar.</span>`;
+        return;
+      }
+
+      const payload = gerarPayloadRetroativo();
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "retroativo.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+
+      fb.innerHTML = `<span class="msg-ok">Arquivo <strong>retroativo.json</strong> gerado (${ultimoLogProcessado.length} jogadores, ID <code>${esc(payload.import_id)}</code>). Envie-o na raiz do repositório no GitHub e rode o workflow para somar ao ranking.</span>`;
+    }
+
+    function alternarConfigGitHub() {
+      const box = document.getElementById("gh-config-box");
+      box.classList.toggle("open");
+      if (box.classList.contains("open")) {
+        document.getElementById("gh-repo").value = localStorage.getItem("ftb_gh_repo") || "jogstart-afk/ftb-command-hub";
+        document.getElementById("gh-workflow").value = localStorage.getItem("ftb_gh_wf") || "atualizar.yml";
+        document.getElementById("gh-token").value = localStorage.getItem("ftb_gh_token") || "";
+      }
+    }
+
+    function esquecerTokenGitHub() {
+      localStorage.removeItem("ftb_gh_token");
+      document.getElementById("gh-token").value = "";
+      document.getElementById("feedback-migracao").innerHTML = `<span class="msg-ok">Token removido deste navegador.</span>`;
+    }
+
+    async function dispararWorkflowGitHub() {
+      const fb = document.getElementById("feedback-migracao");
+      const repo = (document.getElementById("gh-repo").value || "").trim();
+      const wf = (document.getElementById("gh-workflow").value || "atualizar.yml").trim();
+      const token = (document.getElementById("gh-token").value || "").trim();
+
+      if (!repo || !repo.includes("/") || !token) {
+        fb.innerHTML = `<span class="msg-err">Preencha o repositório (ex.: usuario/repo) e o Fine-Grained Token.</span>`;
+        return;
+      }
+
+      localStorage.setItem("ftb_gh_repo", repo);
+      localStorage.setItem("ftb_gh_wf", wf);
+      localStorage.setItem("ftb_gh_token", token);
+
+      fb.innerHTML = `<span>Enviando disparo para o GitHub Actions...</span>`;
+
+      try {
+        const resp = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${encodeURIComponent(wf)}/dispatches`, {
+          method: "POST",
+          headers: {
+            "Authorization": `Bearer ${token}`,
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ ref: "main" }),
+        });
+
+        if (resp.status === 204) {
+          fb.innerHTML = `<span class="msg-ok">Workflow <strong>${esc(wf)}</strong> disparado com sucesso (HTTP 204). Aguarde alguns segundos e clique em <strong>Atualizar agora</strong> para ver o ranking atualizado.</span>`;
+        } else {
+          const errTxt = await resp.text();
+          fb.innerHTML = `<span class="msg-err">Falha ao disparar (HTTP ${resp.status}): ${esc(errTxt || "verifique token e permissões")}</span>`;
+        }
+      } catch (e) {
+        fb.innerHTML = `<span class="msg-err">Erro de rede ao chamar a API do GitHub: ${esc(e.message)}</span>`;
+      }
     }
 
     function atualizarPreviewCor() {
