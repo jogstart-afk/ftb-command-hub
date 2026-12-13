@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 08:37:47 (BRT)",
+  "atualizado_em": "13/12/2026 08:38:54 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -14,7 +14,7 @@
           "nick": "unarmed",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 4
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -2719,8 +2719,8 @@
       "nick": "unarmed",
       "kills": 15,
       "deaths": 41,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-13T08:37:47.481101-03:00",
+      "bandeiras": 8,
+      "ultimo_visto_ts": "2026-12-13T08:38:54.020205-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5062,6 +5062,11 @@
   ],
   "eventos": [
     {
+      "hora": "08:38:54",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +4 bandeira(s)!"
+    },
+    {
       "hora": "08:37:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
@@ -5255,11 +5260,6 @@
       "hora": "17:30:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +9 frag(s) (total: 22)."
-    },
-    {
-      "hora": "17:29:47",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] MFR saiu da partida."
     }
   ],
   "retroativos_aplicados": [
