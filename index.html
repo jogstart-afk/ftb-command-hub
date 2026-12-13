@@ -43,6 +43,35 @@
     }
     .brand h1 { margin: 0; font-size: 1.5rem; }
     .brand .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+    .clan-flags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 10px;
+    }
+    .flag-item {
+      width: 28px;
+      height: 19px;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      display: inline-flex;
+      flex-shrink: 0;
+    }
+    .flag-item:hover {
+      transform: translateY(-1px) scale(1.06);
+      border-color: var(--accent);
+    }
+    .flag-item svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
     .c-green { color: #22c55e; }
     .c-yellow { color: #facc15; }
     .c-blue { color: #38bdf8; }
@@ -237,6 +266,35 @@
           <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
         </div>
       </div>
+
+      <div class="clan-flags" aria-label="Nações representadas no clã: Brasil, Argentina e México">
+        <span class="flag-item" title="Brasil">
+          <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do Brasil">
+            <rect width="36" height="24" fill="#009c3b" />
+            <polygon points="18,3 33,12 18,21 3,12" fill="#ffdf00" />
+            <circle cx="18" cy="12" r="5.2" fill="#002776" />
+            <path d="M13.1,11.2 Q18,9.2 22.9,12.8" fill="none" stroke="#ffffff" stroke-width="1.25" />
+          </svg>
+        </span>
+        <span class="flag-item" title="Argentina">
+          <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira da Argentina">
+            <rect width="36" height="8" y="0" fill="#74acdf" />
+            <rect width="36" height="8" y="8" fill="#ffffff" />
+            <rect width="36" height="8" y="16" fill="#74acdf" />
+            <circle cx="18" cy="12" r="2.7" fill="#f6b40e" stroke="#854d0e" stroke-width="0.45" />
+          </svg>
+        </span>
+        <span class="flag-item" title="México">
+          <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do México">
+            <rect width="12" height="24" x="0" fill="#006847" />
+            <rect width="12" height="24" x="12" fill="#ffffff" />
+            <rect width="12" height="24" x="24" fill="#ce1126" />
+            <circle cx="18" cy="12" r="2.5" fill="#8b5e34" />
+            <circle cx="18" cy="12" r="1.2" fill="#22c55e" />
+          </svg>
+        </span>
+      </div>
+
       <div class="header-actions">
         <div class="audio-box" title="Música da plataforma">
           <button type="button" id="btn-musica" class="btn-audio" onclick="alternarMusica()">♪ Tocar música</button>
