@@ -121,8 +121,46 @@
       color: var(--accent);
       border-color: var(--accent);
     }
+    .rank-search-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+    }
+    .rank-search-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1 1 320px;
+    }
+    .rank-search-input-wrap input {
+      margin: 0;
+    }
+    .rank-search-info {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .player-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .last-seen {
+      font-size: 0.72rem;
+      color: var(--muted);
+      line-height: 1.25;
+    }
+    .last-seen.live-recent {
+      color: var(--green);
+    }
     .rank-scroll-geral {
-      max-height: 752px;
+      max-height: 920px; /* Cabeçalho + ~20 linhas com subtítulo "Visto por último" */
       overflow-y: auto;
       padding-right: 4px;
     }
@@ -225,6 +263,14 @@
     </div>
 
     <div id="aba-ranking" class="tab-content">
+      <div class="rank-search-bar">
+        <div class="rank-search-input-wrap">
+          <input type="text" id="input-busca-ranking" placeholder="Buscar jogador pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
+          <button type="button" class="btn-secondary" onclick="limparBuscaRanking()">Limpar</button>
+        </div>
+        <div class="rank-search-info" id="info-filtro-ranking">Mostrando todos os jogadores</div>
+      </div>
+
       <div class="grid-2">
         <div class="card">
           <div class="card-header">
@@ -397,6 +443,43 @@
       return RENOMEAR_RANKING[limpo.toLowerCase()] || limpo;
     }
 
+    function formatarUltimoVisto(tsIso, srvTag) {
+      if (!tsIso) {
+        return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
+      }
+      const dt = new Date(tsIso);
+      if (Number.isNaN(dt.getTime())) {
+        return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
+      }
+
+      const agora = new Date();
+      const diffMs = Math.max(0, agora.getTime() - dt.getTime());
+      const diffMin = Math.floor(diffMs / 60000);
+      const horaFmt = dt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+      const dataFmt = dt.toLocaleDateString("pt-BR");
+
+      const hojeStr = agora.toLocaleDateString("pt-BR");
+      const ontem = new Date(agora.getTime() - 86400000);
+      const ontemStr = ontem.toLocaleDateString("pt-BR");
+
+      let quando;
+      if (diffMin <= 12) {
+        quando = `agora há pouco (${horaFmt})`;
+      } else if (dataFmt === hojeStr) {
+        quando = `hoje às ${horaFmt}`;
+      } else if (dataFmt === ontemStr) {
+        quando = `ontem às ${horaFmt}`;
+      } else {
+        quando = `em ${dataFmt} às ${horaFmt}`;
+      }
+
+      const onde = srvTag ? ` no ${srvTag}` : "";
+      return {
+        texto: `Visto por último: ${quando}${onde}`,
+        recente: diffMin <= 15,
+      };
+    }
+
     function abrirAba(id, btn) {
       document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
       document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
@@ -487,7 +570,22 @@
       }).join("");
     }
 
-    function tabelaRank(lista, vazio, tipoSort = null) {
+    function limparBuscaRanking() {
+      const inp = document.getElementById("input-busca-ranking");
+      if (inp) inp.value = "";
+      renderizarRankings();
+    }
+
+    function filtrarRankingPorBusca(listaComPosicao, termo) {
+      if (!termo) return listaComPosicao;
+      return listaComPosicao.filter(item => {
+        const nickLow = item.nick.toLowerCase();
+        const srvLow = String(item.ultimo_visto_srv || "").toLowerCase();
+        return nickLow.includes(termo) || srvLow.includes(termo);
+      });
+    }
+
+    function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false) {
       if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
       const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
       const thSort = (campo, label) => {
@@ -499,9 +597,15 @@
 
       return `<table><thead><tr><th>#</th><th>Jogador</th>${thSort("kills", "Kills")}${thSort("deaths", "Deaths")}${thSort("kd", "K/D")}${thSort("bandeiras", "Flags")}</tr></thead><tbody>` +
         lista.map((j, i) => {
+          const pos = j._pos ?? (i + 1);
           const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
           const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-          return `<tr><td>${i + 1}º</td><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+          let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
+          if (mostrarUltimoVisto) {
+            const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
+            jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
+          }
+          return `<tr><td>${pos}º</td><td>${jogadorHtml}</td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
         }).join("") + `</tbody></table>`;
     }
 
@@ -509,13 +613,37 @@
       renderizarBotoesSort("ftb", "sort-bar-ftb");
       renderizarBotoesSort("geral", "sort-bar-geral");
 
-      const ftbOrdenado = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir);
-      const geralOrdenado = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir);
+      const termo = (document.getElementById("input-busca-ranking")?.value || "").trim().toLowerCase();
+
+      const ftbOrdenado = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir)
+        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
+      const geralOrdenado = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir)
+        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
+
+      const ftbFiltrado = filtrarRankingPorBusca(ftbOrdenado, termo);
+      const geralFiltrado = filtrarRankingPorBusca(geralOrdenado, termo);
+
+      const infoFiltro = document.getElementById("info-filtro-ranking");
+      if (infoFiltro) {
+        infoFiltro.textContent = termo
+          ? `Filtro "${termo}": ${ftbFiltrado.length} no FTB · ${geralFiltrado.length} no Geral`
+          : `Mostrando todos (${ftbOrdenado.length} no FTB · ${geralOrdenado.length} no Geral)`;
+      }
 
       document.getElementById("tabela-ranking-ftb").innerHTML =
-        tabelaRank(ftbOrdenado, "Nenhum membro com tag FTB registado ainda.", "ftb");
+        tabelaRank(
+          ftbFiltrado,
+          termo ? "Nenhum membro FTB encontrado para essa busca." : "Nenhum membro com tag FTB registado ainda.",
+          "ftb",
+          true
+        );
       document.getElementById("tabela-ranking-geral").innerHTML =
-        tabelaRank(geralOrdenado, "Sem estatísticas acumuladas ainda.", "geral");
+        tabelaRank(
+          geralFiltrado,
+          termo ? "Nenhum jogador encontrado para essa busca." : "Sem estatísticas acumuladas ainda.",
+          "geral",
+          true
+        );
     }
 
     function renderizar(dados) {
@@ -563,11 +691,25 @@
         if (!nickBruto) return;
         const nickFinal = aplicarRenomeioNick(nickBruto);
         if (!mapa[nickFinal]) {
-          mapa[nickFinal] = { nick: nickFinal, kills: 0, deaths: 0, bandeiras: 0 };
+          mapa[nickFinal] = {
+            nick: nickFinal,
+            kills: 0,
+            deaths: 0,
+            bandeiras: 0,
+            ultimo_visto_ts: "",
+            ultimo_visto_srv: "",
+          };
         }
         mapa[nickFinal].kills += Number(j.kills || 0);
         mapa[nickFinal].deaths += Number(j.deaths || 0);
         mapa[nickFinal].bandeiras += Number(j.bandeiras || 0);
+
+        const ts = String(j.ultimo_visto_ts || "").trim();
+        const srvTag = String(j.ultimo_visto_srv || "").trim();
+        if (ts && ts >= mapa[nickFinal].ultimo_visto_ts) {
+          mapa[nickFinal].ultimo_visto_ts = ts;
+          if (srvTag) mapa[nickFinal].ultimo_visto_srv = srvTag;
+        }
       });
 
       listaRankGeral = Object.values(mapa);
