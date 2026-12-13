@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 18:51:00 (BRT)",
+  "atualizado_em": "13/12/2026 18:51:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,13 +16,19 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_arabian",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "F",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -67,7 +73,7 @@
       "kills": 3816,
       "deaths": 3270,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T18:51:00.121320-03:00",
+      "ultimo_visto_ts": "2026-12-13T18:51:55.076665-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -4671,6 +4677,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "F",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T18:51:55.076665-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -5089,6 +5103,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:51:55",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] F entrou na partida."
+    },
+    {
       "hora": "18:48:56",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef entrou na partida."
@@ -5282,11 +5301,6 @@
       "hora": "17:46:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef saiu da partida."
-    },
-    {
-      "hora": "17:45:47",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_arctic."
     }
   ],
   "retroativos_aplicados": [
