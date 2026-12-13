@@ -406,4 +406,176 @@ def main():
             }
         historico_map[nick]["kills"] += int(item.get("kills", 0))
         historico_map[nick]["deaths"] += int(item.get("deaths", 0))
-        historico_map[nick]["bandeiras"] += int(item.get("bandeiras",
+        historico_map[nick]["bandeiras"] += int(item.get("bandeiras", 0))
+
+        ts_item = str(item.get("ultimo_visto_ts") or "").strip()
+        srv_item = str(item.get("ultimo_visto_srv") or "").strip()
+        if ts_item and ts_item >= historico_map[nick]["ultimo_visto_ts"]:
+            historico_map[nick]["ultimo_visto_ts"] = ts_item
+            if srv_item:
+                historico_map[nick]["ultimo_visto_srv"] = srv_item
+
+    retroativos_aplicados = list(anterior.get("retroativos_aplicados", []))
+    retro_dados = carregar_retroativo()
+    if retro_dados:
+        import_id = str(retro_dados.get("import_id") or "").strip()
+        if import_id and import_id not in retroativos_aplicados:
+            for jog in retro_dados.get("jogadores", []):
+                nick_orig = (jog.get("nick") or "").strip()
+                if not nick_valido(nick_orig):
+                    continue
+                nick = aplicar_renomeio_nick(nick_orig)
+                if not nick_valido(nick):
+                    continue
+                if nick not in historico_map:
+                    historico_map[nick] = {
+                        "nick": nick,
+                        "kills": 0,
+                        "deaths": 0,
+                        "bandeiras": 0,
+                        "ultimo_visto_ts": "",
+                        "ultimo_visto_srv": "",
+                    }
+                historico_map[nick]["kills"] += max(0, int(jog.get("kills", 0)))
+                historico_map[nick]["deaths"] += max(0, int(jog.get("deaths", 0)))
+                historico_map[nick]["bandeiras"] += max(0, int(jog.get("bandeiras", 0)))
+            retroativos_aplicados.append(import_id)
+            print(f"[RETROATIVO] Importação {import_id} aplicada com sucesso.")
+
+    for cfg in SERVIDORES:
+        srv = consultar_servidor_ac(cfg)
+        srv["nome"] = cfg["nome"]
+        nome_exibicao = cfg.get("nome_feed", cfg["nome"])
+        tag_curta = cfg.get("tag_curta", cfg["nome"])
+        servidores_atuais.append(srv)
+
+        srv_ant = servidores_anteriores.get(cfg["nome"])
+
+        jog_ant_map = {}
+        baseline_ok = False
+        mapa_mudou = False
+
+        if srv_ant:
+            jog_ant_map = {
+                (j.get("nick") or "").strip(): j
+                for j in srv_ant.get("jogadores", [])
+                if nick_valido((j.get("nick") or "").strip())
+            }
+            ant_online = int(srv_ant.get("jogadores_online") or 0)
+            baseline_ok = srv_ant.get("status") == "online" and (ant_online == 0 or bool(jog_ant_map))
+            mapa_ant = srv_ant.get("mapa")
+            mapa_mudou = (
+                mapa_ant not in (None, "", "-")
+                and srv["mapa"] not in (None, "", "-")
+                and mapa_ant != srv["mapa"]
+            )
+
+            if srv_ant.get("status") != srv["status"]:
+                eventos.insert(0, {
+                    "hora": hora_curta,
+                    "tipo": "server",
+                    "texto": f"[{nome_exibicao}] Servidor ficou {srv['status'].upper()}.",
+                })
+
+            if (
+                srv["status"] == "online"
+                and srv_ant.get("mapa") not in (None, "", "-")
+                and srv["mapa"] not in (None, "", "-")
+                and srv_ant.get("mapa") != srv["mapa"]
+            ):
+                eventos.insert(0, {
+                    "hora": hora_curta,
+                    "tipo": "mapa",
+                    "texto": f"[{nome_exibicao}] Mapa alterado para {srv['mapa']}.",
+                })
+
+            jog_atu_map = {
+                (j.get("nick") or "").strip(): j
+                for j in srv["jogadores"]
+                if nick_valido((j.get("nick") or "").strip())
+            }
+
+            for nick, j_atu in jog_atu_map.items():
+                if nick not in jog_ant_map:
+                    eventos.insert(0, {
+                        "hora": hora_curta,
+                        "tipo": "entrada",
+                        "texto": f"[{nome_exibicao}] {nick} entrou na partida.",
+                    })
+                else:
+                    j_ant = jog_ant_map[nick]
+                    diff_kills = int(j_atu.get("kills", 0)) - int(j_ant.get("kills", 0))
+                    diff_flags = int(j_atu.get("bandeiras", 0)) - int(j_ant.get("bandeiras", 0))
+                    if diff_kills > 0:
+                        eventos.insert(0, {
+                            "hora": hora_curta,
+                            "tipo": "frag",
+                            "texto": f"[{nome_exibicao}] {nick} fez +{diff_kills} frag(s) (total: {j_atu['kills']}).",
+                        })
+                    if diff_flags > 0:
+                        eventos.insert(0, {
+                            "hora": hora_curta,
+                            "tipo": "flag",
+                            "texto": f"[{nome_exibicao}] {nick} pontuou +{diff_flags} bandeira(s)!",
+                        })
+
+            for nick in jog_ant_map:
+                if nick not in jog_atu_map:
+                    eventos.insert(0, {
+                        "hora": hora_curta,
+                        "tipo": "saida",
+                        "texto": f"[{nome_exibicao}] {nick} saiu da partida.",
+                    })
+
+        for j in srv["jogadores"]:
+            nick_orig = j["nick"].strip()
+            if not nick_valido(nick_orig):
+                continue
+            nick = aplicar_renomeio_nick(nick_orig)
+            if not nick_valido(nick):
+                continue
+            if nick not in historico_map:
+                historico_map[nick] = {
+                    "nick": nick,
+                    "kills": 0,
+                    "deaths": 0,
+                    "bandeiras": 0,
+                    "ultimo_visto_ts": "",
+                    "ultimo_visto_srv": "",
+                }
+
+            # Atualiza o carimbo de última atividade sempre que o jogador é detectado ao vivo
+            historico_map[nick]["ultimo_visto_ts"] = agora_iso
+            historico_map[nick]["ultimo_visto_srv"] = tag_curta
+
+            if not baseline_ok:
+                continue
+
+            j_ant = jog_ant_map.get(nick_orig)
+            for campo in ("kills", "deaths", "bandeiras"):
+                atual = int(j.get(campo, 0))
+                if j_ant is None:
+                    delta = atual
+                else:
+                    delta = calcular_delta(atual, int(j_ant.get(campo, 0)), mapa_mudou)
+                historico_map[nick][campo] += delta
+
+    ranking_historico = sorted(
+        historico_map.values(),
+        key=lambda x: (-x["kills"], -x["bandeiras"], x["deaths"]),
+    )
+
+    dados_finais = {
+        "atualizado_em": agora_str,
+        "servidores": servidores_atuais,
+        "ranking_historico": ranking_historico,
+        "eventos": eventos[:40],
+        "retroativos_aplicados": retroativos_aplicados,
+    }
+
+    with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
+        json.dump(dados_finais, f, ensure_ascii=False, indent=2)
+
+
+if __name__ == "__main__":
+    main()
