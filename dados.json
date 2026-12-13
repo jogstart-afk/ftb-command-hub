@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 14:57:47 (BRT)",
+  "atualizado_em": "13/12/2026 14:58:49 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,24 +16,11 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 2,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_arctic2",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "TADJOU005",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Fennel",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -5084,6 +5071,16 @@
   ],
   "eventos": [
     {
+      "hora": "14:58:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Fennel saiu da partida."
+    },
+    {
+      "hora": "14:58:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] TADJOU005 saiu da partida."
+    },
+    {
       "hora": "14:57:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [UK]] Fennel entrou na partida."
@@ -5272,16 +5269,6 @@
       "hora": "17:33:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad saiu da partida."
-    },
-    {
-      "hora": "17:33:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Trip fez +1 frag(s) (total: 6)."
-    },
-    {
-      "hora": "17:33:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 15)."
     }
   ],
   "retroativos_aplicados": [
