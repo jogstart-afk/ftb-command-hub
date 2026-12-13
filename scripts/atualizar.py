@@ -11,8 +11,6 @@ ARQUIVO_DADOS = "dados.json"
 DEBUG_RAW = True
 
 # Renomeia/mescla nicks no ranking histórico (chave em minúsculo -> nick final).
-# Ex.: "ftb|gil-2sgt'" mescla em "FTB|Gil/Brasil";
-#      "ftb|1cap" e "ftb|noobinho" removem o prefixo "FTB|" e saem do ranking FTB.
 RENOMEAR_RANKING = {
     "ftb|gil-2sgt'": "FTB|Gil/Brasil",
     "ftb|1cap": "1Cap",
@@ -24,6 +22,7 @@ SERVIDORES = [
         "id": "usa",
         "nome": "FURIA TATICA BRASIL - [USA]",
         "nome_feed": "FURIA TATICA BRASIL - [USA]",
+        "tag_curta": "[USA]",
         "ip": "diamond.craftyservers.com",
         "porta": 30557,
         "portas_consulta": [30558, 30557],
@@ -33,6 +32,7 @@ SERVIDORES = [
         "id": "uk",
         "nome": "FURIA TATICA BRASIL - [UK]",
         "nome_feed": "FURIA TATICA BRASIL - [UK]",
+        "tag_curta": "[UK]",
         "ip": "warden.craftyservers.com",
         "porta": 28607,
         "portas_consulta": [28608, 28607],
@@ -42,6 +42,7 @@ SERVIDORES = [
         "id": "br",
         "nome": "FURIA TATICA BRASIL - [BR]",
         "nome_feed": "FURIA TATICA BRASIL - [BR]",
+        "tag_curta": "[BR]",
         "ip": "151.242.142.75",
         "porta": 2312,
         "portas_consulta": [2313, 2312],
@@ -369,6 +370,7 @@ def main():
     tz_br = timezone(timedelta(hours=-3))
     agora = datetime.now(tz_br)
     agora_str = agora.strftime("%d/%m/%Y %H:%M:%S (BRT)")
+    agora_iso = agora.isoformat()
     hora_curta = agora.strftime("%H:%M:%S")
 
     servidores_anteriores = {s.get("nome"): s for s in anterior.get("servidores", [])}
@@ -389,10 +391,19 @@ def main():
                 "kills": 0,
                 "deaths": 0,
                 "bandeiras": 0,
+                "ultimo_visto_ts": "",
+                "ultimo_visto_srv": "",
             }
         historico_map[nick]["kills"] += int(item.get("kills", 0))
         historico_map[nick]["deaths"] += int(item.get("deaths", 0))
         historico_map[nick]["bandeiras"] += int(item.get("bandeiras", 0))
+
+        ts_item = str(item.get("ultimo_visto_ts") or "").strip()
+        srv_item = str(item.get("ultimo_visto_srv") or "").strip()
+        if ts_item and ts_item >= historico_map[nick]["ultimo_visto_ts"]:
+            historico_map[nick]["ultimo_visto_ts"] = ts_item
+            if srv_item:
+                historico_map[nick]["ultimo_visto_srv"] = srv_item
 
     retroativos_aplicados = list(anterior.get("retroativos_aplicados", []))
     retro_dados = carregar_retroativo()
@@ -412,6 +423,8 @@ def main():
                         "kills": 0,
                         "deaths": 0,
                         "bandeiras": 0,
+                        "ultimo_visto_ts": "",
+                        "ultimo_visto_srv": "",
                     }
                 historico_map[nick]["kills"] += max(0, int(jog.get("kills", 0)))
                 historico_map[nick]["deaths"] += max(0, int(jog.get("deaths", 0)))
@@ -423,6 +436,7 @@ def main():
         srv = consultar_servidor_ac(cfg)
         srv["nome"] = cfg["nome"]
         nome_exibicao = cfg.get("nome_feed", cfg["nome"])
+        tag_curta = cfg.get("tag_curta", cfg["nome"])
         servidores_atuais.append(srv)
 
         srv_ant = servidores_anteriores.get(cfg["nome"])
@@ -511,7 +525,18 @@ def main():
             if not nick_valido(nick):
                 continue
             if nick not in historico_map:
-                historico_map[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
+                historico_map[nick] = {
+                    "nick": nick,
+                    "kills": 0,
+                    "deaths": 0,
+                    "bandeiras": 0,
+                    "ultimo_visto_ts": "",
+                    "ultimo_visto_srv": "",
+                }
+
+            # Atualiza o carimbo de última atividade sempre que o jogador é detectado ao vivo
+            historico_map[nick]["ultimo_visto_ts"] = agora_iso
+            historico_map[nick]["ultimo_visto_srv"] = tag_curta
 
             if not baseline_ok:
                 continue
