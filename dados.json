@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 13:01:48 (BRT)",
+  "atualizado_em": "13/12/2026 13:02:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_africa",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "Bikmatochka",
-          "kills": 1,
-          "deaths": 2,
-          "bandeiras": 2
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -5070,6 +5063,11 @@
   ],
   "eventos": [
     {
+      "hora": "13:02:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Bikmatochka saiu da partida."
+    },
+    {
       "hora": "13:01:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] unarmed saiu da partida."
@@ -5263,11 +5261,6 @@
       "hora": "17:32:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] $sNaggeD# saiu da partida."
-    },
-    {
-      "hora": "17:32:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +1 frag(s) (total: 9)."
     }
   ],
   "retroativos_aplicados": [
