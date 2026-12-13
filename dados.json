@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 18:53:55 (BRT)",
+  "atualizado_em": "13/12/2026 18:54:56 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_arabian",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "FTB|Mcjef",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -5097,6 +5090,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:54:56",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef saiu da partida."
+    },
+    {
       "hora": "18:52:54",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] F saiu da partida."
@@ -5290,11 +5288,6 @@
       "hora": "17:54:50",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
-    },
-    {
-      "hora": "17:53:46",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
     }
   ],
   "retroativos_aplicados": [
