@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 20:37:57 (BRT)",
+  "atualizado_em": "13/12/2026 20:38:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,11 +16,18 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_avenue",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "FTB|CAMILO",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -52,7 +59,7 @@
       "kills": 6535,
       "deaths": 4435,
       "bandeiras": 584,
-      "ultimo_visto_ts": "2026-12-13T20:20:56.297842-03:00",
+      "ultimo_visto_ts": "2026-12-13T20:38:55.641921-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -5090,6 +5097,11 @@
   ],
   "eventos": [
     {
+      "hora": "20:38:55",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO entrou na partida."
+    },
+    {
       "hora": "20:28:55",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef saiu da partida."
@@ -5283,11 +5295,6 @@
       "hora": "20:04:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] TukuloSakayama entrou na partida."
-    },
-    {
-      "hora": "19:41:52",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] victor saiu da partida."
     }
   ],
   "retroativos_aplicados": [
