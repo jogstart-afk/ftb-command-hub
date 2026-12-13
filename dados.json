@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 14:56:49 (BRT)",
+  "atualizado_em": "13/12/2026 14:57:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,11 +16,24 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_arctic2",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "TADJOU005",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Fennel",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -2833,8 +2846,8 @@
       "kills": 13,
       "deaths": 28,
       "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "drunk",
@@ -4645,6 +4658,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TADJOU005",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -5063,6 +5084,16 @@
   ],
   "eventos": [
     {
+      "hora": "14:57:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Fennel entrou na partida."
+    },
+    {
+      "hora": "14:57:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] TADJOU005 entrou na partida."
+    },
+    {
       "hora": "13:02:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] Bikmatochka saiu da partida."
@@ -5251,16 +5282,6 @@
       "hora": "17:33:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 15)."
-    },
-    {
-      "hora": "17:32:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef saiu da partida."
-    },
-    {
-      "hora": "17:32:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] $sNaggeD# saiu da partida."
     }
   ],
   "retroativos_aplicados": [
