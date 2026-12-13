@@ -1,15 +1,22 @@
 {
-  "atualizado_em": "13/12/2026 08:36:48 (BRT)",
+  "atualizado_em": "13/12/2026 08:37:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_elevation",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "unarmed",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -2713,8 +2720,8 @@
       "kills": 15,
       "deaths": 41,
       "bandeiras": 4,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T08:37:47.481101-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "BALDWIN'",
@@ -5055,6 +5062,11 @@
   ],
   "eventos": [
     {
+      "hora": "08:37:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
+    },
+    {
       "hora": "20:07:52",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] TukuloSakayama saiu da partida."
@@ -5248,11 +5260,6 @@
       "hora": "17:29:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] MFR saiu da partida."
-    },
-    {
-      "hora": "17:29:47",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] mimi saiu da partida."
     }
   ],
   "retroativos_aplicados": [
