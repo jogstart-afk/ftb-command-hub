@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 18:28:54 (BRT)",
+  "atualizado_em": "13/12/2026 18:29:54 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,13 +7,13 @@
       "porta": 30557,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_edifice",
-      "modo": "DM",
+      "mapa": "ac_sunset",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "FTB|Mcjef",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -31,13 +31,13 @@
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
-      "status": "online",
+      "status": "offline",
       "ip": "151.242.142.75",
       "porta": 2312,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
@@ -56,7 +56,7 @@
       "kills": 3816,
       "deaths": 3270,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T18:28:54.641890-03:00",
+      "ultimo_visto_ts": "2026-12-13T18:29:54.426204-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5078,6 +5078,16 @@
   ],
   "eventos": [
     {
+      "hora": "18:29:54",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "18:29:54",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_sunset."
+    },
+    {
       "hora": "18:19:55",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef entrou na partida."
@@ -5266,16 +5276,6 @@
       "hora": "17:34:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe saiu da partida."
-    },
-    {
-      "hora": "17:33:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "17:33:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd saiu da partida."
     }
   ],
   "retroativos_aplicados": [
