@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 20:09:56 (BRT)",
+  "atualizado_em": "13/12/2026 20:11:04 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -13,13 +13,13 @@
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
-      "status": "online",
+      "status": "offline",
       "ip": "51.81.49.151",
       "porta": 30081,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
@@ -5090,6 +5090,11 @@
   ],
   "eventos": [
     {
+      "hora": "20:11:04",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] Servidor ficou OFFLINE."
+    },
+    {
       "hora": "18:54:56",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef saiu da partida."
@@ -5283,11 +5288,6 @@
       "hora": "18:17:54",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [UK]] mohamed entrou na partida."
-    },
-    {
-      "hora": "17:54:50",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
     }
   ],
   "retroativos_aplicados": [
