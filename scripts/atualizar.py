@@ -5,11 +5,19 @@ import socket
 from datetime import datetime, timezone, timedelta
 
 ARQUIVO_DADOS = "dados.json"
-ARQUIVO_RETROATIVO = "retroativo.json"  # totais de logs antigos (somados uma única vez)
 
 # True = imprime os pacotes extinfo brutos no log do GitHub Actions.
 # Depois que tudo estiver funcionando, pode trocar para False.
 DEBUG_RAW = True
+
+# Renomeia/mescla nicks no ranking histórico (chave em minúsculo -> nick final).
+# Ex.: "ftb|gil-2sgt'" mescla em "FTB|Gil/Brasil";
+#      "ftb|1cap" e "ftb|noobinho" removem o prefixo "FTB|" e saem do ranking FTB.
+RENOMEAR_RANKING = {
+    "ftb|gil-2sgt'": "FTB|Gil/Brasil",
+    "ftb|1cap": "1Cap",
+    "ftb|noobinho": "Noobinho",
+}
 
 SERVIDORES = [
     {
@@ -129,6 +137,13 @@ def nick_valido(nick: str) -> bool:
     return all(c.isprintable() for c in nick)
 
 
+def aplicar_renomeio_nick(nick: str) -> str:
+    limpo = (nick or "").strip()
+    if not limpo:
+        return ""
+    return RENOMEAR_RANKING.get(limpo.lower(), limpo)
+
+
 def parsear_pacote_stats(dados: bytes) -> list:
     """Lê os registros de jogadores de UM pacote extinfo.
 
@@ -146,7 +161,6 @@ def parsear_pacote_stats(dados: bytes) -> list:
         if dados[pos] != MARCA_STATS:
             pos += 1
             continue
-
         r = PacketReader(dados, pos + 1)
         cn = r.getint()
         ping = r.getint()
@@ -273,6 +287,7 @@ def consultar_servidor_ac(cfg: dict, timeout: float = 4.5) -> dict:
                     continue
 
                 resultado["status"] = "online"
+
                 r = PacketReader(dados_info, 0)
                 tag = r.getint()
                 if len(pkt) == 2 and tag == 1:
@@ -336,37 +351,17 @@ def carregar_dados_anteriores() -> dict:
         return {"ranking_historico": [], "eventos": [], "servidores": []}
 
 
-def aplicar_retroativo(historico_map: dict, aplicados: list) -> None:
-    """Soma UMA vez ao ranking os totais de logs antigos (retroativo.json).
-    O 'id' do arquivo fica registrado em dados.json para não somar de novo."""
-    if not os.path.exists(ARQUIVO_RETROATIVO):
-        return
-    try:
-        with open(ARQUIVO_RETROATIVO, "r", encoding="utf-8") as f:
-            retro = json.load(f)
-    except (OSError, json.JSONDecodeError):
-        print("retroativo.json ilegível; ignorado.")
-        return
-
-    rid = str(retro.get("id") or "")
-    if not rid or rid in aplicados:
-        return
-
-    soma = 0
-    for item in retro.get("jogadores", []):
-        nick = (item.get("nick") or "").strip()
-        if not nick_valido(nick):
-            continue
-        reg = historico_map.setdefault(
-            nick, {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
-        )
-        reg["kills"] += int(item.get("kills", 0))
-        reg["deaths"] += int(item.get("deaths", 0))
-        reg["bandeiras"] += int(item.get("bandeiras", 0))
-        soma += 1
-
-    aplicados.append(rid)
-    print(f"Retroativo {rid} aplicado: {soma} jogador(es) somados ao ranking.")
+def carregar_retroativo() -> dict | None:
+    for nome_arq in ("retroativo.json", "retroativos.json"):
+        if os.path.exists(nome_arq):
+            try:
+                with open(nome_arq, "r", encoding="utf-8") as f:
+                    dados = json.load(f)
+                if isinstance(dados, dict) and isinstance(dados.get("jogadores"), list):
+                    return dados
+            except (OSError, json.JSONDecodeError):
+                pass
+    return None
 
 
 def main():
@@ -382,17 +377,47 @@ def main():
 
     historico_map = {}
     for item in anterior.get("ranking_historico", []):
-        nick = (item.get("nick") or "").strip()
-        if nick_valido(nick):
+        nick_orig = (item.get("nick") or "").strip()
+        if not nick_valido(nick_orig):
+            continue
+        nick = aplicar_renomeio_nick(nick_orig)
+        if not nick_valido(nick):
+            continue
+        if nick not in historico_map:
             historico_map[nick] = {
                 "nick": nick,
-                "kills": int(item.get("kills", 0)),
-                "deaths": int(item.get("deaths", 0)),
-                "bandeiras": int(item.get("bandeiras", 0)),
+                "kills": 0,
+                "deaths": 0,
+                "bandeiras": 0,
             }
+        historico_map[nick]["kills"] += int(item.get("kills", 0))
+        historico_map[nick]["deaths"] += int(item.get("deaths", 0))
+        historico_map[nick]["bandeiras"] += int(item.get("bandeiras", 0))
 
     retroativos_aplicados = list(anterior.get("retroativos_aplicados", []))
-    aplicar_retroativo(historico_map, retroativos_aplicados)
+    retro_dados = carregar_retroativo()
+    if retro_dados:
+        import_id = str(retro_dados.get("import_id") or "").strip()
+        if import_id and import_id not in retroativos_aplicados:
+            for jog in retro_dados.get("jogadores", []):
+                nick_orig = (jog.get("nick") or "").strip()
+                if not nick_valido(nick_orig):
+                    continue
+                nick = aplicar_renomeio_nick(nick_orig)
+                if not nick_valido(nick):
+                    continue
+                if nick not in historico_map:
+                    historico_map[nick] = {
+                        "nick": nick,
+                        "kills": 0,
+                        "deaths": 0,
+                        "bandeiras": 0,
+                    }
+                historico_map[nick]["kills"] += max(0, int(jog.get("kills", 0)))
+                historico_map[nick]["deaths"] += max(0, int(jog.get("deaths", 0)))
+                historico_map[nick]["bandeiras"] += max(0, int(jog.get("bandeiras", 0)))
+            retroativos_aplicados.append(import_id)
+            print(f"[RETROATIVO] Importação {import_id} aplicada com sucesso.")
 
     for cfg in SERVIDORES:
         srv = consultar_servidor_ac(cfg)
@@ -403,7 +428,7 @@ def main():
         srv_ant = servidores_anteriores.get(cfg["nome"])
 
         jog_ant_map = {}
-        baseline_ok = False   # a coleta anterior é confiável para calcular diferenças?
+        baseline_ok = False
         mapa_mudou = False
 
         if srv_ant:
@@ -413,7 +438,6 @@ def main():
                 if nick_valido((j.get("nick") or "").strip())
             }
             ant_online = int(srv_ant.get("jogadores_online") or 0)
-            # confiável: servidor estava online e, se havia gente, veio a lista nominal
             baseline_ok = srv_ant.get("status") == "online" and (ant_online == 0 or bool(jog_ant_map))
             mapa_ant = srv_ant.get("mapa")
             mapa_mudou = (
@@ -480,22 +504,23 @@ def main():
                     })
 
         for j in srv["jogadores"]:
-            nick = j["nick"].strip()
+            nick_orig = j["nick"].strip()
+            if not nick_valido(nick_orig):
+                continue
+            nick = aplicar_renomeio_nick(nick_orig)
             if not nick_valido(nick):
                 continue
             if nick not in historico_map:
                 historico_map[nick] = {"nick": nick, "kills": 0, "deaths": 0, "bandeiras": 0}
 
-            # sem coleta anterior confiável não dá para saber o que é novo;
-            # só registra o jogador e passa a contar a partir da próxima rodada
             if not baseline_ok:
                 continue
 
-            j_ant = jog_ant_map.get(nick)
+            j_ant = jog_ant_map.get(nick_orig)
             for campo in ("kills", "deaths", "bandeiras"):
                 atual = int(j.get(campo, 0))
                 if j_ant is None:
-                    delta = atual  # jogador novo neste servidor
+                    delta = atual
                 else:
                     delta = calcular_delta(atual, int(j_ant.get(campo, 0)), mapa_mudou)
                 historico_map[nick][campo] += delta
