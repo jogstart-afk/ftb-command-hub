@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 18:38:55 (BRT)",
+  "atualizado_em": "13/12/2026 18:40:00 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,8 +7,8 @@
       "porta": 30557,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_sunset",
-      "modo": "CTF TEAM",
+      "mapa": "ac_venison",
+      "modo": "DM",
       "jogadores": [
         {
           "nick": "FTB|Mcjef",
@@ -56,7 +56,7 @@
       "kills": 3816,
       "deaths": 3270,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T18:38:55.496777-03:00",
+      "ultimo_visto_ts": "2026-12-13T18:40:00.991939-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5078,6 +5078,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:40:00",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_venison."
+    },
+    {
       "hora": "18:29:54",
       "tipo": "server",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
@@ -5271,11 +5276,6 @@
       "hora": "17:34:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie saiu da partida."
-    },
-    {
-      "hora": "17:34:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe saiu da partida."
     }
   ],
   "retroativos_aplicados": [
