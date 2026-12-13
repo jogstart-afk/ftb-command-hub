@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 20:26:55 (BRT)",
+  "atualizado_em": "13/12/2026 20:27:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,11 +16,18 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_desert2",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|Mcjef",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -60,7 +67,7 @@
       "kills": 3816,
       "deaths": 3270,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T18:53:55.550106-03:00",
+      "ultimo_visto_ts": "2026-12-13T20:27:55.266549-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -5090,6 +5097,11 @@
   ],
   "eventos": [
     {
+      "hora": "20:27:55",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef entrou na partida."
+    },
+    {
       "hora": "20:21:56",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO saiu da partida."
@@ -5283,11 +5295,6 @@
       "hora": "19:40:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] victor entrou na partida."
-    },
-    {
-      "hora": "19:08:52",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] mio saiu da partida."
     }
   ],
   "retroativos_aplicados": [
