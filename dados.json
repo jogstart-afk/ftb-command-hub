@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 13:00:53 (BRT)",
+  "atualizado_em": "13/12/2026 13:01:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,22 +27,16 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_africa",
       "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "unarmed",
-          "kills": 3,
-          "deaths": 3,
-          "bandeiras": 9
-        },
-        {
           "nick": "Bikmatochka",
-          "kills": 0,
+          "kills": 1,
           "deaths": 2,
-          "bandeiras": 0
+          "bandeiras": 2
         }
       ],
       "nome": "FURIA TATICA BRASIL - [BR]"
@@ -4202,6 +4196,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Bikmatochka",
+      "kills": 1,
+      "deaths": 2,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-13T13:01:48.145039-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "flash",
       "kills": 1,
       "deaths": 22,
@@ -4826,14 +4828,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Bikmatochka",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T13:00:53.306063-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "mi'",
       "kills": 0,
       "deaths": 2,
@@ -5076,6 +5070,21 @@
   ],
   "eventos": [
     {
+      "hora": "13:01:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed saiu da partida."
+    },
+    {
+      "hora": "13:01:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Bikmatochka pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "13:01:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Bikmatochka fez +1 frag(s) (total: 1)."
+    },
+    {
       "hora": "13:00:53",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] unarmed pontuou +5 bandeira(s)!"
@@ -5259,21 +5268,6 @@
       "hora": "17:32:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +1 frag(s) (total: 9)."
-    },
-    {
-      "hora": "17:32:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +1 frag(s) (total: 13)."
-    },
-    {
-      "hora": "17:32:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +5 frag(s) (total: 27)."
-    },
-    {
-      "hora": "17:32:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +6 frag(s) (total: 36)."
     }
   ],
   "retroativos_aplicados": [
