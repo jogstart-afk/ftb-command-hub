@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 12:59:47 (BRT)",
+  "atualizado_em": "13/12/2026 13:00:53 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -34,14 +34,14 @@
       "jogadores": [
         {
           "nick": "unarmed",
-          "kills": 2,
+          "kills": 3,
           "deaths": 3,
-          "bandeiras": 4
+          "bandeiras": 9
         },
         {
           "nick": "Bikmatochka",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -2554,6 +2554,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 18,
+      "deaths": 44,
+      "bandeiras": 17,
+      "ultimo_visto_ts": "2026-12-13T13:00:53.306063-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "torugo22",
       "kills": 18,
       "deaths": 15,
@@ -2608,14 +2616,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 17,
-      "deaths": 44,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-13T12:59:47.348695-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Barney_IRELAND",
@@ -4650,14 +4650,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Bikmatochka",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T12:59:47.348695-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -4832,6 +4824,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Bikmatochka",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T13:00:53.306063-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "mi'",
@@ -5076,6 +5076,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:00:53",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed pontuou +5 bandeira(s)!"
+    },
+    {
+      "hora": "13:00:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed fez +1 frag(s) (total: 3)."
+    },
+    {
       "hora": "12:59:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] Kafir saiu da partida."
@@ -5264,16 +5274,6 @@
       "hora": "17:32:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +6 frag(s) (total: 36)."
-    },
-    {
-      "hora": "17:31:47",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] $sNaggeD# entrou na partida."
-    },
-    {
-      "hora": "17:31:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +3 frag(s) (total: 8)."
     }
   ],
   "retroativos_aplicados": [
