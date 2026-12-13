@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 12:58:53 (BRT)",
+  "atualizado_em": "13/12/2026 12:59:47 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,27 +27,21 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_africa",
       "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "Kafir",
-          "kills": 2,
-          "deaths": 0,
-          "bandeiras": 1
-        },
-        {
           "nick": "unarmed",
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 3
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 4
         },
         {
           "nick": "Bikmatochka",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -2616,6 +2610,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 17,
+      "deaths": 44,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-13T12:59:47.348695-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Barney_IRELAND",
       "kills": 17,
       "deaths": 57,
@@ -2718,14 +2720,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 15,
-      "deaths": 43,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-13T12:58:53.702783-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Tigercub",
@@ -4658,9 +4652,9 @@
     {
       "nick": "Bikmatochka",
       "kills": 0,
-      "deaths": 0,
+      "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T12:58:53.702783-03:00",
+      "ultimo_visto_ts": "2026-12-13T12:59:47.348695-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5082,6 +5076,21 @@
   ],
   "eventos": [
     {
+      "hora": "12:59:47",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Kafir saiu da partida."
+    },
+    {
+      "hora": "12:59:47",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "12:59:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed fez +2 frag(s) (total: 2)."
+    },
+    {
       "hora": "12:58:53",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] Bikmatochka entrou na partida."
@@ -5265,21 +5274,6 @@
       "hora": "17:31:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +3 frag(s) (total: 8)."
-    },
-    {
-      "hora": "17:31:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] DiamondJoe fez +2 frag(s) (total: 12)."
-    },
-    {
-      "hora": "17:31:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +2 frag(s) (total: 22)."
-    },
-    {
-      "hora": "17:31:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +8 frag(s) (total: 30)."
     }
   ],
   "retroativos_aplicados": [
