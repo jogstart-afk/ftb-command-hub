@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "13/12/2026 08:38:54 (BRT)",
+  "atualizado_em": "13/12/2026 08:39:55 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_elevation",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 4
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -5062,6 +5055,11 @@
   ],
   "eventos": [
     {
+      "hora": "08:39:55",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
+    },
+    {
       "hora": "08:38:54",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +4 bandeira(s)!"
@@ -5255,11 +5253,6 @@
       "hora": "17:30:46",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmedd fez +4 frag(s) (total: 20)."
-    },
-    {
-      "hora": "17:30:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] WhyMad fez +9 frag(s) (total: 22)."
     }
   ],
   "retroativos_aplicados": [
