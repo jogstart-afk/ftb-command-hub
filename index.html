@@ -27,6 +27,15 @@
       flex-wrap: wrap; gap: 14px; padding-bottom: 18px;
       border-bottom: 1px solid var(--border); margin-bottom: 20px;
     }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .audio-box {
+      display: flex; align-items: center; gap: 8px;
+      background: var(--panel); border: 1px solid var(--border);
+      padding: 6px 10px; border-radius: 8px;
+    }
+    .audio-box input[type="range"] {
+      width: 78px; accent-color: var(--accent); cursor: pointer;
+    }
     .brand-wrap { display: flex; align-items: center; gap: 14px; }
     .clan-logo {
       width: 58px; height: 58px; border-radius: 12px; object-fit: cover;
@@ -48,6 +57,13 @@
     }
     button.btn-success {
       background: var(--green); color: #062111;
+    }
+    button.btn-audio {
+      padding: 6px 11px; font-size: 0.8rem;
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+    }
+    button.btn-audio.playing {
+      background: rgba(34, 197, 94, 0.16); color: var(--green); border-color: var(--green);
     }
     .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
@@ -106,7 +122,7 @@
       border-color: var(--accent);
     }
     .rank-scroll-geral {
-      max-height: 752px; /* Cabeçalho + exatamente 20 linhas visíveis */
+      max-height: 752px;
       overflow-y: auto;
       padding-right: 4px;
     }
@@ -167,6 +183,8 @@
   </style>
 </head>
 <body>
+  <audio id="bg-music" src="musica-ftb.mp3" loop preload="auto"></audio>
+
   <div class="container">
     <header>
       <div class="brand-wrap">
@@ -181,7 +199,13 @@
           <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
         </div>
       </div>
-      <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
+      <div class="header-actions">
+        <div class="audio-box" title="Música da plataforma">
+          <button type="button" id="btn-musica" class="btn-audio" onclick="alternarMusica()">♪ Tocar música</button>
+          <input type="range" id="vol-musica" min="0" max="1" step="0.05" value="0.35" oninput="ajustarVolumeMusica(this.value)" title="Volume" />
+        </div>
+        <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
+      </div>
     </header>
 
     <div class="status-bar">
@@ -292,6 +316,7 @@
     let ultimoLogProcessado = [];
     let listaRankGeral = [];
     let listaRankFtb = [];
+    let musicaPausadaPeloUsuario = false;
     const estadoOrdenacao = {
       ftb: { campo: "kills", dir: "desc" },
       geral: { campo: "kills", dir: "desc" },
@@ -305,6 +330,65 @@
 
     function esc(v) {
       return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function atualizarBotaoMusica() {
+      const audio = document.getElementById("bg-music");
+      const btn = document.getElementById("btn-musica");
+      if (!audio || !btn) return;
+      const tocando = !audio.paused;
+      btn.classList.toggle("playing", tocando);
+      btn.textContent = tocando ? "♪ Pausar música" : "♪ Tocar música";
+    }
+
+    async function alternarMusica() {
+      const audio = document.getElementById("bg-music");
+      if (!audio) return;
+      if (audio.paused) {
+        musicaPausadaPeloUsuario = false;
+        audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
+        try {
+          await audio.play();
+        } catch (e) {
+          console.warn("Não foi possível reproduzir o áudio:", e);
+        }
+      } else {
+        musicaPausadaPeloUsuario = true;
+        audio.pause();
+      }
+      atualizarBotaoMusica();
+    }
+
+    function ajustarVolumeMusica(val) {
+      const audio = document.getElementById("bg-music");
+      if (audio) audio.volume = Number(val);
+    }
+
+    function configurarInicioNaPrimeiraInteracao() {
+      const audio = document.getElementById("bg-music");
+      if (!audio) return;
+
+      const tentarIniciar = async (ev) => {
+        if (ev && ev.target && ev.target.closest && ev.target.closest("#btn-musica")) {
+          return;
+        }
+        if (!musicaPausadaPeloUsuario && audio.paused) {
+          audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
+          try {
+            await audio.play();
+            atualizarBotaoMusica();
+          } catch (e) {}
+        }
+        removerOuvintes();
+      };
+
+      const removerOuvintes = () => {
+        document.removeEventListener("pointerdown", tentarIniciar);
+        document.removeEventListener("keydown", tentarIniciar);
+      };
+
+      document.addEventListener("pointerdown", tentarIniciar, { passive: true });
+      document.addEventListener("keydown", tentarIniciar, { passive: true });
     }
 
     function aplicarRenomeioNick(nick) {
@@ -370,7 +454,6 @@
         const va = valorMetricas(a, campo);
         const vb = valorMetricas(b, campo);
         if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
-        // Desempate padrão: mais kills, mais flags, menos deaths
         return (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
       });
     }
@@ -801,6 +884,10 @@
       document.getElementById("preview-cor").innerHTML = html;
     }
 
+    document.getElementById("bg-music").addEventListener("play", atualizarBotaoMusica);
+    document.getElementById("bg-music").addEventListener("pause", atualizarBotaoMusica);
+
+    configurarInicioNaPrimeiraInteracao();
     atualizarPreviewCor();
     carregarDados();
     setInterval(() => {
