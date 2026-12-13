@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 18:40:00 (BRT)",
+  "atualizado_em": "13/12/2026 18:40:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -31,13 +31,13 @@
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
-      "status": "offline",
+      "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
@@ -56,7 +56,7 @@
       "kills": 3816,
       "deaths": 3270,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T18:40:00.991939-03:00",
+      "ultimo_visto_ts": "2026-12-13T18:40:55.983558-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5078,6 +5078,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:40:55",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
+    {
       "hora": "18:40:00",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_venison."
@@ -5271,11 +5276,6 @@
       "hora": "17:35:46",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Trip saiu da partida."
-    },
-    {
-      "hora": "17:34:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie saiu da partida."
     }
   ],
   "retroativos_aplicados": [
