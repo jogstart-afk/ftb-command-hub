@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 12:54:18 (BRT)",
+  "atualizado_em": "14/12/2026 12:55:18 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,7 +12,7 @@
       "jogadores": [
         {
           "nick": "unarmed",
-          "kills": 3,
+          "kills": 5,
           "deaths": 0,
           "bandeiras": 0
         },
@@ -25,7 +25,7 @@
         {
           "nick": "xilinx",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 4,
           "bandeiras": 0
         }
       ],
@@ -1499,6 +1499,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 65,
+      "deaths": 156,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-14T12:55:18.109973-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "hot_gril",
       "kills": 65,
       "deaths": 52,
@@ -1529,14 +1537,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 63,
-      "deaths": 156,
-      "bandeiras": 24,
-      "ultimo_visto_ts": "2026-12-14T12:54:18.054076-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "barbarossa",
@@ -3599,7 +3599,7 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T12:54:18.054076-03:00",
+      "ultimo_visto_ts": "2026-12-14T12:55:18.109973-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5147,14 +5147,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "xilinx",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T12:54:18.054076-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "mi'",
       "kills": 0,
       "deaths": 2,
@@ -5283,6 +5275,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 0,
+      "deaths": 4,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T12:55:18.109973-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Young",
       "kills": 0,
       "deaths": 4,
@@ -5396,6 +5396,11 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:55:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +2 frag(s) (total: 5)."
+    },
     {
       "hora": "12:54:18",
       "tipo": "frag",
@@ -5590,11 +5595,6 @@
       "hora": "04:08:08",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +5 frag(s) (total: 12)."
-    },
-    {
-      "hora": "04:07:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +1 frag(s) (total: 7)."
     }
   ],
   "retroativos_aplicados": [
