@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 22:07:49 (BRT)",
+  "atualizado_em": "13/12/2026 22:08:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -45,32 +45,32 @@
       "jogadores": [
         {
           "nick": "TiAg0",
-          "kills": 22,
-          "deaths": 10,
-          "bandeiras": 1
-        },
-        {
-          "nick": "ezpz",
-          "kills": 20,
+          "kills": 27,
           "deaths": 12,
           "bandeiras": 1
         },
         {
+          "nick": "ezpz",
+          "kills": 24,
+          "deaths": 14,
+          "bandeiras": 1
+        },
+        {
           "nick": "ForzaHorizon",
-          "kills": 11,
-          "deaths": 17,
-          "bandeiras": 0
+          "kills": 14,
+          "deaths": 20,
+          "bandeiras": 1
         },
         {
           "nick": "MadMacMan",
           "kills": 9,
-          "deaths": 10,
+          "deaths": 13,
           "bandeiras": 0
         },
         {
           "nick": "aaa",
-          "kills": 3,
-          "deaths": 13,
+          "kills": 4,
+          "deaths": 16,
           "bandeiras": 1
         }
       ],
@@ -168,18 +168,18 @@
     },
     {
       "nick": "TiAg0",
-      "kills": 929,
-      "deaths": 423,
+      "kills": 934,
+      "deaths": 425,
       "bandeiras": 53,
-      "ultimo_visto_ts": "2026-12-13T22:07:49.559472-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ezpz",
-      "kills": 900,
-      "deaths": 399,
+      "kills": 904,
+      "deaths": 401,
       "bandeiras": 54,
-      "ultimo_visto_ts": "2026-12-13T22:07:49.559472-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1303,6 +1303,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 79,
+      "deaths": 148,
+      "bandeiras": 13,
+      "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Joppa",
       "kills": 79,
       "deaths": 50,
@@ -1325,14 +1333,6 @@
       "bandeiras": 15,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 78,
-      "deaths": 145,
-      "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-13T22:07:49.559472-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "matageys",
@@ -2511,6 +2511,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ForzaHorizon",
+      "kills": 21,
+      "deaths": 30,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Henk",
       "kills": 21,
       "deaths": 37,
@@ -2612,14 +2620,6 @@
       "deaths": 44,
       "bandeiras": 17,
       "ultimo_visto_ts": "2026-12-13T13:00:53.306063-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ForzaHorizon",
-      "kills": 18,
-      "deaths": 27,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-13T22:07:49.559472-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3137,9 +3137,9 @@
     {
       "nick": "MadMacMan",
       "kills": 9,
-      "deaths": 11,
+      "deaths": 14,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T22:07:49.559472-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5185,6 +5185,31 @@
   ],
   "eventos": [
     {
+      "hora": "22:08:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +1 frag(s) (total: 4)."
+    },
+    {
+      "hora": "22:08:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ForzaHorizon pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:08:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ForzaHorizon fez +3 frag(s) (total: 14)."
+    },
+    {
+      "hora": "22:08:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +4 frag(s) (total: 24)."
+    },
+    {
+      "hora": "22:08:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +5 frag(s) (total: 27)."
+    },
+    {
       "hora": "22:07:49",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +1 frag(s) (total: 3)."
@@ -5358,31 +5383,6 @@
       "hora": "22:02:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] MadMacMan fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "22:02:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ForzaHorizon fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "22:02:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] eveready pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:02:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] eveready fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "22:02:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +5 frag(s) (total: 5)."
-    },
-    {
-      "hora": "22:02:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +5 frag(s) (total: 5)."
     }
   ],
   "retroativos_aplicados": [
