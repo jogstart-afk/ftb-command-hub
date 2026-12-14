@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 23:03:48 (BRT)",
+  "atualizado_em": "13/12/2026 23:04:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,33 +38,39 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_depot",
       "modo": "DM",
       "jogadores": [
         {
-          "nick": "NOh@CK",
+          "nick": "Cranium",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Juan.Moreira",
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        {
+          "nick": "aaa",
           "kills": 1,
           "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|CAMILO",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Juan.Moreira",
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -74,10 +80,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6740,
-      "deaths": 4606,
+      "kills": 6741,
+      "deaths": 4607,
       "bandeiras": 597,
-      "ultimo_visto_ts": "2026-12-13T23:03:48.352382-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:04:48.492606-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -117,7 +123,7 @@
       "kills": 1366,
       "deaths": 1525,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T23:03:48.352382-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:04:48.492606-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1177,6 +1183,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 91,
+      "deaths": 201,
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-13T23:04:48.492606-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "3K0M4",
       "kills": 91,
       "deaths": 125,
@@ -1191,14 +1205,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 90,
-      "deaths": 201,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-13T23:01:56.632697-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Mocium_Pan",
@@ -1689,6 +1695,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 52,
+      "deaths": 96,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-13T23:04:48.492606-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Lecarpla",
       "kills": 51,
       "deaths": 69,
@@ -1726,14 +1740,6 @@
       "deaths": 70,
       "bandeiras": 6,
       "ultimo_visto_ts": "2026-12-13T22:47:48.487357-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 50,
-      "deaths": 94,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-13T23:03:48.352382-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4097,6 +4103,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Cranium",
+      "kills": 2,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T23:04:48.492606-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "zaki",
       "kills": 2,
       "deaths": 3,
@@ -5195,6 +5209,31 @@
   ],
   "eventos": [
     {
+      "hora": "23:04:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK saiu da partida."
+    },
+    {
+      "hora": "23:04:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "23:04:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aaa entrou na partida."
+    },
+    {
+      "hora": "23:04:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "23:04:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Cranium entrou na partida."
+    },
+    {
       "hora": "23:03:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] Laggin'andHell saiu da partida."
@@ -5368,31 +5407,6 @@
       "hora": "22:58:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK fez +1 frag(s) (total: 20)."
-    },
-    {
-      "hora": "22:58:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:58:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +5 frag(s) (total: 32)."
-    },
-    {
-      "hora": "22:58:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +4 frag(s) (total: 38)."
-    },
-    {
-      "hora": "22:58:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +5 frag(s) (total: 46)."
-    },
-    {
-      "hora": "22:57:48",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] aaa saiu da partida."
     }
   ],
   "retroativos_aplicados": [
