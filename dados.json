@@ -1,24 +1,18 @@
 {
-  "atualizado_em": "14/12/2026 03:04:01 (BRT)",
+  "atualizado_em": "14/12/2026 03:05:01 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 5,
+      "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_mines",
-      "modo": "TOSOK TEAM",
+      "mapa": "ac_depot",
+      "modo": "PF",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 4,
-          "deaths": 4,
-          "bandeiras": 6
-        },
-        {
-          "nick": "Dope",
-          "kills": 0,
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0
         },
@@ -26,6 +20,12 @@
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Dope",
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -95,7 +95,7 @@
       "kills": 1631,
       "deaths": 1794,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:04:01.866843-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:05:01.137610-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -356,10 +356,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 467,
+      "kills": 468,
       "deaths": 262,
       "bandeiras": 102,
-      "ultimo_visto_ts": "2026-12-14T03:04:01.866843-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:05:01.137610-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4853,9 +4853,9 @@
     {
       "nick": "Dope",
       "kills": 0,
-      "deaths": 0,
+      "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T03:04:01.866843-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:05:01.137610-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5301,6 +5301,11 @@
   ],
   "eventos": [
     {
+      "hora": "03:05:01",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_depot."
+    },
+    {
       "hora": "03:03:01",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dope entrou na partida."
@@ -5494,11 +5499,6 @@
       "hora": "02:37:01",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:37:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 21)."
     }
   ],
   "retroativos_aplicados": [
