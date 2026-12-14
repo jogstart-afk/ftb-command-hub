@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 04:16:02 (BRT)",
+  "atualizado_em": "14/12/2026 04:17:02 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_desert3",
       "modo": "PF",
@@ -14,13 +14,7 @@
           "nick": "HeadBuster",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 3
-        },
-        {
-          "nick": "FTB|M4Tr!X",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 5
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -1624,8 +1618,8 @@
       "nick": "HeadBuster",
       "kills": 57,
       "deaths": 80,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-14T04:16:02.384921-03:00",
+      "bandeiras": 18,
+      "ultimo_visto_ts": "2026-12-14T04:17:02.213295-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5343,6 +5337,16 @@
   ],
   "eventos": [
     {
+      "hora": "04:17:02",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "04:17:02",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +2 bandeira(s)!"
+    },
+    {
       "hora": "04:16:02",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart saiu da partida."
@@ -5531,16 +5535,6 @@
       "hora": "03:43:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "03:42:07",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster entrou na partida."
-    },
-    {
-      "hora": "03:42:07",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_gothic."
     }
   ],
   "retroativos_aplicados": [
