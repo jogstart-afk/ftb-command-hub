@@ -1,27 +1,15 @@
 {
-  "atualizado_em": "14/12/2026 03:48:01 (BRT)",
+  "atualizado_em": "14/12/2026 03:49:01 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_gothic",
-      "modo": "PF",
+      "mapa": "ac_douze",
+      "modo": "DM",
       "jogadores": [
-        {
-          "nick": "HeadBuster",
-          "kills": 6,
-          "deaths": 4,
-          "bandeiras": 3
-        },
-        {
-          "nick": "ace",
-          "kills": 4,
-          "deaths": 10,
-          "bandeiras": 1
-        },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
@@ -30,6 +18,12 @@
         },
         {
           "nick": "TrueHeart",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "HeadBuster",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -101,7 +95,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:48:01.529266-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:49:01.158622-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -325,7 +319,7 @@
       "kills": 518,
       "deaths": 275,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:48:01.529266-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:49:01.158622-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1765,7 +1759,7 @@
       "kills": 50,
       "deaths": 68,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-14T03:48:01.529266-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:49:01.158622-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5347,6 +5341,16 @@
   ],
   "eventos": [
     {
+      "hora": "03:49:01",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace saiu da partida."
+    },
+    {
+      "hora": "03:49:01",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
+    },
+    {
       "hora": "03:48:01",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace pontuou +1 bandeira(s)!"
@@ -5535,16 +5539,6 @@
       "hora": "03:35:03",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +2 frag(s) (total: 10)."
-    },
-    {
-      "hora": "03:34:00",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:34:00",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
