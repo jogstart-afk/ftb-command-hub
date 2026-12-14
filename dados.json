@@ -1,25 +1,31 @@
 {
-  "atualizado_em": "14/12/2026 12:57:19 (BRT)",
+  "atualizado_em": "14/12/2026 12:58:22 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_alcove",
       "modo": "DM",
       "jogadores": [
         {
           "nick": "ace",
+          "kills": 2,
+          "deaths": 5,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Castiel",
           "kills": 1,
-          "deaths": 4,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "xilinx",
-          "kills": 0,
-          "deaths": 7,
+          "kills": 1,
+          "deaths": 9,
           "bandeiras": 0
         }
       ],
@@ -2621,6 +2627,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Castiel",
+      "kills": 20,
+      "deaths": 43,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-14T12:58:22.099226-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Ruan:/",
       "kills": 20,
       "deaths": 41,
@@ -2633,14 +2647,6 @@
       "kills": 20,
       "deaths": 14,
       "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Castiel",
-      "kills": 19,
-      "deaths": 43,
-      "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3357,6 +3363,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 7,
+      "deaths": 15,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T12:58:22.099226-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "|40+|xD-Max-99",
       "kills": 7,
       "deaths": 3,
@@ -3475,14 +3489,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 6,
-      "deaths": 14,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T12:57:19.778346-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "beratkral31",
@@ -4669,6 +4675,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 1,
+      "deaths": 9,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T12:58:22.099226-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Nick",
       "kills": 1,
       "deaths": 10,
@@ -5325,14 +5339,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "xilinx",
-      "kills": 0,
-      "deaths": 7,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T12:57:19.778346-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "asasas",
       "kills": 0,
       "deaths": 8,
@@ -5390,6 +5396,21 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:58:22",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "12:58:22",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Castiel entrou na partida."
+    },
+    {
+      "hora": "12:58:22",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 2)."
+    },
     {
       "hora": "12:57:19",
       "tipo": "saida",
@@ -5574,21 +5595,6 @@
       "hora": "04:11:02",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "04:10:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "04:10:01",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_lotus."
-    },
-    {
-      "hora": "04:09:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 5)."
     }
   ],
   "retroativos_aplicados": [
