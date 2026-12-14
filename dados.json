@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:16:32 (BRT)",
+  "atualizado_em": "13/12/2026 21:17:24 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -23,21 +23,21 @@
       "jogadores": [
         {
           "nick": "FTB|CAMILO",
-          "kills": 13,
+          "kills": 15,
           "deaths": 8,
           "bandeiras": 1
         },
         {
           "nick": "FTB|Mcjef",
           "kills": 8,
-          "deaths": 8,
+          "deaths": 9,
           "bandeiras": 1
         },
         {
           "nick": "aaa",
           "kills": 3,
-          "deaths": 7,
-          "bandeiras": 0
+          "deaths": 8,
+          "bandeiras": 2
         },
         {
           "nick": "FTB|M4Tr!X",
@@ -80,18 +80,18 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6588,
+      "kills": 6590,
       "deaths": 4477,
       "bandeiras": 585,
-      "ultimo_visto_ts": "2026-12-13T21:16:32.525932-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:17:24.890766-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "FTB|Mcjef",
       "kills": 3865,
-      "deaths": 3313,
+      "deaths": 3314,
       "bandeiras": 178,
-      "ultimo_visto_ts": "2026-12-13T21:16:32.525932-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:17:24.890766-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -123,7 +123,7 @@
       "kills": 1349,
       "deaths": 1502,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T21:16:32.525932-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:17:24.890766-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -259,7 +259,7 @@
       "kills": 633,
       "deaths": 1090,
       "bandeiras": 87,
-      "ultimo_visto_ts": "2026-12-13T21:16:32.525932-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:17:24.890766-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -2431,6 +2431,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 23,
+      "deaths": 48,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-13T21:17:24.890766-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
       "nick": "santimda",
       "kills": 23,
       "deaths": 30,
@@ -2445,14 +2453,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 23,
-      "deaths": 47,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:16:32.525932-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "NarizdeBatata",
@@ -5137,6 +5137,16 @@
   ],
   "eventos": [
     {
+      "hora": "21:17:24",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "21:17:24",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO fez +2 frag(s) (total: 15)."
+    },
+    {
       "hora": "21:16:32",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] MCNNM|ElviS entrou na partida."
@@ -5325,16 +5335,6 @@
       "hora": "21:08:16",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef fez +6 frag(s) (total: 22)."
-    },
-    {
-      "hora": "21:08:16",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO fez +7 frag(s) (total: 23)."
-    },
-    {
-      "hora": "21:07:15",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon entrou na partida."
     }
   ],
   "retroativos_aplicados": [
