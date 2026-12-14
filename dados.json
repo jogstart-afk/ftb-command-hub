@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 13:09:18 (BRT)",
+  "atualizado_em": "14/12/2026 13:10:16 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,14 +12,14 @@
       "jogadores": [
         {
           "nick": "ace",
-          "kills": 9,
-          "deaths": 9,
+          "kills": 10,
+          "deaths": 12,
           "bandeiras": 2
         },
         {
           "nick": "xilinx",
-          "kills": 7,
-          "deaths": 6,
+          "kills": 10,
+          "deaths": 7,
           "bandeiras": 0
         }
       ],
@@ -2629,6 +2629,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 20,
+      "deaths": 28,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-14T13:10:16.678212-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Ruan:/",
       "kills": 20,
       "deaths": 41,
@@ -2643,14 +2651,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 19,
-      "deaths": 25,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-14T13:09:18.953334-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "zetaN",
@@ -3005,6 +3005,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 12,
+      "deaths": 19,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T13:10:16.678212-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "MERMAUM",
       "kills": 12,
       "deaths": 29,
@@ -3211,14 +3219,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "xilinx",
-      "kills": 9,
-      "deaths": 18,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:09:18.953334-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Plasto",
@@ -5399,6 +5399,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:10:16",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +3 frag(s) (total: 10)."
+    },
+    {
+      "hora": "13:10:16",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 10)."
+    },
+    {
       "hora": "13:09:18",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +3 frag(s) (total: 7)."
@@ -5587,16 +5597,6 @@
       "hora": "09:11:04",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [UK]] elias saiu da partida."
-    },
-    {
-      "hora": "09:10:04",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [UK]] elias pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "09:09:04",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] elias entrou na partida."
     }
   ],
   "retroativos_aplicados": [
