@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 01:30:49 (BRT)",
+  "atualizado_em": "14/12/2026 01:31:50 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,29 +7,29 @@
       "porta": 30557,
       "jogadores_online": 4,
       "jogadores_max": 16,
-      "mapa": "ac_snow",
-      "modo": "DM",
+      "mapa": "ac_desert3",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "TrueHeart",
-          "kills": 26,
-          "deaths": 17,
+          "nick": "gav",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 17,
-          "deaths": 28,
-          "bandeiras": 0
-        },
-        {
-          "nick": "gav",
-          "kills": 4,
-          "deaths": 2,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "SoF.Joga.01",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "TrueHeart",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -101,7 +101,7 @@
       "kills": 1621,
       "deaths": 1771,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T01:30:49.815099-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:31:50.079934-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -349,7 +349,7 @@
       "kills": 472,
       "deaths": 320,
       "bandeiras": 35,
-      "ultimo_visto_ts": "2026-12-14T01:30:49.815099-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:31:50.079934-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -485,7 +485,7 @@
       "kills": 342,
       "deaths": 189,
       "bandeiras": 61,
-      "ultimo_visto_ts": "2026-12-14T01:30:49.815099-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:31:50.079934-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1989,7 +1989,7 @@
       "kills": 39,
       "deaths": 68,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-14T01:30:49.815099-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:31:50.079934-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5275,6 +5275,11 @@
   ],
   "eventos": [
     {
+      "hora": "01:31:50",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_desert3."
+    },
+    {
       "hora": "01:30:49",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 entrou na partida."
@@ -5468,11 +5473,6 @@
       "hora": "01:13:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "01:13:47",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +3 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
