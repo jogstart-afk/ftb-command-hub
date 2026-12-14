@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 03:33:02 (BRT)",
+  "atualizado_em": "14/12/2026 03:34:00 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,21 +11,27 @@
       "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "Dope",
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 3
-        },
-        {
           "nick": "Dark",
-          "kills": 2,
-          "deaths": 2,
+          "kills": 8,
+          "deaths": 3,
           "bandeiras": 0
         },
         {
+          "nick": "Dope",
+          "kills": 4,
+          "deaths": 5,
+          "bandeiras": 3
+        },
+        {
           "nick": "SpAzZ",
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 1
+        },
+        {
+          "nick": "unarmed",
           "kills": 1,
-          "deaths": 1,
+          "deaths": 4,
           "bandeiras": 1
         },
         {
@@ -38,12 +44,6 @@
           "nick": "TrueHeart",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -113,7 +113,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:33:02.450060-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:34:00.991493-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -337,7 +337,7 @@
       "kills": 518,
       "deaths": 275,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:33:02.450060-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:34:00.991493-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1606,10 +1606,10 @@
     },
     {
       "nick": "unarmed",
-      "kills": 59,
-      "deaths": 151,
-      "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-14T03:33:02.450060-03:00",
+      "kills": 60,
+      "deaths": 154,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-14T03:34:00.991493-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2157,6 +2157,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Dark",
+      "kills": 33,
+      "deaths": 21,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-14T03:34:00.991493-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "emperawr",
       "kills": 33,
       "deaths": 106,
@@ -2373,14 +2381,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Dark",
-      "kills": 27,
-      "deaths": 20,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-14T03:33:02.450060-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "Black.Lotus",
       "kills": 27,
       "deaths": 42,
@@ -2437,6 +2437,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Dope",
+      "kills": 25,
+      "deaths": 42,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-14T03:34:00.991493-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Enemy",
       "kills": 25,
       "deaths": 46,
@@ -2483,14 +2491,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Dope",
-      "kills": 24,
-      "deaths": 39,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T03:33:02.450060-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "3geri",
@@ -2677,6 +2677,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "SpAzZ",
+      "kills": 18,
+      "deaths": 25,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-14T03:34:00.991493-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "torugo22",
       "kills": 18,
       "deaths": 15,
@@ -2731,14 +2739,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "SpAzZ",
-      "kills": 17,
-      "deaths": 23,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-14T03:33:02.450060-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Barney_IRELAND",
@@ -5351,6 +5351,31 @@
   ],
   "eventos": [
     {
+      "hora": "03:34:00",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "03:34:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "03:34:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ fez +1 frag(s) (total: 2)."
+    },
+    {
+      "hora": "03:34:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +1 frag(s) (total: 4)."
+    },
+    {
+      "hora": "03:34:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +6 frag(s) (total: 8)."
+    },
+    {
       "hora": "03:33:02",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
@@ -5522,31 +5547,6 @@
     },
     {
       "hora": "03:25:02",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dark pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:25:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +3 frag(s) (total: 13)."
-    },
-    {
-      "hora": "03:24:07",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
-    },
-    {
-      "hora": "03:24:07",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +1 frag(s) (total: 7)."
-    },
-    {
-      "hora": "03:24:07",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ fez +1 frag(s) (total: 7)."
-    },
-    {
-      "hora": "03:24:07",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dark pontuou +1 bandeira(s)!"
     }
