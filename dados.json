@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 12:55:18 (BRT)",
+  "atualizado_em": "14/12/2026 12:56:17 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "unarmed",
-          "kills": 5,
-          "deaths": 0,
+          "kills": 11,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "ace",
-          "kills": 0,
-          "deaths": 1,
+          "kills": 1,
+          "deaths": 4,
           "bandeiras": 0
         },
         {
           "nick": "xilinx",
           "kills": 0,
-          "deaths": 4,
+          "deaths": 7,
           "bandeiras": 0
         }
       ],
@@ -1427,6 +1427,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 71,
+      "deaths": 157,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-14T12:56:17.393182-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Juan.Moreira",
       "kills": 71,
       "deaths": 111,
@@ -1497,14 +1505,6 @@
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 65,
-      "deaths": 156,
-      "bandeiras": 24,
-      "ultimo_visto_ts": "2026-12-14T12:55:18.109973-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "hot_gril",
@@ -3483,6 +3483,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 6,
+      "deaths": 14,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T12:56:17.393182-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "beratkral31",
       "kills": 6,
       "deaths": 31,
@@ -3593,14 +3601,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 5,
-      "deaths": 11,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T12:55:18.109973-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Cleitin",
@@ -5275,14 +5275,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "xilinx",
-      "kills": 0,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T12:55:18.109973-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "Young",
       "kills": 0,
       "deaths": 4,
@@ -5337,6 +5329,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "xilinx",
+      "kills": 0,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T12:56:17.393182-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "asasas",
@@ -5396,6 +5396,16 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:56:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "12:56:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +6 frag(s) (total: 11)."
+    },
     {
       "hora": "12:55:18",
       "tipo": "frag",
@@ -5585,16 +5595,6 @@
       "hora": "04:09:02",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 15)."
-    },
-    {
-      "hora": "04:08:08",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "04:08:08",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +5 frag(s) (total: 12)."
     }
   ],
   "retroativos_aplicados": [
