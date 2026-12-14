@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 00:04:47 (BRT)",
+  "atualizado_em": "14/12/2026 00:05:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,32 +12,32 @@
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 25,
-          "deaths": 12,
+          "kills": 30,
+          "deaths": 14,
           "bandeiras": 2
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 19,
-          "deaths": 18,
+          "deaths": 20,
           "bandeiras": 0
+        },
+        {
+          "nick": "aaa",
+          "kills": 12,
+          "deaths": 18,
+          "bandeiras": 3
         },
         {
           "nick": "NOh@CK",
           "kills": 12,
-          "deaths": 14,
-          "bandeiras": 1
-        },
-        {
-          "nick": "aaa",
-          "kills": 10,
           "deaths": 15,
-          "bandeiras": 2
+          "bandeiras": 1
         },
         {
           "nick": "Friend_0f_P",
           "kills": 3,
-          "deaths": 18,
+          "deaths": 19,
           "bandeiras": 0
         }
       ],
@@ -113,9 +113,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1481,
-      "deaths": 1603,
+      "deaths": 1605,
       "bandeiras": 92,
-      "ultimo_visto_ts": "2026-12-14T00:04:47.669935-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:05:48.795975-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -305,9 +305,9 @@
     {
       "nick": "Friend_0f_P",
       "kills": 567,
-      "deaths": 1205,
+      "deaths": 1206,
       "bandeiras": 45,
-      "ultimo_visto_ts": "2026-12-14T00:04:47.669935-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:05:48.795975-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -401,9 +401,9 @@
     {
       "nick": "NOh@CK",
       "kills": 417,
-      "deaths": 422,
+      "deaths": 423,
       "bandeiras": 32,
-      "ultimo_visto_ts": "2026-12-14T00:04:47.669935-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:05:48.795975-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -871,20 +871,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 147,
+      "deaths": 268,
+      "bandeiras": 21,
+      "ultimo_visto_ts": "2026-12-14T00:05:48.795975-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Atrimos",
       "kills": 146,
       "deaths": 116,
       "bandeiras": 14,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 145,
-      "deaths": 265,
-      "bandeiras": 20,
-      "ultimo_visto_ts": "2026-12-14T00:04:47.669935-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "NoobsHunter",
@@ -951,6 +951,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TrueHeart",
+      "kills": 123,
+      "deaths": 100,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-14T00:05:48.795975-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "REUS",
       "kills": 123,
       "deaths": 80,
@@ -981,14 +989,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 118,
-      "deaths": 98,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-14T00:04:47.669935-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "sniper_br",
@@ -5241,6 +5241,21 @@
   ],
   "eventos": [
     {
+      "hora": "00:05:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:05:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +2 frag(s) (total: 12)."
+    },
+    {
+      "hora": "00:05:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +5 frag(s) (total: 30)."
+    },
+    {
       "hora": "00:04:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +2 frag(s) (total: 3)."
@@ -5424,21 +5439,6 @@
       "hora": "23:58:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "23:58:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "23:58:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] NOh@CK fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "23:58:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +3 frag(s) (total: 6)."
     }
   ],
   "retroativos_aplicados": [
