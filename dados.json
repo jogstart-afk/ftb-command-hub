@@ -1,15 +1,22 @@
 {
-  "atualizado_em": "14/12/2026 18:39:16 (BRT)",
+  "atualizado_em": "14/12/2026 18:40:17 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_ingress",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "ander",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -4936,6 +4943,14 @@
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
+      "nick": "ander",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T18:40:17.132434-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "kayo",
       "kills": 0,
       "deaths": 1,
@@ -5386,6 +5401,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:40:17",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ander entrou na partida."
+    },
+    {
       "hora": "17:17:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO saiu da partida."
@@ -5579,11 +5599,6 @@
       "hora": "13:03:25",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas saiu da partida."
-    },
-    {
-      "hora": "13:02:17",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
