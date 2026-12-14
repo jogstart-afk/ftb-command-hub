@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 02:54:01 (BRT)",
+  "atualizado_em": "14/12/2026 02:55:06 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,31 +7,31 @@
       "porta": 30557,
       "jogadores_online": 4,
       "jogadores_max": 16,
-      "mapa": "ac_arctic",
-      "modo": "TDM",
+      "mapa": "ac_mines",
+      "modo": "TOSOK TEAM",
       "jogadores": [
         {
-          "nick": "HeadBuster",
-          "kills": 9,
-          "deaths": 13,
-          "bandeiras": 0
+          "nick": "ZZ|Bloodsport",
+          "kills": 3,
+          "deaths": 0,
+          "bandeiras": 1
         },
         {
           "nick": "TrueHeart",
-          "kills": 6,
-          "deaths": 3,
-          "bandeiras": 0
-        },
-        {
-          "nick": "ZZ|Bloodsport",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 2
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "HeadBuster",
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -101,7 +101,7 @@
       "kills": 1631,
       "deaths": 1794,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T02:54:01.089586-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:55:06.425983-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -370,10 +370,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 463,
-      "deaths": 258,
-      "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-14T02:54:01.089586-03:00",
+      "kills": 464,
+      "deaths": 260,
+      "bandeiras": 98,
+      "ultimo_visto_ts": "2026-12-14T02:55:06.425983-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1289,6 +1289,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|Bloodsport",
+      "kills": 82,
+      "deaths": 53,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T02:55:06.425983-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Teamlicker",
       "kills": 82,
       "deaths": 83,
@@ -1327,14 +1335,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ZZ|Bloodsport",
-      "kills": 79,
-      "deaths": 53,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T02:54:01.089586-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "PreVacationJoe",
@@ -1915,9 +1915,9 @@
     {
       "nick": "HeadBuster",
       "kills": 43,
-      "deaths": 61,
+      "deaths": 62,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T02:54:01.089586-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:55:06.425983-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5299,6 +5299,26 @@
   ],
   "eventos": [
     {
+      "hora": "02:55:06",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "02:55:06",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|Bloodsport pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "02:55:06",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|Bloodsport fez +3 frag(s) (total: 3)."
+    },
+    {
+      "hora": "02:55:06",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_mines."
+    },
+    {
       "hora": "02:54:01",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|Bloodsport entrou na partida."
@@ -5477,26 +5497,6 @@
       "hora": "02:33:02",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:33:02",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:32:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 15)."
-    },
-    {
-      "hora": "02:32:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "02:31:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 14)."
     }
   ],
   "retroativos_aplicados": [
