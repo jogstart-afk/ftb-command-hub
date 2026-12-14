@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 13:04:16 (BRT)",
+  "atualizado_em": "14/12/2026 13:05:17 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,21 +11,21 @@
       "modo": "PF",
       "jogadores": [
         {
+          "nick": "ace",
+          "kills": 3,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        {
           "nick": "xilinx",
-          "kills": 1,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "Dope",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "ace",
-          "kills": 0,
-          "deaths": 3,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -2013,9 +2013,9 @@
     {
       "nick": "Dope",
       "kills": 39,
-      "deaths": 53,
+      "deaths": 55,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-14T13:04:16.849307-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:05:17.782110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2931,6 +2931,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 13,
+      "deaths": 20,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T13:05:17.782110-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "anoo9788",
       "kills": 13,
       "deaths": 7,
@@ -3073,14 +3081,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 10,
-      "deaths": 19,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T13:04:16.849307-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Avacaiadota/t",
@@ -3971,6 +3971,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 4,
+      "deaths": 13,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T13:05:17.782110-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "DieZecke",
       "kills": 4,
       "deaths": 14,
@@ -4097,14 +4105,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "xilinx",
-      "kills": 3,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:04:16.849307-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "k4k4",
@@ -5405,6 +5405,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:05:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 2)."
+    },
+    {
+      "hora": "13:05:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +3 frag(s) (total: 3)."
+    },
+    {
       "hora": "13:04:16",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dope entrou na partida."
@@ -5593,16 +5603,6 @@
       "hora": "04:26:09",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] gagaalla saiu da partida."
-    },
-    {
-      "hora": "04:25:02",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] hadotaker saiu da partida."
-    },
-    {
-      "hora": "04:25:02",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] gagaalla entrou na partida."
     }
   ],
   "retroativos_aplicados": [
