@@ -1,31 +1,37 @@
 {
-  "atualizado_em": "13/12/2026 23:33:49 (BRT)",
+  "atualizado_em": "13/12/2026 23:34:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 7,
-          "deaths": 4,
-          "bandeiras": 4
+          "kills": 11,
+          "deaths": 5,
+          "bandeiras": 6
         },
         {
           "nick": "Friend_0f_P",
-          "kills": 3,
-          "deaths": 5,
+          "kills": 6,
+          "deaths": 7,
           "bandeiras": 2
         },
         {
+          "nick": "vkpzin",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        {
           "nick": "aaa",
-          "kills": 0,
-          "deaths": 2,
+          "kills": 1,
+          "deaths": 7,
           "bandeiras": 0
         }
       ],
@@ -100,10 +106,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1412,
-      "deaths": 1542,
-      "bandeiras": 86,
-      "ultimo_visto_ts": "2026-12-13T23:33:49.952338-03:00",
+      "kills": 1416,
+      "deaths": 1543,
+      "bandeiras": 88,
+      "ultimo_visto_ts": "2026-12-13T23:34:47.807551-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -292,10 +298,10 @@
     },
     {
       "nick": "Friend_0f_P",
-      "kills": 538,
-      "deaths": 1155,
+      "kills": 541,
+      "deaths": 1157,
       "bandeiras": 37,
-      "ultimo_visto_ts": "2026-12-13T23:33:49.952338-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:34:47.807551-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1020,10 +1026,10 @@
     },
     {
       "nick": "aaa",
-      "kills": 109,
-      "deaths": 217,
+      "kills": 110,
+      "deaths": 222,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-13T23:33:49.952338-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:34:47.807551-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3443,6 +3449,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "vkpzin",
+      "kills": 6,
+      "deaths": 15,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T23:34:47.807551-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "getrektnoobz69",
       "kills": 6,
       "deaths": 18,
@@ -3881,14 +3895,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "vkpzin",
-      "kills": 4,
-      "deaths": 14,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T23:26:49.330090-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "SlyTheEmpaler",
@@ -5205,6 +5211,31 @@
   ],
   "eventos": [
     {
+      "hora": "23:34:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "23:34:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] vkpzin entrou na partida."
+    },
+    {
+      "hora": "23:34:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +3 frag(s) (total: 6)."
+    },
+    {
+      "hora": "23:34:47",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "23:34:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +4 frag(s) (total: 11)."
+    },
+    {
       "hora": "23:33:49",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +1 frag(s) (total: 3)."
@@ -5378,31 +5409,6 @@
       "hora": "23:20:49",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "23:19:48",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa saiu da partida."
-    },
-    {
-      "hora": "23:19:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "23:18:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "23:18:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "23:17:54",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +4 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
