@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 11:12:25 (BRT)",
+  "atualizado_em": "14/12/2026 11:13:29 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_nocturne",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "goatednigger",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -5369,6 +5362,11 @@
   ],
   "eventos": [
     {
+      "hora": "11:13:29",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] goatednigger saiu da partida."
+    },
+    {
       "hora": "11:12:25",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] goatednigger entrou na partida."
@@ -5562,11 +5560,6 @@
       "hora": "04:00:02",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "03:59:00",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_edifice."
     }
   ],
   "retroativos_aplicados": [
