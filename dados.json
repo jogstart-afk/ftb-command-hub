@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 22:21:49 (BRT)",
+  "atualizado_em": "13/12/2026 22:22:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,21 +38,21 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 5,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "mapa": "ac_favela",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "ezpz",
-          "kills": 21,
-          "deaths": 6,
+          "kills": 27,
+          "deaths": 7,
           "bandeiras": 2
         },
         {
           "nick": "RyansPrivates",
-          "kills": 8,
-          "deaths": 10,
+          "kills": 10,
+          "deaths": 12,
           "bandeiras": 0
         },
         {
@@ -63,14 +63,20 @@
         },
         {
           "nick": "Lestat",
-          "kills": 4,
-          "deaths": 2,
+          "kills": 5,
+          "deaths": 3,
           "bandeiras": 2
         },
         {
           "nick": "aaa",
           "kills": 2,
-          "deaths": 15,
+          "deaths": 17,
+          "bandeiras": 0
+        },
+        {
+          "nick": "a",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -171,15 +177,15 @@
       "kills": 966,
       "deaths": 441,
       "bandeiras": 57,
-      "ultimo_visto_ts": "2026-12-13T22:21:49.317668-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:22:48.453675-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ezpz",
-      "kills": 953,
-      "deaths": 430,
+      "kills": 959,
+      "deaths": 431,
       "bandeiras": 59,
-      "ultimo_visto_ts": "2026-12-13T22:21:49.317668-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:22:48.453675-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -296,10 +302,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 561,
-      "deaths": 228,
+      "kills": 562,
+      "deaths": 229,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-13T22:21:49.317668-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:22:48.453675-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -791,20 +797,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "RyansPrivates",
+      "kills": 166,
+      "deaths": 218,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-13T22:22:48.453675-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Lula22",
       "kills": 165,
       "deaths": 175,
       "bandeiras": 18,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "RyansPrivates",
-      "kills": 164,
-      "deaths": 216,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-13T22:21:49.317668-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "[MARIN_JORDAN]",
@@ -1209,9 +1215,9 @@
     {
       "nick": "aaa",
       "kills": 89,
-      "deaths": 190,
+      "deaths": 192,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-13T22:21:49.317668-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:22:48.453675-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1571,8 +1577,8 @@
       "kills": 59,
       "deaths": 50,
       "bandeiras": 8,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T22:22:48.453675-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "savudin_WOKE",
@@ -5193,6 +5199,26 @@
   ],
   "eventos": [
     {
+      "hora": "22:22:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] a entrou na partida."
+    },
+    {
+      "hora": "22:22:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +1 frag(s) (total: 5)."
+    },
+    {
+      "hora": "22:22:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates fez +2 frag(s) (total: 10)."
+    },
+    {
+      "hora": "22:22:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +6 frag(s) (total: 27)."
+    },
+    {
       "hora": "22:21:49",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] wemmbu saiu da partida."
@@ -5371,26 +5397,6 @@
       "hora": "22:15:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +5 frag(s) (total: 48)."
-    },
-    {
-      "hora": "22:14:48",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] wemmbu saiu da partida."
-    },
-    {
-      "hora": "22:14:48",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] |LAG|jConnor entrou na partida."
-    },
-    {
-      "hora": "22:14:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +1 frag(s) (total: 7)."
-    },
-    {
-      "hora": "22:14:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ForzaHorizon fez +1 frag(s) (total: 23)."
     }
   ],
   "retroativos_aplicados": [
