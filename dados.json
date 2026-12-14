@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 08:02:01 (BRT)",
+  "atualizado_em": "14/12/2026 08:03:02 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,18 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_power",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "unknown",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -4896,6 +4903,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "unknown",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T08:03:02.711695-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "klnawhnr",
       "kills": 0,
       "deaths": 1,
@@ -5338,6 +5353,11 @@
   ],
   "eventos": [
     {
+      "hora": "08:03:02",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] unknown entrou na partida."
+    },
+    {
       "hora": "04:30:02",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster saiu da partida."
@@ -5531,11 +5551,6 @@
       "hora": "03:48:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "03:48:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
