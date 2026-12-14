@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 02:12:59 (BRT)",
+  "atualizado_em": "14/12/2026 02:14:00 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,21 +11,21 @@
       "modo": "SURV",
       "jogadores": [
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "TrueHeart",
+          "kills": 4,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "TrueHeart",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "FTB|M4Tr!X",
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "HeadBuster",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -92,10 +92,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1629,
-      "deaths": 1787,
+      "kills": 1630,
+      "deaths": 1788,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T02:12:59.417237-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:14:00.887583-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -404,10 +404,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 404,
-      "deaths": 222,
+      "kills": 408,
+      "deaths": 223,
       "bandeiras": 77,
-      "ultimo_visto_ts": "2026-12-14T02:12:59.417237-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:14:00.887583-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3907,14 +3907,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "HeadBuster",
-      "kills": 4,
-      "deaths": 13,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T02:12:59.417237-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "Ze_Faquinha",
       "kills": 4,
       "deaths": 13,
@@ -3929,6 +3921,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "HeadBuster",
+      "kills": 4,
+      "deaths": 15,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T02:14:00.887583-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "SlyTheEmpaler",
@@ -5285,6 +5285,16 @@
   ],
   "eventos": [
     {
+      "hora": "02:14:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "02:14:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +4 frag(s) (total: 4)."
+    },
+    {
       "hora": "02:12:59",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_desert."
@@ -5473,16 +5483,6 @@
       "hora": "02:03:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +4 frag(s) (total: 10)."
-    },
-    {
-      "hora": "02:02:00",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
-    },
-    {
-      "hora": "02:02:00",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
