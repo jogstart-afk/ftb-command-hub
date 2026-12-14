@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:35:42 (BRT)",
+  "atualizado_em": "13/12/2026 21:36:44 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -45,21 +45,21 @@
       "jogadores": [
         {
           "nick": "ezpz",
-          "kills": 13,
-          "deaths": 3,
+          "kills": 15,
+          "deaths": 6,
           "bandeiras": 4
         },
         {
           "nick": "MCNNM|ElviS",
-          "kills": 2,
-          "deaths": 9,
-          "bandeiras": 2
+          "kills": 3,
+          "deaths": 10,
+          "bandeiras": 4
         },
         {
           "nick": "aaa",
-          "kills": 1,
-          "deaths": 3,
-          "bandeiras": 1
+          "kills": 3,
+          "deaths": 4,
+          "bandeiras": 2
         }
       ],
       "nome": "FURIA TATICA BRASIL - [BR]"
@@ -172,10 +172,10 @@
     },
     {
       "nick": "ezpz",
-      "kills": 784,
-      "deaths": 327,
+      "kills": 786,
+      "deaths": 330,
       "bandeiras": 45,
-      "ultimo_visto_ts": "2026-12-13T21:35:42.801455-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:36:44.586316-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -236,10 +236,10 @@
     },
     {
       "nick": "MCNNM|ElviS",
-      "kills": 644,
-      "deaths": 1113,
-      "bandeiras": 90,
-      "ultimo_visto_ts": "2026-12-13T21:35:42.801455-03:00",
+      "kills": 645,
+      "deaths": 1114,
+      "bandeiras": 92,
+      "ultimo_visto_ts": "2026-12-13T21:36:44.586316-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1883,6 +1883,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 42,
+      "deaths": 78,
+      "bandeiras": 8,
+      "ultimo_visto_ts": "2026-12-13T21:36:44.586316-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Pentos",
       "kills": 41,
       "deaths": 30,
@@ -1905,14 +1913,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 40,
-      "deaths": 77,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-13T21:35:42.801455-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "blockycube",
@@ -5133,6 +5133,31 @@
   ],
   "eventos": [
     {
+      "hora": "21:36:44",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aaa pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "21:36:44",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +2 frag(s) (total: 3)."
+    },
+    {
+      "hora": "21:36:44",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "21:36:44",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS fez +1 frag(s) (total: 3)."
+    },
+    {
+      "hora": "21:36:44",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +2 frag(s) (total: 15)."
+    },
+    {
       "hora": "21:35:42",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] aaa pontuou +1 bandeira(s)!"
@@ -5306,31 +5331,6 @@
       "hora": "21:29:45",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] ezpz fez +9 frag(s) (total: 12)."
-    },
-    {
-      "hora": "21:28:35",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "21:28:35",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon saiu da partida."
-    },
-    {
-      "hora": "21:28:35",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] TiAg0 entrou na partida."
-    },
-    {
-      "hora": "21:28:35",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "21:28:35",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] zelphar fez +2 frag(s) (total: 2)."
     }
   ],
   "retroativos_aplicados": [
