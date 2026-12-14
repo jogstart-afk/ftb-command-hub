@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 03:30:03 (BRT)",
+  "atualizado_em": "14/12/2026 03:31:01 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,14 +12,20 @@
       "jogadores": [
         {
           "nick": "Dark",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Dope",
           "kills": 1,
           "deaths": 0,
           "bandeiras": 0
         },
         {
-          "nick": "Dope",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "SpAzZ",
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
@@ -32,12 +38,6 @@
           "nick": "TrueHeart",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "SpAzZ",
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -107,7 +107,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:31:01.755508-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -331,7 +331,7 @@
       "kills": 518,
       "deaths": 275,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:31:01.755508-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2423,6 +2423,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Dark",
+      "kills": 25,
+      "deaths": 18,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-14T03:31:01.755508-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Enemy",
       "kills": 25,
       "deaths": 46,
@@ -2469,14 +2477,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Dark",
-      "kills": 24,
-      "deaths": 16,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "3geri",
@@ -2535,6 +2535,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Dope",
+      "kills": 22,
+      "deaths": 37,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T03:31:01.755508-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "openGL",
       "kills": 22,
       "deaths": 16,
@@ -2589,14 +2597,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Dope",
-      "kills": 21,
-      "deaths": 37,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "|33+|xD-Max-99",
@@ -2727,6 +2727,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "SpAzZ",
+      "kills": 17,
+      "deaths": 22,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-14T03:31:01.755508-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Barney_IRELAND",
       "kills": 17,
       "deaths": 57,
@@ -2797,14 +2805,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "SpAzZ",
-      "kills": 16,
-      "deaths": 21,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Disarmed",
@@ -5345,6 +5345,21 @@
   ],
   "eventos": [
     {
+      "hora": "03:31:01",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "03:31:01",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "03:31:01",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +1 frag(s) (total: 2)."
+    },
+    {
       "hora": "03:30:03",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_elevation."
@@ -5528,21 +5543,6 @@
       "hora": "03:21:59",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "03:21:59",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:21:59",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ fez +3 frag(s) (total: 4)."
-    },
-    {
-      "hora": "03:21:59",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +2 frag(s) (total: 6)."
     }
   ],
   "retroativos_aplicados": [
