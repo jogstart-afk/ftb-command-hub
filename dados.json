@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 22:54:51 (BRT)",
+  "atualizado_em": "13/12/2026 22:55:49 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,52 +38,34 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 8,
+      "jogadores_online": 7,
       "jogadores_max": 16,
       "mapa": "kasa",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "TiAg0",
-          "kills": 33,
-          "deaths": 17,
-          "bandeiras": 1
-        },
-        {
           "nick": "Lestat",
-          "kills": 28,
-          "deaths": 14,
+          "kills": 30,
+          "deaths": 17,
           "bandeiras": 2
         },
         {
           "nick": "FTB|CAMILO",
-          "kills": 20,
+          "kills": 22,
           "deaths": 14,
           "bandeiras": 1
         },
         {
           "nick": "NOh@CK",
-          "kills": 13,
+          "kills": 14,
           "deaths": 19,
           "bandeiras": 3
         },
         {
-          "nick": "Juan.Moreira",
-          "kills": 12,
-          "deaths": 26,
-          "bandeiras": 1
-        },
-        {
           "nick": "Laggin'andHell",
           "kills": 9,
-          "deaths": 13,
+          "deaths": 15,
           "bandeiras": 6
-        },
-        {
-          "nick": "Nsfrvr",
-          "kills": 6,
-          "deaths": 16,
-          "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
@@ -98,10 +80,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6713,
+      "kills": 6715,
       "deaths": 4594,
       "bandeiras": 595,
-      "ultimo_visto_ts": "2026-12-13T22:54:51.605439-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:55:49.526665-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -141,7 +123,7 @@
       "kills": 1366,
       "deaths": 1525,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T22:54:51.605439-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:55:49.526665-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -234,10 +216,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 701,
-      "deaths": 291,
+      "kills": 703,
+      "deaths": 294,
       "bandeiras": 21,
-      "ultimo_visto_ts": "2026-12-13T22:54:51.605439-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:55:49.526665-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -355,9 +337,9 @@
     {
       "nick": "Laggin'andHell",
       "kills": 506,
-      "deaths": 616,
+      "deaths": 618,
       "bandeiras": 44,
-      "ultimo_visto_ts": "2026-12-13T22:54:51.605439-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:55:49.526665-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -418,10 +400,10 @@
     },
     {
       "nick": "NOh@CK",
-      "kills": 395,
+      "kills": 396,
       "deaths": 386,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-13T22:54:51.605439-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:55:49.526665-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5219,6 +5201,36 @@
   ],
   "eventos": [
     {
+      "hora": "22:55:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Nsfrvr saiu da partida."
+    },
+    {
+      "hora": "22:55:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira saiu da partida."
+    },
+    {
+      "hora": "22:55:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 saiu da partida."
+    },
+    {
+      "hora": "22:55:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK fez +1 frag(s) (total: 14)."
+    },
+    {
+      "hora": "22:55:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +2 frag(s) (total: 22)."
+    },
+    {
+      "hora": "22:55:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +2 frag(s) (total: 30)."
+    },
+    {
       "hora": "22:54:51",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Laggin'andHell pontuou +1 bandeira(s)!"
@@ -5387,36 +5399,6 @@
       "hora": "22:50:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "22:50:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:50:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK fez +3 frag(s) (total: 6)."
-    },
-    {
-      "hora": "22:50:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +5 frag(s) (total: 8)."
-    },
-    {
-      "hora": "22:50:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +2 frag(s) (total: 9)."
-    },
-    {
-      "hora": "22:50:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +4 frag(s) (total: 10)."
-    },
-    {
-      "hora": "22:49:55",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Laggin'andHell pontuou +2 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
