@@ -1,43 +1,25 @@
 {
-  "atualizado_em": "14/12/2026 00:25:49 (BRT)",
+  "atualizado_em": "14/12/2026 00:26:49 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 5,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "ac_dusk",
-      "modo": "PF",
+      "mapa": "douze_ctf",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "ForzaHorizon",
-          "kills": 45,
-          "deaths": 43,
-          "bandeiras": 9
-        },
-        {
           "nick": "FTB|M4Tr!X",
-          "kills": 41,
-          "deaths": 39,
-          "bandeiras": 7
-        },
-        {
-          "nick": "aaa",
-          "kills": 34,
-          "deaths": 25,
-          "bandeiras": 4
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "TrueHeart",
-          "kills": 26,
-          "deaths": 4,
-          "bandeiras": 8
-        },
-        {
-          "nick": "unarmed",
-          "kills": 4,
-          "deaths": 19,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -115,7 +97,7 @@
       "kills": 1526,
       "deaths": 1652,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-14T00:25:49.429631-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:26:49.136801-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -819,7 +801,7 @@
       "kills": 164,
       "deaths": 109,
       "bandeiras": 26,
-      "ultimo_visto_ts": "2026-12-14T00:25:49.429631-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:26:49.136801-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5241,6 +5223,26 @@
   ],
   "eventos": [
     {
+      "hora": "00:26:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
+    },
+    {
+      "hora": "00:26:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa saiu da partida."
+    },
+    {
+      "hora": "00:26:49",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon saiu da partida."
+    },
+    {
+      "hora": "00:26:49",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para douze_ctf."
+    },
+    {
       "hora": "00:25:49",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [UK]] unarmed saiu da partida."
@@ -5419,26 +5421,6 @@
       "hora": "00:21:47",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:21:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +4 frag(s) (total: 30)."
-    },
-    {
-      "hora": "00:20:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "00:20:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:20:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
