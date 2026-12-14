@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 13:12:19 (BRT)",
+  "atualizado_em": "14/12/2026 13:12:49 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,14 +12,14 @@
       "jogadores": [
         {
           "nick": "ace",
-          "kills": 13,
-          "deaths": 15,
+          "kills": 14,
+          "deaths": 16,
           "bandeiras": 3
         },
         {
           "nick": "xilinx",
-          "kills": 13,
-          "deaths": 10,
+          "kills": 14,
+          "deaths": 11,
           "bandeiras": 0
         }
       ],
@@ -2469,6 +2469,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 24,
+      "deaths": 32,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-14T13:12:49.891874-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "3geri",
       "kills": 24,
       "deaths": 70,
@@ -2483,14 +2491,6 @@
       "bandeiras": 15,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 23,
-      "deaths": 31,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T13:12:19.798368-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "santimda",
@@ -2813,6 +2813,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 16,
+      "deaths": 23,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T13:12:49.891874-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "THE_LICH",
       "kills": 16,
       "deaths": 41,
@@ -2851,14 +2859,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "xilinx",
-      "kills": 15,
-      "deaths": 22,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:12:19.798368-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "|40+|shad-99",
@@ -5399,6 +5399,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:12:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 14)."
+    },
+    {
+      "hora": "13:12:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 14)."
+    },
+    {
       "hora": "13:12:19",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace pontuou +1 bandeira(s)!"
@@ -5587,16 +5597,6 @@
       "hora": "12:53:20",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
-    },
-    {
-      "hora": "12:51:17",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx entrou na partida."
-    },
-    {
-      "hora": "12:51:17",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ace entrou na partida."
     }
   ],
   "retroativos_aplicados": [
