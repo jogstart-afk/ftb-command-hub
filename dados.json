@@ -1,35 +1,29 @@
 {
-  "atualizado_em": "14/12/2026 01:10:47 (BRT)",
+  "atualizado_em": "14/12/2026 01:11:50 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_outpost",
-      "modo": "LSS TEAM",
+      "mapa": "ac_gothic",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "TrueHeart",
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "TrueHeart",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "FTB|M4Tr!X",
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
           "nick": "bezinho3",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "ShotGunWillie",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -98,10 +92,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1593,
-      "deaths": 1718,
+      "kills": 1594,
+      "deaths": 1720,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:11:50.319624-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -530,10 +524,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 291,
-      "deaths": 161,
+      "kills": 293,
+      "deaths": 162,
       "bandeiras": 41,
-      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:11:50.319624-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4829,7 +4823,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:11:50.319624-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5275,6 +5269,26 @@
   ],
   "eventos": [
     {
+      "hora": "01:11:50",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie saiu da partida."
+    },
+    {
+      "hora": "01:11:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "01:11:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "01:11:50",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_gothic."
+    },
+    {
       "hora": "01:10:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} saiu da partida."
@@ -5453,26 +5467,6 @@
       "hora": "01:05:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +4 frag(s) (total: 36)."
-    },
-    {
-      "hora": "01:05:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|ShootMup fez +2 frag(s) (total: 36)."
-    },
-    {
-      "hora": "01:04:47",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:04:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wishmaster fez +1 frag(s) (total: 10)."
-    },
-    {
-      "hora": "01:04:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Evil fez +1 frag(s) (total: 16)."
     }
   ],
   "retroativos_aplicados": [
