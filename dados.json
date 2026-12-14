@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 04:25:02 (BRT)",
+  "atualizado_em": "14/12/2026 04:26:09 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_desert3",
       "modo": "PF",
@@ -13,14 +13,8 @@
         {
           "nick": "HeadBuster",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 6
-        },
-        {
-          "nick": "gagaalla",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -1623,9 +1617,9 @@
     {
       "nick": "HeadBuster",
       "kills": 57,
-      "deaths": 80,
+      "deaths": 83,
       "bandeiras": 19,
-      "ultimo_visto_ts": "2026-12-14T04:25:02.056264-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:26:09.945049-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5351,6 +5345,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:26:09",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] gagaalla saiu da partida."
+    },
+    {
       "hora": "04:25:02",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] hadotaker saiu da partida."
@@ -5544,11 +5543,6 @@
       "hora": "03:45:05",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "03:45:05",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 4)."
     }
   ],
   "retroativos_aplicados": [
