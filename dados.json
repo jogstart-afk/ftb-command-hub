@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:30:40 (BRT)",
+  "atualizado_em": "13/12/2026 21:31:39 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,33 +16,15 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 4,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_origin",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "ezpz",
-          "kills": 15,
-          "deaths": 7,
-          "bandeiras": 1
-        },
-        {
-          "nick": "eveready",
-          "kills": 7,
-          "deaths": 8,
-          "bandeiras": 0
-        },
-        {
           "nick": "aaa",
-          "kills": 4,
-          "deaths": 10,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Laggin'andHell",
-          "kills": 1,
-          "deaths": 5,
+          "kills": 5,
+          "deaths": 11,
           "bandeiras": 0
         }
       ],
@@ -69,15 +51,15 @@
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "TiAg0",
-          "kills": 3,
+          "nick": "ezpz",
+          "kills": 2,
           "deaths": 0,
-          "bandeiras": 1
+          "bandeiras": 0
         },
         {
           "nick": "MCNNM|ElviS",
           "kills": 0,
-          "deaths": 3,
+          "deaths": 4,
           "bandeiras": 0
         }
       ],
@@ -191,11 +173,11 @@
     },
     {
       "nick": "ezpz",
-      "kills": 771,
+      "kills": 773,
       "deaths": 324,
       "bandeiras": 41,
-      "ultimo_visto_ts": "2026-12-13T21:30:40.144020-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
+      "ultimo_visto_ts": "2026-12-13T21:31:39.960535-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "eveready",
@@ -256,9 +238,9 @@
     {
       "nick": "MCNNM|ElviS",
       "kills": 642,
-      "deaths": 1107,
+      "deaths": 1108,
       "bandeiras": 88,
-      "ultimo_visto_ts": "2026-12-13T21:30:40.144020-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:31:39.960535-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1958,6 +1940,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 39,
+      "deaths": 74,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-13T21:31:39.960535-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
       "nick": "BarabBa",
       "kills": 39,
       "deaths": 45,
@@ -1980,14 +1970,6 @@
       "bandeiras": 9,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 38,
-      "deaths": 73,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-13T21:30:40.144020-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "gamer",
@@ -5152,6 +5134,36 @@
   ],
   "eventos": [
     {
+      "hora": "21:31:39",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 saiu da partida."
+    },
+    {
+      "hora": "21:31:39",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz entrou na partida."
+    },
+    {
+      "hora": "21:31:39",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] Laggin'andHell saiu da partida."
+    },
+    {
+      "hora": "21:31:39",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready saiu da partida."
+    },
+    {
+      "hora": "21:31:39",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] ezpz saiu da partida."
+    },
+    {
+      "hora": "21:31:39",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa fez +1 frag(s) (total: 5)."
+    },
+    {
       "hora": "21:30:40",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 pontuou +1 bandeira(s)!"
@@ -5320,36 +5332,6 @@
       "hora": "21:23:36",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa fez +2 frag(s) (total: 11)."
-    },
-    {
-      "hora": "21:23:36",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "21:23:36",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready fez +2 frag(s) (total: 14)."
-    },
-    {
-      "hora": "21:23:36",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon fez +5 frag(s) (total: 26)."
-    },
-    {
-      "hora": "21:22:34",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] MCNNM|ElviS saiu da partida."
-    },
-    {
-      "hora": "21:22:34",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:22:34",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa fez +2 frag(s) (total: 9)."
     }
   ],
   "retroativos_aplicados": [
