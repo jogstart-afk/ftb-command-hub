@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 04:09:02 (BRT)",
+  "atualizado_em": "14/12/2026 04:10:01 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,23 +7,23 @@
       "porta": 30557,
       "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_lotus",
+      "modo": "LSS TEAM",
       "jogadores": [
         {
-          "nick": "TrueHeart",
-          "kills": 15,
-          "deaths": 4,
-          "bandeiras": 0
-        },
-        {
           "nick": "HeadBuster",
-          "kills": 5,
-          "deaths": 11,
-          "bandeiras": 0
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 1
         },
         {
           "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "TrueHeart",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -95,7 +95,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T04:09:02.940424-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:10:01.078035-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -303,7 +303,7 @@
       "kills": 533,
       "deaths": 281,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T04:09:02.940424-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:10:01.078035-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1646,8 +1646,8 @@
       "nick": "HeadBuster",
       "kills": 57,
       "deaths": 79,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-14T04:09:02.940424-03:00",
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-14T04:10:01.078035-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5341,6 +5341,16 @@
   ],
   "eventos": [
     {
+      "hora": "04:10:01",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "04:10:01",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_lotus."
+    },
+    {
       "hora": "04:09:02",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 5)."
@@ -5529,16 +5539,6 @@
       "hora": "03:39:02",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "03:39:02",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dope pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:39:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +1 frag(s) (total: 14)."
     }
   ],
   "retroativos_aplicados": [
