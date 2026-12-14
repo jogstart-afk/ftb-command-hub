@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 04:23:02 (BRT)",
+  "atualizado_em": "14/12/2026 04:24:01 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_desert3",
       "modo": "PF",
@@ -15,6 +15,12 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 5
+        },
+        {
+          "nick": "hadotaker",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -1619,7 +1625,7 @@
       "kills": 57,
       "deaths": 80,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-14T04:23:02.356043-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:24:01.973620-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4895,6 +4901,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "hadotaker",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T04:24:01.973620-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "klnawhnr",
       "kills": 0,
       "deaths": 1,
@@ -5337,6 +5351,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:24:01",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] hadotaker entrou na partida."
+    },
+    {
       "hora": "04:17:02",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X saiu da partida."
@@ -5530,11 +5549,6 @@
       "hora": "03:43:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "03:43:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +2 frag(s) (total: 2)."
     }
   ],
   "retroativos_aplicados": [
