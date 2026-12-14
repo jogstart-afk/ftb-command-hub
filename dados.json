@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 01:58:01 (BRT)",
+  "atualizado_em": "14/12/2026 01:59:00 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "ForzaHorizon",
-          "kills": 1,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 1,
           "bandeiras": 1
+        },
+        {
+          "nick": "TrueHeart",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "TrueHeart",
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -95,7 +95,7 @@
       "kills": 1629,
       "deaths": 1787,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T01:58:01.362330-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:59:00.633698-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -412,10 +412,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 373,
-      "deaths": 205,
+      "kills": 374,
+      "deaths": 207,
       "bandeiras": 73,
-      "ultimo_visto_ts": "2026-12-14T01:58:01.362330-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:59:00.633698-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1259,6 +1259,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ForzaHorizon",
+      "kills": 83,
+      "deaths": 94,
+      "bandeiras": 18,
+      "ultimo_visto_ts": "2026-12-14T01:59:00.633698-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Epoch``",
       "kills": 83,
       "deaths": 112,
@@ -1281,14 +1289,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ForzaHorizon",
-      "kills": 81,
-      "deaths": 93,
-      "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-14T01:58:01.362330-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "SimonTemplar",
@@ -5277,6 +5277,16 @@
   ],
   "eventos": [
     {
+      "hora": "01:59:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "01:59:00",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +2 frag(s) (total: 3)."
+    },
+    {
       "hora": "01:58:01",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon pontuou +1 bandeira(s)!"
@@ -5465,16 +5475,6 @@
       "hora": "01:33:57",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] gav fez +2 frag(s) (total: 4)."
-    },
-    {
-      "hora": "01:33:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +2 frag(s) (total: 4)."
-    },
-    {
-      "hora": "01:33:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 fez +2 frag(s) (total: 6)."
     }
   ],
   "retroativos_aplicados": [
