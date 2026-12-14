@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 13:11:27 (BRT)",
+  "atualizado_em": "14/12/2026 13:11:50 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,16 +11,16 @@
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "xilinx",
-          "kills": 13,
-          "deaths": 8,
-          "bandeiras": 0
-        },
-        {
           "nick": "ace",
-          "kills": 11,
+          "kills": 13,
           "deaths": 15,
           "bandeiras": 2
+        },
+        {
+          "nick": "xilinx",
+          "kills": 13,
+          "deaths": 10,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -2485,6 +2485,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 23,
+      "deaths": 31,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-14T13:11:50.675690-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "santimda",
       "kills": 23,
       "deaths": 30,
@@ -2570,14 +2578,6 @@
       "deaths": 44,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-14T13:00:18.012251-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "ace",
-      "kills": 21,
-      "deaths": 31,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-14T13:11:27.350467-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2855,9 +2855,9 @@
     {
       "nick": "xilinx",
       "kills": 15,
-      "deaths": 20,
+      "deaths": 22,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:11:27.350467-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:11:50.675690-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5399,6 +5399,11 @@
   ],
   "eventos": [
     {
+      "hora": "13:11:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +2 frag(s) (total: 13)."
+    },
+    {
       "hora": "13:11:27",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +2 frag(s) (total: 13)."
@@ -5592,11 +5597,6 @@
       "hora": "12:19:57",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] kayo saiu da partida."
-    },
-    {
-      "hora": "12:18:51",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kayo entrou na partida."
     }
   ],
   "retroativos_aplicados": [
