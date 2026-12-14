@@ -1,31 +1,25 @@
 {
-  "atualizado_em": "14/12/2026 13:05:17 (BRT)",
+  "atualizado_em": "14/12/2026 13:06:25 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_arabian",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "ace",
-          "kills": 3,
-          "deaths": 4,
-          "bandeiras": 0
+          "kills": 6,
+          "deaths": 6,
+          "bandeiras": 1
         },
         {
           "nick": "xilinx",
-          "kills": 2,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Dope",
-          "kills": 0,
-          "deaths": 2,
+          "kills": 4,
+          "deaths": 3,
           "bandeiras": 0
         }
       ],
@@ -2795,6 +2789,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 16,
+      "deaths": 22,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-14T13:06:25.760139-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Disarmed",
       "kills": 16,
       "deaths": 14,
@@ -2929,14 +2931,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 13,
-      "deaths": 20,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T13:05:17.782110-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "anoo9788",
@@ -3523,6 +3517,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 6,
+      "deaths": 15,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T13:06:25.760139-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "getrektnoobz69",
       "kills": 6,
       "deaths": 18,
@@ -3969,14 +3971,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "xilinx",
-      "kills": 4,
-      "deaths": 13,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:05:17.782110-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "DieZecke",
@@ -5405,6 +5399,26 @@
   ],
   "eventos": [
     {
+      "hora": "13:06:25",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dope saiu da partida."
+    },
+    {
+      "hora": "13:06:25",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +2 frag(s) (total: 4)."
+    },
+    {
+      "hora": "13:06:25",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:06:25",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +3 frag(s) (total: 6)."
+    },
+    {
       "hora": "13:05:17",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 2)."
@@ -5583,26 +5597,6 @@
       "hora": "04:30:02",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster saiu da partida."
-    },
-    {
-      "hora": "04:29:01",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_depot."
-    },
-    {
-      "hora": "04:28:00",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "04:27:09",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "04:26:09",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] gagaalla saiu da partida."
     }
   ],
   "retroativos_aplicados": [
