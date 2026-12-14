@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:27:35 (BRT)",
+  "atualizado_em": "13/12/2026 21:28:35 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,25 +16,31 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 6,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_origin",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "ezpz",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 3,
           "bandeiras": 0
         },
         {
-          "nick": "deleon",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "zelphar",
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
-          "nick": "FTB|M4Tr!X",
+          "nick": "eveready",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
+          "nick": "TiAg0",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -42,19 +48,7 @@
         {
           "nick": "aaa",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "zelphar",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "eveready",
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -177,8 +171,8 @@
       "kills": 866,
       "deaths": 397,
       "bandeiras": 49,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T21:28:35.927398-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "Dog_Mal",
@@ -190,18 +184,18 @@
     },
     {
       "nick": "eveready",
-      "kills": 759,
-      "deaths": 762,
+      "kills": 761,
+      "deaths": 764,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-13T21:27:35.926942-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:28:35.927398-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "ezpz",
-      "kills": 756,
-      "deaths": 317,
+      "kills": 759,
+      "deaths": 320,
       "bandeiras": 40,
-      "ultimo_visto_ts": "2026-12-13T21:27:35.926942-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:28:35.927398-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -2055,9 +2049,9 @@
     {
       "nick": "aaa",
       "kills": 34,
-      "deaths": 63,
+      "deaths": 65,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-13T21:27:35.926942-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:28:35.927398-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -4069,6 +4063,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "zelphar",
+      "kills": 2,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T21:28:35.927398-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
       "nick": "zaki",
       "kills": 2,
       "deaths": 3,
@@ -4725,14 +4727,6 @@
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
-      "nick": "zelphar",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:27:35.926942-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
-    },
-    {
       "nick": "dex-chan",
       "kills": 0,
       "deaths": 1,
@@ -5151,6 +5145,36 @@
   ],
   "eventos": [
     {
+      "hora": "21:28:35",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "21:28:35",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon saiu da partida."
+    },
+    {
+      "hora": "21:28:35",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] TiAg0 entrou na partida."
+    },
+    {
+      "hora": "21:28:35",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "21:28:35",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] zelphar fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "21:28:35",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] ezpz fez +3 frag(s) (total: 3)."
+    },
+    {
       "hora": "21:27:35",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] zelphar entrou na partida."
@@ -5319,36 +5343,6 @@
       "hora": "21:19:31",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef saiu da partida."
-    },
-    {
-      "hora": "21:19:31",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] MCNNM|ElviS fez +3 frag(s) (total: 5)."
-    },
-    {
-      "hora": "21:19:31",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:19:31",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "21:19:31",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "21:19:31",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] eveready fez +5 frag(s) (total: 5)."
-    },
-    {
-      "hora": "21:19:31",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa fez +2 frag(s) (total: 5)."
     }
   ],
   "retroativos_aplicados": [
