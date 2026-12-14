@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 12:59:19 (BRT)",
+  "atualizado_em": "14/12/2026 13:00:18 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "ace",
-          "kills": 3,
+          "kills": 5,
           "deaths": 6,
           "bandeiras": 0
         },
         {
           "nick": "Castiel",
           "kills": 2,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "xilinx",
           "kills": 2,
-          "deaths": 11,
+          "deaths": 12,
           "bandeiras": 0
         }
       ],
@@ -2573,9 +2573,9 @@
     {
       "nick": "Castiel",
       "kills": 21,
-      "deaths": 43,
+      "deaths": 44,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T12:59:19.567212-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:00:18.012251-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3075,6 +3075,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 10,
+      "deaths": 16,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T13:00:18.012251-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Avacaiadota/t",
       "kills": 10,
       "deaths": 50,
@@ -3273,14 +3281,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 8,
-      "deaths": 16,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T12:59:19.567212-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Tigercub2",
@@ -4317,9 +4317,9 @@
     {
       "nick": "xilinx",
       "kills": 2,
-      "deaths": 11,
+      "deaths": 12,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T12:59:19.567212-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:00:18.012251-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5397,6 +5397,11 @@
   ],
   "eventos": [
     {
+      "hora": "13:00:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +2 frag(s) (total: 5)."
+    },
+    {
       "hora": "12:59:19",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 2)."
@@ -5590,11 +5595,6 @@
       "hora": "04:14:01",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_desert3."
-    },
-    {
-      "hora": "04:12:07",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] poopy saiu da partida."
     }
   ],
   "retroativos_aplicados": [
