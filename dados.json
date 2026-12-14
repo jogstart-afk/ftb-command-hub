@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 23:10:49 (BRT)",
+  "atualizado_em": "13/12/2026 23:11:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -45,27 +45,21 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_depot",
       "modo": "DM",
       "jogadores": [
         {
           "nick": "Juan.Moreira",
-          "kills": 15,
-          "deaths": 12,
+          "kills": 17,
+          "deaths": 15,
           "bandeiras": 0
         },
         {
           "nick": "aaa",
-          "kills": 11,
-          "deaths": 6,
-          "bandeiras": 0
-        },
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 15,
+          "deaths": 7,
           "bandeiras": 0
         }
       ],
@@ -118,7 +112,7 @@
       "kills": 1366,
       "deaths": 1525,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T23:10:49.400661-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:11:48.952651-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1074,6 +1068,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 105,
+      "deaths": 208,
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-13T23:11:48.952651-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Pulga",
       "kills": 105,
       "deaths": 95,
@@ -1112,14 +1114,6 @@
       "bandeiras": 24,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 101,
-      "deaths": 207,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-13T23:10:49.400661-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "TiAg0-22",
@@ -1450,6 +1444,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 67,
+      "deaths": 108,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-13T23:11:48.952651-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "RoboCop",
       "kills": 67,
       "deaths": 35,
@@ -1496,14 +1498,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 65,
-      "deaths": 105,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-13T23:10:49.400661-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "mimi",
@@ -5204,6 +5198,21 @@
   ],
   "eventos": [
     {
+      "hora": "23:11:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed saiu da partida."
+    },
+    {
+      "hora": "23:11:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +4 frag(s) (total: 15)."
+    },
+    {
+      "hora": "23:11:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +2 frag(s) (total: 17)."
+    },
+    {
       "hora": "23:10:49",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] Cranium saiu da partida."
@@ -5387,21 +5396,6 @@
       "hora": "23:01:56",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Laggin'andHell fez +3 frag(s) (total: 21)."
-    },
-    {
-      "hora": "23:01:56",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +2 frag(s) (total: 23)."
-    },
-    {
-      "hora": "23:01:56",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:01:56",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +5 frag(s) (total: 43)."
     }
   ],
   "retroativos_aplicados": [
