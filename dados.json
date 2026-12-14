@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 02:23:00 (BRT)",
+  "atualizado_em": "14/12/2026 02:24:02 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,25 +7,25 @@
       "porta": 30557,
       "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_desert",
-      "modo": "SURV",
+      "mapa": "lss_brasil",
+      "modo": "PF",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 31,
-          "deaths": 10,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "HeadBuster",
-          "kills": 9,
-          "deaths": 14,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 2,
-          "deaths": 7,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -95,7 +95,7 @@
       "kills": 1631,
       "deaths": 1794,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T02:23:00.985014-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:24:02.392315-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -380,10 +380,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 435,
-      "deaths": 232,
+      "kills": 436,
+      "deaths": 233,
       "bandeiras": 77,
-      "ultimo_visto_ts": "2026-12-14T02:23:00.985014-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:24:02.392315-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2875,6 +2875,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 14,
+      "deaths": 28,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T02:24:02.392315-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Marshmello",
       "kills": 14,
       "deaths": 53,
@@ -2913,14 +2921,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 13,
-      "deaths": 27,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T02:23:00.985014-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Fennel",
@@ -5285,6 +5285,11 @@
   ],
   "eventos": [
     {
+      "hora": "02:24:02",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para lss_brasil."
+    },
+    {
       "hora": "02:23:00",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 9)."
@@ -5478,11 +5483,6 @@
       "hora": "02:07:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 21)."
-    },
-    {
-      "hora": "02:07:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +2 frag(s) (total: 22)."
     }
   ],
   "retroativos_aplicados": [
