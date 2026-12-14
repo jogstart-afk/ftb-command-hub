@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 22:32:49 (BRT)",
+  "atualizado_em": "13/12/2026 22:33:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,33 +38,27 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_werk",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "TiAg0",
-          "kills": 0,
+          "kills": 1,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 1
         },
         {
           "nick": "FTB|CAMILO",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "RyansPrivates",
-          "kills": 0,
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "Lestat",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -74,10 +68,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6652,
+      "kills": 6653,
       "deaths": 4537,
       "bandeiras": 594,
-      "ultimo_visto_ts": "2026-12-13T22:32:49.419902-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:33:48.451511-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -162,10 +156,10 @@
     },
     {
       "nick": "TiAg0",
-      "kills": 982,
+      "kills": 983,
       "deaths": 453,
-      "bandeiras": 62,
-      "ultimo_visto_ts": "2026-12-13T22:32:49.419902-03:00",
+      "bandeiras": 63,
+      "ultimo_visto_ts": "2026-12-13T22:33:48.451511-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -282,10 +276,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 606,
-      "deaths": 250,
+      "kills": 607,
+      "deaths": 251,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-13T22:32:49.419902-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:33:48.451511-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5187,6 +5181,31 @@
   ],
   "eventos": [
     {
+      "hora": "22:33:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates saiu da partida."
+    },
+    {
+      "hora": "22:33:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "22:33:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "22:33:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:33:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +1 frag(s) (total: 1)."
+    },
+    {
       "hora": "22:32:49",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] ezpz saiu da partida."
@@ -5360,31 +5379,6 @@
       "hora": "22:27:55",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +2 frag(s) (total: 9)."
-    },
-    {
-      "hora": "22:27:55",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a fez +5 frag(s) (total: 10)."
-    },
-    {
-      "hora": "22:27:55",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +3 frag(s) (total: 28)."
-    },
-    {
-      "hora": "22:27:55",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +5 frag(s) (total: 44)."
-    },
-    {
-      "hora": "22:26:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "22:26:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +1 frag(s) (total: 4)."
     }
   ],
   "retroativos_aplicados": [
