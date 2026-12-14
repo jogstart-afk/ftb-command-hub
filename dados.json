@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 14:09:37 (BRT)",
+  "atualizado_em": "14/12/2026 14:10:46 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_arid",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "ace",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -5393,6 +5386,11 @@
   ],
   "eventos": [
     {
+      "hora": "14:10:46",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] ace saiu da partida."
+    },
+    {
       "hora": "14:09:37",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [UK]] unarme saiu da partida."
@@ -5586,11 +5584,6 @@
       "hora": "13:01:19",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Castiel saiu da partida."
-    },
-    {
-      "hora": "13:01:19",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas entrou na partida."
     }
   ],
   "retroativos_aplicados": [
