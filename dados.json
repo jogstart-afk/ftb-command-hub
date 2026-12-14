@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 03:59:00 (BRT)",
+  "atualizado_em": "14/12/2026 04:00:02 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,8 +7,8 @@
       "porta": 30557,
       "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_edifice",
-      "modo": "LSS TEAM",
+      "mapa": "ac_douze",
+      "modo": "DM",
       "jogadores": [
         {
           "nick": "FTB|M4Tr!X",
@@ -95,7 +95,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:59:00.672840-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:00:02.418568-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -319,7 +319,7 @@
       "kills": 518,
       "deaths": 277,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:59:00.672840-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:00:02.418568-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1719,7 +1719,7 @@
       "kills": 52,
       "deaths": 68,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-14T03:59:00.672840-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:00:02.418568-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5341,6 +5341,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:00:02",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
+    },
+    {
       "hora": "03:59:00",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_edifice."
@@ -5534,11 +5539,6 @@
       "hora": "03:36:04",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dark pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "03:36:04",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +1 frag(s) (total: 11)."
     }
   ],
   "retroativos_aplicados": [
