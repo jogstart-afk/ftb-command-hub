@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:49:48 (BRT)",
+  "atualizado_em": "13/12/2026 21:50:50 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,51 +38,45 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 7,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "mapa": "ac_favela",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "ezpz",
-          "kills": 16,
-          "deaths": 2,
+          "kills": 19,
+          "deaths": 6,
           "bandeiras": 4
         },
         {
           "nick": "FTB|TATU",
-          "kills": 12,
-          "deaths": 4,
-          "bandeiras": 3
-        },
-        {
-          "nick": "zetaN",
-          "kills": 9,
-          "deaths": 5,
-          "bandeiras": 0
+          "kills": 14,
+          "deaths": 6,
+          "bandeiras": 4
         },
         {
           "nick": "eveready",
-          "kills": 6,
-          "deaths": 3,
-          "bandeiras": 1
+          "kills": 11,
+          "deaths": 6,
+          "bandeiras": 2
         },
         {
           "nick": "FTB|CAMILO",
-          "kills": 5,
-          "deaths": 5,
+          "kills": 10,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        {
+          "nick": "zetaN",
+          "kills": 10,
+          "deaths": 8,
           "bandeiras": 0
         },
         {
           "nick": "aaa",
           "kills": 4,
-          "deaths": 12,
-          "bandeiras": 0
-        },
-        {
-          "nick": "MCNNM|ElviS",
-          "kills": 2,
-          "deaths": 15,
+          "deaths": 13,
           "bandeiras": 0
         }
       ],
@@ -92,10 +86,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6597,
-      "deaths": 4485,
+      "kills": 6602,
+      "deaths": 4488,
       "bandeiras": 585,
-      "ultimo_visto_ts": "2026-12-13T21:49:48.735417-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -116,10 +110,10 @@
     },
     {
       "nick": "FTB|TATU",
-      "kills": 1519,
-      "deaths": 1372,
-      "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-13T21:49:48.735417-03:00",
+      "kills": 1521,
+      "deaths": 1374,
+      "bandeiras": 67,
+      "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -188,10 +182,10 @@
     },
     {
       "nick": "ezpz",
-      "kills": 835,
-      "deaths": 349,
+      "kills": 838,
+      "deaths": 353,
       "bandeiras": 52,
-      "ultimo_visto_ts": "2026-12-13T21:49:48.735417-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -204,10 +198,10 @@
     },
     {
       "nick": "eveready",
-      "kills": 772,
-      "deaths": 773,
-      "bandeiras": 31,
-      "ultimo_visto_ts": "2026-12-13T21:49:48.735417-03:00",
+      "kills": 777,
+      "deaths": 776,
+      "bandeiras": 32,
+      "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1613,9 +1607,9 @@
     {
       "nick": "aaa",
       "kills": 57,
-      "deaths": 103,
+      "deaths": 104,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-13T21:49:48.735417-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2611,6 +2605,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "zetaN",
+      "kills": 19,
+      "deaths": 18,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "unarmed",
       "kills": 18,
       "deaths": 44,
@@ -2625,14 +2627,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "zetaN",
-      "kills": 18,
-      "deaths": 15,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-13T21:49:48.735417-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Bal7a",
@@ -5173,6 +5167,46 @@
   ],
   "eventos": [
     {
+      "hora": "21:50:50",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS saiu da partida."
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] zetaN fez +1 frag(s) (total: 10)."
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +5 frag(s) (total: 10)."
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] eveready pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] eveready fez +5 frag(s) (total: 11)."
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU fez +2 frag(s) (total: 14)."
+    },
+    {
+      "hora": "21:50:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +3 frag(s) (total: 19)."
+    },
+    {
       "hora": "21:49:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] CHUCHODEFRIO saiu da partida."
@@ -5331,46 +5365,6 @@
       "hora": "21:45:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU fez +3 frag(s) (total: 3)."
-    },
-    {
-      "hora": "21:45:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +3 frag(s) (total: 3)."
-    },
-    {
-      "hora": "21:44:48",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_terros."
-    },
-    {
-      "hora": "21:43:54",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:43:54",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU fez +5 frag(s) (total: 7)."
-    },
-    {
-      "hora": "21:43:54",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] zetaN fez +3 frag(s) (total: 9)."
-    },
-    {
-      "hora": "21:43:54",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +2 frag(s) (total: 14)."
-    },
-    {
-      "hora": "21:43:54",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS fez +3 frag(s) (total: 15)."
-    },
-    {
-      "hora": "21:43:54",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
