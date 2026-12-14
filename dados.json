@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:14:22 (BRT)",
+  "atualizado_em": "13/12/2026 21:15:24 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,33 +16,27 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_rampart",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "FTB|CAMILO",
-          "kills": 6,
-          "deaths": 3,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|Mcjef",
-          "kills": 4,
+          "kills": 10,
           "deaths": 5,
           "bandeiras": 1
         },
         {
-          "nick": "deleon",
-          "kills": 4,
-          "deaths": 3,
-          "bandeiras": 0
+          "nick": "FTB|Mcjef",
+          "kills": 6,
+          "deaths": 7,
+          "bandeiras": 1
         },
         {
           "nick": "aaa",
           "kills": 2,
-          "deaths": 3,
+          "deaths": 5,
           "bandeiras": 0
         },
         {
@@ -80,18 +74,18 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6581,
-      "deaths": 4472,
+      "kills": 6585,
+      "deaths": 4474,
       "bandeiras": 585,
-      "ultimo_visto_ts": "2026-12-13T21:14:22.885214-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:15:24.267442-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 3861,
-      "deaths": 3310,
+      "kills": 3863,
+      "deaths": 3312,
       "bandeiras": 178,
-      "ultimo_visto_ts": "2026-12-13T21:14:22.885214-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:15:24.267442-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -123,7 +117,7 @@
       "kills": 1349,
       "deaths": 1502,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T21:14:22.885214-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:15:24.267442-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -2489,9 +2483,9 @@
     {
       "nick": "aaa",
       "kills": 22,
-      "deaths": 43,
+      "deaths": 45,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:14:22.885214-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:15:24.267442-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -5137,6 +5131,21 @@
   ],
   "eventos": [
     {
+      "hora": "21:15:24",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] deleon saiu da partida."
+    },
+    {
+      "hora": "21:15:24",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef fez +2 frag(s) (total: 6)."
+    },
+    {
+      "hora": "21:15:24",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO fez +4 frag(s) (total: 10)."
+    },
+    {
       "hora": "21:14:22",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa fez +1 frag(s) (total: 2)."
@@ -5320,21 +5329,6 @@
       "hora": "21:07:15",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO fez +2 frag(s) (total: 16)."
-    },
-    {
-      "hora": "21:06:14",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "21:06:14",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|M4Tr!X fez +5 frag(s) (total: 5)."
-    },
-    {
-      "hora": "21:06:14",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef fez +3 frag(s) (total: 12)."
     }
   ],
   "retroativos_aplicados": [
