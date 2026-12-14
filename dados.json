@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 02:17:00 (BRT)",
+  "atualizado_em": "14/12/2026 02:18:05 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 15,
-          "deaths": 3,
+          "kills": 23,
+          "deaths": 5,
+          "bandeiras": 0
+        },
+        {
+          "nick": "HeadBuster",
+          "kills": 4,
+          "deaths": 9,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 2,
-          "deaths": 6,
-          "bandeiras": 0
-        },
-        {
-          "nick": "HeadBuster",
-          "kills": 2,
-          "deaths": 6,
+          "deaths": 7,
           "bandeiras": 0
         }
       ],
@@ -93,9 +93,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1631,
-      "deaths": 1793,
+      "deaths": 1794,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T02:17:00.589970-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:18:05.921821-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -380,10 +380,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 419,
-      "deaths": 225,
+      "kills": 427,
+      "deaths": 227,
       "bandeiras": 77,
-      "ultimo_visto_ts": "2026-12-14T02:17:00.589970-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:18:05.921821-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3283,6 +3283,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 8,
+      "deaths": 22,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T02:18:05.921821-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "facuuuu",
       "kills": 8,
       "deaths": 25,
@@ -3481,14 +3489,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 6,
-      "deaths": 19,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T02:17:00.589970-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "daniojelen",
@@ -5285,6 +5285,16 @@
   ],
   "eventos": [
     {
+      "hora": "02:18:05",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 4)."
+    },
+    {
+      "hora": "02:18:05",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +8 frag(s) (total: 23)."
+    },
+    {
       "hora": "02:17:00",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 2)."
@@ -5473,16 +5483,6 @@
       "hora": "02:05:02",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +3 frag(s) (total: 16)."
-    },
-    {
-      "hora": "02:04:08",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "02:04:08",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +3 frag(s) (total: 13)."
     }
   ],
   "retroativos_aplicados": [
