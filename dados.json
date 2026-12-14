@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:11:19 (BRT)",
+  "atualizado_em": "13/12/2026 21:12:20 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,45 +16,39 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 6,
+      "jogadores_online": 5,
       "jogadores_max": 16,
-      "mapa": "ac_desert",
-      "modo": "DM",
+      "mapa": "ac_rampart",
+      "modo": "PF",
       "jogadores": [
         {
           "nick": "FTB|Mcjef",
-          "kills": 41,
-          "deaths": 35,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|CAMILO",
-          "kills": 40,
-          "deaths": 34,
-          "bandeiras": 0
-        },
-        {
-          "nick": "deleon",
-          "kills": 38,
-          "deaths": 23,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 31,
-          "deaths": 32,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "aaa",
-          "kills": 20,
-          "deaths": 40,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
-          "nick": "MCNNM|ElviS",
+          "nick": "deleon",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -89,7 +83,7 @@
       "kills": 6575,
       "deaths": 4469,
       "bandeiras": 584,
-      "ultimo_visto_ts": "2026-12-13T21:11:19.519095-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:12:20.378455-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -97,7 +91,7 @@
       "kills": 3857,
       "deaths": 3305,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T21:11:19.519095-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:12:20.378455-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -129,7 +123,7 @@
       "kills": 1349,
       "deaths": 1502,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T21:11:19.519095-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:12:20.378455-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -1985,7 +1979,7 @@
       "kills": 38,
       "deaths": 23,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:11:19.519095-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:12:20.378455-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -2593,7 +2587,7 @@
       "kills": 20,
       "deaths": 40,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:11:19.519095-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:12:20.378455-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -5143,6 +5137,16 @@
   ],
   "eventos": [
     {
+      "hora": "21:12:20",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] MCNNM|ElviS saiu da partida."
+    },
+    {
+      "hora": "21:12:20",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] Mapa alterado para ac_rampart."
+    },
+    {
       "hora": "21:11:19",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] MCNNM|ElviS entrou na partida."
@@ -5331,16 +5335,6 @@
       "hora": "21:02:11",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "21:02:11",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "21:02:11",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef entrou na partida."
     }
   ],
   "retroativos_aplicados": [
