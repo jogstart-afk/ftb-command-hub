@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 04:13:01 (BRT)",
+  "atualizado_em": "14/12/2026 04:14:01 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,15 +7,9 @@
       "porta": 30557,
       "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_lotus",
-      "modo": "LSS TEAM",
+      "mapa": "ac_desert3",
+      "modo": "PF",
       "jogadores": [
-        {
-          "nick": "HeadBuster",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 8
-        },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
@@ -24,6 +18,12 @@
         },
         {
           "nick": "TrueHeart",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "HeadBuster",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -95,7 +95,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T04:13:01.362629-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:14:01.421183-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -303,7 +303,7 @@
       "kills": 533,
       "deaths": 281,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T04:13:01.362629-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:14:01.421183-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1631,7 +1631,7 @@
       "kills": 57,
       "deaths": 80,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-14T04:13:01.362629-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:14:01.421183-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5349,6 +5349,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:14:01",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_desert3."
+    },
+    {
       "hora": "04:12:07",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] poopy saiu da partida."
@@ -5542,11 +5547,6 @@
       "hora": "03:41:01",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dope pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "03:40:01",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dark saiu da partida."
     }
   ],
   "retroativos_aplicados": [
