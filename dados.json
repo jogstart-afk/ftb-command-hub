@@ -1,31 +1,25 @@
 {
-  "atualizado_em": "14/12/2026 13:16:18 (BRT)",
+  "atualizado_em": "14/12/2026 13:16:50 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "ac_arabian",
+      "mapa": "ac_coal",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "xilinx",
-          "kills": 21,
-          "deaths": 11,
-          "bandeiras": 2
-        },
-        {
-          "nick": "ace",
-          "kills": 14,
-          "deaths": 22,
-          "bandeiras": 3
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "kayo",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -2503,7 +2497,7 @@
       "kills": 23,
       "deaths": 23,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T13:16:18.799253-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4959,7 +4953,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:16:18.799253-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5405,6 +5399,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:16:50",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace saiu da partida."
+    },
+    {
+      "hora": "13:16:50",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_coal."
+    },
+    {
       "hora": "13:16:18",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +2 frag(s) (total: 21)."
@@ -5593,16 +5597,6 @@
       "hora": "12:59:19",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "12:58:22",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "12:58:22",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Castiel entrou na partida."
     }
   ],
   "retroativos_aplicados": [
