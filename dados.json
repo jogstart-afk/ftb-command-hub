@@ -1,43 +1,37 @@
 {
-  "atualizado_em": "13/12/2026 23:36:48 (BRT)",
+  "atualizado_em": "13/12/2026 23:37:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 17,
-          "deaths": 8,
-          "bandeiras": 7
+          "kills": 18,
+          "deaths": 9,
+          "bandeiras": 8
         },
         {
           "nick": "Friend_0f_P",
-          "kills": 11,
-          "deaths": 10,
-          "bandeiras": 3
+          "kills": 12,
+          "deaths": 12,
+          "bandeiras": 4
         },
         {
           "nick": "aaa",
-          "kills": 5,
+          "kills": 6,
           "deaths": 9,
           "bandeiras": 0
         },
         {
           "nick": "vkpzin",
-          "kills": 2,
-          "deaths": 6,
-          "bandeiras": 0
-        },
-        {
-          "nick": "claudei",
-          "kills": 1,
-          "deaths": 2,
+          "kills": 4,
+          "deaths": 7,
           "bandeiras": 0
         }
       ],
@@ -69,13 +63,19 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_avenue",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "FTB|CAMILO",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "claudei",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -90,7 +90,7 @@
       "kills": 6741,
       "deaths": 4607,
       "bandeiras": 597,
-      "ultimo_visto_ts": "2026-12-13T23:36:48.665824-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:37:48.889879-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -119,10 +119,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1422,
-      "deaths": 1546,
-      "bandeiras": 89,
-      "ultimo_visto_ts": "2026-12-13T23:36:48.665824-03:00",
+      "kills": 1423,
+      "deaths": 1547,
+      "bandeiras": 90,
+      "ultimo_visto_ts": "2026-12-13T23:37:48.889879-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -311,10 +311,10 @@
     },
     {
       "nick": "Friend_0f_P",
-      "kills": 546,
-      "deaths": 1160,
-      "bandeiras": 38,
-      "ultimo_visto_ts": "2026-12-13T23:36:48.665824-03:00",
+      "kills": 547,
+      "deaths": 1162,
+      "bandeiras": 39,
+      "ultimo_visto_ts": "2026-12-13T23:37:48.889879-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1022,20 +1022,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 115,
+      "deaths": 224,
+      "bandeiras": 15,
+      "ultimo_visto_ts": "2026-12-13T23:37:48.889879-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Ctrl-Alt-Del",
       "kills": 115,
       "deaths": 215,
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "aaa",
-      "kills": 114,
-      "deaths": 224,
-      "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-13T23:36:48.665824-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "MASTER",
@@ -3270,6 +3270,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "vkpzin",
+      "kills": 8,
+      "deaths": 21,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T23:37:48.889879-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "facuuuu",
       "kills": 8,
       "deaths": 25,
@@ -3468,14 +3476,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "vkpzin",
-      "kills": 6,
-      "deaths": 20,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T23:36:48.665824-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "daniojelen",
@@ -4498,8 +4498,8 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T23:36:48.665824-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-13T23:37:48.889879-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Wy6!Emoposer",
@@ -5232,6 +5232,46 @@
   ],
   "eventos": [
     {
+      "hora": "23:37:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] claudei entrou na partida."
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] claudei saiu da partida."
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] vkpzin fez +2 frag(s) (total: 4)."
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 6)."
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +1 frag(s) (total: 12)."
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:37:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 18)."
+    },
+    {
       "hora": "23:36:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] claudei fez +1 frag(s) (total: 1)."
@@ -5390,46 +5430,6 @@
       "hora": "23:27:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +3 frag(s) (total: 14)."
-    },
-    {
-      "hora": "23:27:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +2 frag(s) (total: 31)."
-    },
-    {
-      "hora": "23:26:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +2 frag(s) (total: 11)."
-    },
-    {
-      "hora": "23:26:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +4 frag(s) (total: 29)."
-    },
-    {
-      "hora": "23:25:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] vkpzin fez +2 frag(s) (total: 4)."
-    },
-    {
-      "hora": "23:25:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +2 frag(s) (total: 9)."
-    },
-    {
-      "hora": "23:25:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +9 frag(s) (total: 25)."
-    },
-    {
-      "hora": "23:24:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] vkpzin fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "23:24:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +4 frag(s) (total: 7)."
     }
   ],
   "retroativos_aplicados": [
