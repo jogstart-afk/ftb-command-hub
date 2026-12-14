@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 23:19:48 (BRT)",
+  "atualizado_em": "13/12/2026 23:20:49 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,14 +7,14 @@
       "porta": 30557,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_arctic2",
-      "modo": "CTF TEAM",
+      "mapa": "ac_douze",
+      "modo": "DM",
       "jogadores": [
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 2,
+          "kills": 0,
           "deaths": 0,
-          "bandeiras": 12
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -99,7 +99,7 @@
       "kills": 1369,
       "deaths": 1525,
       "bandeiras": 82,
-      "ultimo_visto_ts": "2026-12-13T23:19:48.477394-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:20:49.625570-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5185,6 +5185,11 @@
   ],
   "eventos": [
     {
+      "hora": "23:20:49",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
+    },
+    {
       "hora": "23:19:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa saiu da partida."
@@ -5378,11 +5383,6 @@
       "hora": "23:06:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +4 frag(s) (total: 9)."
-    },
-    {
-      "hora": "23:06:48",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X entrou na partida."
     }
   ],
   "retroativos_aplicados": [
