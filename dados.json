@@ -1,31 +1,37 @@
 {
-  "atualizado_em": "13/12/2026 23:42:51 (BRT)",
+  "atualizado_em": "13/12/2026 23:43:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_werk",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "SirCowboyakozzz",
-          "kills": 5,
-          "deaths": 2,
+          "kills": 7,
+          "deaths": 4,
           "bandeiras": 1
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 5,
+          "deaths": 8,
+          "bandeiras": 0
         },
         {
           "nick": "Friend_0f_P",
           "kills": 3,
           "deaths": 0,
-          "bandeiras": 3
+          "bandeiras": 5
         },
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 3,
-          "deaths": 6,
+          "nick": "TrueHeart",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
@@ -106,10 +112,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1428,
-      "deaths": 1557,
+      "kills": 1430,
+      "deaths": 1559,
       "bandeiras": 90,
-      "ultimo_visto_ts": "2026-12-13T23:42:51.847730-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:43:48.335468-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -300,8 +306,8 @@
       "nick": "Friend_0f_P",
       "kills": 553,
       "deaths": 1168,
-      "bandeiras": 42,
-      "ultimo_visto_ts": "2026-12-13T23:42:51.847730-03:00",
+      "bandeiras": 44,
+      "ultimo_visto_ts": "2026-12-13T23:43:48.335468-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -418,10 +424,10 @@
     },
     {
       "nick": "SirCowboyakozzz",
-      "kills": 364,
-      "deaths": 269,
+      "kills": 366,
+      "deaths": 271,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-13T23:42:51.847730-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:43:48.335468-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1501,8 +1507,8 @@
       "kills": 65,
       "deaths": 78,
       "bandeiras": 6,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T23:43:48.335468-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "mimi",
@@ -4981,7 +4987,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T23:42:51.847730-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:43:48.335468-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5227,6 +5233,26 @@
   ],
   "eventos": [
     {
+      "hora": "23:43:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart entrou na partida."
+    },
+    {
+      "hora": "23:43:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "23:43:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +2 frag(s) (total: 5)."
+    },
+    {
+      "hora": "23:43:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] SirCowboyakozzz fez +2 frag(s) (total: 7)."
+    },
+    {
       "hora": "23:42:51",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa saiu da partida."
@@ -5405,26 +5431,6 @@
       "hora": "23:36:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "23:36:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:36:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +3 frag(s) (total: 11)."
-    },
-    {
-      "hora": "23:35:56",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "23:35:56",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] claudei entrou na partida."
     }
   ],
   "retroativos_aplicados": [
