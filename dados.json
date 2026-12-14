@@ -1,28 +1,15 @@
 {
-  "atualizado_em": "14/12/2026 13:16:50 (BRT)",
+  "atualizado_em": "14/12/2026 13:17:20 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_coal",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "xilinx",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "kayo",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -5399,6 +5386,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:17:20",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] kayo saiu da partida."
+    },
+    {
+      "hora": "13:17:20",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx saiu da partida."
+    },
+    {
       "hora": "13:16:50",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace saiu da partida."
@@ -5587,16 +5584,6 @@
       "hora": "12:59:19",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "12:59:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Castiel fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "12:59:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 3)."
     }
   ],
   "retroativos_aplicados": [
