@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 03:53:01 (BRT)",
+  "atualizado_em": "14/12/2026 03:54:06 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,6 +11,12 @@
       "modo": "DM",
       "jogadores": [
         {
+          "nick": "HeadBuster",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
@@ -19,13 +25,7 @@
         {
           "nick": "TrueHeart",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "HeadBuster",
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -95,7 +95,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:53:01.001112-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:54:06.206107-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -317,9 +317,9 @@
     {
       "nick": "TrueHeart",
       "kills": 518,
-      "deaths": 275,
+      "deaths": 276,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:53:01.001112-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:54:06.206107-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1731,6 +1731,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 51,
+      "deaths": 68,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-14T03:54:06.206107-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "armed",
       "kills": 51,
       "deaths": 72,
@@ -1753,14 +1761,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "2026-12-13T22:47:48.487357-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 50,
-      "deaths": 68,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-14T03:53:01.001112-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Uol",
@@ -5341,6 +5341,11 @@
   ],
   "eventos": [
     {
+      "hora": "03:54:06",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
+    },
+    {
       "hora": "03:49:01",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace saiu da partida."
@@ -5534,11 +5539,6 @@
       "hora": "03:35:03",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dark pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:35:03",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +2 frag(s) (total: 10)."
     }
   ],
   "retroativos_aplicados": [
