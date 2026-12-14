@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 09:08:02 (BRT)",
+  "atualizado_em": "14/12/2026 09:09:04 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,18 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_coal",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "elias",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -4904,6 +4911,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "elias",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T09:09:04.001371-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "klnawhnr",
       "kills": 0,
       "deaths": 1,
@@ -5346,6 +5361,11 @@
   ],
   "eventos": [
     {
+      "hora": "09:09:04",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] elias entrou na partida."
+    },
+    {
       "hora": "08:06:03",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [UK]] unknown saiu da partida."
@@ -5539,11 +5559,6 @@
       "hora": "03:49:01",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace saiu da partida."
-    },
-    {
-      "hora": "03:49:01",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
     }
   ],
   "retroativos_aplicados": [
