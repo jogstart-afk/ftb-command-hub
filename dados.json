@@ -1,37 +1,43 @@
 {
-  "atualizado_em": "14/12/2026 00:31:47 (BRT)",
+  "atualizado_em": "14/12/2026 00:32:53 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "douze_ctf",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 13,
-          "deaths": 10,
+          "kills": 17,
+          "deaths": 14,
           "bandeiras": 6
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 13,
-          "deaths": 14,
+          "kills": 17,
+          "deaths": 18,
           "bandeiras": 3
         },
         {
-          "nick": "Friend_0f_P",
-          "kills": 4,
-          "deaths": 3,
+          "nick": "Redwood",
+          "kills": 7,
+          "deaths": 4,
           "bandeiras": 0
         },
         {
-          "nick": "Redwood",
-          "kills": 3,
-          "deaths": 1,
+          "nick": "Friend_0f_P",
+          "kills": 6,
+          "deaths": 6,
+          "bandeiras": 0
+        },
+        {
+          "nick": "nubaum{BR}",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -106,10 +112,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1539,
-      "deaths": 1666,
+      "kills": 1543,
+      "deaths": 1670,
       "bandeiras": 103,
-      "ultimo_visto_ts": "2026-12-14T00:31:47.681174-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:32:53.370965-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -194,10 +200,10 @@
     },
     {
       "nick": "Redwood",
-      "kills": 752,
-      "deaths": 664,
+      "kills": 756,
+      "deaths": 667,
       "bandeiras": 58,
-      "ultimo_visto_ts": "2026-12-14T00:31:47.681174-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:32:53.370965-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -298,10 +304,10 @@
     },
     {
       "nick": "Friend_0f_P",
-      "kills": 585,
-      "deaths": 1235,
+      "kills": 587,
+      "deaths": 1238,
       "bandeiras": 46,
-      "ultimo_visto_ts": "2026-12-14T00:31:47.681174-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:32:53.370965-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -709,8 +715,8 @@
       "kills": 199,
       "deaths": 214,
       "bandeiras": 2,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-14T00:32:53.370965-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Zenyatta",
@@ -777,6 +783,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TrueHeart",
+      "kills": 181,
+      "deaths": 123,
+      "bandeiras": 32,
+      "ultimo_visto_ts": "2026-12-14T00:32:53.370965-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Enguerrand",
       "kills": 181,
       "deaths": 178,
@@ -791,14 +805,6 @@
       "bandeiras": 7,
       "ultimo_visto_ts": "2026-12-13T22:32:49.419902-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 177,
-      "deaths": 119,
-      "bandeiras": 32,
-      "ultimo_visto_ts": "2026-12-14T00:31:47.681174-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "unamed",
@@ -5235,6 +5241,31 @@
   ],
   "eventos": [
     {
+      "hora": "00:32:53",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} entrou na partida."
+    },
+    {
+      "hora": "00:32:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +2 frag(s) (total: 6)."
+    },
+    {
+      "hora": "00:32:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Redwood fez +4 frag(s) (total: 7)."
+    },
+    {
+      "hora": "00:32:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +4 frag(s) (total: 17)."
+    },
+    {
+      "hora": "00:32:53",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +4 frag(s) (total: 17)."
+    },
+    {
       "hora": "00:31:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] Redwood entrou na partida."
@@ -5408,31 +5439,6 @@
       "hora": "00:24:48",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:24:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +2 frag(s) (total: 29)."
-    },
-    {
-      "hora": "00:24:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +5 frag(s) (total: 38)."
-    },
-    {
-      "hora": "00:24:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +3 frag(s) (total: 41)."
-    },
-    {
-      "hora": "00:23:55",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [UK]] unarmed pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "00:23:55",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Peter pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
