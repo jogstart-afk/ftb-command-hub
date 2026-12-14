@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 23:39:49 (BRT)",
+  "atualizado_em": "13/12/2026 23:40:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,37 +7,37 @@
       "porta": 30557,
       "jogadores_online": 5,
       "jogadores_max": 16,
-      "mapa": "ac_gothic",
-      "modo": "CTF TEAM",
+      "mapa": "ac_werk",
+      "modo": "PF",
       "jogadores": [
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 20,
-          "deaths": 13,
-          "bandeiras": 8
-        },
-        {
           "nick": "Friend_0f_P",
-          "kills": 15,
-          "deaths": 18,
-          "bandeiras": 4
-        },
-        {
-          "nick": "aaa",
-          "kills": 10,
-          "deaths": 14,
-          "bandeiras": 1
-        },
-        {
-          "nick": "SirCowboyakozzz",
-          "kills": 6,
+          "kills": 1,
           "deaths": 0,
-          "bandeiras": 1
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "claudei",
-          "kills": 4,
-          "deaths": 4,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "SirCowboyakozzz",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "aaa",
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -115,7 +115,7 @@
       "kills": 1425,
       "deaths": 1551,
       "bandeiras": 90,
-      "ultimo_visto_ts": "2026-12-13T23:39:49.098549-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:40:48.565826-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -304,10 +304,10 @@
     },
     {
       "nick": "Friend_0f_P",
-      "kills": 550,
+      "kills": 551,
       "deaths": 1168,
       "bandeiras": 39,
-      "ultimo_visto_ts": "2026-12-13T23:39:49.098549-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:40:48.565826-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -443,7 +443,7 @@
       "kills": 359,
       "deaths": 267,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-13T23:39:49.098549-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:40:48.565826-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -977,9 +977,9 @@
     {
       "nick": "aaa",
       "kills": 119,
-      "deaths": 229,
+      "deaths": 230,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-13T23:39:49.098549-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:40:48.565826-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3563,7 +3563,7 @@
       "kills": 5,
       "deaths": 6,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T23:39:49.098549-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:40:48.565826-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5225,6 +5225,11 @@
   ],
   "eventos": [
     {
+      "hora": "23:40:48",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_werk."
+    },
+    {
       "hora": "23:39:49",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] claudei saiu da partida."
@@ -5418,11 +5423,6 @@
       "hora": "23:33:49",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:33:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +5 frag(s) (total: 7)."
     }
   ],
   "retroativos_aplicados": [
