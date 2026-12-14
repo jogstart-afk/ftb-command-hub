@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 09:10:04 (BRT)",
+  "atualizado_em": "14/12/2026 09:11:04 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,18 +27,11 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_coal",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "elias",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 1
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -5361,6 +5354,11 @@
   ],
   "eventos": [
     {
+      "hora": "09:11:04",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [UK]] elias saiu da partida."
+    },
+    {
       "hora": "09:10:04",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [UK]] elias pontuou +1 bandeira(s)!"
@@ -5554,11 +5552,6 @@
       "hora": "03:55:02",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "03:54:06",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
