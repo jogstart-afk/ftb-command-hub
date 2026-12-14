@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 09:09:04 (BRT)",
+  "atualizado_em": "14/12/2026 09:10:04 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -36,7 +36,7 @@
           "nick": "elias",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 1
         }
       ],
       "nome": "FURIA TATICA BRASIL - [UK]"
@@ -4823,6 +4823,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "elias",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T09:10:04.768129-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "kidchob",
       "kills": 0,
       "deaths": 0,
@@ -4908,14 +4916,6 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-14T08:05:02.521806-03:00",
-      "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "elias",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T09:09:04.001371-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -5361,6 +5361,11 @@
   ],
   "eventos": [
     {
+      "hora": "09:10:04",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [UK]] elias pontuou +1 bandeira(s)!"
+    },
+    {
       "hora": "09:09:04",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [UK]] elias entrou na partida."
@@ -5554,11 +5559,6 @@
       "hora": "03:54:06",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "03:49:01",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ace saiu da partida."
     }
   ],
   "retroativos_aplicados": [
