@@ -1,50 +1,38 @@
 {
-  "atualizado_em": "14/12/2026 01:09:50 (BRT)",
+  "atualizado_em": "14/12/2026 01:10:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 6,
+      "jogadores_online": 4,
       "jogadores_max": 16,
-      "mapa": "ac_shine",
-      "modo": "PF",
+      "mapa": "ac_outpost",
+      "modo": "LSS TEAM",
       "jogadores": [
         {
-          "nick": "TrueHeart",
-          "kills": 50,
-          "deaths": 16,
-          "bandeiras": 4
-        },
-        {
-          "nick": "ZZ|ShootMup",
-          "kills": 49,
-          "deaths": 27,
-          "bandeiras": 4
-        },
-        {
-          "nick": "Evil",
-          "kills": 26,
-          "deaths": 26,
-          "bandeiras": 5
-        },
-        {
-          "nick": "nubaum{BR}",
-          "kills": 22,
-          "deaths": 33,
-          "bandeiras": 2
-        },
-        {
           "nick": "FTB|M4Tr!X",
-          "kills": 13,
-          "deaths": 11,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "TrueHeart",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "bezinho3",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "ShotGunWillie",
-          "kills": 2,
-          "deaths": 32,
-          "bandeiras": 4
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -113,7 +101,7 @@
       "kills": 1593,
       "deaths": 1718,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T01:09:50.186605-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -545,7 +533,7 @@
       "kills": 291,
       "deaths": 161,
       "bandeiras": 41,
-      "ultimo_visto_ts": "2026-12-14T01:09:50.186605-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -625,7 +613,7 @@
       "kills": 241,
       "deaths": 1735,
       "bandeiras": 69,
-      "ultimo_visto_ts": "2026-12-14T01:09:50.186605-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4837,6 +4825,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "bezinho3",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T01:10:47.325807-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "klnawhnr",
       "kills": 0,
       "deaths": 1,
@@ -5279,6 +5275,31 @@
   ],
   "eventos": [
     {
+      "hora": "01:10:47",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} saiu da partida."
+    },
+    {
+      "hora": "01:10:47",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Evil saiu da partida."
+    },
+    {
+      "hora": "01:10:47",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|ShootMup saiu da partida."
+    },
+    {
+      "hora": "01:10:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] bezinho3 entrou na partida."
+    },
+    {
+      "hora": "01:10:47",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_outpost."
+    },
+    {
       "hora": "01:09:50",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +2 frag(s) (total: 13)."
@@ -5452,31 +5473,6 @@
       "hora": "01:04:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Evil fez +1 frag(s) (total: 16)."
-    },
-    {
-      "hora": "01:04:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 32)."
-    },
-    {
-      "hora": "01:04:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|ShootMup fez +4 frag(s) (total: 34)."
-    },
-    {
-      "hora": "01:03:48",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "01:03:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +2 frag(s) (total: 15)."
-    },
-    {
-      "hora": "01:03:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Evil fez +3 frag(s) (total: 15)."
     }
   ],
   "retroativos_aplicados": [
