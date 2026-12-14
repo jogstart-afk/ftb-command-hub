@@ -1,37 +1,31 @@
 {
-  "atualizado_em": "14/12/2026 01:40:49 (BRT)",
+  "atualizado_em": "14/12/2026 01:41:56 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_desert3",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 23,
-          "deaths": 11,
+          "kills": 25,
+          "deaths": 13,
           "bandeiras": 9
         },
         {
           "nick": "SoF.Joga.01",
-          "kills": 18,
-          "deaths": 17,
-          "bandeiras": 3
+          "kills": 20,
+          "deaths": 19,
+          "bandeiras": 5
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 8,
           "deaths": 16,
-          "bandeiras": 0
-        },
-        {
-          "nick": "Bancho",
-          "kills": 2,
-          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -101,7 +95,7 @@
       "kills": 1629,
       "deaths": 1787,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T01:40:49.635106-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:41:56.025790-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -337,20 +331,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "SoF.Joga.01",
+      "kills": 492,
+      "deaths": 339,
+      "bandeiras": 40,
+      "ultimo_visto_ts": "2026-12-14T01:41:56.025790-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "|PTVTNC|ookla",
       "kills": 490,
       "deaths": 568,
       "bandeiras": 42,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "SoF.Joga.01",
-      "kills": 490,
-      "deaths": 337,
-      "bandeiras": 38,
-      "ultimo_visto_ts": "2026-12-14T01:40:49.635106-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "CHUBBY",
@@ -434,10 +428,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 365,
-      "deaths": 200,
+      "kills": 367,
+      "deaths": 202,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-14T01:40:49.635106-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:41:56.025790-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5283,6 +5277,26 @@
   ],
   "eventos": [
     {
+      "hora": "01:41:56",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Bancho saiu da partida."
+    },
+    {
+      "hora": "01:41:56",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "01:41:56",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 fez +2 frag(s) (total: 20)."
+    },
+    {
+      "hora": "01:41:56",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 25)."
+    },
+    {
       "hora": "01:40:49",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Bancho fez +1 frag(s) (total: 2)."
@@ -5461,26 +5475,6 @@
       "hora": "01:30:49",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +3 frag(s) (total: 17)."
-    },
-    {
-      "hora": "01:30:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 26)."
-    },
-    {
-      "hora": "01:29:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +2 frag(s) (total: 14)."
-    },
-    {
-      "hora": "01:29:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 24)."
-    },
-    {
-      "hora": "01:28:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 12)."
     }
   ],
   "retroativos_aplicados": [
