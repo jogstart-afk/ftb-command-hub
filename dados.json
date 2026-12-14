@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "14/12/2026 17:16:47 (BRT)",
+  "atualizado_em": "14/12/2026 17:17:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_outpost",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "FTB|CAMILO",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -5393,6 +5386,11 @@
   ],
   "eventos": [
     {
+      "hora": "17:17:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO saiu da partida."
+    },
+    {
       "hora": "17:16:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO entrou na partida."
@@ -5586,11 +5584,6 @@
       "hora": "13:02:17",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:02:17",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
