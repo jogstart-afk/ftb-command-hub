@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 04:14:01 (BRT)",
+  "atualizado_em": "14/12/2026 04:15:01 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,6 +11,12 @@
       "modo": "PF",
       "jogadores": [
         {
+          "nick": "HeadBuster",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 1
+        },
+        {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
@@ -18,12 +24,6 @@
         },
         {
           "nick": "TrueHeart",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "HeadBuster",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -95,7 +95,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T04:14:01.421183-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:15:01.704089-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -303,7 +303,7 @@
       "kills": 533,
       "deaths": 281,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T04:14:01.421183-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:15:01.704089-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1630,8 +1630,8 @@
       "nick": "HeadBuster",
       "kills": 57,
       "deaths": 80,
-      "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-14T04:14:01.421183-03:00",
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-14T04:15:01.704089-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5349,6 +5349,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:15:01",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
+    },
+    {
       "hora": "04:14:01",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_desert3."
@@ -5542,11 +5547,6 @@
       "hora": "03:41:01",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace entrou na partida."
-    },
-    {
-      "hora": "03:41:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dope pontuou +3 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
