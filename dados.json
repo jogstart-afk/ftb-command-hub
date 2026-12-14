@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 12:52:17 (BRT)",
+  "atualizado_em": "14/12/2026 12:53:20 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_alcove",
       "modo": "DM",
@@ -18,6 +18,12 @@
         },
         {
           "nick": "xilinx",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "unarmed",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -1585,7 +1591,7 @@
       "kills": 60,
       "deaths": 156,
       "bandeiras": 24,
-      "ultimo_visto_ts": "2026-12-14T03:36:04.060729-03:00",
+      "ultimo_visto_ts": "2026-12-14T12:53:20.438138-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3593,7 +3599,7 @@
       "kills": 5,
       "deaths": 10,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T12:52:17.883976-03:00",
+      "ultimo_visto_ts": "2026-12-14T12:53:20.438138-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4945,7 +4951,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T12:52:17.883976-03:00",
+      "ultimo_visto_ts": "2026-12-14T12:53:20.438138-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5391,6 +5397,11 @@
   ],
   "eventos": [
     {
+      "hora": "12:53:20",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
+    },
+    {
       "hora": "12:51:17",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx entrou na partida."
@@ -5584,11 +5595,6 @@
       "hora": "04:06:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 3)."
-    },
-    {
-      "hora": "04:06:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 6)."
     }
   ],
   "retroativos_aplicados": [
