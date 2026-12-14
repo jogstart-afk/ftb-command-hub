@@ -1,25 +1,25 @@
 {
-  "atualizado_em": "14/12/2026 03:43:01 (BRT)",
+  "atualizado_em": "14/12/2026 03:44:09 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "Dope",
-          "kills": 2,
+          "nick": "HeadBuster",
+          "kills": 3,
           "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "ace",
           "kills": 2,
-          "deaths": 2,
+          "deaths": 6,
           "bandeiras": 0
         },
         {
@@ -32,12 +32,6 @@
           "nick": "TrueHeart",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "HeadBuster",
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -107,7 +101,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:43:01.637371-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:44:09.607278-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -331,7 +325,7 @@
       "kills": 518,
       "deaths": 275,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:43:01.637371-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:44:09.607278-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1823,6 +1817,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 47,
+      "deaths": 65,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-14T03:44:09.607278-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "L",
       "kills": 47,
       "deaths": 70,
@@ -1885,14 +1887,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 44,
-      "deaths": 65,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T03:43:01.637371-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "deprodegy",
@@ -4055,14 +4049,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "ace",
-      "kills": 3,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T03:43:01.637371-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "LuckyRedP75",
       "kills": 3,
       "deaths": 4,
@@ -4077,6 +4063,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "ace",
+      "kills": 3,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T03:44:09.607278-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "mat",
@@ -5353,6 +5347,16 @@
   ],
   "eventos": [
     {
+      "hora": "03:44:09",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dope saiu da partida."
+    },
+    {
+      "hora": "03:44:09",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +3 frag(s) (total: 3)."
+    },
+    {
       "hora": "03:43:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 2)."
@@ -5541,16 +5545,6 @@
       "hora": "03:32:02",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:32:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Dope fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "03:31:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
