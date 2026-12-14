@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 22:36:48 (BRT)",
+  "atualizado_em": "13/12/2026 22:37:52 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -45,39 +45,39 @@
       "jogadores": [
         {
           "nick": "Lestat",
-          "kills": 14,
-          "deaths": 3,
+          "kills": 18,
+          "deaths": 6,
           "bandeiras": 2
         },
         {
           "nick": "TiAg0",
-          "kills": 8,
-          "deaths": 8,
+          "kills": 15,
+          "deaths": 11,
+          "bandeiras": 1
+        },
+        {
+          "nick": "NOh@CK",
+          "kills": 6,
+          "deaths": 7,
           "bandeiras": 1
         },
         {
           "nick": "FTB|CAMILO",
           "kills": 5,
-          "deaths": 7,
-          "bandeiras": 0
-        },
-        {
-          "nick": "NOh@CK",
-          "kills": 2,
-          "deaths": 6,
+          "deaths": 10,
           "bandeiras": 0
         },
         {
           "nick": "Laggin'andHell",
-          "kills": 1,
-          "deaths": 3,
-          "bandeiras": 1
+          "kills": 2,
+          "deaths": 6,
+          "bandeiras": 2
         },
         {
           "nick": "TukuloSakayama",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
+          "kills": 1,
+          "deaths": 4,
+          "bandeiras": 1
         }
       ],
       "nome": "FURIA TATICA BRASIL - [BR]"
@@ -87,9 +87,9 @@
     {
       "nick": "FTB|CAMILO",
       "kills": 6657,
-      "deaths": 4544,
+      "deaths": 4547,
       "bandeiras": 594,
-      "ultimo_visto_ts": "2026-12-13T22:36:48.724107-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:37:52.551749-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -165,19 +165,19 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TiAg0",
+      "kills": 997,
+      "deaths": 464,
+      "bandeiras": 63,
+      "ultimo_visto_ts": "2026-12-13T22:37:52.551749-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ezpz",
       "kills": 995,
       "deaths": 457,
       "bandeiras": 63,
       "ultimo_visto_ts": "2026-12-13T22:31:48.452093-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TiAg0",
-      "kills": 990,
-      "deaths": 461,
-      "bandeiras": 63,
-      "ultimo_visto_ts": "2026-12-13T22:36:48.724107-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -286,10 +286,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 620,
-      "deaths": 253,
+      "kills": 624,
+      "deaths": 256,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-13T22:36:48.724107-03:00",
+      "ultimo_visto_ts": "2026-12-13T22:37:52.551749-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -350,10 +350,10 @@
     },
     {
       "nick": "Laggin'andHell",
-      "kills": 477,
-      "deaths": 571,
-      "bandeiras": 35,
-      "ultimo_visto_ts": "2026-12-13T22:36:48.724107-03:00",
+      "kills": 478,
+      "deaths": 574,
+      "bandeiras": 36,
+      "ultimo_visto_ts": "2026-12-13T22:37:52.551749-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -421,6 +421,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "NOh@CK",
+      "kills": 363,
+      "deaths": 339,
+      "bandeiras": 26,
+      "ultimo_visto_ts": "2026-12-13T22:37:52.551749-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Painkiller)*",
       "kills": 362,
       "deaths": 388,
@@ -435,14 +443,6 @@
       "bandeiras": 29,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "NOh@CK",
-      "kills": 359,
-      "deaths": 338,
-      "bandeiras": 25,
-      "ultimo_visto_ts": "2026-12-13T22:36:48.724107-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "USB",
@@ -2493,6 +2493,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TukuloSakayama",
+      "kills": 22,
+      "deaths": 46,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-13T22:37:52.551749-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "openGL",
       "kills": 22,
       "deaths": 16,
@@ -2547,14 +2555,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TukuloSakayama",
-      "kills": 21,
-      "deaths": 43,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-13T22:36:48.724107-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "|33+|xD-Max-99",
@@ -5199,6 +5199,46 @@
   ],
   "eventos": [
     {
+      "hora": "22:37:52",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TukuloSakayama pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TukuloSakayama fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Laggin'andHell pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Laggin'andHell fez +1 frag(s) (total: 2)."
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK fez +4 frag(s) (total: 6)."
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +7 frag(s) (total: 15)."
+    },
+    {
+      "hora": "22:37:52",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +4 frag(s) (total: 18)."
+    },
+    {
       "hora": "22:36:48",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] TukuloSakayama entrou na partida."
@@ -5357,46 +5397,6 @@
       "hora": "22:30:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +4 frag(s) (total: 44)."
-    },
-    {
-      "hora": "22:30:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ezpz fez +4 frag(s) (total: 61)."
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br saiu da partida."
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO fez +3 frag(s) (total: 13)."
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 fez +3 frag(s) (total: 13)."
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a fez +3 frag(s) (total: 14)."
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates fez +1 frag(s) (total: 25)."
-    },
-    {
-      "hora": "22:29:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Lestat fez +5 frag(s) (total: 40)."
     }
   ],
   "retroativos_aplicados": [
