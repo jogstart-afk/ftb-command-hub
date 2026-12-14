@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 14:07:34 (BRT)",
+  "atualizado_em": "14/12/2026 14:08:38 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -27,11 +27,24 @@
       "status": "online",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_arid",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "ace",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "unarme",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
@@ -596,8 +609,8 @@
       "kills": 229,
       "deaths": 482,
       "bandeiras": 5,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-14T14:08:38.179155-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "cabbie",
@@ -2460,8 +2473,8 @@
       "kills": 24,
       "deaths": 38,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T13:16:18.799253-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-14T14:08:38.179155-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "3geri",
@@ -5386,6 +5399,16 @@
   ],
   "eventos": [
     {
+      "hora": "14:08:38",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] unarme entrou na partida."
+    },
+    {
+      "hora": "14:08:38",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [UK]] ace entrou na partida."
+    },
+    {
       "hora": "13:17:20",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] kayo saiu da partida."
@@ -5574,16 +5597,6 @@
       "hora": "13:01:19",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_arabian."
-    },
-    {
-      "hora": "13:00:18",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "12:59:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 2)."
     }
   ],
   "retroativos_aplicados": [
