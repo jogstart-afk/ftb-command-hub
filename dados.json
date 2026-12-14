@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 12:53:20 (BRT)",
+  "atualizado_em": "14/12/2026 12:54:18 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,21 +11,21 @@
       "modo": "DM",
       "jogadores": [
         {
+          "nick": "unarmed",
+          "kills": 3,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
           "nick": "ace",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "xilinx",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -1531,6 +1531,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 63,
+      "deaths": 156,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-14T12:54:18.054076-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "barbarossa",
       "kills": 63,
       "deaths": 78,
@@ -1585,14 +1593,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 60,
-      "deaths": 156,
-      "bandeiras": 24,
-      "ultimo_visto_ts": "2026-12-14T12:53:20.438138-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "savudin_WOKE",
@@ -3597,9 +3597,9 @@
     {
       "nick": "ace",
       "kills": 5,
-      "deaths": 10,
+      "deaths": 11,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T12:53:20.438138-03:00",
+      "ultimo_visto_ts": "2026-12-14T12:54:18.054076-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4947,14 +4947,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "xilinx",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T12:53:20.438138-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "klnawhnr",
       "kills": 0,
       "deaths": 1,
@@ -5153,6 +5145,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-13T21:38:46.044701-03:00",
       "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "xilinx",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T12:54:18.054076-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "mi'",
@@ -5397,6 +5397,11 @@
   ],
   "eventos": [
     {
+      "hora": "12:54:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +3 frag(s) (total: 3)."
+    },
+    {
       "hora": "12:53:20",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
@@ -5590,11 +5595,6 @@
       "hora": "04:07:02",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +1 frag(s) (total: 7)."
-    },
-    {
-      "hora": "04:06:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +2 frag(s) (total: 3)."
     }
   ],
   "retroativos_aplicados": [
