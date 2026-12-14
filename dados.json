@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "13/12/2026 23:18:48 (BRT)",
+  "atualizado_em": "13/12/2026 23:19:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "mapa": "ac_arctic2",
       "modo": "CTF TEAM",
@@ -14,13 +14,7 @@
           "nick": "FTB|M4Tr!X",
           "kills": 2,
           "deaths": 0,
-          "bandeiras": 8
-        },
-        {
-          "nick": "aaa",
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 0
+          "bandeiras": 12
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -104,8 +98,8 @@
       "nick": "FTB|M4Tr!X",
       "kills": 1369,
       "deaths": 1525,
-      "bandeiras": 78,
-      "ultimo_visto_ts": "2026-12-13T23:18:48.673138-03:00",
+      "bandeiras": 82,
+      "ultimo_visto_ts": "2026-12-13T23:19:48.477394-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5191,6 +5185,16 @@
   ],
   "eventos": [
     {
+      "hora": "23:19:48",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa saiu da partida."
+    },
+    {
+      "hora": "23:19:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +4 bandeira(s)!"
+    },
+    {
       "hora": "23:18:48",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +3 bandeira(s)!"
@@ -5379,16 +5383,6 @@
       "hora": "23:06:48",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "23:05:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "23:05:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Cranium fez +1 frag(s) (total: 3)."
     }
   ],
   "retroativos_aplicados": [
