@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 04:28:00 (BRT)",
+  "atualizado_em": "14/12/2026 04:29:01 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,14 +7,14 @@
       "porta": 30557,
       "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "ac_desert3",
-      "modo": "PF",
+      "mapa": "ac_depot",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "HeadBuster",
           "kills": 0,
-          "deaths": 3,
-          "bandeiras": 9
+          "deaths": 0,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -1619,7 +1619,7 @@
       "kills": 57,
       "deaths": 83,
       "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-14T04:28:00.710218-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:29:01.520546-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5345,6 +5345,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:29:01",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_depot."
+    },
+    {
       "hora": "04:28:00",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +2 bandeira(s)!"
@@ -5538,11 +5543,6 @@
       "hora": "03:48:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 6)."
-    },
-    {
-      "hora": "03:46:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +2 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
