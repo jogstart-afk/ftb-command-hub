@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 01:41:56 (BRT)",
+  "atualizado_em": "14/12/2026 01:42:55 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,25 +7,25 @@
       "porta": 30557,
       "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_desert3",
-      "modo": "CTF TEAM",
+      "mapa": "ac_depot",
+      "modo": "LSS TEAM",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 25,
-          "deaths": 13,
-          "bandeiras": 9
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
         },
         {
           "nick": "SoF.Joga.01",
-          "kills": 20,
-          "deaths": 19,
-          "bandeiras": 5
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 8,
-          "deaths": 16,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -95,7 +95,7 @@
       "kills": 1629,
       "deaths": 1787,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T01:41:56.025790-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:42:55.723781-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -332,10 +332,10 @@
     },
     {
       "nick": "SoF.Joga.01",
-      "kills": 492,
-      "deaths": 339,
+      "kills": 493,
+      "deaths": 341,
       "bandeiras": 40,
-      "ultimo_visto_ts": "2026-12-14T01:41:56.025790-03:00",
+      "ultimo_visto_ts": "2026-12-14T01:42:55.723781-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -419,20 +419,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TrueHeart",
+      "kills": 369,
+      "deaths": 203,
+      "bandeiras": 70,
+      "ultimo_visto_ts": "2026-12-14T01:42:55.723781-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Wallp@!Wy6",
       "kills": 369,
       "deaths": 325,
       "bandeiras": 7,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 367,
-      "deaths": 202,
-      "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-14T01:41:56.025790-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Painkiller)*",
@@ -5277,6 +5277,11 @@
   ],
   "eventos": [
     {
+      "hora": "01:42:55",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_depot."
+    },
+    {
       "hora": "01:41:56",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Bancho saiu da partida."
@@ -5470,11 +5475,6 @@
       "hora": "01:30:49",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] gav entrou na partida."
-    },
-    {
-      "hora": "01:30:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +3 frag(s) (total: 17)."
     }
   ],
   "retroativos_aplicados": [
