@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 21:02:11 (BRT)",
+  "atualizado_em": "13/12/2026 21:03:13 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,15 +16,21 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_desert",
       "modo": "DM",
       "jogadores": [
         {
+          "nick": "FTB|CAMILO",
+          "kills": 6,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        {
           "nick": "FTB|Mcjef",
-          "kills": 1,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 5,
           "bandeiras": 0
         },
         {
@@ -34,7 +40,7 @@
           "bandeiras": 0
         },
         {
-          "nick": "FTB|CAMILO",
+          "nick": "aaa",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
@@ -68,18 +74,18 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6535,
-      "deaths": 4436,
+      "kills": 6541,
+      "deaths": 4437,
       "bandeiras": 584,
-      "ultimo_visto_ts": "2026-12-13T21:02:11.629477-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:03:13.301032-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 3817,
-      "deaths": 3270,
+      "kills": 3818,
+      "deaths": 3275,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-13T21:02:11.629477-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:03:13.301032-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -111,7 +117,7 @@
       "kills": 1318,
       "deaths": 1470,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-13T21:02:11.629477-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:03:13.301032-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
@@ -4867,6 +4873,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "aaa",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T21:03:13.301032-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
       "nick": "mi'",
       "kills": 0,
       "deaths": 2,
@@ -5109,6 +5123,21 @@
   ],
   "eventos": [
     {
+      "hora": "21:03:13",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] aaa entrou na partida."
+    },
+    {
+      "hora": "21:03:13",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|Mcjef fez +1 frag(s) (total: 2)."
+    },
+    {
+      "hora": "21:03:13",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO fez +6 frag(s) (total: 6)."
+    },
+    {
       "hora": "21:02:11",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO entrou na partida."
@@ -5292,21 +5321,6 @@
       "hora": "12:58:53",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] Kafir entrou na partida."
-    },
-    {
-      "hora": "12:57:48",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed entrou na partida."
-    },
-    {
-      "hora": "08:39:55",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
-    },
-    {
-      "hora": "08:38:54",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +4 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
