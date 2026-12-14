@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 03:29:02 (BRT)",
+  "atualizado_em": "14/12/2026 03:30:03 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,35 +7,35 @@
       "porta": 30557,
       "jogadores_online": 5,
       "jogadores_max": 16,
-      "mapa": "ac_outpost",
-      "modo": "CTF TEAM",
+      "mapa": "ac_elevation",
+      "modo": "DM",
       "jogadores": [
         {
           "nick": "Dark",
-          "kills": 23,
-          "deaths": 16,
-          "bandeiras": 6
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "Dope",
-          "kills": 21,
-          "deaths": 25,
-          "bandeiras": 1
-        },
-        {
-          "nick": "SpAzZ",
-          "kills": 15,
-          "deaths": 12,
-          "bandeiras": 4
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "TrueHeart",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "SpAzZ",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
@@ -107,7 +107,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:29:02.002008-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -331,7 +331,7 @@
       "kills": 518,
       "deaths": 275,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:29:02.002008-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2471,6 +2471,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Dark",
+      "kills": 24,
+      "deaths": 16,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "3geri",
       "kills": 24,
       "deaths": 70,
@@ -2485,14 +2493,6 @@
       "bandeiras": 15,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Dark",
-      "kills": 23,
-      "deaths": 16,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-14T03:29:02.002008-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "santimda",
@@ -2595,7 +2595,7 @@
       "kills": 21,
       "deaths": 37,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T03:29:02.002008-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2801,9 +2801,9 @@
     {
       "nick": "SpAzZ",
       "kills": 16,
-      "deaths": 20,
+      "deaths": 21,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T03:29:02.002008-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:30:03.618743-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5345,6 +5345,11 @@
   ],
   "eventos": [
     {
+      "hora": "03:30:03",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_elevation."
+    },
+    {
       "hora": "03:29:02",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
@@ -5538,11 +5543,6 @@
       "hora": "03:21:59",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Dark fez +2 frag(s) (total: 6)."
-    },
-    {
-      "hora": "03:21:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
