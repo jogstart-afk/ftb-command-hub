@@ -1,26 +1,32 @@
 {
-  "atualizado_em": "13/12/2026 23:31:47 (BRT)",
+  "atualizado_em": "13/12/2026 23:32:49 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "Friend_0f_P",
+          "nick": "FTB|M4Tr!X",
           "kills": 2,
-          "deaths": 1,
+          "deaths": 3,
           "bandeiras": 3
         },
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 1,
-          "deaths": 2,
-          "bandeiras": 1
+          "nick": "Friend_0f_P",
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 2
+        },
+        {
+          "nick": "aaa",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -48,13 +54,13 @@
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
-      "status": "offline",
+      "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
@@ -94,10 +100,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1406,
-      "deaths": 1540,
-      "bandeiras": 83,
-      "ultimo_visto_ts": "2026-12-13T23:31:47.696635-03:00",
+      "kills": 1407,
+      "deaths": 1541,
+      "bandeiras": 85,
+      "ultimo_visto_ts": "2026-12-13T23:32:49.185321-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -287,9 +293,9 @@
     {
       "nick": "Friend_0f_P",
       "kills": 537,
-      "deaths": 1151,
-      "bandeiras": 35,
-      "ultimo_visto_ts": "2026-12-13T23:31:47.696635-03:00",
+      "deaths": 1153,
+      "bandeiras": 37,
+      "ultimo_visto_ts": "2026-12-13T23:32:49.185321-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1017,7 +1023,7 @@
       "kills": 109,
       "deaths": 215,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-13T23:18:48.673138-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:32:49.185321-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5199,6 +5205,26 @@
   ],
   "eventos": [
     {
+      "hora": "23:32:49",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "23:32:49",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa entrou na partida."
+    },
+    {
+      "hora": "23:32:49",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "23:32:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 2)."
+    },
+    {
       "hora": "23:31:47",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
@@ -5377,26 +5403,6 @@
       "hora": "23:15:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] aaa saiu da partida."
-    },
-    {
-      "hora": "23:15:47",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira saiu da partida."
-    },
-    {
-      "hora": "23:15:47",
-      "tipo": "server",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "23:15:47",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa entrou na partida."
-    },
-    {
-      "hora": "23:15:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
