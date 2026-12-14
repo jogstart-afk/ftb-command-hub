@@ -1,19 +1,25 @@
 {
-  "atualizado_em": "13/12/2026 23:20:49 (BRT)",
+  "atualizado_em": "13/12/2026 23:21:48 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_douze",
       "modo": "DM",
       "jogadores": [
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 0,
+          "kills": 1,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Friend_0f_P",
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -96,10 +102,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1369,
+      "kills": 1370,
       "deaths": 1525,
       "bandeiras": 82,
-      "ultimo_visto_ts": "2026-12-13T23:20:49.625570-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:21:48.316524-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -297,10 +303,10 @@
     {
       "nick": "Friend_0f_P",
       "kills": 521,
-      "deaths": 1128,
+      "deaths": 1129,
       "bandeiras": 32,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T23:21:48.316524-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "WhyMad",
@@ -5185,6 +5191,16 @@
   ],
   "eventos": [
     {
+      "hora": "23:21:48",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P entrou na partida."
+    },
+    {
+      "hora": "23:21:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 1)."
+    },
+    {
       "hora": "23:20:49",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_douze."
@@ -5373,16 +5389,6 @@
       "hora": "23:06:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "23:06:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +2 frag(s) (total: 4)."
-    },
-    {
-      "hora": "23:06:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +4 frag(s) (total: 9)."
     }
   ],
   "retroativos_aplicados": [
