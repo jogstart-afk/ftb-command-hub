@@ -1,17 +1,23 @@
 {
-  "atualizado_em": "14/12/2026 13:03:25 (BRT)",
+  "atualizado_em": "14/12/2026 13:04:16 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_arabian",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "xilinx",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Dope",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -19,7 +25,7 @@
         {
           "nick": "ace",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 3,
           "bandeiras": 0
         }
       ],
@@ -2009,7 +2015,7 @@
       "kills": 39,
       "deaths": 53,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-14T03:43:01.637371-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:04:16.849307-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3071,9 +3077,9 @@
     {
       "nick": "ace",
       "kills": 10,
-      "deaths": 18,
+      "deaths": 19,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T13:03:25.494086-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:04:16.849307-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4093,6 +4099,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 3,
+      "deaths": 12,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T13:04:16.849307-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "k4k4",
       "kills": 3,
       "deaths": 15,
@@ -4307,14 +4321,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "xilinx",
-      "kills": 2,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:03:25.494086-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "lolian",
@@ -5399,6 +5405,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:04:16",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dope entrou na partida."
+    },
+    {
+      "hora": "13:04:16",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 1)."
+    },
+    {
       "hora": "13:03:25",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas saiu da partida."
@@ -5587,16 +5603,6 @@
       "hora": "04:25:02",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] gagaalla entrou na partida."
-    },
-    {
-      "hora": "04:25:02",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "04:24:01",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] hadotaker entrou na partida."
     }
   ],
   "retroativos_aplicados": [
