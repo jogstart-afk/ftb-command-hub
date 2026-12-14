@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 02:56:00 (BRT)",
+  "atualizado_em": "14/12/2026 02:57:01 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,27 +11,27 @@
       "modo": "TOSOK TEAM",
       "jogadores": [
         {
+          "nick": "TrueHeart",
+          "kills": 4,
+          "deaths": 4,
+          "bandeiras": 6
+        },
+        {
           "nick": "ZZ|Bloodsport",
           "kills": 4,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 2
         },
         {
-          "nick": "TrueHeart",
+          "nick": "HeadBuster",
           "kills": 1,
           "deaths": 3,
-          "bandeiras": 2
+          "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "HeadBuster",
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       ],
@@ -101,7 +101,7 @@
       "kills": 1631,
       "deaths": 1794,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T02:56:00.568607-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:57:01.085436-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -361,20 +361,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TrueHeart",
+      "kills": 467,
+      "deaths": 262,
+      "bandeiras": 102,
+      "ultimo_visto_ts": "2026-12-14T02:57:01.085436-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "unarmedd",
       "kills": 465,
       "deaths": 193,
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 464,
-      "deaths": 261,
-      "bandeiras": 98,
-      "ultimo_visto_ts": "2026-12-14T02:56:00.568607-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "[:|||:]",
@@ -1275,9 +1275,9 @@
     {
       "nick": "ZZ|Bloodsport",
       "kills": 83,
-      "deaths": 53,
+      "deaths": 54,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T02:56:00.568607-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:57:01.085436-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1881,6 +1881,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 44,
+      "deaths": 64,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-14T02:57:01.085436-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "deprodegy",
       "kills": 44,
       "deaths": 90,
@@ -1911,14 +1919,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 43,
-      "deaths": 62,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T02:56:00.568607-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Rata",
@@ -5299,6 +5299,21 @@
   ],
   "eventos": [
     {
+      "hora": "02:57:01",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "02:57:01",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +4 bandeira(s)!"
+    },
+    {
+      "hora": "02:57:01",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 4)."
+    },
+    {
       "hora": "02:56:00",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|Bloodsport pontuou +1 bandeira(s)!"
@@ -5482,21 +5497,6 @@
       "hora": "02:36:08",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "02:35:00",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 16)."
-    },
-    {
-      "hora": "02:35:00",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "02:35:00",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 20)."
     }
   ],
   "retroativos_aplicados": [
