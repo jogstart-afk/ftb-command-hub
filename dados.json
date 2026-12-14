@@ -1,32 +1,38 @@
 {
-  "atualizado_em": "14/12/2026 00:42:53 (BRT)",
+  "atualizado_em": "14/12/2026 00:43:49 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_syria_3.0",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 11,
-          "deaths": 4,
+          "kills": 12,
+          "deaths": 5,
           "bandeiras": 1
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 6,
-          "deaths": 7,
+          "kills": 8,
+          "deaths": 9,
           "bandeiras": 1
         },
         {
           "nick": "nubaum{BR}",
-          "kills": 2,
+          "kills": 4,
           "deaths": 4,
           "bandeiras": 1
+        },
+        {
+          "nick": "FTB|Ze_Faquinha",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "ShotGunWillie",
@@ -98,10 +104,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1562,
-      "deaths": 1690,
+      "kills": 1564,
+      "deaths": 1692,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T00:42:53.786293-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:43:49.994136-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -597,7 +603,7 @@
       "kills": 237,
       "deaths": 1674,
       "bandeiras": 63,
-      "ultimo_visto_ts": "2026-12-14T00:42:53.786293-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:43:49.994136-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -657,6 +663,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "nubaum{BR}",
+      "kills": 213,
+      "deaths": 228,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-14T00:43:49.994136-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "vurdumlan",
       "kills": 212,
       "deaths": 238,
@@ -665,19 +679,11 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "nubaum{BR}",
-      "kills": 211,
-      "deaths": 228,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-14T00:42:53.786293-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "TrueHeart",
-      "kills": 208,
-      "deaths": 134,
+      "kills": 209,
+      "deaths": 135,
       "bandeiras": 35,
-      "ultimo_visto_ts": "2026-12-14T00:42:53.786293-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:43:49.994136-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -829,8 +835,8 @@
       "kills": 160,
       "deaths": 286,
       "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-14T00:43:49.994136-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Marmota",
@@ -5243,6 +5249,26 @@
   ],
   "eventos": [
     {
+      "hora": "00:43:49",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Ze_Faquinha entrou na partida."
+    },
+    {
+      "hora": "00:43:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +2 frag(s) (total: 4)."
+    },
+    {
+      "hora": "00:43:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +2 frag(s) (total: 8)."
+    },
+    {
+      "hora": "00:43:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +1 frag(s) (total: 12)."
+    },
+    {
       "hora": "00:42:53",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] itz_koroshAC saiu da partida."
@@ -5421,26 +5447,6 @@
       "hora": "00:34:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "00:34:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "00:34:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +3 frag(s) (total: 13)."
-    },
-    {
-      "hora": "00:34:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Redwood fez +5 frag(s) (total: 15)."
-    },
-    {
-      "hora": "00:34:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 21)."
     }
   ],
   "retroativos_aplicados": [
