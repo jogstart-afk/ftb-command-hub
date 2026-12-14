@@ -1,43 +1,49 @@
 {
-  "atualizado_em": "14/12/2026 00:20:48 (BRT)",
+  "atualizado_em": "14/12/2026 00:21:47 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 5,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "mapa": "ac_dusk",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "ForzaHorizon",
-          "kills": 26,
-          "deaths": 25,
+          "kills": 30,
+          "deaths": 28,
+          "bandeiras": 7
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 24,
+          "deaths": 29,
           "bandeiras": 6
         },
         {
           "nick": "aaa",
           "kills": 23,
-          "deaths": 15,
+          "deaths": 16,
           "bandeiras": 1
         },
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 20,
-          "deaths": 25,
-          "bandeiras": 6
-        },
-        {
           "nick": "TrueHeart",
-          "kills": 13,
+          "kills": 19,
           "deaths": 3,
-          "bandeiras": 5
+          "bandeiras": 6
         },
         {
           "nick": "unarmed",
           "kills": 3,
-          "deaths": 9,
+          "deaths": 13,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Peter",
+          "kills": 0,
+          "deaths": 3,
           "bandeiras": 0
         }
       ],
@@ -112,10 +118,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1505,
-      "deaths": 1638,
+      "kills": 1509,
+      "deaths": 1642,
       "bandeiras": 99,
-      "ultimo_visto_ts": "2026-12-14T00:20:48.800673-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:21:47.830266-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -793,9 +799,9 @@
     {
       "nick": "aaa",
       "kills": 176,
-      "deaths": 291,
+      "deaths": 292,
       "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-14T00:20:48.800673-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:21:47.830266-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -847,6 +853,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TrueHeart",
+      "kills": 157,
+      "deaths": 108,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-14T00:21:47.830266-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "+Imposto",
       "kills": 155,
       "deaths": 70,
@@ -869,14 +883,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 151,
-      "deaths": 108,
-      "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-14T00:20:48.800673-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Terror",
@@ -1193,10 +1199,10 @@
     {
       "nick": "Peter",
       "kills": 92,
-      "deaths": 193,
+      "deaths": 196,
       "bandeiras": 4,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-14T00:21:47.830266-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "3K0M4",
@@ -1503,6 +1509,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ForzaHorizon",
+      "kills": 65,
+      "deaths": 78,
+      "bandeiras": 15,
+      "ultimo_visto_ts": "2026-12-14T00:21:47.830266-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "hot_gril",
       "kills": 65,
       "deaths": 52,
@@ -1557,14 +1571,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ForzaHorizon",
-      "kills": 61,
-      "deaths": 75,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-14T00:20:48.800673-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "LagOrHell",
@@ -2537,9 +2543,9 @@
     {
       "nick": "unarmed",
       "kills": 21,
-      "deaths": 76,
+      "deaths": 80,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-14T00:20:48.800673-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:21:47.830266-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5241,6 +5247,36 @@
   ],
   "eventos": [
     {
+      "hora": "00:21:47",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Peter entrou na partida."
+    },
+    {
+      "hora": "00:21:47",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:21:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +6 frag(s) (total: 19)."
+    },
+    {
+      "hora": "00:21:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +4 frag(s) (total: 24)."
+    },
+    {
+      "hora": "00:21:47",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:21:47",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +4 frag(s) (total: 30)."
+    },
+    {
       "hora": "00:20:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 3)."
@@ -5409,36 +5445,6 @@
       "hora": "00:16:47",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 13)."
-    },
-    {
-      "hora": "00:16:47",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +5 frag(s) (total: 19)."
-    },
-    {
-      "hora": "00:15:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "00:15:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +1 frag(s) (total: 6)."
-    },
-    {
-      "hora": "00:15:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +3 frag(s) (total: 12)."
-    },
-    {
-      "hora": "00:15:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:15:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +3 frag(s) (total: 14)."
     }
   ],
   "retroativos_aplicados": [
