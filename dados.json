@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 13:10:55 (BRT)",
+  "atualizado_em": "14/12/2026 13:11:27 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,16 +11,16 @@
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "ace",
-          "kills": 11,
-          "deaths": 13,
-          "bandeiras": 2
-        },
-        {
           "nick": "xilinx",
-          "kills": 11,
+          "kills": 13,
           "deaths": 8,
           "bandeiras": 0
+        },
+        {
+          "nick": "ace",
+          "kills": 11,
+          "deaths": 15,
+          "bandeiras": 2
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -2575,9 +2575,9 @@
     {
       "nick": "ace",
       "kills": 21,
-      "deaths": 29,
+      "deaths": 31,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-14T13:10:55.503845-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:11:27.350467-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2853,6 +2853,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "xilinx",
+      "kills": 15,
+      "deaths": 20,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T13:11:27.350467-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "|40+|shad-99",
       "kills": 15,
       "deaths": 29,
@@ -2947,14 +2955,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "xilinx",
-      "kills": 13,
-      "deaths": 20,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:10:55.503845-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Mr.Spock",
@@ -5399,6 +5399,11 @@
   ],
   "eventos": [
     {
+      "hora": "13:11:27",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +2 frag(s) (total: 13)."
+    },
+    {
       "hora": "13:10:55",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 11)."
@@ -5592,11 +5597,6 @@
       "hora": "12:18:51",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] kayo entrou na partida."
-    },
-    {
-      "hora": "11:13:29",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] goatednigger saiu da partida."
     }
   ],
   "retroativos_aplicados": [
