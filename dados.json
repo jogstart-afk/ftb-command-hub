@@ -1,29 +1,35 @@
 {
-  "atualizado_em": "14/12/2026 03:17:08 (BRT)",
+  "atualizado_em": "14/12/2026 03:18:10 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_depot",
       "modo": "PF",
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 40,
-          "deaths": 9,
+          "kills": 45,
+          "deaths": 11,
           "bandeiras": 3
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 15,
-          "deaths": 28,
+          "kills": 19,
+          "deaths": 31,
           "bandeiras": 0
         },
         {
-          "nick": "jjjjjjjjjjjjjjj",
+          "nick": "giovy",
+          "kills": 3,
+          "deaths": 6,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Dark",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -98,10 +104,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1646,
-      "deaths": 1822,
+      "kills": 1650,
+      "deaths": 1825,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:18:10.449692-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -321,6 +327,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TrueHeart",
+      "kills": 512,
+      "deaths": 273,
+      "bandeiras": 105,
+      "ultimo_visto_ts": "2026-12-14T03:18:10.449692-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "WhyMad",
       "kills": 509,
       "deaths": 226,
@@ -335,14 +349,6 @@
       "bandeiras": 24,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 507,
-      "deaths": 271,
-      "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "SoF.Joga.01",
@@ -3905,6 +3911,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "giovy",
+      "kills": 4,
+      "deaths": 10,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T03:18:10.449692-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Ghoxtyzin11",
       "kills": 4,
       "deaths": 11,
@@ -4569,14 +4583,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "giovy",
-      "kills": 1,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T03:08:02.878726-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "blackoutz",
       "kills": 1,
       "deaths": 4,
@@ -4878,6 +4884,14 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "Dark",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T03:18:10.449692-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5317,7 +5331,7 @@
       "kills": 0,
       "deaths": 12,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
+      "ultimo_visto_ts": "2026-12-14T03:18:10.449692-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5330,6 +5344,31 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:18:10",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] jjjjjjjjjjjjjjj saiu da partida."
+    },
+    {
+      "hora": "03:18:10",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Dark entrou na partida."
+    },
+    {
+      "hora": "03:18:10",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] giovy entrou na partida."
+    },
+    {
+      "hora": "03:18:10",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +4 frag(s) (total: 19)."
+    },
+    {
+      "hora": "03:18:10",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +5 frag(s) (total: 45)."
+    },
     {
       "hora": "03:17:08",
       "tipo": "saida",
@@ -5504,31 +5543,6 @@
       "hora": "02:57:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "02:57:01",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "02:57:01",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 4)."
-    },
-    {
-      "hora": "02:56:00",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|Bloodsport pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:56:00",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ZZ|Bloodsport fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "02:55:06",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
