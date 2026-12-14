@@ -1,22 +1,15 @@
 {
-  "atualizado_em": "14/12/2026 18:40:17 (BRT)",
+  "atualizado_em": "14/12/2026 18:41:16 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_ingress",
-      "modo": "CTF TEAM",
-      "jogadores": [
-        {
-          "nick": "ander",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -5401,6 +5394,11 @@
   ],
   "eventos": [
     {
+      "hora": "18:41:16",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ander saiu da partida."
+    },
+    {
       "hora": "18:40:17",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] ander entrou na partida."
@@ -5594,11 +5592,6 @@
       "hora": "13:04:16",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] xilinx fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "13:03:25",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas saiu da partida."
     }
   ],
   "retroativos_aplicados": [
