@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 02:07:01 (BRT)",
+  "atualizado_em": "14/12/2026 02:08:02 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,26 +12,26 @@
       "jogadores": [
         {
           "nick": "ForzaHorizon",
-          "kills": 22,
-          "deaths": 22,
+          "kills": 25,
+          "deaths": 24,
           "bandeiras": 2
         },
         {
           "nick": "TrueHeart",
-          "kills": 21,
+          "kills": 24,
           "deaths": 12,
-          "bandeiras": 3
+          "bandeiras": 4
         },
         {
           "nick": "unarmed",
-          "kills": 6,
-          "deaths": 13,
+          "kills": 7,
+          "deaths": 16,
           "bandeiras": 0
         },
         {
           "nick": "HeadBuster",
           "kills": 2,
-          "deaths": 6,
+          "deaths": 8,
           "bandeiras": 0
         },
         {
@@ -107,7 +107,7 @@
       "kills": 1629,
       "deaths": 1787,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T02:07:01.264611-03:00",
+      "ultimo_visto_ts": "2026-12-14T02:08:02.093206-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -416,10 +416,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 394,
+      "kills": 397,
       "deaths": 216,
-      "bandeiras": 76,
-      "ultimo_visto_ts": "2026-12-14T02:07:01.264611-03:00",
+      "bandeiras": 77,
+      "ultimo_visto_ts": "2026-12-14T02:08:02.093206-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1087,6 +1087,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ForzaHorizon",
+      "kills": 105,
+      "deaths": 117,
+      "bandeiras": 19,
+      "ultimo_visto_ts": "2026-12-14T02:08:02.093206-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Tiger_Hall",
       "kills": 105,
       "deaths": 105,
@@ -1101,14 +1109,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ForzaHorizon",
-      "kills": 102,
-      "deaths": 115,
-      "bandeiras": 19,
-      "ultimo_visto_ts": "2026-12-14T02:07:01.264611-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "hileciyim",
@@ -1943,6 +1943,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 41,
+      "deaths": 129,
+      "bandeiras": 23,
+      "ultimo_visto_ts": "2026-12-14T02:08:02.093206-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Pentos",
       "kills": 41,
       "deaths": 30,
@@ -1965,14 +1973,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 40,
-      "deaths": 126,
-      "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-14T02:07:01.264611-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "blockycube",
@@ -4231,14 +4231,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "HeadBuster",
-      "kills": 2,
-      "deaths": 6,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T02:07:01.264611-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "Jihadi",
       "kills": 2,
       "deaths": 6,
@@ -4253,6 +4245,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "HeadBuster",
+      "kills": 2,
+      "deaths": 8,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T02:08:02.093206-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Noobinho",
@@ -5297,6 +5297,26 @@
   ],
   "eventos": [
     {
+      "hora": "02:08:02",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 7)."
+    },
+    {
+      "hora": "02:08:02",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "02:08:02",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 24)."
+    },
+    {
+      "hora": "02:08:02",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon fez +3 frag(s) (total: 25)."
+    },
+    {
       "hora": "02:07:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +3 frag(s) (total: 6)."
@@ -5475,26 +5495,6 @@
       "hora": "01:43:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 fez +1 frag(s) (total: 2)."
-    },
-    {
-      "hora": "01:43:48",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "01:43:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 4)."
-    },
-    {
-      "hora": "01:42:55",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_depot."
-    },
-    {
-      "hora": "01:41:56",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Bancho saiu da partida."
     }
   ],
   "retroativos_aplicados": [
