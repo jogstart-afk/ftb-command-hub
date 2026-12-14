@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "13/12/2026 23:29:49 (BRT)",
+  "atualizado_em": "13/12/2026 23:30:49 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,19 +7,19 @@
       "porta": 30557,
       "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_gothic",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "FTB|M4Tr!X",
-          "kills": 36,
-          "deaths": 13,
-          "bandeiras": 0
+          "nick": "Friend_0f_P",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 1
         },
         {
-          "nick": "Friend_0f_P",
-          "kills": 14,
-          "deaths": 22,
+          "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -97,7 +97,7 @@
       "kills": 1405,
       "deaths": 1538,
       "bandeiras": 82,
-      "ultimo_visto_ts": "2026-12-13T23:29:49.186348-03:00",
+      "ultimo_visto_ts": "2026-12-13T23:30:49.502688-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -288,8 +288,8 @@
       "nick": "Friend_0f_P",
       "kills": 535,
       "deaths": 1150,
-      "bandeiras": 32,
-      "ultimo_visto_ts": "2026-12-13T23:29:49.186348-03:00",
+      "bandeiras": 33,
+      "ultimo_visto_ts": "2026-12-13T23:30:49.502688-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5199,6 +5199,16 @@
   ],
   "eventos": [
     {
+      "hora": "23:30:49",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:30:49",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_gothic."
+    },
+    {
       "hora": "23:29:49",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +3 frag(s) (total: 36)."
@@ -5387,16 +5397,6 @@
       "hora": "23:14:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira fez +2 frag(s) (total: 3)."
-    },
-    {
-      "hora": "23:13:47",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:13:47",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_africa."
     }
   ],
   "retroativos_aplicados": [
