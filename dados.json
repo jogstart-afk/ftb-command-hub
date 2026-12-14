@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 12:18:51 (BRT)",
+  "atualizado_em": "14/12/2026 12:19:57 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,18 +38,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_arid",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "kayo",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -5377,6 +5370,11 @@
   ],
   "eventos": [
     {
+      "hora": "12:19:57",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kayo saiu da partida."
+    },
+    {
       "hora": "12:18:51",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] kayo entrou na partida."
@@ -5570,11 +5568,6 @@
       "hora": "04:03:01",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "04:01:02",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
