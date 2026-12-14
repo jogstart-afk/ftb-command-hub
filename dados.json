@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "14/12/2026 04:15:01 (BRT)",
+  "atualizado_em": "14/12/2026 04:16:02 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_desert3",
       "modo": "PF",
@@ -14,16 +14,10 @@
           "nick": "HeadBuster",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 1
+          "bandeiras": 3
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
-          "nick": "TrueHeart",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -95,7 +89,7 @@
       "kills": 1652,
       "deaths": 1828,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T04:15:01.704089-03:00",
+      "ultimo_visto_ts": "2026-12-14T04:16:02.384921-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1630,8 +1624,8 @@
       "nick": "HeadBuster",
       "kills": 57,
       "deaths": 80,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-14T04:15:01.704089-03:00",
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-14T04:16:02.384921-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5349,6 +5343,16 @@
   ],
   "eventos": [
     {
+      "hora": "04:16:02",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart saiu da partida."
+    },
+    {
+      "hora": "04:16:02",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +2 bandeira(s)!"
+    },
+    {
       "hora": "04:15:01",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] HeadBuster pontuou +1 bandeira(s)!"
@@ -5537,16 +5541,6 @@
       "hora": "03:42:07",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_gothic."
-    },
-    {
-      "hora": "03:41:01",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SpAzZ saiu da partida."
-    },
-    {
-      "hora": "03:41:01",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ace entrou na partida."
     }
   ],
   "retroativos_aplicados": [
