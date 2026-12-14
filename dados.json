@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 00:44:48 (BRT)",
+  "atualizado_em": "14/12/2026 00:45:48 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,26 +12,26 @@
       "jogadores": [
         {
           "nick": "TrueHeart",
-          "kills": 16,
-          "deaths": 6,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|M4Tr!X",
-          "kills": 11,
-          "deaths": 11,
-          "bandeiras": 1
-        },
-        {
-          "nick": "nubaum{BR}",
-          "kills": 5,
+          "kills": 18,
           "deaths": 6,
           "bandeiras": 2
         },
         {
+          "nick": "nubaum{BR}",
+          "kills": 12,
+          "deaths": 6,
+          "bandeiras": 2
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 11,
+          "deaths": 15,
+          "bandeiras": 1
+        },
+        {
           "nick": "ShotGunWillie",
           "kills": 0,
-          "deaths": 7,
+          "deaths": 11,
           "bandeiras": 1
         }
       ],
@@ -99,9 +99,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1567,
-      "deaths": 1694,
+      "deaths": 1698,
       "bandeiras": 105,
-      "ultimo_visto_ts": "2026-12-14T00:44:48.262907-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:45:48.047794-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -595,9 +595,9 @@
     {
       "nick": "ShotGunWillie",
       "kills": 237,
-      "deaths": 1676,
+      "deaths": 1680,
       "bandeiras": 64,
-      "ultimo_visto_ts": "2026-12-14T00:44:48.262907-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:45:48.047794-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -633,6 +633,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "nubaum{BR}",
+      "kills": 221,
+      "deaths": 230,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-14T00:45:48.047794-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "1Cap",
       "kills": 220,
       "deaths": 188,
@@ -649,28 +657,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TrueHeart",
+      "kills": 215,
+      "deaths": 136,
+      "bandeiras": 36,
+      "ultimo_visto_ts": "2026-12-14T00:45:48.047794-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Wy6!LS",
       "kills": 215,
       "deaths": 148,
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "nubaum{BR}",
-      "kills": 214,
-      "deaths": 230,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-14T00:44:48.262907-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 213,
-      "deaths": 136,
-      "bandeiras": 35,
-      "ultimo_visto_ts": "2026-12-14T00:44:48.262907-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "vurdumlan",
@@ -5243,6 +5243,21 @@
   ],
   "eventos": [
     {
+      "hora": "00:45:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +7 frag(s) (total: 12)."
+    },
+    {
+      "hora": "00:45:48",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:45:48",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +2 frag(s) (total: 18)."
+    },
+    {
       "hora": "00:44:48",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Ze_Faquinha saiu da partida."
@@ -5426,21 +5441,6 @@
       "hora": "00:36:55",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Redwood fez +1 frag(s) (total: 21)."
-    },
-    {
-      "hora": "00:36:55",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +3 frag(s) (total: 25)."
-    },
-    {
-      "hora": "00:36:55",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:36:55",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +5 frag(s) (total: 29)."
     }
   ],
   "retroativos_aplicados": [
