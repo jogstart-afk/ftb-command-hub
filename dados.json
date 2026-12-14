@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 13:07:16 (BRT)",
+  "atualizado_em": "14/12/2026 13:08:17 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,14 +12,14 @@
       "jogadores": [
         {
           "nick": "ace",
-          "kills": 7,
+          "kills": 9,
           "deaths": 6,
-          "bandeiras": 1
+          "bandeiras": 2
         },
         {
           "nick": "xilinx",
           "kills": 4,
-          "deaths": 4,
+          "deaths": 6,
           "bandeiras": 0
         }
       ],
@@ -2645,6 +2645,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ace",
+      "kills": 19,
+      "deaths": 22,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-14T13:08:17.867773-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "zetaN",
       "kills": 19,
       "deaths": 18,
@@ -2739,14 +2747,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ace",
-      "kills": 17,
-      "deaths": 22,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T13:07:16.904266-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Mega_Man_X",
@@ -3519,9 +3519,9 @@
     {
       "nick": "xilinx",
       "kills": 6,
-      "deaths": 16,
+      "deaths": 18,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:07:16.904266-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:08:17.867773-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5399,6 +5399,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:08:17",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:08:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +2 frag(s) (total: 9)."
+    },
+    {
       "hora": "13:07:16",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] ace fez +1 frag(s) (total: 7)."
@@ -5587,16 +5597,6 @@
       "hora": "08:06:03",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [UK]] unknown saiu da partida."
-    },
-    {
-      "hora": "08:04:02",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_arabian."
-    },
-    {
-      "hora": "08:03:02",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] unknown entrou na partida."
     }
   ],
   "retroativos_aplicados": [
