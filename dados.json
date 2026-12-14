@@ -1,37 +1,43 @@
 {
-  "atualizado_em": "14/12/2026 00:09:48 (BRT)",
+  "atualizado_em": "14/12/2026 00:10:55 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
-      "mapa": "ac_outpost",
-      "modo": "PF",
+      "mapa": "ac_wasteland",
+      "modo": "TDM",
       "jogadores": [
         {
-          "nick": "TrueHeart",
-          "kills": 45,
-          "deaths": 19,
-          "bandeiras": 4
-        },
-        {
           "nick": "FTB|M4Tr!X",
-          "kills": 23,
-          "deaths": 28,
-          "bandeiras": 1
-        },
-        {
-          "nick": "aaa",
-          "kills": 18,
-          "deaths": 26,
-          "bandeiras": 3
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "Friend_0f_P",
-          "kills": 4,
-          "deaths": 27,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "ForzaHorizon",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "TrueHeart",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "aaa",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -109,7 +115,7 @@
       "kills": 1485,
       "deaths": 1613,
       "bandeiras": 93,
-      "ultimo_visto_ts": "2026-12-14T00:09:48.771400-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:10:55.806552-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -301,7 +307,7 @@
       "kills": 571,
       "deaths": 1214,
       "bandeiras": 45,
-      "ultimo_visto_ts": "2026-12-14T00:09:48.771400-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:10:55.806552-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -861,7 +867,7 @@
       "kills": 153,
       "deaths": 276,
       "bandeiras": 21,
-      "ultimo_visto_ts": "2026-12-14T00:09:48.771400-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:10:55.806552-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -901,7 +907,7 @@
       "kills": 138,
       "deaths": 105,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-14T00:09:48.771400-03:00",
+      "ultimo_visto_ts": "2026-12-14T00:10:55.806552-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2045,8 +2051,8 @@
       "kills": 35,
       "deaths": 50,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-13T22:17:47.371737-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-14T00:10:55.806552-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "gav",
@@ -5235,6 +5241,16 @@
   ],
   "eventos": [
     {
+      "hora": "00:10:55",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] ForzaHorizon entrou na partida."
+    },
+    {
+      "hora": "00:10:55",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_wasteland."
+    },
+    {
       "hora": "00:09:48",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X fez +3 frag(s) (total: 23)."
@@ -5423,16 +5439,6 @@
       "hora": "00:01:50",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] SirCowboyakozzz fez +1 frag(s) (total: 18)."
-    },
-    {
-      "hora": "00:01:50",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] TrueHeart fez +3 frag(s) (total: 18)."
-    },
-    {
-      "hora": "00:00:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Friend_0f_P fez +1 frag(s) (total: 3)."
     }
   ],
   "retroativos_aplicados": [
