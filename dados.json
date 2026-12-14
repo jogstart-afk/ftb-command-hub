@@ -1,21 +1,15 @@
 {
-  "atualizado_em": "14/12/2026 13:02:17 (BRT)",
+  "atualizado_em": "14/12/2026 13:03:25 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_arabian",
       "modo": "PF",
       "jogadores": [
-        {
-          "nick": "Justus-Jonas",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 1
-        },
         {
           "nick": "xilinx",
           "kills": 0,
@@ -25,7 +19,7 @@
         {
           "nick": "ace",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -3077,9 +3071,9 @@
     {
       "nick": "ace",
       "kills": 10,
-      "deaths": 17,
+      "deaths": 18,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T13:02:17.885931-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:03:25.494086-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4319,7 +4313,7 @@
       "kills": 2,
       "deaths": 12,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:02:17.885931-03:00",
+      "ultimo_visto_ts": "2026-12-14T13:03:25.494086-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5405,6 +5399,11 @@
   ],
   "eventos": [
     {
+      "hora": "13:03:25",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas saiu da partida."
+    },
+    {
       "hora": "13:02:17",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Justus-Jonas pontuou +1 bandeira(s)!"
@@ -5598,11 +5597,6 @@
       "hora": "04:24:01",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] hadotaker entrou na partida."
-    },
-    {
-      "hora": "04:17:02",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X saiu da partida."
     }
   ],
   "retroativos_aplicados": [
