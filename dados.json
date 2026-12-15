@@ -1,41 +1,35 @@
 {
-  "atualizado_em": "14/12/2026 23:55:40 (BRT)",
+  "atualizado_em": "14/12/2026 23:56:41 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_desert3",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "SoF.Joga.01",
-          "kills": 3,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        {
-          "nick": "FTB|buga",
-          "kills": 2,
-          "deaths": 3,
-          "bandeiras": 0
-        },
-        {
-          "nick": "aaa",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        {
           "nick": "Wy6!Emoposer",
-          "kills": 1,
-          "deaths": 1,
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
           "nick": "Lestat",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 1
+        },
+        {
+          "nick": "aaa",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 1
+        },
+        {
+          "nick": "FTB|M4Tr!X",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -69,11 +63,24 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 0,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|buga",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "SoF.Joga.01",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -96,18 +103,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2712,
+      "kills": 2713,
       "deaths": 1270,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-14T23:55:40.760311-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-14T23:56:41.321325-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1663,
       "deaths": 1851,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T23:23:49.439228-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:56:41.321325-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -192,10 +199,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 805,
+      "kills": 806,
       "deaths": 338,
-      "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-14T23:55:40.760311-03:00",
+      "bandeiras": 29,
+      "ultimo_visto_ts": "2026-12-14T23:56:41.321325-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -313,10 +320,10 @@
     {
       "nick": "SoF.Joga.01",
       "kills": 540,
-      "deaths": 367,
+      "deaths": 368,
       "bandeiras": 43,
-      "ultimo_visto_ts": "2026-12-14T23:55:40.760311-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-14T23:56:41.321325-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "TrueHeart",
@@ -625,9 +632,9 @@
     {
       "nick": "aaa",
       "kills": 229,
-      "deaths": 360,
-      "bandeiras": 25,
-      "ultimo_visto_ts": "2026-12-14T23:55:40.760311-03:00",
+      "deaths": 361,
+      "bandeiras": 26,
+      "ultimo_visto_ts": "2026-12-14T23:56:41.321325-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1559,6 +1566,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 63,
+      "deaths": 58,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-14T23:56:41.321325-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "barbarossa",
       "kills": 63,
       "deaths": 78,
@@ -1581,14 +1596,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 62,
-      "deaths": 57,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-14T23:55:40.760311-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "LagOrHell",
@@ -5449,6 +5456,51 @@
   ],
   "eventos": [
     {
+      "hora": "23:56:41",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 entrou na partida."
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|buga saiu da partida."
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 saiu da partida."
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "23:56:41",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Wy6!Emoposer fez +1 frag(s) (total: 2)."
+    },
+    {
       "hora": "23:55:40",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} saiu da partida."
@@ -5602,51 +5654,6 @@
       "hora": "23:51:49",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +4 frag(s) (total: 43)."
-    },
-    {
-      "hora": "23:51:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat fez +6 frag(s) (total: 61)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Muzamil saiu da partida."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] ShotGunWillie fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Sneeze fez +2 frag(s) (total: 6)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 10)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 fez +6 frag(s) (total: 10)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +3 frag(s) (total: 30)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|buga fez +1 frag(s) (total: 35)."
-    },
-    {
-      "hora": "23:50:52",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +2 frag(s) (total: 39)."
     }
   ],
   "retroativos_aplicados": [
