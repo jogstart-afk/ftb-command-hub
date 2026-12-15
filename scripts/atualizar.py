@@ -53,7 +53,7 @@ SERVIDORES = [
         "nome": "FURIA TATICA BRASIL - [BR]",
         "nome_feed": "FURIA TATICA BRASIL - [BR]",
         "tag_curta": "[BR]",
-        "ip": "151.242.142.75",
+        "ip": "84.75.130.143",
         "porta": 2312,
         "portas_consulta": [2313, 2312],
         "jogadores_max": 16,
