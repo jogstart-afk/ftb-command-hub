@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 13:17:24 (BRT)",
+  "atualizado_em": "15/12/2026 13:18:20 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "Epoch",
-          "kills": 4,
+          "kills": 5,
+          "deaths": 0,
+          "bandeiras": 3
+        },
+        {
+          "nick": "neymar",
+          "kills": 3,
           "deaths": 0,
           "bandeiras": 2
         },
         {
-          "nick": "neymar",
-          "kills": 2,
-          "deaths": 0,
-          "bandeiras": 1
-        },
-        {
           "nick": "unarmed",
           "kills": 0,
-          "deaths": 6,
+          "deaths": 8,
           "bandeiras": 0
         }
       ],
@@ -1413,9 +1413,9 @@
     {
       "nick": "unarmed",
       "kills": 72,
-      "deaths": 185,
+      "deaths": 187,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-15T13:17:24.186394-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2355,6 +2355,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Epoch",
+      "kills": 28,
+      "deaths": 18,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "CaptAmerica",
       "kills": 28,
       "deaths": 17,
@@ -2393,14 +2401,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Epoch",
-      "kills": 27,
-      "deaths": 18,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T13:17:24.186394-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Black.Lotus",
@@ -2587,6 +2587,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "neymar",
+      "kills": 22,
+      "deaths": 53,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "couillevelue",
       "kills": 22,
       "deaths": 47,
@@ -2632,14 +2640,6 @@
       "deaths": 44,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-14T13:00:18.012251-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "neymar",
-      "kills": 21,
-      "deaths": 53,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-15T13:17:24.186394-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5453,6 +5453,26 @@
   ],
   "eventos": [
     {
+      "hora": "13:18:20",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 3)."
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +1 frag(s) (total: 5)."
+    },
+    {
       "hora": "13:17:24",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
@@ -5631,26 +5651,6 @@
       "hora": "13:07:19",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "13:06:27",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] neymar saiu da partida."
-    },
-    {
-      "hora": "13:06:27",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar entrou na partida."
-    },
-    {
-      "hora": "13:06:27",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +5 bandeira(s)!"
-    },
-    {
-      "hora": "13:05:17",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] neymar entrou na partida."
     }
   ],
   "retroativos_aplicados": [
