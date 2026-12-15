@@ -18,11 +18,12 @@ RENOMEAR_RANKING = {
 }
 
 SERVIDORES = [
+    SERVIDORES = [
     {
         "id": "usa",
-        "nome": "FURIA TATICA BRASIL - [USA]",
-        "nome_feed": "FURIA TATICA BRASIL - [USA]",
-        "tag_curta": "[USA]",
+        "nome": "FURIA TATICA BRASIL - [USA] 1#",
+        "nome_feed": "FURIA TATICA BRASIL - [USA] 1#",
+        "tag_curta": "[USA] 1#",
         "ip": "diamond.craftyservers.com",
         "porta": 30557,
         "portas_consulta": [30558, 30557],
@@ -30,9 +31,9 @@ SERVIDORES = [
     },
     {
         "id": "usa2",
-        "nome": "FURIA TATICA BRASIL - [USA] 2#",
-        "nome_feed": "FURIA TATICA BRASIL - [USA] 2#",
-        "tag_curta": "[USA] 2#",
+        "nome": "FURIA TATICA BRASIL - [USA] #2",
+        "nome_feed": "FURIA TATICA BRASIL - [USA] #2",
+        "tag_curta": "[USA] #2",
         "ip": "51.81.49.151",
         "porta": 30081,
         "portas_consulta": [30082, 30081],
