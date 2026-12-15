@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 01:29:39 (BRT)",
+  "atualizado_em": "15/12/2026 01:30:46 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,11 +38,17 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "mapa": "ac_casa",
       "modo": "PF",
       "jogadores": [
+        {
+          "nick": "sniper_br",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 2
+        },
         {
           "nick": "FTB|M4Tr!X",
           "kills": 0,
@@ -83,7 +89,7 @@
       "kills": 1759,
       "deaths": 1963,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-15T01:29:39.989878-03:00",
+      "ultimo_visto_ts": "2026-12-15T01:30:46.733539-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -986,8 +992,8 @@
       "nick": "sniper_br",
       "kills": 118,
       "deaths": 145,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-13T22:28:47.924153-03:00",
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-15T01:30:46.733539-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5441,6 +5447,11 @@
   ],
   "eventos": [
     {
+      "hora": "01:30:46",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br entrou na partida."
+    },
+    {
       "hora": "01:29:39",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer saiu da partida."
@@ -5634,11 +5645,6 @@
       "hora": "01:18:41",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:18:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +6 frag(s) (total: 42)."
     }
   ],
   "retroativos_aplicados": [
