@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:30:14 (BRT)",
+  "atualizado_em": "15/12/2026 00:31:11 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,21 +38,15 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_industrial",
+      "modo": "PF",
       "jogadores": [
         {
           "nick": "SoF.Joga.01",
-          "kills": 46,
-          "deaths": 39,
-          "bandeiras": 0
-        },
-        {
-          "nick": "FTB|buga",
-          "kills": 41,
-          "deaths": 37,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
@@ -95,7 +89,7 @@
       "kills": 1663,
       "deaths": 1851,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-15T00:30:14.993972-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:31:11.209018-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -247,7 +241,7 @@
       "kills": 659,
       "deaths": 506,
       "bandeiras": 43,
-      "ultimo_visto_ts": "2026-12-15T00:30:14.993972-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:31:11.209018-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5437,6 +5431,16 @@
   ],
   "eventos": [
     {
+      "hora": "00:31:11",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
+    {
+      "hora": "00:31:11",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_industrial."
+    },
+    {
       "hora": "00:30:14",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +2 frag(s) (total: 41)."
@@ -5625,16 +5629,6 @@
       "hora": "00:11:56",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +3 frag(s) (total: 13)."
-    },
-    {
-      "hora": "00:11:56",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +6 frag(s) (total: 23)."
-    },
-    {
-      "hora": "00:10:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +7 frag(s) (total: 10)."
     }
   ],
   "retroativos_aplicados": [
