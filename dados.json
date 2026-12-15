@@ -1,26 +1,40 @@
 {
-  "atualizado_em": "15/12/2026 13:04:18 (BRT)",
+  "atualizado_em": "15/12/2026 13:05:17 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_gothic",
+      "modo": "CTF TEAM",
+      "jogadores": [
+        {
+          "nick": "unarmed",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_edifice",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "neymar",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -1428,8 +1442,8 @@
       "kills": 71,
       "deaths": 169,
       "bandeiras": 24,
-      "ultimo_visto_ts": "2026-12-15T01:06:40.521304-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-15T13:05:17.052012-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Juan.Moreira",
@@ -3276,8 +3290,8 @@
       "kills": 9,
       "deaths": 41,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T00:02:49.831690-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-15T13:05:17.052012-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
     },
     {
       "nick": "ELAXEL",
@@ -5434,6 +5448,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:05:17",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] neymar entrou na partida."
+    },
+    {
+      "hora": "13:05:17",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed entrou na partida."
+    },
+    {
       "hora": "05:52:16",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] sniper_br saiu da partida."
@@ -5622,16 +5646,6 @@
       "hora": "01:19:41",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:19:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X fez +5 frag(s) (total: 33)."
-    },
-    {
-      "hora": "01:19:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz fez +1 frag(s) (total: 34)."
     }
   ],
   "retroativos_aplicados": [
