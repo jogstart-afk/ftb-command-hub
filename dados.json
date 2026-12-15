@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "14/12/2026 23:38:49 (BRT)",
+  "atualizado_em": "14/12/2026 23:39:49 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,31 +7,37 @@
       "porta": 30557,
       "jogadores_online": 7,
       "jogadores_max": 16,
-      "mapa": "ac_power",
-      "modo": "TDM",
+      "mapa": "ac_casa",
+      "modo": "PF",
       "jogadores": [
         {
-          "nick": "Wy6!Emoposer",
-          "kills": 3,
-          "deaths": 0,
+          "nick": "Lestat",
+          "kills": 4,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "Lestat",
-          "kills": 1,
-          "deaths": 0,
+          "nick": "Wy6!Emoposer",
+          "kills": 3,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
           "nick": "FTB|Mcjef",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
           "nick": "aaa",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        {
+          "nick": "nubaum{BR}",
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
@@ -43,13 +49,7 @@
         {
           "nick": "ShotGunWillie",
           "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        {
-          "nick": "nubaum{BR}",
-          "kills": 0,
-          "deaths": 2,
+          "deaths": 3,
           "bandeiras": 0
         }
       ],
@@ -100,10 +100,10 @@
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 3945,
-      "deaths": 3393,
+      "kills": 3948,
+      "deaths": 3395,
       "bandeiras": 178,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -220,10 +220,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 739,
-      "deaths": 308,
+      "kills": 743,
+      "deaths": 309,
       "bandeiras": 25,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -359,7 +359,7 @@
       "kills": 516,
       "deaths": 350,
       "bandeiras": 42,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -508,10 +508,10 @@
     },
     {
       "nick": "nubaum{BR}",
-      "kills": 349,
-      "deaths": 349,
+      "kills": 350,
+      "deaths": 351,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -613,9 +613,9 @@
     {
       "nick": "ShotGunWillie",
       "kills": 246,
-      "deaths": 1826,
+      "deaths": 1829,
       "bandeiras": 71,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -700,10 +700,10 @@
     },
     {
       "nick": "aaa",
-      "kills": 208,
-      "deaths": 325,
+      "kills": 211,
+      "deaths": 329,
       "bandeiras": 25,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2851,6 +2851,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 16,
+      "deaths": 19,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-14T23:39:49.071110-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Republic",
       "kills": 16,
       "deaths": 24,
@@ -2977,14 +2985,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 13,
-      "deaths": 18,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T23:38:49.082400-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "anoo9788",
@@ -5453,6 +5453,31 @@
   ],
   "eventos": [
     {
+      "hora": "23:39:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "23:39:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +3 frag(s) (total: 3)."
+    },
+    {
+      "hora": "23:39:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|Mcjef fez +3 frag(s) (total: 3)."
+    },
+    {
+      "hora": "23:39:49",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat fez +3 frag(s) (total: 4)."
+    },
+    {
+      "hora": "23:39:49",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_casa."
+    },
+    {
       "hora": "23:38:49",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] Republica saiu da partida."
@@ -5626,31 +5651,6 @@
       "hora": "23:34:57",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] Lestat pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:34:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat fez +1 frag(s) (total: 8)."
-    },
-    {
-      "hora": "23:34:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] SoF.Joga.01 fez +9 frag(s) (total: 9)."
-    },
-    {
-      "hora": "23:34:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 15)."
-    },
-    {
-      "hora": "23:34:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Republica fez +2 frag(s) (total: 16)."
-    },
-    {
-      "hora": "23:34:57",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] |LAG|jConnor fez +4 frag(s) (total: 29)."
     }
   ],
   "retroativos_aplicados": [
