@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 01:10:42 (BRT)",
+  "atualizado_em": "15/12/2026 01:11:40 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -45,32 +45,32 @@
       "jogadores": [
         {
           "nick": "Wy6!Emoposer",
-          "kills": 15,
+          "kills": 20,
+          "deaths": 15,
+          "bandeiras": 3
+        },
+        {
+          "nick": "SoF.Joga.01",
+          "kills": 17,
           "deaths": 12,
           "bandeiras": 2
         },
         {
-          "nick": "SoF.Joga.01",
-          "kills": 14,
-          "deaths": 9,
-          "bandeiras": 2
-        },
-        {
           "nick": "SirCowboyakozzz",
-          "kills": 12,
-          "deaths": 4,
+          "kills": 13,
+          "deaths": 7,
           "bandeiras": 0
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 8,
-          "deaths": 13,
+          "kills": 10,
+          "deaths": 16,
           "bandeiras": 0
         },
         {
           "nick": "Republica",
-          "kills": 4,
-          "deaths": 8,
+          "kills": 5,
+          "deaths": 10,
           "bandeiras": 4
         }
       ],
@@ -104,10 +104,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1730,
-      "deaths": 1940,
+      "kills": 1732,
+      "deaths": 1943,
       "bandeiras": 110,
-      "ultimo_visto_ts": "2026-12-15T01:10:42.337505-03:00",
+      "ultimo_visto_ts": "2026-12-15T01:11:40.608000-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -208,10 +208,10 @@
     },
     {
       "nick": "SoF.Joga.01",
-      "kills": 778,
-      "deaths": 575,
+      "kills": 781,
+      "deaths": 578,
       "bandeiras": 49,
-      "ultimo_visto_ts": "2026-12-15T01:10:42.337505-03:00",
+      "ultimo_visto_ts": "2026-12-15T01:11:40.608000-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -232,10 +232,10 @@
     },
     {
       "nick": "Republica",
-      "kills": 703,
-      "deaths": 887,
+      "kills": 704,
+      "deaths": 889,
       "bandeiras": 77,
-      "ultimo_visto_ts": "2026-12-15T01:10:42.337505-03:00",
+      "ultimo_visto_ts": "2026-12-15T01:11:40.608000-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -392,10 +392,10 @@
     },
     {
       "nick": "SirCowboyakozzz",
-      "kills": 458,
-      "deaths": 337,
+      "kills": 459,
+      "deaths": 340,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-15T01:10:42.337505-03:00",
+      "ultimo_visto_ts": "2026-12-15T01:11:40.608000-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -735,20 +735,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 196,
+      "deaths": 169,
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-15T01:11:40.608000-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Zenyatta",
       "kills": 195,
       "deaths": 168,
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 191,
-      "deaths": 166,
-      "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-15T01:10:42.337505-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Lula's_Soldier",
@@ -5457,6 +5457,36 @@
   ],
   "eventos": [
     {
+      "hora": "01:11:40",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Republica fez +1 frag(s) (total: 5)."
+    },
+    {
+      "hora": "01:11:40",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X fez +2 frag(s) (total: 10)."
+    },
+    {
+      "hora": "01:11:40",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz fez +1 frag(s) (total: 13)."
+    },
+    {
+      "hora": "01:11:40",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +3 frag(s) (total: 17)."
+    },
+    {
+      "hora": "01:11:40",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "01:11:40",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +5 frag(s) (total: 20)."
+    },
+    {
       "hora": "01:10:42",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Republica pontuou +2 bandeira(s)!"
@@ -5625,36 +5655,6 @@
       "hora": "01:04:40",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +2 frag(s) (total: 22)."
-    },
-    {
-      "hora": "01:04:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X fez +1 frag(s) (total: 27)."
-    },
-    {
-      "hora": "01:04:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz fez +2 frag(s) (total: 27)."
-    },
-    {
-      "hora": "01:04:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +2 frag(s) (total: 30)."
-    },
-    {
-      "hora": "01:04:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Orbe fez +4 frag(s) (total: 47)."
-    },
-    {
-      "hora": "01:04:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +3 frag(s) (total: 66)."
-    },
-    {
-      "hora": "01:03:48",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Republica fez +1 frag(s) (total: 6)."
     }
   ],
   "retroativos_aplicados": [
