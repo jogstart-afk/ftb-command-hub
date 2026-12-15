@@ -1,15 +1,22 @@
 {
-  "atualizado_em": "15/12/2026 04:04:22 (BRT)",
+  "atualizado_em": "15/12/2026 04:05:17 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores": [
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      ],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -76,8 +83,8 @@
       "kills": 1759,
       "deaths": 1963,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-15T01:31:41.530319-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-15T04:05:17.425154-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "FTB|TATU",
@@ -5434,6 +5441,11 @@
   ],
   "eventos": [
     {
+      "hora": "04:05:17",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|M4Tr!X entrou na partida."
+    },
+    {
       "hora": "01:45:14",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
@@ -5627,11 +5639,6 @@
       "hora": "01:18:41",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Republica pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:18:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Republica fez +1 frag(s) (total: 11)."
     }
   ],
   "retroativos_aplicados": [
