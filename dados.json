@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:37:39 (BRT)",
+  "atualizado_em": "15/12/2026 00:38:44 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,7 +38,7 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "PF",
@@ -57,6 +57,12 @@
         },
         {
           "nick": "aaa",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Reptiloid",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
@@ -95,7 +101,7 @@
       "kills": 1663,
       "deaths": 1851,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-15T00:37:39.988596-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:38:44.132473-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -247,7 +253,7 @@
       "kills": 659,
       "deaths": 506,
       "bandeiras": 44,
-      "ultimo_visto_ts": "2026-12-15T00:37:39.988596-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:38:44.132473-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -583,7 +589,7 @@
       "kills": 259,
       "deaths": 407,
       "bandeiras": 27,
-      "ultimo_visto_ts": "2026-12-15T00:37:39.988596-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:38:44.132473-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1063,8 +1069,8 @@
       "kills": 107,
       "deaths": 72,
       "bandeiras": 12,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-15T00:38:44.132473-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "A",
@@ -5437,6 +5443,11 @@
   ],
   "eventos": [
     {
+      "hora": "00:38:44",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid entrou na partida."
+    },
+    {
       "hora": "00:36:45",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [BR]] aaa entrou na partida."
@@ -5630,11 +5641,6 @@
       "hora": "00:14:55",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +4 frag(s) (total: 36)."
-    },
-    {
-      "hora": "00:14:55",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wy6!Emoposer saiu da partida."
     }
   ],
   "retroativos_aplicados": [
