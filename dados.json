@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 16:26:58 (BRT)",
+  "atualizado_em": "15/12/2026 16:27:12 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_kazemat",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "FTB|CAMILO",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -5441,6 +5434,11 @@
   ],
   "eventos": [
     {
+      "hora": "16:27:12",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO saiu da partida."
+    },
+    {
       "hora": "16:16:54",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO entrou na partida."
@@ -5634,11 +5632,6 @@
       "hora": "13:08:21",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] (.) entrou na partida."
-    },
-    {
-      "hora": "13:08:21",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
