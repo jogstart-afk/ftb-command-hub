@@ -1,25 +1,31 @@
 {
-  "atualizado_em": "15/12/2026 13:07:19 (BRT)",
+  "atualizado_em": "15/12/2026 13:08:21 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "neymar",
-          "kills": 1,
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 3
+        },
+        {
+          "nick": "(.)",
+          "kills": 3,
           "deaths": 0,
           "bandeiras": 2
         },
         {
           "nick": "unarmed",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 4,
           "bandeiras": 6
         }
       ],
@@ -1439,9 +1445,9 @@
     {
       "nick": "unarmed",
       "kills": 71,
-      "deaths": 170,
+      "deaths": 173,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-15T13:07:19.285288-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:08:21.308978-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -3021,6 +3027,22 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "neymar",
+      "kills": 12,
+      "deaths": 43,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-15T13:08:21.308978-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "(.)",
+      "kills": 12,
+      "deaths": 7,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-15T13:08:21.308978-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Tito",
       "kills": 12,
       "deaths": 14,
@@ -3117,14 +3139,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "neymar",
-      "kills": 10,
-      "deaths": 41,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T13:07:19.285288-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "Avacaiadota/t",
       "kills": 10,
       "deaths": 50,
@@ -3209,14 +3223,6 @@
       "kills": 9,
       "deaths": 11,
       "bandeiras": 1,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "(.)",
-      "kills": 9,
-      "deaths": 7,
-      "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5447,6 +5453,21 @@
   ],
   "eventos": [
     {
+      "hora": "13:08:21",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) entrou na partida."
+    },
+    {
+      "hora": "13:08:21",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:08:21",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 3)."
+    },
+    {
       "hora": "13:07:19",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +1 bandeira(s)!"
@@ -5630,21 +5651,6 @@
       "hora": "01:21:40",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
-    },
-    {
-      "hora": "01:20:40",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Republica saiu da partida."
-    },
-    {
-      "hora": "01:20:40",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz saiu da partida."
-    },
-    {
-      "hora": "01:20:40",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] un pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
