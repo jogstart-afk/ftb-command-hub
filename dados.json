@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 16:34:13 (BRT)",
+  "atualizado_em": "15/12/2026 16:35:15 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -35,13 +35,13 @@
       "nome": "FURIA TATICA BRASIL - [UK]"
     },
     {
-      "status": "online",
+      "status": "offline",
       "ip": "151.242.142.75",
       "porta": 2312,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
@@ -5434,6 +5434,11 @@
   ],
   "eventos": [
     {
+      "hora": "16:35:15",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
+    {
       "hora": "16:27:12",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO saiu da partida."
@@ -5627,11 +5632,6 @@
       "hora": "13:09:18",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "13:08:21",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) entrou na partida."
     }
   ],
   "retroativos_aplicados": [
