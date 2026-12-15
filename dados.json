@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 05:51:16 (BRT)",
+  "atualizado_em": "15/12/2026 05:52:16 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -16,18 +16,11 @@
       "status": "online",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores": [
-        {
-          "nick": "sniper_br",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA] 2#"
     },
     {
@@ -5441,6 +5434,11 @@
   ],
   "eventos": [
     {
+      "hora": "05:52:16",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] sniper_br saiu da partida."
+    },
+    {
       "hora": "05:49:16",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA] 2#] sniper_br entrou na partida."
@@ -5634,11 +5632,6 @@
       "hora": "01:19:41",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz fez +1 frag(s) (total: 34)."
-    },
-    {
-      "hora": "01:19:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +2 frag(s) (total: 44)."
     }
   ],
   "retroativos_aplicados": [
