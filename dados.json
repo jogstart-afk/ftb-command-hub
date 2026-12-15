@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:18:59 (BRT)",
+  "atualizado_em": "15/12/2026 00:19:58 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -40,19 +40,19 @@
       "porta": 2312,
       "jogadores_online": 3,
       "jogadores_max": 16,
-      "mapa": "ac_edifice",
-      "modo": "PF",
+      "mapa": "ac_douze",
+      "modo": "DM",
       "jogadores": [
         {
-          "nick": "FTB|buga",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "SoF.Joga.01",
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         },
         {
-          "nick": "SoF.Joga.01",
-          "kills": 0,
-          "deaths": 0,
+          "nick": "FTB|buga",
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
         },
         {
@@ -84,10 +84,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2817,
-      "deaths": 1337,
+      "kills": 2818,
+      "deaths": 1339,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-15T00:18:59.186106-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:19:58.592809-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -95,7 +95,7 @@
       "kills": 1663,
       "deaths": 1851,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-15T00:18:59.186106-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:19:58.592809-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -276,10 +276,10 @@
     },
     {
       "nick": "SoF.Joga.01",
-      "kills": 613,
-      "deaths": 467,
+      "kills": 615,
+      "deaths": 468,
       "bandeiras": 43,
-      "ultimo_visto_ts": "2026-12-15T00:18:59.186106-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:19:58.592809-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5437,6 +5437,21 @@
   ],
   "eventos": [
     {
+      "hora": "00:19:58",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "00:19:58",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "00:19:58",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
+    {
       "hora": "00:18:59",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_edifice."
@@ -5620,21 +5635,6 @@
       "hora": "00:06:45",
       "tipo": "mapa",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_ingress."
-    },
-    {
-      "hora": "00:06:45",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +2 frag(s) (total: 22)."
-    },
-    {
-      "hora": "00:06:45",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wy6!Emoposer fez +4 frag(s) (total: 32)."
-    },
-    {
-      "hora": "00:06:45",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat fez +2 frag(s) (total: 35)."
     }
   ],
   "retroativos_aplicados": [
