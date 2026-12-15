@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 13:09:18 (BRT)",
+  "atualizado_em": "15/12/2026 13:10:19 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "(.)",
-          "kills": 5,
-          "deaths": 0,
-          "bandeiras": 6
+          "kills": 7,
+          "deaths": 1,
+          "bandeiras": 8
         },
         {
           "nick": "neymar",
-          "kills": 3,
-          "deaths": 4,
+          "kills": 4,
+          "deaths": 6,
           "bandeiras": 3
         },
         {
           "nick": "unarmed",
-          "kills": 0,
-          "deaths": 4,
+          "kills": 1,
+          "deaths": 5,
           "bandeiras": 6
         }
       ],
@@ -1411,6 +1411,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "unarmed",
+      "kills": 72,
+      "deaths": 174,
+      "bandeiras": 30,
+      "ultimo_visto_ts": "2026-12-15T13:10:19.862333-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Sneeze",
       "kills": 72,
       "deaths": 133,
@@ -1441,14 +1449,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "unarmed",
-      "kills": 71,
-      "deaths": 173,
-      "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-15T13:09:18.188052-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Juan.Moreira",
@@ -2835,6 +2835,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "(.)",
+      "kills": 16,
+      "deaths": 8,
+      "bandeiras": 8,
+      "ultimo_visto_ts": "2026-12-15T13:10:19.862333-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "Disarmed",
       "kills": 16,
       "deaths": 14,
@@ -2923,14 +2931,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "(.)",
-      "kills": 14,
-      "deaths": 7,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-15T13:09:18.188052-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "koydummu",
       "kills": 14,
       "deaths": 23,
@@ -2969,6 +2969,14 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "neymar",
+      "kills": 13,
+      "deaths": 47,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-15T13:10:19.862333-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "ultraZz",
@@ -3033,14 +3041,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "neymar",
-      "kills": 12,
-      "deaths": 45,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-15T13:09:18.188052-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "Tito",
@@ -5453,6 +5453,26 @@
   ],
   "eventos": [
     {
+      "hora": "13:10:19",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 1)."
+    },
+    {
+      "hora": "13:10:19",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 4)."
+    },
+    {
+      "hora": "13:10:19",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "13:10:19",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 7)."
+    },
+    {
       "hora": "13:09:18",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +4 bandeira(s)!"
@@ -5631,26 +5651,6 @@
       "hora": "01:24:43",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +2 frag(s) (total: 15)."
-    },
-    {
-      "hora": "01:23:49",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "01:23:49",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +5 frag(s) (total: 13)."
-    },
-    {
-      "hora": "01:22:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] un fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "01:22:40",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
