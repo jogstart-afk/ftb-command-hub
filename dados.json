@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 13:08:21 (BRT)",
+  "atualizado_em": "15/12/2026 13:09:18 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -11,16 +11,16 @@
       "modo": "CTF TEAM",
       "jogadores": [
         {
-          "nick": "neymar",
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 3
+          "nick": "(.)",
+          "kills": 5,
+          "deaths": 0,
+          "bandeiras": 6
         },
         {
-          "nick": "(.)",
+          "nick": "neymar",
           "kills": 3,
-          "deaths": 0,
-          "bandeiras": 2
+          "deaths": 4,
+          "bandeiras": 3
         },
         {
           "nick": "unarmed",
@@ -1447,7 +1447,7 @@
       "kills": 71,
       "deaths": 173,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-15T13:08:21.308978-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:09:18.188052-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2923,6 +2923,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "(.)",
+      "kills": 14,
+      "deaths": 7,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-15T13:09:18.188052-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "koydummu",
       "kills": 14,
       "deaths": 23,
@@ -3029,17 +3037,9 @@
     {
       "nick": "neymar",
       "kills": 12,
-      "deaths": 43,
+      "deaths": 45,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-15T13:08:21.308978-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "(.)",
-      "kills": 12,
-      "deaths": 7,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T13:08:21.308978-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:09:18.188052-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5453,6 +5453,16 @@
   ],
   "eventos": [
     {
+      "hora": "13:09:18",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +4 bandeira(s)!"
+    },
+    {
+      "hora": "13:09:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 5)."
+    },
+    {
       "hora": "13:08:21",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] (.) entrou na partida."
@@ -5641,16 +5651,6 @@
       "hora": "01:22:40",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:22:40",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +6 frag(s) (total: 8)."
-    },
-    {
-      "hora": "01:21:40",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
     }
   ],
   "retroativos_aplicados": [
