@@ -1,43 +1,49 @@
 {
-  "atualizado_em": "14/12/2026 23:10:47 (BRT)",
+  "atualizado_em": "14/12/2026 23:11:50 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 7,
+      "jogadores_online": 8,
       "jogadores_max": 16,
       "mapa": "kasa",
       "modo": "PF",
       "jogadores": [
         {
+          "nick": "Republica",
+          "kills": 10,
+          "deaths": 11,
+          "bandeiras": 1
+        },
+        {
           "nick": "nubaum{BR}",
-          "kills": 9,
-          "deaths": 4,
+          "kills": 10,
+          "deaths": 6,
           "bandeiras": 0
         },
         {
-          "nick": "Republica",
-          "kills": 8,
-          "deaths": 8,
-          "bandeiras": 1
-        },
-        {
           "nick": "FTB|CAMILO",
-          "kills": 7,
+          "kills": 9,
           "deaths": 7,
-          "bandeiras": 1
+          "bandeiras": 2
         },
         {
           "nick": "NOh@CK",
           "kills": 6,
-          "deaths": 6,
+          "deaths": 7,
+          "bandeiras": 0
+        },
+        {
+          "nick": "JerryGarcia",
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "ShotGunWillie",
           "kills": 0,
-          "deaths": 7,
+          "deaths": 9,
           "bandeiras": 1
         },
         {
@@ -92,10 +98,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6753,
+      "kills": 6755,
       "deaths": 4617,
-      "bandeiras": 598,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "bandeiras": 599,
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -103,7 +109,7 @@
       "kills": 3887,
       "deaths": 3338,
       "bandeiras": 178,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -119,7 +125,7 @@
       "kills": 1663,
       "deaths": 1851,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -276,10 +282,10 @@
     },
     {
       "nick": "Republica",
-      "kills": 640,
-      "deaths": 805,
+      "kills": 642,
+      "deaths": 808,
       "bandeiras": 64,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -413,9 +419,9 @@
     {
       "nick": "NOh@CK",
       "kills": 423,
-      "deaths": 430,
+      "deaths": 431,
       "bandeiras": 32,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -580,10 +586,10 @@
     },
     {
       "nick": "nubaum{BR}",
-      "kills": 275,
-      "deaths": 276,
+      "kills": 276,
+      "deaths": 278,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -629,9 +635,9 @@
     {
       "nick": "ShotGunWillie",
       "kills": 241,
-      "deaths": 1742,
+      "deaths": 1744,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-14T23:10:47.993186-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4499,6 +4505,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "JerryGarcia",
+      "kills": 1,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "$sNaggeD#",
       "kills": 1,
       "deaths": 1,
@@ -5437,6 +5451,31 @@
   ],
   "eventos": [
     {
+      "hora": "23:11:50",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] JerryGarcia entrou na partida."
+    },
+    {
+      "hora": "23:11:50",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:11:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO fez +2 frag(s) (total: 9)."
+    },
+    {
+      "hora": "23:11:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] nubaum{BR} fez +1 frag(s) (total: 10)."
+    },
+    {
+      "hora": "23:11:50",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Republica fez +2 frag(s) (total: 10)."
+    },
+    {
       "hora": "23:10:47",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [USA]] TiAg0 saiu da partida."
@@ -5610,31 +5649,6 @@
       "hora": "17:16:47",
       "tipo": "entrada",
       "texto": "[FURIA TATICA BRASIL - [USA]] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "14:10:46",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [UK]] ace saiu da partida."
-    },
-    {
-      "hora": "14:09:37",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [UK]] unarme saiu da partida."
-    },
-    {
-      "hora": "14:08:38",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] unarme entrou na partida."
-    },
-    {
-      "hora": "14:08:38",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [UK]] ace entrou na partida."
-    },
-    {
-      "hora": "13:17:20",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] kayo saiu da partida."
     }
   ],
   "retroativos_aplicados": [
