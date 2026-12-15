@@ -1,34 +1,15 @@
 {
-  "atualizado_em": "15/12/2026 13:18:20 (BRT)",
+  "atualizado_em": "15/12/2026 13:44:19 (BRT)",
   "servidores": [
     {
       "status": "online",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 3,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_outpost",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "Epoch",
-          "kills": 5,
-          "deaths": 0,
-          "bandeiras": 3
-        },
-        {
-          "nick": "neymar",
-          "kills": 3,
-          "deaths": 0,
-          "bandeiras": 2
-        },
-        {
-          "nick": "unarmed",
-          "kills": 0,
-          "deaths": 8,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [USA]"
     },
     {
@@ -5453,6 +5434,21 @@
   ],
   "eventos": [
     {
+      "hora": "13:44:19",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
+    },
+    {
+      "hora": "13:44:19",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar saiu da partida."
+    },
+    {
+      "hora": "13:44:19",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch saiu da partida."
+    },
+    {
       "hora": "13:18:20",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
@@ -5636,21 +5632,6 @@
       "hora": "13:08:21",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 3)."
-    },
-    {
-      "hora": "13:07:19",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:07:19",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "13:07:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 1)."
     }
   ],
   "retroativos_aplicados": [
