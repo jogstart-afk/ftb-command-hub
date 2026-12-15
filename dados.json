@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 13:14:17 (BRT)",
+  "atualizado_em": "15/12/2026 13:15:21 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -7,32 +7,32 @@
       "porta": 30557,
       "jogadores_online": 4,
       "jogadores_max": 16,
-      "mapa": "ac_gothic",
-      "modo": "CTF TEAM",
+      "mapa": "ac_outpost",
+      "modo": "PF",
       "jogadores": [
         {
-          "nick": "(.)",
-          "kills": 16,
-          "deaths": 9,
-          "bandeiras": 15
-        },
-        {
-          "nick": "Epoch",
-          "kills": 12,
-          "deaths": 8,
+          "nick": "unarmed",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "neymar",
-          "kills": 10,
-          "deaths": 12,
-          "bandeiras": 3
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
-          "nick": "unarmed",
-          "kills": 1,
-          "deaths": 10,
-          "bandeiras": 6
+          "nick": "(.)",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "Epoch",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [USA]"
@@ -1421,7 +1421,7 @@
       "kills": 72,
       "deaths": 179,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-15T13:14:17.966352-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:15:21.012985-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2461,7 +2461,7 @@
       "kills": 25,
       "deaths": 16,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-15T13:14:17.966352-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:15:21.012985-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2549,7 +2549,7 @@
       "kills": 23,
       "deaths": 18,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-15T13:14:17.966352-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:15:21.012985-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -2717,7 +2717,7 @@
       "kills": 19,
       "deaths": 53,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-15T13:14:17.966352-03:00",
+      "ultimo_visto_ts": "2026-12-15T13:15:21.012985-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5459,6 +5459,11 @@
   ],
   "eventos": [
     {
+      "hora": "13:15:21",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_outpost."
+    },
+    {
       "hora": "13:14:17",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 10)."
@@ -5652,11 +5657,6 @@
       "hora": "01:45:14",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br saiu da partida."
-    },
-    {
-      "hora": "01:31:41",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br pontuou +2 bandeira(s)!"
     }
   ],
   "retroativos_aplicados": [
