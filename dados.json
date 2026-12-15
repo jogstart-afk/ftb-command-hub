@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:50:42 (BRT)",
+  "atualizado_em": "15/12/2026 00:51:45 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,45 +38,39 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 6,
+      "jogadores_online": 5,
       "jogadores_max": 16,
-      "mapa": "ac_gothic",
+      "mapa": "ac_depot",
       "modo": "PF",
       "jogadores": [
         {
-          "nick": "SoF.Joga.01",
-          "kills": 37,
-          "deaths": 26,
-          "bandeiras": 3
-        },
-        {
-          "nick": "FTB|M4Tr!X",
-          "kills": 30,
-          "deaths": 32,
-          "bandeiras": 3
+          "nick": "Orbe",
+          "kills": 5,
+          "deaths": 1,
+          "bandeiras": 0
         },
         {
           "nick": "Wy6!Emoposer",
-          "kills": 28,
-          "deaths": 22,
-          "bandeiras": 3
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        {
+          "nick": "FTB|M4Tr!X",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         {
           "nick": "aaa",
-          "kills": 9,
-          "deaths": 20,
-          "bandeiras": 2
-        },
-        {
-          "nick": "Orbe",
-          "kills": 9,
-          "deaths": 9,
-          "bandeiras": 1
-        },
-        {
-          "nick": "unarmed",
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        {
+          "nick": "SoF.Joga.01",
+          "kills": 0,
+          "deaths": 2,
           "bandeiras": 0
         }
       ],
@@ -113,7 +107,7 @@
       "kills": 1693,
       "deaths": 1883,
       "bandeiras": 110,
-      "ultimo_visto_ts": "2026-12-15T00:50:42.670102-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:51:45.619225-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -231,9 +225,9 @@
     {
       "nick": "SoF.Joga.01",
       "kills": 696,
-      "deaths": 532,
+      "deaths": 534,
       "bandeiras": 47,
-      "ultimo_visto_ts": "2026-12-15T00:50:42.670102-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:51:45.619225-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -601,7 +595,7 @@
       "kills": 269,
       "deaths": 427,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-15T00:50:42.670102-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:51:45.619225-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -918,10 +912,10 @@
     },
     {
       "nick": "Wy6!Emoposer",
-      "kills": 142,
-      "deaths": 125,
+      "kills": 143,
+      "deaths": 128,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-15T00:50:42.670102-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:51:45.619225-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2949,6 +2943,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Orbe",
+      "kills": 14,
+      "deaths": 10,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-15T00:51:45.619225-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "KaTTeL",
       "kills": 14,
       "deaths": 9,
@@ -3203,14 +3205,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Orbe",
-      "kills": 9,
-      "deaths": 9,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-15T00:50:42.670102-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "NERF",
@@ -5463,6 +5457,16 @@
   ],
   "eventos": [
     {
+      "hora": "00:51:45",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmed saiu da partida."
+    },
+    {
+      "hora": "00:51:45",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_depot."
+    },
+    {
       "hora": "00:50:42",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Orbe fez +2 frag(s) (total: 9)."
@@ -5651,16 +5655,6 @@
       "hora": "00:43:46",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:43:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +4 frag(s) (total: 9)."
-    },
-    {
-      "hora": "00:43:46",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X fez +2 frag(s) (total: 12)."
     }
   ],
   "retroativos_aplicados": [
