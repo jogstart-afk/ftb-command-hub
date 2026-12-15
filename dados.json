@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 01:31:41 (BRT)",
+  "atualizado_em": "15/12/2026 01:45:14 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,24 +38,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 2,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_casa",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "sniper_br",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 4
-        },
-        {
-          "nick": "FTB|M4Tr!X",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -5447,6 +5434,16 @@
   ],
   "eventos": [
     {
+      "hora": "01:45:14",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "01:45:14",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br saiu da partida."
+    },
+    {
       "hora": "01:31:41",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br pontuou +2 bandeira(s)!"
@@ -5635,16 +5632,6 @@
       "hora": "01:18:41",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] Republica fez +1 frag(s) (total: 11)."
-    },
-    {
-      "hora": "01:18:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X fez +1 frag(s) (total: 28)."
-    },
-    {
-      "hora": "01:18:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz fez +3 frag(s) (total: 33)."
     }
   ],
   "retroativos_aplicados": [
