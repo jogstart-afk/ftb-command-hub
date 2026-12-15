@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:46:44 (BRT)",
+  "atualizado_em": "15/12/2026 00:47:39 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,7 +38,7 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "mapa": "ac_gothic",
       "modo": "PF",
@@ -46,26 +46,32 @@
         {
           "nick": "SoF.Joga.01",
           "kills": 26,
-          "deaths": 14,
+          "deaths": 16,
           "bandeiras": 3
         },
         {
           "nick": "FTB|M4Tr!X",
-          "kills": 24,
-          "deaths": 21,
+          "kills": 26,
+          "deaths": 22,
           "bandeiras": 1
         },
         {
           "nick": "Wy6!Emoposer",
-          "kills": 14,
-          "deaths": 13,
+          "kills": 16,
+          "deaths": 16,
           "bandeiras": 3
         },
         {
           "nick": "aaa",
-          "kills": 3,
-          "deaths": 15,
+          "kills": 5,
+          "deaths": 16,
           "bandeiras": 1
+        },
+        {
+          "nick": "Orbe",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
         }
       ],
       "nome": "FURIA TATICA BRASIL - [BR]"
@@ -98,10 +104,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1687,
-      "deaths": 1872,
+      "kills": 1689,
+      "deaths": 1873,
       "bandeiras": 108,
-      "ultimo_visto_ts": "2026-12-15T00:46:44.598932-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:47:39.371092-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -227,9 +233,9 @@
     {
       "nick": "SoF.Joga.01",
       "kills": 685,
-      "deaths": 520,
+      "deaths": 522,
       "bandeiras": 47,
-      "ultimo_visto_ts": "2026-12-15T00:46:44.598932-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:47:39.371092-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -586,10 +592,10 @@
     },
     {
       "nick": "aaa",
-      "kills": 263,
-      "deaths": 422,
+      "kills": 265,
+      "deaths": 423,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-15T00:46:44.598932-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:47:39.371092-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -945,20 +951,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 130,
+      "deaths": 119,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-15T00:47:39.371092-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "greenmeteor",
       "kills": 128,
       "deaths": 276,
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 128,
-      "deaths": 116,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-15T00:46:44.598932-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ddd",
@@ -4505,6 +4511,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "Orbe",
+      "kills": 1,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-15T00:47:39.371092-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "$sNaggeD#",
       "kills": 1,
       "deaths": 1,
@@ -5443,6 +5457,26 @@
   ],
   "eventos": [
     {
+      "hora": "00:47:39",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Orbe entrou na partida."
+    },
+    {
+      "hora": "00:47:39",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +2 frag(s) (total: 5)."
+    },
+    {
+      "hora": "00:47:39",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer fez +2 frag(s) (total: 16)."
+    },
+    {
+      "hora": "00:47:39",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X fez +2 frag(s) (total: 26)."
+    },
+    {
       "hora": "00:46:44",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] aaa fez +1 frag(s) (total: 3)."
@@ -5621,26 +5655,6 @@
       "hora": "00:33:10",
       "tipo": "saida",
       "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 saiu da partida."
-    },
-    {
-      "hora": "00:32:16",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:31:11",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
-    },
-    {
-      "hora": "00:31:11",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_industrial."
-    },
-    {
-      "hora": "00:30:14",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +2 frag(s) (total: 41)."
     }
   ],
   "retroativos_aplicados": [
