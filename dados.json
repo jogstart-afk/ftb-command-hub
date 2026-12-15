@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:05:50 (BRT)",
+  "atualizado_em": "15/12/2026 00:06:45 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -12,20 +12,20 @@
       "jogadores": [
         {
           "nick": "Lestat",
-          "kills": 33,
-          "deaths": 17,
+          "kills": 35,
+          "deaths": 20,
           "bandeiras": 0
         },
         {
           "nick": "Wy6!Emoposer",
-          "kills": 28,
-          "deaths": 30,
+          "kills": 32,
+          "deaths": 31,
           "bandeiras": 0
         },
         {
           "nick": "aaa",
-          "kills": 20,
-          "deaths": 25,
+          "kills": 22,
+          "deaths": 29,
           "bandeiras": 0
         },
         {
@@ -65,19 +65,19 @@
       "porta": 2312,
       "jogadores_online": 2,
       "jogadores_max": 16,
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_ingress",
+      "modo": "CTF TEAM",
       "jogadores": [
         {
           "nick": "FTB|buga",
-          "kills": 55,
-          "deaths": 32,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         {
           "nick": "SoF.Joga.01",
-          "kills": 38,
-          "deaths": 50,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       ],
@@ -106,7 +106,7 @@
       "kills": 2767,
       "deaths": 1302,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-15T00:05:50.634351-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:06:45.597012-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -114,7 +114,7 @@
       "kills": 1663,
       "deaths": 1851,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-15T00:05:50.634351-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:06:45.597012-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -191,10 +191,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 839,
-      "deaths": 355,
+      "kills": 841,
+      "deaths": 358,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-15T00:05:50.634351-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:06:45.597012-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -322,7 +322,7 @@
       "kills": 578,
       "deaths": 417,
       "bandeiras": 43,
-      "ultimo_visto_ts": "2026-12-15T00:05:50.634351-03:00",
+      "ultimo_visto_ts": "2026-12-15T00:06:45.597012-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -606,19 +606,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "aaa",
+      "kills": 252,
+      "deaths": 395,
+      "bandeiras": 27,
+      "ultimo_visto_ts": "2026-12-15T00:06:45.597012-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "ShotGunWillie",
       "kills": 251,
       "deaths": 1877,
       "bandeiras": 72,
       "ultimo_visto_ts": "2026-12-14T23:54:50.720190-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "aaa",
-      "kills": 250,
-      "deaths": 391,
-      "bandeiras": 27,
-      "ultimo_visto_ts": "2026-12-15T00:05:50.634351-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -1166,6 +1166,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 99,
+      "deaths": 91,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-15T00:06:45.597012-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "SuicideSophie",
       "kills": 99,
       "deaths": 110,
@@ -1187,14 +1195,6 @@
       "deaths": 206,
       "bandeiras": 5,
       "ultimo_visto_ts": "2026-12-14T00:24:48.703961-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 95,
-      "deaths": 90,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-15T00:05:50.634351-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -5456,6 +5456,26 @@
   ],
   "eventos": [
     {
+      "hora": "00:06:45",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_ingress."
+    },
+    {
+      "hora": "00:06:45",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +2 frag(s) (total: 22)."
+    },
+    {
+      "hora": "00:06:45",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Wy6!Emoposer fez +4 frag(s) (total: 32)."
+    },
+    {
+      "hora": "00:06:45",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Lestat fez +2 frag(s) (total: 35)."
+    },
+    {
       "hora": "00:05:50",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +7 frag(s) (total: 38)."
@@ -5634,26 +5654,6 @@
       "hora": "23:58:40",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [USA]] aaa pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:58:40",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Wy6!Emoposer pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:57:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +4 frag(s) (total: 4)."
-    },
-    {
-      "hora": "23:57:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +4 frag(s) (total: 5)."
-    },
-    {
-      "hora": "23:57:41",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] aaa fez +1 frag(s) (total: 2)."
     }
   ],
   "retroativos_aplicados": [
