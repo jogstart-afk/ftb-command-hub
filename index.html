@@ -547,45 +547,43 @@
 
     function tituloSrv(nome, ip, porta) {
       const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-      if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] 2#") || s.includes("2#")) {
-        return "FURIA TATICA BRASIL - [USA] 2#";
+      if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) {
+        return "FURIA TATICA BRASIL - [USA] #2";
       }
-      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA]";
+      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA] 1#";
       if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
-      if (s.includes("br") || s.includes("84.75.130.143") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
+      if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
       return nome || "Servidor";
     }
 
     function regiaoSrv(nome, ip, porta) {
       const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-      if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] 2#") || s.includes("2#")) {
+      if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) {
         return "usa2";
       }
       if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
       if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
-      if (s.includes("br") || s.includes("84.75.130.143") || String(porta) === "2312") return "br";
+      if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
       return "outro";
     }
 
     function limparTexto(t) {
       return String(t ?? "")
-        .replace(/\bserv(?:idor)?\s*1\b/gi, "FURIA TATICA BRASIL - [USA]")
         .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
         .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
-        .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA]")
+        .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA] 1#")
         .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
         .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
     }
 
     function eventoDoServidor(ev, reg, tit) {
       const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
-      if (reg === "usa2") return txt.includes("[usa] 2#") || txt.includes("51.81.49.151") || txt.includes("30081");
-      if (reg === "usa") return !txt.includes("[usa] 2#") && !txt.includes("30081") && (txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557"));
+      if (reg === "usa2") return txt.includes("[usa] #2") || txt.includes("[usa] 2#") || txt.includes("51.81.49.151") || txt.includes("30081");
+      if (reg === "usa") return !txt.includes("[usa] #2") && !txt.includes("[usa] 2#") && !txt.includes("30081") && (txt.includes("[usa] 1#") || txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557"));
       if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
-      if (reg === "br") return txt.includes("[br]") || txt.includes("84.75.130.143") || txt.includes("2312");
+      if (reg === "br") return txt.includes("[br]") || txt.includes("84.75.130.143") || txt.includes("151.242.142.75") || txt.includes("2312");
       return txt.includes(tit.toLowerCase());
     }
-
     function valorMetricas(j, campo) {
       const k = Number(j.kills || 0);
       const d = Number(j.deaths || 0);
