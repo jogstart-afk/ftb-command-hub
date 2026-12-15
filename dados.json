@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "15/12/2026 00:32:16 (BRT)",
+  "atualizado_em": "15/12/2026 00:33:10 (BRT)",
   "servidores": [
     {
       "status": "online",
@@ -38,24 +38,11 @@
       "status": "online",
       "ip": "151.242.142.75",
       "porta": 2312,
-      "jogadores_online": 2,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "mapa": "ac_industrial",
-      "modo": "PF",
-      "jogadores": [
-        {
-          "nick": "SoF.Joga.01",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 1
-        },
-        {
-          "nick": "FTB|M4Tr!X",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      ],
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores": [],
       "nome": "FURIA TATICA BRASIL - [BR]"
     }
   ],
@@ -5431,6 +5418,16 @@
   ],
   "eventos": [
     {
+      "hora": "00:33:10",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "00:33:10",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 saiu da partida."
+    },
+    {
       "hora": "00:32:16",
       "tipo": "flag",
       "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 pontuou +1 bandeira(s)!"
@@ -5619,16 +5616,6 @@
       "hora": "00:13:51",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +5 frag(s) (total: 32)."
-    },
-    {
-      "hora": "00:12:50",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 fez +4 frag(s) (total: 17)."
-    },
-    {
-      "hora": "00:12:50",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga fez +4 frag(s) (total: 27)."
     }
   ],
   "retroativos_aplicados": [
