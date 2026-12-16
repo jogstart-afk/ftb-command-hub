@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:36:34-03:00",
+  "atualizado_em": "2026-12-16T03:37:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -25,8 +25,8 @@
           "time": "RVSF",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 96,
+          "bandeiras": 1,
+          "ping": 95,
           "role": 0,
           "state": 0
         }
@@ -70,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:37:32",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "03:26:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para douze_ctf."
@@ -225,10 +229,6 @@
     {
       "hora": "02:10:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:09:33",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -340,8 +340,8 @@
       "nick": "TrueHeart",
       "kills": 876,
       "deaths": 452,
-      "bandeiras": 160,
-      "ultimo_visto_ts": "2026-12-16T03:36:34-03:00",
+      "bandeiras": 161,
+      "ultimo_visto_ts": "2026-12-16T03:37:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5702,8 +5702,8 @@
       "nick": "TrueHeart",
       "kills": 343,
       "deaths": 171,
-      "bandeiras": 55,
-      "ultimo_visto_ts": "2026-12-16T03:36:34-03:00",
+      "bandeiras": 56,
+      "ultimo_visto_ts": "2026-12-16T03:37:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5967,7 +5967,7 @@
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 1
         }
       }
     },
