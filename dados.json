@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:10:05-03:00",
+  "atualizado_em": "2026-12-16T18:11:05-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,16 +50,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
+      "mapa": "ac_desert3",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 0,
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0,
           "ping": 133,
@@ -69,29 +69,33 @@
         {
           "cn": 0,
           "nick": "FTB|CAMILO",
-          "time": "SPECTATOR",
-          "kills": 0,
+          "time": "CLA",
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 148,
+          "ping": 142,
           "role": 0,
-          "state": 5
+          "state": 0
         },
         {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 97,
+          "ping": 95,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "18:11:05",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert3."
+    },
     {
       "hora": "18:06:04",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arctic2."
@@ -247,19 +251,15 @@
     {
       "hora": "11:39:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "11:38:08",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6792,
+      "kills": 6794,
       "deaths": 4638,
       "bandeiras": 600,
-      "ultimo_visto_ts": "2026-12-16T18:10:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:11:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2968,
+      "kills": 2970,
       "deaths": 1442,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T18:10:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:11:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -329,9 +329,9 @@
     {
       "nick": "TrueHeart",
       "kills": 1053,
-      "deaths": 589,
+      "deaths": 592,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T18:10:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:11:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5763,9 +5763,9 @@
     {
       "nick": "TrueHeart",
       "kills": 520,
-      "deaths": 308,
+      "deaths": 311,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T18:10:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:11:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5818,10 +5818,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 110,
+      "kills": 112,
       "deaths": 68,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:10:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:11:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6001,6 +6001,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 2,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T18:11:05-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "SAULOTORRES",
       "kills": 2,
       "deaths": 4,
@@ -6039,14 +6047,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|CAMILO",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:10:05-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Gil/Brasil",
@@ -6133,21 +6133,21 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
+      "mapa": "ac_desert3",
       "jogadores": {
         "FTB|buga": {
-          "kills": 0,
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 0,
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0
         },
         "TrueHeart": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
