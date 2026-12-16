@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:44:04-03:00",
+  "atualizado_em": "2026-12-16T17:45:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,7 +50,7 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_desert",
       "modo": "DM",
       "jogadores_online": 2,
       "jogadores_max": 16,
@@ -59,28 +59,32 @@
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 63,
-          "deaths": 30,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 136,
-          "role": 2,
+          "role": 0,
           "state": 0
         },
         {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 36,
-          "deaths": 36,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 97,
-          "role": 0,
-          "state": 1
+          "ping": 95,
+          "role": 2,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:45:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert."
+    },
     {
       "hora": "17:41:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] kishor saiu da partida."
@@ -236,10 +240,6 @@
     {
       "hora": "11:07:09",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "11:05:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -264,7 +264,7 @@
       "kills": 2926,
       "deaths": 1405,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:44:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -336,7 +336,7 @@
       "kills": 1013,
       "deaths": 549,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T17:44:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5754,7 +5754,7 @@
       "kills": 480,
       "deaths": 268,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T17:44:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5842,7 +5842,7 @@
       "kills": 68,
       "deaths": 31,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:44:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6114,16 +6114,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_desert",
       "jogadores": {
         "FTB|buga": {
-          "kills": 63,
-          "deaths": 30,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "TrueHeart": {
-          "kills": 36,
-          "deaths": 36,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
