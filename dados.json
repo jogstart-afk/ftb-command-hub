@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:45:04-03:00",
+  "atualizado_em": "2026-12-16T18:46:11-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -25,9 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -50,48 +50,49 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_favela",
-      "modo": "CTF",
-      "jogadores_online": 3,
+      "mapa": "ac_dusk",
+      "modo": "Bot One Shot, One Kill",
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 45,
-          "deaths": 33,
-          "bandeiras": 3,
-          "ping": 134,
-          "role": 2,
-          "state": 0
-        },
         {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 33,
-          "deaths": 44,
-          "bandeiras": 7,
-          "ping": 97,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 98,
           "role": 0,
           "state": 0
         },
         {
           "cn": 0,
           "nick": "UltraKill",
-          "time": "SPECTATOR",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 83,
+          "ping": 95,
           "role": 0,
-          "state": 5
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "18:46:11",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "18:46:11",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_dusk."
+    },
+    {
+      "hora": "18:46:11",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
     {
       "hora": "18:45:04",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
@@ -239,18 +240,6 @@
     {
       "hora": "17:58:12",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_casa."
-    },
-    {
-      "hora": "17:57:03",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "17:56:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "17:45:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert."
     }
   ],
   "ranking_historico": [
@@ -331,7 +320,7 @@
       "kills": 1103,
       "deaths": 669,
       "bandeiras": 214,
-      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -833,9 +822,9 @@
     {
       "nick": "UltraKill",
       "kills": 229,
-      "deaths": 112,
+      "deaths": 113,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5773,7 +5762,7 @@
       "kills": 570,
       "deaths": 388,
       "bandeiras": 109,
-      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5819,9 +5808,9 @@
     {
       "nick": "UltraKill",
       "kills": 173,
-      "deaths": 65,
+      "deaths": 66,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6142,7 +6131,7 @@
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
@@ -6157,21 +6146,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_favela",
+      "mapa": "ac_dusk",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 45,
-          "deaths": 33,
-          "bandeiras": 3
-        },
         "TrueHeart": {
-          "kills": 33,
-          "deaths": 44,
-          "bandeiras": 7
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         "UltraKill": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
