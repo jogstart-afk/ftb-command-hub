@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:42:32-03:00",
+  "atualizado_em": "2026-12-16T18:43:16-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,39 @@
       "status": "online",
       "mapa": "ac_favela",
       "modo": "CTF",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 39,
-          "deaths": 29,
+          "kills": 42,
+          "deaths": 31,
           "bandeiras": 3,
           "ping": 134,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 29,
-          "deaths": 38,
-          "bandeiras": 5,
+          "kills": 31,
+          "deaths": 41,
+          "bandeiras": 6,
           "ping": 97,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "RAJPUT",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 283,
           "role": 0,
           "state": 1
         },
@@ -84,7 +95,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 86,
+          "ping": 84,
           "role": 0,
           "state": 5
         }
@@ -92,6 +103,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:43:16",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "18:43:16",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RAJPUT entrou na partida."
+    },
     {
       "hora": "18:42:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] UltraKill entrou na partida."
@@ -243,14 +262,6 @@
     {
       "hora": "17:35:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "17:35:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kishor entrou na partida."
-    },
-    {
-      "hora": "17:34:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -272,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3045,
-      "deaths": 1487,
+      "kills": 3048,
+      "deaths": 1489,
       "bandeiras": 83,
-      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -328,10 +339,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1099,
-      "deaths": 663,
-      "bandeiras": 212,
-      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "kills": 1101,
+      "deaths": 666,
+      "bandeiras": 213,
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -835,7 +846,7 @@
       "kills": 229,
       "deaths": 112,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5287,6 +5298,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "RAJPUT",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "TADJOU005",
       "kills": 0,
       "deaths": 0,
@@ -5762,10 +5781,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 566,
-      "deaths": 382,
-      "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "kills": 568,
+      "deaths": 385,
+      "bandeiras": 108,
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5794,10 +5813,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 187,
-      "deaths": 113,
+      "kills": 190,
+      "deaths": 115,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5813,7 +5832,7 @@
       "kills": 173,
       "deaths": 65,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6081,6 +6100,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "RAJPUT",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "RPaladin",
       "kills": 0,
       "deaths": 0,
@@ -6144,14 +6171,19 @@
       "mapa": "ac_favela",
       "jogadores": {
         "FTB|buga": {
-          "kills": 39,
-          "deaths": 29,
+          "kills": 42,
+          "deaths": 31,
           "bandeiras": 3
         },
         "TrueHeart": {
-          "kills": 29,
-          "deaths": 38,
-          "bandeiras": 5
+          "kills": 31,
+          "deaths": 41,
+          "bandeiras": 6
+        },
+        "RAJPUT": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         "UltraKill": {
           "kills": 0,
