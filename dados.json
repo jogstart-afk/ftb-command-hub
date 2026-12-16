@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:01:25-03:00",
+  "atualizado_em": "2026-12-16T03:02:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -20,6 +20,17 @@
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 1,
+          "nick": "FD*Sheriff",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 93,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
@@ -28,17 +39,6 @@
           "bandeiras": 0,
           "ping": 60,
           "role": 2,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 93,
-          "role": 0,
           "state": 0
         }
       ]
@@ -81,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:02:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FD*Sheriff entrou na partida."
+    },
+    {
+      "hora": "03:02:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "02:57:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_depot."
@@ -232,14 +240,6 @@
     {
       "hora": "02:04:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN saiu da partida."
-    },
-    {
-      "hora": "02:01:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_terros."
-    },
-    {
-      "hora": "02:00:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -272,7 +272,7 @@
       "kills": 1910,
       "deaths": 2209,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T03:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5164,6 +5164,14 @@
       "ultimo_visto_srv": "[USA] 2#"
     },
     {
+      "nick": "FD*Sheriff",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "goatednigger",
       "kills": 0,
       "deaths": 0,
@@ -5746,7 +5754,7 @@
       "kills": 151,
       "deaths": 246,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T03:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5910,6 +5918,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FD*Sheriff",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "FTB|Gil/Brasil",
       "kills": 0,
       "deaths": 0,
@@ -5951,12 +5967,12 @@
       "status": "online",
       "mapa": "ac_depot",
       "jogadores": {
-        "FTB|M4Tr!X": {
+        "FD*Sheriff": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "TrueHeart": {
+        "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
