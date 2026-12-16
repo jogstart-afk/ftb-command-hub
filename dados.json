@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T00:58:20-03:00",
+  "atualizado_em": "2026-12-16T00:59:21-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,45 +23,45 @@
           "cn": 8,
           "nick": "Pantriste(ARG)",
           "time": "CLA",
-          "kills": 30,
-          "deaths": 16,
+          "kills": 37,
+          "deaths": 18,
           "bandeiras": 0,
-          "ping": 180,
+          "ping": 182,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 6,
           "nick": "Microsoft_$ucks",
           "time": "RVSF",
-          "kills": 22,
-          "deaths": 20,
+          "kills": 31,
+          "deaths": 23,
           "bandeiras": 0,
           "ping": 65,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
           "kills": 20,
-          "deaths": 20,
+          "deaths": 26,
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "HeadBuster",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 14,
+          "kills": 8,
+          "deaths": 19,
           "bandeiras": 0,
-          "ping": 278,
+          "ping": 280,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -71,11 +71,23 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_mines",
+      "modo": "Team Keep the Flag",
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 1,
+          "nick": "phiexe",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 9999,
+          "role": 0,
+          "state": 5
+        }
+      ]
     },
     {
       "id": "uk",
@@ -103,6 +115,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:59:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe entrou na partida."
+    },
     {
       "hora": "00:55:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Sneeze saiu da partida."
@@ -258,10 +274,6 @@
     {
       "hora": "00:20:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:20:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Republica entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -292,9 +304,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1786,
-      "deaths": 1987,
+      "deaths": 1993,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -523,10 +535,10 @@
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 543,
-      "deaths": 647,
+      "kills": 550,
+      "deaths": 649,
       "bandeiras": 65,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -810,6 +822,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "Microsoft_$ucks",
+      "kills": 247,
+      "deaths": 260,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Nsfrvr",
       "kills": 246,
       "deaths": 290,
@@ -832,14 +852,6 @@
       "bandeiras": 23,
       "ultimo_visto_ts": "2026-12-15T01:28:40.158356-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Microsoft_$ucks",
-      "kills": 238,
-      "deaths": 257,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "cabbie",
@@ -1178,20 +1190,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 126,
+      "deaths": 192,
+      "bandeiras": 22,
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "ddd",
       "kills": 126,
       "deaths": 148,
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 125,
-      "deaths": 187,
-      "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Peter",
@@ -5210,6 +5222,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "phiexe",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "poopy",
       "kills": 0,
       "deaths": 0,
@@ -5693,10 +5713,10 @@
   "ranking_semanal": [
     {
       "nick": "Microsoft_$ucks",
-      "kills": 238,
-      "deaths": 257,
+      "kills": 247,
+      "deaths": 260,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5709,10 +5729,10 @@
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 188,
-      "deaths": 242,
+      "kills": 195,
+      "deaths": 244,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5749,10 +5769,10 @@
     },
     {
       "nick": "HeadBuster",
-      "kills": 68,
-      "deaths": 104,
+      "kills": 69,
+      "deaths": 109,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5790,9 +5810,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 27,
-      "deaths": 24,
+      "deaths": 30,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:58:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5868,6 +5888,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "phiexe",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T00:59:21-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "Sneeze",
       "kills": 0,
       "deaths": 0,
@@ -5894,23 +5922,23 @@
       "mapa": "kk_gamertime",
       "jogadores": {
         "Pantriste(ARG)": {
-          "kills": 30,
-          "deaths": 16,
+          "kills": 37,
+          "deaths": 18,
           "bandeiras": 0
         },
         "Microsoft_$ucks": {
-          "kills": 22,
-          "deaths": 20,
+          "kills": 31,
+          "deaths": 23,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 20,
-          "deaths": 20,
+          "deaths": 26,
           "bandeiras": 0
         },
         "HeadBuster": {
-          "kills": 7,
-          "deaths": 14,
+          "kills": 8,
+          "deaths": 19,
           "bandeiras": 0
         }
       }
@@ -5919,8 +5947,14 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_mines",
+      "jogadores": {
+        "phiexe": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "uk": {
       "ip": "warden.craftyservers.com",
