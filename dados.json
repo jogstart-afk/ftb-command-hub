@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:35:07-03:00",
+  "atualizado_em": "2026-12-16T17:36:06-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,21 +59,32 @@
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 2,
+          "kills": 15,
+          "deaths": 4,
           "bandeiras": 0,
           "ping": 136,
           "role": 2,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 1,
+          "kills": 6,
+          "deaths": 6,
           "bandeiras": 0,
           "ping": 97,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "Terror",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 5,
+          "bandeiras": 0,
+          "ping": 109,
           "role": 0,
           "state": 1
         },
@@ -82,22 +93,11 @@
           "nick": "kishor",
           "time": "CLA",
           "kills": 1,
-          "deaths": 0,
+          "deaths": 6,
           "bandeiras": 0,
-          "ping": 299,
+          "ping": 295,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "Terror",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 3,
-          "bandeiras": 0,
-          "ping": 109,
-          "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
@@ -283,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2867,
-      "deaths": 1377,
+      "kills": 2878,
+      "deaths": 1379,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -363,10 +363,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 979,
-      "deaths": 514,
+      "kills": 983,
+      "deaths": 519,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1107,10 +1107,10 @@
     },
     {
       "nick": "Terror",
-      "kills": 148,
-      "deaths": 121,
+      "kills": 151,
+      "deaths": 123,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5266,14 +5266,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "kishor",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "mohamed",
       "kills": 0,
       "deaths": 0,
@@ -5706,6 +5698,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "kishor",
+      "kills": 0,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "LaonD",
       "kills": 0,
       "deaths": 6,
@@ -5773,10 +5773,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 446,
-      "deaths": 233,
+      "kills": 450,
+      "deaths": 238,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5932,6 +5932,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|buga",
+      "kills": 20,
+      "deaths": 5,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ezpz",
       "kills": 18,
       "deaths": 7,
@@ -5946,14 +5954,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:47:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|buga",
-      "kills": 9,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "mega-mix",
@@ -5994,6 +5994,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "Terror",
+      "kills": 3,
+      "deaths": 10,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SAULOTORRES",
@@ -6052,14 +6060,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "kishor",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "openGL",
       "kills": 0,
       "deaths": 0,
@@ -6100,11 +6100,11 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "Terror",
+      "nick": "kishor",
       "kills": 0,
-      "deaths": 8,
+      "deaths": 6,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:36:06-03:00",
       "ultimo_visto_srv": "[BR]"
     }
   ],
@@ -6139,23 +6139,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 4,
-          "deaths": 2,
+          "kills": 15,
+          "deaths": 4,
           "bandeiras": 0
         },
         "TrueHeart": {
-          "kills": 2,
-          "deaths": 1,
+          "kills": 6,
+          "deaths": 6,
+          "bandeiras": 0
+        },
+        "Terror": {
+          "kills": 3,
+          "deaths": 5,
           "bandeiras": 0
         },
         "kishor": {
           "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "Terror": {
-          "kills": 0,
-          "deaths": 3,
+          "deaths": 6,
           "bandeiras": 0
         }
       }
