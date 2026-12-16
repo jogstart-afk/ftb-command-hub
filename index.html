@@ -1,1575 +1,1084 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FTB Command Hub — AssaultCube</title>
-  <link rel="icon" type="image/jpeg" href="logo-ftb.jpeg" />
-  <style>
-    :root {
-      --bg: #0b1120;
-      --panel: #131c31;
-      --panel-2: #19243e;
-      --border: #283655;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --green: #22c55e;
-      --yellow: #eab308;
-      --blue: #38bdf8;
-      --red: #ef4444;
-      --accent: #38bdf8;
-      --gold: #facc15;
-      --silver: #cbd5e1;
-      --bronze: #f59e0b;
-    }
-    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    body { margin: 0; background: var(--bg); color: var(--text); padding: 20px; }
-    .container { max-width: 1120px; margin: 0 auto; }
-    header {
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 14px; padding-bottom: 18px;
-      border-bottom: 1px solid var(--border); margin-bottom: 20px;
-    }
-    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .audio-box {
-      display: flex; align-items: center; gap: 8px;
-      background: var(--panel); border: 1px solid var(--border);
-      padding: 6px 10px; border-radius: 8px;
-    }
-    .audio-box input[type="range"] {
-      width: 78px; accent-color: var(--accent); cursor: pointer;
-    }
-    .brand-wrap { display: flex; align-items: center; gap: 14px; }
-    .clan-logo {
-      width: 58px; height: 58px; border-radius: 12px; object-fit: cover;
-      border: 1px solid var(--border); background: var(--panel); flex-shrink: 0;
-    }
-    .brand h1 { margin: 0; font-size: 1.5rem; }
-    .brand .sub { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
-    .clan-flags {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 6px 10px;
-      border-radius: 10px;
-    }
-    .flag-item {
-      width: 28px;
-      height: 19px;
-      border-radius: 3px;
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
-      transition: transform 0.15s ease, border-color 0.15s ease;
-      display: inline-flex;
-      flex-shrink: 0;
-    }
-    .flag-item:hover {
-      transform: translateY(-1px) scale(1.06);
-      border-color: var(--accent);
-    }
-    .flag-item svg {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-    .c-green { color: #22c55e; }
-    .c-yellow { color: #facc15; }
-    .c-blue { color: #38bdf8; }
-    button {
-      background: var(--accent); color: #09101d; border: none;
-      padding: 9px 15px; border-radius: 8px; font-weight: 700; cursor: pointer;
-    }
-    button:hover { filter: brightness(1.06); }
-    button:disabled { opacity: 0.5; cursor: not-allowed; }
-    button.btn-secondary {
-      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
-    }
-    button.btn-success {
-      background: var(--green); color: #062111;
-    }
-    button.btn-audio {
-      padding: 6px 11px; font-size: 0.8rem;
-      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
-    }
-    button.btn-audio.playing {
-      background: rgba(34, 197, 94, 0.16); color: var(--green); border-color: var(--green);
-    }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-    .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
-    .tab-btn {
-      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
-      padding: 9px 16px; border-radius: 8px; font-weight: 600;
-    }
-    .tab-btn.active { background: var(--accent); color: #09101d; border-color: var(--accent); }
-    .tab-content { display: none; }
-    .tab-content.active { display: block; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; margin-bottom: 22px; }
-    .card {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
-      padding: 18px; display: flex; flex-direction: column;
-    }
-    .card-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
-    .srv-title { font-weight: 700; font-size: 1.05rem; }
-    .badge { padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
-    .badge.online { background: rgba(34, 197, 94, 0.15); color: var(--green); border: 1px solid var(--green); }
-    .badge.offline { background: rgba(239, 68, 68, 0.15); color: var(--red); border: 1px solid var(--red); }
-    .meta-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
-      background: var(--panel-2); padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; margin-bottom: 14px;
-    }
-    .meta-item span { display: block; color: var(--muted); font-size: 0.75rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
-    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
-    th { color: var(--accent); font-size: 0.78rem; text-transform: uppercase; }
-    th.sortable {
-      cursor: pointer;
-      user-select: none;
-      white-space: nowrap;
-      transition: color 0.15s ease;
-    }
-    th.sortable:hover { color: #f8fafc; }
-    th.sortable.active-sort { color: #facc15; }
-    .sort-bar {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .sort-chip {
-      background: var(--panel-2);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 4px 9px;
-      border-radius: 6px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .sort-chip:hover { color: var(--text); border-color: var(--accent); }
-    .sort-chip.active {
-      background: rgba(56, 189, 248, 0.16);
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-    .rank-search-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 16px;
-      margin-bottom: 18px;
-    }
-    .rank-search-input-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex: 1 1 320px;
-    }
-    .rank-search-input-wrap input {
-      margin: 0;
-    }
-    .rank-search-info {
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-    .weekly-banner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(250, 204, 21, 0.08));
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 12px;
-      padding: 14px 18px;
-      margin-bottom: 16px;
-    }
-    .weekly-banner-title {
-      font-weight: 800;
-      font-size: 1.02rem;
-      color: #f8fafc;
-      margin-bottom: 4px;
-    }
-    .weekly-banner-sub {
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-    .weekly-timer-pill {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 0.84rem;
-      color: var(--text);
-      text-align: right;
-    }
-    .weekly-timer-pill strong {
-      color: var(--gold);
-      font-family: Consolas, monospace;
-      font-size: 0.96rem;
-    }
-    .player-cell {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-    .last-seen {
-      font-size: 0.72rem;
-      color: var(--muted);
-      line-height: 1.25;
-    }
-    .last-seen.live-recent {
-      color: var(--green);
-    }
-    .rank-scroll-geral {
-      max-height: 920px;
-      overflow-y: auto;
-      padding-right: 4px;
-    }
-    .rank-scroll-geral thead th {
-      position: sticky;
-      top: 0;
-      background: var(--panel);
-      z-index: 2;
-    }
-    .rank-scroll-geral::-webkit-scrollbar { width: 7px; }
-    .rank-scroll-geral::-webkit-scrollbar-track { background: var(--panel-2); border-radius: 6px; }
-    .rank-scroll-geral::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
-    .rank-scroll-geral::-webkit-scrollbar-thumb:hover { background: var(--accent); }
-    .empty { color: var(--muted); font-size: 0.85rem; padding: 8px 0; }
-    .status-bar {
-      font-size: 0.82rem; color: var(--muted); margin-bottom: 16px;
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
-    }
-    .countdown-pill {
-      background: var(--panel); border: 1px solid var(--border); color: var(--text);
-      padding: 4px 10px; border-radius: 999px; font-size: 0.78rem;
-    }
-    .countdown-pill strong { color: var(--accent); }
-    .srv-feed-box { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
-    .srv-feed-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-    .feed-lista { display: flex; flex-direction: column; gap: 7px; max-height: 380px; overflow-y: auto; }
-    .feed-item {
-      display: flex; align-items: center; gap: 8px; background: var(--panel-2);
-      border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.83rem;
-    }
-    .feed-hora { color: var(--muted); font-size: 0.74rem; font-family: Consolas, monospace; }
-    textarea, input[type="text"], input[type="password"] {
-      width: 100%; background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
-      border-radius: 8px; padding: 10px; margin-top: 6px; margin-bottom: 12px;
-    }
-    label { font-size: 0.82rem; color: var(--muted); font-weight: 600; display: block; }
-    .helper { font-size: 0.78rem; color: var(--muted); line-height: 1.45; margin-top: -6px; margin-bottom: 12px; }
-    .resumo-box {
-      background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px;
-      padding: 10px 12px; font-size: 0.82rem; color: var(--muted); margin-bottom: 12px;
-    }
-    .resumo-box strong { color: var(--text); }
-    .migrar-box {
-      margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border);
-    }
-    .gh-config {
-      margin-top: 12px; background: var(--panel-2); border: 1px solid var(--border);
-      border-radius: 8px; padding: 12px; display: none;
-    }
-    .gh-config.open { display: block; }
-    .msg-feedback { margin-top: 10px; font-size: 0.83rem; line-height: 1.4; }
-    .msg-ok { color: var(--green); }
-    .msg-err { color: var(--red); }
-    .preview-box {
-      background: #050811; border: 1px solid var(--border); padding: 14px;
-      border-radius: 8px; font-family: Consolas, monospace; margin-top: 10px;
-    }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FTB Command Hub — AssaultCube</title>
+<link rel="icon" type="image/jpeg" href="logo-ftb.jpeg" />
+<style>
+:root{--bg:#0b1120;--panel:#131c31;--panel-2:#19243e;--border:#283655;--text:#f1f5f9;--muted:#94a3b8;--green:#22c55e;--yellow:#eab308;--blue:#38bdf8;--red:#ef4444;--accent:#38bdf8;--gold:#facc15;--silver:#cbd5e1;--bronze:#f59e0b}
+*{box-sizing:border-box;font-family:'Segoe UI',system-ui,-apple-system,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);padding:20px}
+.container{max-width:1120px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:20px}
+.header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.audio-box{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--border);padding:6px 10px;border-radius:8px}
+.audio-box input[type="range"]{width:78px;accent-color:var(--accent);cursor:pointer}
+.brand-wrap{display:flex;align-items:center;gap:14px}
+.clan-logo{width:58px;height:58px;border-radius:12px;object-fit:cover;border:1px solid var(--border);background:var(--panel);flex-shrink:0}
+.brand h1{margin:0;font-size:1.5rem}
+.brand .sub{color:var(--muted);font-size:.85rem;margin-top:4px}
+.clan-flags{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--border);padding:6px 10px;border-radius:10px}
+.flag-item{width:28px;height:19px;border-radius:3px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 2px 6px rgba(0,0,0,.35);transition:transform .15s ease,border-color .15s ease;display:inline-flex;flex-shrink:0}
+.flag-item:hover{transform:translateY(-1px) scale(1.06);border-color:var(--accent)}
+.flag-item svg{width:100%;height:100%;display:block}
+.c-green{color:#22c55e}.c-yellow{color:#facc15}.c-blue{color:#38bdf8}
+button{background:var(--accent);color:#09101d;border:none;padding:9px 15px;border-radius:8px;font-weight:700;cursor:pointer}
+button:hover{filter:brightness(1.06)}
+button:disabled{opacity:.5;cursor:not-allowed}
+button.btn-secondary{background:var(--panel-2);color:var(--text);border:1px solid var(--border)}
+button.btn-success{background:var(--green);color:#062111}
+button.btn-audio{padding:6px 11px;font-size:.8rem;background:var(--panel-2);color:var(--text);border:1px solid var(--border)}
+button.btn-audio.playing{background:rgba(34,197,94,.16);color:var(--green);border-color:var(--green)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.tab-btn{background:var(--panel);color:var(--muted);border:1px solid var(--border);padding:9px 16px;border-radius:8px;font-weight:600}
+.tab-btn.active{background:var(--accent);color:#09101d;border-color:var(--accent)}
+.tab-content{display:none}.tab-content.active{display:block}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin-bottom:22px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px;display:flex;flex-direction:column}
+.card-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.srv-title{font-weight:700;font-size:1.05rem}
+.badge{padding:4px 10px;border-radius:999px;font-size:.72rem;font-weight:800}
+.badge.online{background:rgba(34,197,94,.15);color:var(--green);border:1px solid var(--green)}
+.badge.offline{background:rgba(239,68,68,.15);color:var(--red);border:1px solid var(--red)}
+.meta-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;background:var(--panel-2);padding:10px 12px;border-radius:8px;font-size:.84rem;margin-bottom:14px}
+.meta-item span{display:block;color:var(--muted);font-size:.75rem}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--border)}
+th{color:var(--accent);font-size:.78rem;text-transform:uppercase}
+th.sortable{cursor:pointer;user-select:none;white-space:nowrap;transition:color .15s ease}
+th.sortable:hover{color:#f8fafc}
+th.sortable.active-sort{color:#facc15}
+.sort-bar{display:flex;gap:6px;flex-wrap:wrap}
+.sort-chip{background:var(--panel-2);color:var(--muted);border:1px solid var(--border);padding:4px 9px;border-radius:6px;font-size:.74rem;font-weight:700;cursor:pointer}
+.sort-chip:hover{color:var(--text);border-color:var(--accent)}
+.sort-chip.active{background:rgba(56,189,248,.16);color:var(--accent);border-color:var(--accent)}
+.rank-search-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin-bottom:18px}
+.rank-search-input-wrap{display:flex;align-items:center;gap:8px;flex:1 1 320px}
+.rank-search-input-wrap input{margin:0}
+.rank-search-info{font-size:.8rem;color:var(--muted)}
+.weekly-banner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(250,204,21,.08));border:1px solid rgba(56,189,248,.35);border-radius:12px;padding:14px 18px;margin-bottom:16px}
+.weekly-banner-title{font-weight:800;font-size:1.02rem;color:#f8fafc;margin-bottom:4px}
+.weekly-banner-sub{font-size:.82rem;color:var(--muted)}
+.weekly-timer-pill{background:var(--panel);border:1px solid var(--border);padding:8px 14px;border-radius:10px;font-size:.84rem;color:var(--text);text-align:right}
+.weekly-timer-pill strong{color:var(--gold);font-family:Consolas,monospace;font-size:.96rem}
+.player-cell{display:flex;flex-direction:column;gap:2px}
+.last-seen{font-size:.72rem;color:var(--muted);line-height:1.25}
+.last-seen.live-recent{color:var(--green)}
+.rank-scroll-geral{max-height:920px;overflow-y:auto;padding-right:4px}
+.rank-scroll-geral thead th{position:sticky;top:0;background:var(--panel);z-index:2}
+.rank-scroll-geral::-webkit-scrollbar{width:7px}
+.rank-scroll-geral::-webkit-scrollbar-track{background:var(--panel-2);border-radius:6px}
+.rank-scroll-geral::-webkit-scrollbar-thumb{background:var(--border);border-radius:6px}
+.rank-scroll-geral::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+.empty{color:var(--muted);font-size:.85rem;padding:8px 0}
+.status-bar{font-size:.82rem;color:var(--muted);margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.countdown-pill{background:var(--panel);border:1px solid var(--border);color:var(--text);padding:4px 10px;border-radius:999px;font-size:.78rem}
+.countdown-pill strong{color:var(--accent)}
+.srv-feed-box{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+.srv-feed-title{font-size:.78rem;font-weight:700;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.feed-lista{display:flex;flex-direction:column;gap:7px;max-height:380px;overflow-y:auto}
+.feed-item{display:flex;align-items:center;gap:8px;background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:.83rem}
+.feed-hora{color:var(--muted);font-size:.74rem;font-family:Consolas,monospace}
+textarea,input[type="text"],input[type="password"]{width:100%;background:var(--panel-2);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:10px;margin-top:6px;margin-bottom:12px}
+label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
+.helper{font-size:.78rem;color:var(--muted);line-height:1.45;margin-top:-6px;margin-bottom:12px}
+.resumo-box{background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:.82rem;color:var(--muted);margin-bottom:12px}
+.resumo-box strong{color:var(--text)}
+.migrar-box{margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+.gh-config{margin-top:12px;background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:12px;display:none}
+.gh-config.open{display:block}
+.msg-feedback{margin-top:10px;font-size:.83rem;line-height:1.4}
+.msg-ok{color:var(--green)}.msg-err{color:var(--red)}
+.preview-box{background:#050811;border:1px solid var(--border);padding:14px;border-radius:8px;font-family:Consolas,monospace;margin-top:10px}
 
-    /* Estilos do Pódio e Troféus - Vencedores Semanais */
-    .podium-week-card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      margin-bottom: 18px;
-    }
-    .podium-week-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-bottom: 12px;
-      margin-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-    }
-    .podium-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      align-items: end;
-    }
-    @media (max-width: 780px) {
-      .podium-grid { grid-template-columns: 1fr; align-items: stretch; }
-      .podium-slot.pos-1 { order: -1; }
-    }
-    .podium-slot {
-      background: var(--panel-2);
-      border-radius: 12px;
-      padding: 16px 14px;
-      text-align: center;
-      border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
-    }
-    .podium-slot.pos-1 {
-      border: 1.5px solid rgba(250, 204, 21, 0.65);
-      background: linear-gradient(180deg, rgba(250, 204, 21, 0.14) 0%, var(--panel-2) 100%);
-      padding-top: 22px;
-      padding-bottom: 20px;
-      box-shadow: 0 8px 24px rgba(250, 204, 21, 0.08);
-    }
-    .podium-slot.pos-2 {
-      border: 1.5px solid rgba(203, 213, 225, 0.5);
-      background: linear-gradient(180deg, rgba(203, 213, 225, 0.10) 0%, var(--panel-2) 100%);
-    }
-    .podium-slot.pos-3 {
-      border: 1.5px solid rgba(245, 158, 11, 0.5);
-      background: linear-gradient(180deg, rgba(245, 158, 11, 0.10) 0%, var(--panel-2) 100%);
-    }
-    .trophy-icon {
-      width: 54px;
-      height: 54px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .podium-rank-label {
-      font-size: 0.76rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 3px 10px;
-      border-radius: 999px;
-    }
-    .pos-1 .podium-rank-label { background: rgba(250, 204, 21, 0.18); color: var(--gold); }
-    .pos-2 .podium-rank-label { background: rgba(203, 213, 225, 0.18); color: var(--silver); }
-    .pos-3 .podium-rank-label { background: rgba(245, 158, 11, 0.18); color: var(--bronze); }
-    .podium-nick {
-      font-size: 1.1rem;
-      font-weight: 800;
-      color: #f8fafc;
-      word-break: break-word;
-    }
-    .podium-stats {
-      font-size: 0.8rem;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-    .podium-stats strong { color: var(--text); }
-  </style>
+/* ===== Vencedores Semanais: palco fixo ===== */
+.lock-banner{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;background:linear-gradient(90deg,rgba(250,204,21,.10),rgba(56,189,248,.12),rgba(250,204,21,.10));border:1px solid rgba(250,204,21,.4);border-radius:10px;padding:10px 16px;margin-bottom:18px;font-size:.84rem;font-weight:700;color:#fef08a}
+.lock-timer-badge{background:var(--gold);color:#1e1b08;padding:3px 10px;border-radius:6px;font-family:Consolas,monospace;font-weight:800;font-size:.84rem}
+.hero-stage-card{background:var(--panel);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:20px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.hero-stage-topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 18px;background:#10182b;border-bottom:1px solid var(--border)}
+.hero-stage-scene{
+  /* Centro de cada placa, em % da imagem. Ajuste aqui para calibrar. */
+  --p1-x:50%;   --p1-y:45%;
+  --p2-x:37.5%; --p2-y:59%;
+  --p3-x:63.5%; --p3-y:60%;
+  position:relative;width:100%;aspect-ratio:16/9;min-height:360px;background-color:#09101f;
+  background-image:linear-gradient(180deg,rgba(8,13,26,.15) 0%,rgba(8,13,26,.10) 60%,rgba(8,13,26,.55) 100%),url("fundo-vencedores.jpg");
+  background-size:cover;background-position:center;overflow:hidden}
+.holo-plate{position:absolute;transform:translate(-50%,-50%);text-align:center;padding:8px 14px;border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);min-width:155px;max-width:31%;transition:transform .2s ease}
+.holo-plate:hover{transform:translate(-50%,-52%) scale(1.03)}
+.holo-plate.pos-1{left:var(--p1-x);top:var(--p1-y);background:linear-gradient(180deg,rgba(250,204,21,.26),rgba(30,24,6,.84));border:1.5px solid rgba(250,204,21,.88);box-shadow:0 0 24px rgba(250,204,21,.42),inset 0 0 12px rgba(250,204,21,.24);min-width:185px;z-index:3}
+.holo-plate.pos-2{left:var(--p2-x);top:var(--p2-y);background:linear-gradient(180deg,rgba(203,213,225,.22),rgba(15,23,42,.84));border:1.5px solid rgba(203,213,225,.82);box-shadow:0 0 20px rgba(148,163,184,.35),inset 0 0 10px rgba(203,213,225,.18);z-index:2}
+.holo-plate.pos-3{left:var(--p3-x);top:var(--p3-y);background:linear-gradient(180deg,rgba(245,158,11,.22),rgba(28,16,8,.84));border:1.5px solid rgba(245,158,11,.82);box-shadow:0 0 20px rgba(245,158,11,.35),inset 0 0 10px rgba(245,158,11,.18);z-index:2}
+.holo-crown{font-size:1.15rem;line-height:1;margin-bottom:2px;filter:drop-shadow(0 0 6px rgba(250,204,21,.8))}
+.holo-nick{font-weight:900;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pos-1 .holo-nick{font-size:clamp(.95rem,2vw,1.38rem);color:#fef08a;text-shadow:0 0 10px rgba(250,204,21,.65)}
+.pos-2 .holo-nick{font-size:clamp(.84rem,1.65vw,1.12rem);color:#f8fafc;text-shadow:0 0 8px rgba(203,213,225,.5)}
+.pos-3 .holo-nick{font-size:clamp(.84rem,1.65vw,1.12rem);color:#fed7aa;text-shadow:0 0 8px rgba(245,158,11,.5)}
+.holo-stats{font-size:clamp(.62rem,1.05vw,.76rem);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-top:3px;color:#e2e8f0}
+.hero-stage-footer{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(9,15,29,.82);border:1px solid rgba(255,255,255,.14);padding:4px 14px;border-radius:999px;font-size:.74rem;color:#cbd5e1;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:680px){
+  .hero-stage-scene{aspect-ratio:auto;min-height:330px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:18px 12px 42px}
+  .holo-plate,.holo-plate.pos-1,.holo-plate.pos-2,.holo-plate.pos-3{position:static;transform:none;width:92%;max-width:340px}
+  .holo-plate.pos-1{order:1}.holo-plate.pos-2{order:2}.holo-plate.pos-3{order:3}
+}
+.past-weeks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:12px}
+.past-week-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px}
+.past-week-title{font-size:.82rem;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.past-podium-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.past-pill{background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:8px 6px;text-align:center;font-size:.78rem}
+.past-pill strong{display:block;color:var(--text);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
 </head>
 <body>
-  <audio id="bg-music" src="musica-ftb.mp3" loop preload="auto"></audio>
+<audio id="bg-music" src="musica-ftb.mp3" loop preload="auto"></audio>
 
-  <div class="container">
-    <header>
-      <div class="brand-wrap">
-        <img src="logo-ftb.jpeg" alt="Logo Fúria Tática Brasil" class="clan-logo" />
-        <div class="brand">
-          <h1>
-            <span class="c-green">FÚRIA</span>
-            <span class="c-yellow">TÁTICA</span>
-            <span class="c-blue">BRASIL</span>
-            — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
-          </h1>
-          <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
-        </div>
-      </div>
-
-      <div class="clan-flags" aria-label="Nações representadas no clã: Brasil, Argentina e México">
-        <span class="flag-item" title="Brasil">
-          <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do Brasil">
-            <rect width="36" height="24" fill="#009c3b" />
-            <polygon points="18,3 33,12 18,21 3,12" fill="#ffdf00" />
-            <circle cx="18" cy="12" r="5.2" fill="#002776" />
-            <path d="M13.1,11.2 Q18,9.2 22.9,12.8" fill="none" stroke="#ffffff" stroke-width="1.25" />
-          </svg>
-        </span>
-        <span class="flag-item" title="Argentina">
-          <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira da Argentina">
-            <rect width="36" height="8" y="0" fill="#74acdf" />
-            <rect width="36" height="8" y="8" fill="#ffffff" />
-            <rect width="36" height="8" y="16" fill="#74acdf" />
-            <circle cx="18" cy="12" r="2.7" fill="#f6b40e" stroke="#854d0e" stroke-width="0.45" />
-          </svg>
-        </span>
-        <span class="flag-item" title="México">
-          <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do México">
-            <rect width="12" height="24" x="0" fill="#006847" />
-            <rect width="12" height="24" x="12" fill="#ffffff" />
-            <rect width="12" height="24" x="24" fill="#ce1126" />
-            <circle cx="18" cy="12" r="2.5" fill="#8b5e34" />
-            <circle cx="18" cy="12" r="1.2" fill="#22c55e" />
-          </svg>
-        </span>
-      </div>
-
-      <div class="header-actions">
-        <div class="audio-box" title="Música da plataforma">
-          <button type="button" id="btn-musica" class="btn-audio" onclick="alternarMusica()">♪ Tocar música</button>
-          <input type="range" id="vol-musica" min="0" max="1" step="0.05" value="0.35" oninput="ajustarVolumeMusica(this.value)" title="Volume" />
-        </div>
-        <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
-      </div>
-    </header>
-
-    <div class="status-bar">
-      <div id="info-sync">A carregar dados.json...</div>
-      <div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
-    </div>
-
-    <div class="tabs">
-      <button class="tab-btn active" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
-      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
-      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
-      <button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
-      <button class="tab-btn" type="button" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
-      <button class="tab-btn" type="button" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
-    </div>
-
-    <!-- ABA 1: SERVIDORES -->
-    <div id="aba-servidores" class="tab-content active">
-      <div class="grid-2" id="cards-servidores"></div>
-    </div>
-
-    <!-- ABA 2: RANKING HISTÓRICO -->
-    <div id="aba-ranking" class="tab-content">
-      <div class="rank-search-bar">
-        <div class="rank-search-input-wrap">
-          <input type="text" id="input-busca-ranking" placeholder="Buscar no histórico pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
-          <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-ranking')">Limpar</button>
-        </div>
-        <div class="rank-search-info" id="info-filtro-ranking">Mostrando todos os jogadores</div>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-header">
-            <div class="srv-title">Histórico — Membros FTB</div>
-            <div class="sort-bar" id="sort-bar-ftb"></div>
-          </div>
-          <div id="tabela-ranking-ftb"></div>
-        </div>
-        <div class="card">
-          <div class="card-header">
-            <div class="srv-title">Histórico — Geral</div>
-            <div class="sort-bar" id="sort-bar-geral"></div>
-          </div>
-          <div class="rank-scroll-geral" id="tabela-ranking-geral"></div>
-        </div>
+<div class="container">
+  <header>
+    <div class="brand-wrap">
+      <img src="logo-ftb.jpeg" alt="Logo Fúria Tática Brasil" class="clan-logo" />
+      <div class="brand">
+        <h1>
+          <span class="c-green">FÚRIA</span>
+          <span class="c-yellow">TÁTICA</span>
+          <span class="c-blue">BRASIL</span>
+          — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
+        </h1>
+        <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
       </div>
     </div>
 
-    <!-- ABA 3: RANKING SEMANAL -->
-    <div id="aba-ranking-semanal" class="tab-content">
-      <div class="weekly-banner">
-        <div>
-          <div class="weekly-banner-title">Competição Semanal — Disputa pelo Pódio</div>
-          <div class="weekly-banner-sub" id="texto-periodo-semanal">Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!</div>
-        </div>
-        <div class="weekly-timer-pill">
-          <div style="font-size:0.74rem; color:var(--muted);">Reset e premiação em</div>
-          <strong id="cronometro-semanal">--d --h --m --s</strong>
-        </div>
-      </div>
-
-      <div class="rank-search-bar">
-        <div class="rank-search-input-wrap">
-          <input type="text" id="input-busca-semanal" placeholder="Buscar na semana pelo nick ou servidor..." oninput="renderizarRankingsSemanais()" />
-          <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-semanal')">Limpar</button>
-        </div>
-        <div class="rank-search-info" id="info-filtro-semanal">Mostrando participantes da semana</div>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-header">
-            <div class="srv-title">Semanal — Membros FTB</div>
-            <div class="sort-bar" id="sort-bar-sem-ftb"></div>
-          </div>
-          <div id="tabela-semanal-ftb"></div>
-        </div>
-        <div class="card">
-          <div class="card-header">
-            <div class="srv-title">Semanal — Geral (Vale Troféu)</div>
-            <div class="sort-bar" id="sort-bar-sem-geral"></div>
-          </div>
-          <div class="rank-scroll-geral" id="tabela-semanal-geral"></div>
-        </div>
-      </div>
+    <div class="clan-flags" aria-label="Nações representadas no clã: Brasil, Argentina e México">
+      <span class="flag-item" title="Brasil">
+        <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do Brasil">
+          <rect width="36" height="24" fill="#009c3b" />
+          <polygon points="18,3 33,12 18,21 3,12" fill="#ffdf00" />
+          <circle cx="18" cy="12" r="5.2" fill="#002776" />
+          <path d="M13.1,11.2 Q18,9.2 22.9,12.8" fill="none" stroke="#ffffff" stroke-width="1.25" />
+        </svg>
+      </span>
+      <span class="flag-item" title="Argentina">
+        <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira da Argentina">
+          <rect width="36" height="8" y="0" fill="#74acdf" />
+          <rect width="36" height="8" y="8" fill="#ffffff" />
+          <rect width="36" height="8" y="16" fill="#74acdf" />
+          <circle cx="18" cy="12" r="2.7" fill="#f6b40e" stroke="#854d0e" stroke-width="0.45" />
+        </svg>
+      </span>
+      <span class="flag-item" title="México">
+        <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do México">
+          <rect width="12" height="24" x="0" fill="#006847" />
+          <rect width="12" height="24" x="12" fill="#ffffff" />
+          <rect width="12" height="24" x="24" fill="#ce1126" />
+          <circle cx="18" cy="12" r="2.5" fill="#8b5e34" />
+          <circle cx="18" cy="12" r="1.2" fill="#22c55e" />
+        </svg>
+      </span>
     </div>
 
-    <!-- ABA 4: VENCEDORES SEMANAIS -->
-    <div id="aba-vencedores" class="tab-content">
-      <div id="quadro-medalhas-box"></div>
-      <div id="lista-vencedores-semanais"></div>
+    <div class="header-actions">
+      <div class="audio-box" title="Música da plataforma">
+        <button type="button" id="btn-musica" class="btn-audio" onclick="alternarMusica()">♪ Tocar música</button>
+        <input type="range" id="vol-musica" min="0" max="1" step="0.05" value="0.35" oninput="ajustarVolumeMusica(this.value)" title="Volume" />
+      </div>
+      <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
     </div>
+  </header>
 
-    <!-- ABA 5: LEITOR MANUAL DE LOGS -->
-    <div id="aba-logs" class="tab-content">
+  <div class="status-bar">
+    <div id="info-sync">A carregar dados.json...</div>
+    <div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
+    <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
+    <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
+    <button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
+    <button class="tab-btn" type="button" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
+    <button class="tab-btn" type="button" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
+  </div>
+
+  <div id="aba-servidores" class="tab-content active">
+    <div class="grid-2" id="cards-servidores"></div>
+  </div>
+
+  <div id="aba-ranking" class="tab-content">
+    <div class="rank-search-bar">
+      <div class="rank-search-input-wrap">
+        <input type="text" id="input-busca-ranking" placeholder="Buscar no histórico pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
+        <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-ranking')">Limpar</button>
+      </div>
+      <div class="rank-search-info" id="info-filtro-ranking">Mostrando todos os jogadores</div>
+    </div>
+    <div class="grid-2">
       <div class="card">
-        <div class="srv-title">Leitor Manual de Logs & Migração para o Ranking Histórico</div>
-        <p class="helper" style="margin-top:6px;">
-          Cole trechos ou arquivos de log do servidor (quadros de pontuação com cabeçalho <code>cn name ... frag death</code>). O leitor usa o último quadro de cada jogador por partida e soma partidas diferentes ao Ranking Histórico.
-        </p>
-
-        <label for="input-ignorar">Nicks ignorados (separados por vírgula ou espaço)</label>
-        <input type="text" id="input-ignorar" value="unarmed" />
-
-        <label for="input-log">Conteúdo do log</label>
-        <textarea id="input-log" rows="8" placeholder="Cole aqui as linhas do serverlog_*.txt..."></textarea>
-
-        <div class="btn-row">
-          <button type="button" onclick="processarLogManual()">Processar Log</button>
-          <button type="button" class="btn-secondary" onclick="limparLogManual()">Limpar</button>
-        </div>
-
-        <div id="resultado-log-manual" style="margin-top:16px;"></div>
-
-        <div class="migrar-box" id="box-migrar-rank" style="display:none;">
-          <div class="srv-title" style="margin-bottom:8px;">Migrar Dados Lidos para o Ranking Histórico</div>
-          <p class="helper">
-            Como o site é estático no GitHub Pages, baixe o <strong>retroativo.json</strong> e envie na raiz do repositório (junto ao <code>dados.json</code>) para o <code>atualizar.py</code> somar uma única vez, ou dispare o workflow direto via token.
-          </p>
-          <div class="btn-row">
-            <button type="button" id="btn-migrar-rank" class="btn-success" onclick="migrarParaRanking()">
-              Migrar para o Ranking (Baixar retroativo.json)
-            </button>
-            <button type="button" class="btn-secondary" onclick="alternarConfigGitHub()">
-              Configurar disparo automático via GitHub API
-            </button>
-          </div>
-
-          <div class="gh-config" id="gh-config-box">
-            <label for="gh-repo">Repositório (usuário/repo)</label>
-            <input type="text" id="gh-repo" placeholder="jogstart-afk/ftb-command-hub" />
-
-            <label for="gh-workflow">Arquivo do workflow</label>
-            <input type="text" id="gh-workflow" value="atualizar.yml" />
-
-            <label for="gh-token">Fine-Grained Token (Actions: Read and write)</label>
-            <input type="password" id="gh-token" placeholder="github_pat_..." />
-
-            <div class="btn-row">
-              <button type="button" onclick="dispararWorkflowGitHub()">Disparar atualização no GitHub</button>
-              <button type="button" class="btn-secondary" onclick="esquecerTokenGitHub()">Limpar token salvo</button>
-            </div>
-            <div class="helper" style="margin-top:8px; margin-bottom:0;">
-              Dica: primeiro suba o <code>retroativo.json</code> na raiz do repositório e depois clique em <strong>Disparar atualização no GitHub</strong>. O token fica apenas no <code>localStorage</code> deste navegador.
-            </div>
-          </div>
-
-          <div id="feedback-migracao" class="msg-feedback"></div>
-        </div>
+        <div class="card-header"><div class="srv-title">Histórico — Membros FTB</div><div class="sort-bar" id="sort-bar-ftb"></div></div>
+        <div id="tabela-ranking-ftb"></div>
       </div>
-    </div>
-
-    <!-- ABA 6: ESTÚDIO DE CORES -->
-    <div id="aba-cores" class="tab-content">
       <div class="card">
-        <div class="srv-title">Estúdio de Cores (\f)</div>
-        <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
-        <div class="preview-box" id="preview-cor"></div>
-        <div class="preview-box" id="cmd-cor" style="color:#38bdf8;"></div>
+        <div class="card-header"><div class="srv-title">Histórico — Geral</div><div class="sort-bar" id="sort-bar-geral"></div></div>
+        <div class="rank-scroll-geral" id="tabela-ranking-geral"></div>
       </div>
     </div>
   </div>
 
-  <script>
-    let restantes = 60;
-    let ultimoLogProcessado = [];
-    let listaRankGeral = [];
-    let listaRankFtb = [];
-    let listaSemanalGeral = [];
-    let listaSemanalFtb = [];
-    let dadosSemanaAtual = null;
-    let listaVencedoresSemanais = [];
-    let musicaPausadaPeloUsuario = false;
+  <div id="aba-ranking-semanal" class="tab-content">
+    <div class="weekly-banner">
+      <div>
+        <div class="weekly-banner-title">Competição Semanal — Disputa pelo Pódio</div>
+        <div class="weekly-banner-sub" id="texto-periodo-semanal">Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!</div>
+      </div>
+      <div class="weekly-timer-pill">
+        <div style="font-size:.74rem;color:var(--muted);">Reset e premiação em</div>
+        <strong id="cronometro-semanal">--d --h --m --s</strong>
+      </div>
+    </div>
+    <div class="rank-search-bar">
+      <div class="rank-search-input-wrap">
+        <input type="text" id="input-busca-semanal" placeholder="Buscar na semana pelo nick ou servidor..." oninput="renderizarRankingsSemanais()" />
+        <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-semanal')">Limpar</button>
+      </div>
+      <div class="rank-search-info" id="info-filtro-semanal">Mostrando participantes da semana</div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-header"><div class="srv-title">Semanal — Membros FTB</div><div class="sort-bar" id="sort-bar-sem-ftb"></div></div>
+        <div id="tabela-semanal-ftb"></div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="srv-title">Semanal — Geral (Vale Troféu)</div><div class="sort-bar" id="sort-bar-sem-geral"></div></div>
+        <div class="rank-scroll-geral" id="tabela-semanal-geral"></div>
+      </div>
+    </div>
+  </div>
 
-    const estadoOrdenacao = {
-      ftb: { campo: "kills", dir: "desc" },
-      geral: { campo: "kills", dir: "desc" },
-      semFtb: { campo: "kills", dir: "desc" },
-      semGeral: { campo: "kills", dir: "desc" },
-    };
+  <div id="aba-vencedores" class="tab-content">
+    <div class="lock-banner">
+      <span>★ FIXADO ATÉ SÁBADO 23:59:59 — Próxima atualização do pódio em:</span>
+      <span class="lock-timer-badge" id="cronometro-podio-fixo">--d --h --m --s</span>
+    </div>
+    <div id="palco-ultimo-podio"></div>
+    <div id="quadro-medalhas-box"></div>
+    <div id="lista-vencedores-semanais"></div>
+  </div>
 
-    const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
-    const RENOMEAR_RANKING = {
-      "ftb|gil-2sgt'": "FTB|Gil/Brasil",
-      "ftb|1cap": "1Cap",
-      "ftb|noobinho": "Noobinho",
-    };
+  <div id="aba-logs" class="tab-content">
+    <div class="card">
+      <div class="srv-title">Leitor Manual de Logs & Migração para o Ranking Histórico</div>
+      <p class="helper" style="margin-top:6px;">
+        Cole trechos ou arquivos de log do servidor (quadros de pontuação com cabeçalho <code>cn name ... frag death</code>). O leitor usa o último quadro de cada jogador por partida e soma partidas diferentes ao Ranking Histórico.
+      </p>
+      <label for="input-ignorar">Nicks ignorados (separados por vírgula ou espaço)</label>
+      <input type="text" id="input-ignorar" value="unarmed" />
+      <label for="input-log">Conteúdo do log</label>
+      <textarea id="input-log" rows="8" placeholder="Cole aqui as linhas do serverlog_*.txt..."></textarea>
+      <div class="btn-row">
+        <button type="button" onclick="processarLogManual()">Processar Log</button>
+        <button type="button" class="btn-secondary" onclick="limparLogManual()">Limpar</button>
+      </div>
+      <div id="resultado-log-manual" style="margin-top:16px;"></div>
 
-    function esc(v) {
-      return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+      <div class="migrar-box" id="box-migrar-rank" style="display:none;">
+        <div class="srv-title" style="margin-bottom:8px;">Migrar Dados Lidos para o Ranking Histórico</div>
+        <p class="helper">
+          Baixe o <strong>retroativo.json</strong> e envie na raiz do repositório (junto ao <code>dados.json</code>) para o <code>atualizar.py</code> somar uma única vez, ou dispare o workflow direto via token.
+        </p>
+        <div class="btn-row">
+          <button type="button" id="btn-migrar-rank" class="btn-success" onclick="migrarParaRanking()">Migrar para o Ranking (Baixar retroativo.json)</button>
+          <button type="button" class="btn-secondary" onclick="alternarConfigGitHub()">Configurar disparo automático via GitHub API</button>
+        </div>
+        <div class="gh-config" id="gh-config-box">
+          <label for="gh-repo">Repositório (usuário/repo)</label>
+          <input type="text" id="gh-repo" placeholder="jogstart-afk/ftb-command-hub" />
+          <label for="gh-workflow">Arquivo do workflow</label>
+          <input type="text" id="gh-workflow" value="atualizar.yml" />
+          <label for="gh-token">Fine-Grained Token (Actions: Read and write)</label>
+          <input type="password" id="gh-token" placeholder="github_pat_..." />
+          <div class="btn-row">
+            <button type="button" onclick="dispararWorkflowGitHub()">Disparar atualização no GitHub</button>
+            <button type="button" class="btn-secondary" onclick="esquecerTokenGitHub()">Limpar token salvo</button>
+          </div>
+          <div class="helper" style="margin-top:8px;margin-bottom:0;">
+            Dica: primeiro suba o <code>retroativo.json</code> na raiz do repositório e depois clique em <strong>Disparar atualização no GitHub</strong>. O token fica apenas no <code>localStorage</code> deste navegador.
+          </div>
+        </div>
+        <div id="feedback-migracao" class="msg-feedback"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="aba-cores" class="tab-content">
+    <div class="card">
+      <div class="srv-title">Estúdio de Cores (\f)</div>
+      <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
+      <div class="preview-box" id="preview-cor"></div>
+      <div class="preview-box" id="cmd-cor" style="color:#38bdf8;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let restantes = 60;
+let ultimoLogProcessado = [];
+let listaRankGeral = [], listaRankFtb = [], listaSemanalGeral = [], listaSemanalFtb = [];
+let dadosSemanaAtual = null;
+let listaVencedoresSemanais = [];
+let musicaPausadaPeloUsuario = false;
+
+const estadoOrdenacao = {
+  ftb: { campo: "kills", dir: "desc" },
+  geral: { campo: "kills", dir: "desc" },
+  semFtb: { campo: "kills", dir: "desc" },
+  semGeral: { campo: "kills", dir: "desc" },
+};
+const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
+const RENOMEAR_RANKING = {
+  "ftb|gil-2sgt'": "FTB|Gil/Brasil",
+  "ftb|1cap": "1Cap",
+  "ftb|noobinho": "Noobinho",
+};
+
+function esc(v) {
+  return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+
+function atualizarBotaoMusica() {
+  const audio = document.getElementById("bg-music");
+  const btn = document.getElementById("btn-musica");
+  if (!audio || !btn) return;
+  const tocando = !audio.paused;
+  btn.classList.toggle("playing", tocando);
+  btn.textContent = tocando ? "♪ Pausar música" : "♪ Tocar música";
+}
+
+async function alternarMusica() {
+  const audio = document.getElementById("bg-music");
+  if (!audio) return;
+  if (audio.paused) {
+    musicaPausadaPeloUsuario = false;
+    audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
+    try { await audio.play(); } catch (e) { console.warn("Não foi possível reproduzir o áudio:", e); }
+  } else {
+    musicaPausadaPeloUsuario = true;
+    audio.pause();
+  }
+  atualizarBotaoMusica();
+}
+
+function ajustarVolumeMusica(val) {
+  const audio = document.getElementById("bg-music");
+  if (audio) audio.volume = Number(val);
+}
+
+function configurarInicioNaPrimeiraInteracao() {
+  const audio = document.getElementById("bg-music");
+  if (!audio) return;
+  const tentarIniciar = async (ev) => {
+    if (ev && ev.target && ev.target.closest && ev.target.closest("#btn-musica")) return;
+    if (!musicaPausadaPeloUsuario && audio.paused) {
+      audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
+      try { await audio.play(); atualizarBotaoMusica(); } catch (e) {}
     }
+    removerOuvintes();
+  };
+  const removerOuvintes = () => {
+    document.removeEventListener("pointerdown", tentarIniciar);
+    document.removeEventListener("keydown", tentarIniciar);
+  };
+  document.addEventListener("pointerdown", tentarIniciar, { passive: true });
+  document.addEventListener("keydown", tentarIniciar, { passive: true });
+}
 
-    function atualizarBotaoMusica() {
-      const audio = document.getElementById("bg-music");
-      const btn = document.getElementById("btn-musica");
-      if (!audio || !btn) return;
-      const tocando = !audio.paused;
-      btn.classList.toggle("playing", tocando);
-      btn.textContent = tocando ? "♪ Pausar música" : "♪ Tocar música";
-    }
+function aplicarRenomeioNick(nick) {
+  const limpo = String(nick || "").trim();
+  if (!limpo) return "";
+  return RENOMEAR_RANKING[limpo.toLowerCase()] || limpo;
+}
 
-    async function alternarMusica() {
-      const audio = document.getElementById("bg-music");
-      if (!audio) return;
-      if (audio.paused) {
-        musicaPausadaPeloUsuario = false;
-        audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
-        try {
-          await audio.play();
-        } catch (e) {
-          console.warn("Não foi possível reproduzir o áudio:", e);
-        }
-      } else {
-        musicaPausadaPeloUsuario = true;
-        audio.pause();
+function formatarUltimoVisto(tsIso, srvTag) {
+  if (!tsIso) return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
+  const dt = new Date(tsIso);
+  if (Number.isNaN(dt.getTime())) return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
+
+  const agora = new Date();
+  const diffMin = Math.floor(Math.max(0, agora.getTime() - dt.getTime()) / 60000);
+  const horaFmt = dt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+  const dataFmt = dt.toLocaleDateString("pt-BR");
+  const hojeStr = agora.toLocaleDateString("pt-BR");
+  const ontemStr = new Date(agora.getTime() - 86400000).toLocaleDateString("pt-BR");
+
+  let quando;
+  if (diffMin <= 12) quando = `agora há pouco (${horaFmt})`;
+  else if (dataFmt === hojeStr) quando = `hoje às ${horaFmt}`;
+  else if (dataFmt === ontemStr) quando = `ontem às ${horaFmt}`;
+  else quando = `em ${dataFmt} às ${horaFmt}`;
+
+  const onde = srvTag ? ` no ${srvTag}` : "";
+  return { texto: `Visto por último: ${quando}${onde}`, recente: diffMin <= 15 };
+}
+
+function abrirAba(id, btn) {
+  document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
+  document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+  btn.classList.add("active");
+}
+
+function tituloSrv(nome, ip, porta) {
+  const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+  if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) return "FURIA TATICA BRASIL - [USA] #2";
+  if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA] 1#";
+  if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
+  if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
+  return nome || "Servidor";
+}
+
+function regiaoSrv(nome, ip, porta) {
+  const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+  if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) return "usa2";
+  if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
+  if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
+  if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
+  return "outro";
+}
+
+function limparTexto(t) {
+  return String(t ?? "")
+    .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
+    .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
+    .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA] 1#")
+    .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
+    .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
+}
+
+function eventoDoServidor(ev, reg, tit) {
+  const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
+  if (reg === "usa2") return txt.includes("[usa] #2") || txt.includes("[usa] 2#") || txt.includes("51.81.49.151") || txt.includes("30081");
+  if (reg === "usa") return !txt.includes("[usa] #2") && !txt.includes("[usa] 2#") && !txt.includes("30081") && (txt.includes("[usa] 1#") || txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557"));
+  if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
+  if (reg === "br") return txt.includes("[br]") || txt.includes("84.75.130.143") || txt.includes("151.242.142.75") || txt.includes("2312");
+  return txt.includes(tit.toLowerCase());
+}
+
+function valorMetricas(j, campo) {
+  const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+  if (campo === "deaths") return d;
+  if (campo === "kd") return d > 0 ? k / d : k;
+  if (campo === "bandeiras") return f;
+  return k;
+}
+
+function ordenarListaRanking(lista, campo, dir) {
+  const mult = dir === "asc" ? 1 : -1;
+  return [...lista].sort((a, b) => {
+    const va = valorMetricas(a, campo), vb = valorMetricas(b, campo);
+    if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
+    return (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
+  });
+}
+
+function alternarOrdenacao(tipo, campo) {
+  const atual = estadoOrdenacao[tipo];
+  if (!atual) return;
+  if (atual.campo === campo) atual.dir = atual.dir === "desc" ? "asc" : "desc";
+  else { atual.campo = campo; atual.dir = "desc"; }
+  if (tipo === "semFtb" || tipo === "semGeral") renderizarRankingsSemanais();
+  else renderizarRankings();
+}
+
+function renderizarBotoesSort(tipo, containerId) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  const atual = estadoOrdenacao[tipo];
+  const opcoes = [
+    { campo: "kills", rotulo: "Kills" },
+    { campo: "deaths", rotulo: "Deaths" },
+    { campo: "kd", rotulo: "K/D" },
+    { campo: "bandeiras", rotulo: "Flags" },
+  ];
+  el.innerHTML = opcoes.map(op => {
+    const ativo = atual.campo === op.campo;
+    const seta = ativo ? (atual.dir === "desc" ? " ▼" : " ▲") : "";
+    return `<button type="button" class="sort-chip ${ativo ? "active" : ""}" onclick="alternarOrdenacao('${tipo}', '${op.campo}')">${op.rotulo}${seta}</button>`;
+  }).join("");
+}
+
+function limparBuscaRanking(inputId = "input-busca-ranking") {
+  const inp = document.getElementById(inputId);
+  if (inp) inp.value = "";
+  if (inputId === "input-busca-semanal") renderizarRankingsSemanais();
+  else renderizarRankings();
+}
+
+function filtrarRankingPorBusca(lista, termo) {
+  if (!termo) return lista;
+  return lista.filter(item => {
+    const nickLow = item.nick.toLowerCase();
+    const srvLow = String(item.ultimo_visto_srv || "").toLowerCase();
+    return nickLow.includes(termo) || srvLow.includes(termo);
+  });
+}
+
+function medalhaPosicao(pos) {
+  if (pos === 1) return "🥇 1º";
+  if (pos === 2) return "🥈 2º";
+  if (pos === 3) return "🥉 3º";
+  return `${pos}º`;
+}
+
+function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, destacarPodio = false) {
+  if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
+  const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
+  const thSort = (campo, label) => {
+    if (!sort) return `<th>${label}</th>`;
+    const ativo = sort.campo === campo;
+    const seta = ativo ? (sort.dir === "desc" ? " ▼" : " ▲") : "";
+    return `<th class="sortable ${ativo ? "active-sort" : ""}" onclick="alternarOrdenacao('${tipoSort}', '${campo}')" title="Ordenar por ${label}">${label}${seta}</th>`;
+  };
+
+  return `<table><thead><tr><th>#</th><th>Jogador</th>${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}</tr></thead><tbody>` +
+    lista.map((j, i) => {
+      const pos = j._pos ?? (i + 1);
+      const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
+      const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+      const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+      let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
+      if (mostrarUltimoVisto) {
+        const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
+        jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
       }
-      atualizarBotaoMusica();
+      return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+    }).join("") + `</tbody></table>`;
+}
+
+function renderizarRankings() {
+  renderizarBotoesSort("ftb", "sort-bar-ftb");
+  renderizarBotoesSort("geral", "sort-bar-geral");
+  const termo = (document.getElementById("input-busca-ranking")?.value || "").trim().toLowerCase();
+
+  const ftbOrd = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+  const geralOrd = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+  const ftbFil = filtrarRankingPorBusca(ftbOrd, termo);
+  const geralFil = filtrarRankingPorBusca(geralOrd, termo);
+
+  const info = document.getElementById("info-filtro-ranking");
+  if (info) {
+    info.textContent = termo
+      ? `Filtro "${termo}": ${ftbFil.length} no FTB · ${geralFil.length} no Geral`
+      : `Mostrando todos (${ftbOrd.length} no FTB · ${geralOrd.length} no Geral)`;
+  }
+
+  document.getElementById("tabela-ranking-ftb").innerHTML = tabelaRank(ftbFil,
+    termo ? "Nenhum membro FTB encontrado para essa busca." : "Nenhum membro com tag FTB registado ainda.", "ftb", true, false);
+  document.getElementById("tabela-ranking-geral").innerHTML = tabelaRank(geralFil,
+    termo ? "Nenhum jogador encontrado para essa busca." : "Sem estatísticas acumuladas ainda.", "geral", true, false);
+}
+
+function renderizarRankingsSemanais() {
+  renderizarBotoesSort("semFtb", "sort-bar-sem-ftb");
+  renderizarBotoesSort("semGeral", "sort-bar-sem-geral");
+
+  const elPeriodo = document.getElementById("texto-periodo-semanal");
+  if (elPeriodo) {
+    elPeriodo.textContent = (dadosSemanaAtual && dadosSemanaAtual.periodo)
+      ? `Período ativo: ${dadosSemanaAtual.periodo} (BRT). Os 3 primeiros do Ranking Semanal Geral entram para Vencedores Semanais!`
+      : "Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!";
+  }
+
+  const termo = (document.getElementById("input-busca-semanal")?.value || "").trim().toLowerCase();
+  const ftbOrd = ordenarListaRanking(listaSemanalFtb, estadoOrdenacao.semFtb.campo, estadoOrdenacao.semFtb.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+  const geralOrd = ordenarListaRanking(listaSemanalGeral, estadoOrdenacao.semGeral.campo, estadoOrdenacao.semGeral.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+  const ftbFil = filtrarRankingPorBusca(ftbOrd, termo);
+  const geralFil = filtrarRankingPorBusca(geralOrd, termo);
+
+  const info = document.getElementById("info-filtro-semanal");
+  if (info) {
+    info.textContent = termo
+      ? `Filtro "${termo}": ${ftbFil.length} no FTB · ${geralFil.length} no Geral`
+      : `Semana atual: ${ftbOrd.length} no FTB · ${geralOrd.length} no Geral`;
+  }
+
+  document.getElementById("tabela-semanal-ftb").innerHTML = tabelaRank(ftbFil,
+    termo ? "Nenhum membro FTB encontrado nesta semana." : "Nenhum membro FTB pontuou nesta semana ainda.", "semFtb", true, true);
+  document.getElementById("tabela-semanal-geral").innerHTML = tabelaRank(geralFil,
+    termo ? "Nenhum jogador encontrado nesta semana." : "Nenhum jogador pontuou nesta semana ainda.", "semGeral", true, true);
+}
+
+function construirPlacaPalco(jogador, pos) {
+  const coroa = pos === 1 ? '<div class="holo-crown">👑</div>' : "";
+  if (!jogador) {
+    const txt = pos === 1 ? "Aguardando 1º" : pos === 2 ? "Aguardando 2º" : "Aguardando 3º";
+    return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick">${esc(txt)}</div><div class="holo-stats">—</div></div>`;
+  }
+  const nick = aplicarRenomeioNick(jogador.nick);
+  const k = Number(jogador.kills || 0), d = Number(jogador.deaths || 0);
+  const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+  return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick" title="${esc(nick)}">${esc(nick)}</div><div class="holo-stats">${k} KILLS · ${kd} K/D</div></div>`;
+}
+
+function renderizarVencedoresSemanais() {
+  const boxPalco = document.getElementById("palco-ultimo-podio");
+  const boxMedalhas = document.getElementById("quadro-medalhas-box");
+  const boxLista = document.getElementById("lista-vencedores-semanais");
+  if (!boxPalco || !boxLista || !boxMedalhas) return;
+
+  const temEncerrada = listaVencedoresSemanais.length > 0;
+  let tituloPalco, badgePalco, rodapePalco, p1 = null, p2 = null, p3 = null;
+
+  if (temEncerrada) {
+    const ultima = listaVencedoresSemanais[0];
+    const edicao = ultima.edicao ? `SEMANA ${String(ultima.edicao).padStart(2, "0")}` : "ÚLTIMA SEMANA";
+    const periodo = ultima.periodo_curto || ultima.periodo || ultima.semana_id || "";
+    tituloPalco = `🏆 ÚLTIMO PÓDIO CONCLUÍDO — ${edicao} (${periodo})`;
+    badgePalco = `<span class="badge online">OFICIAL</span>`;
+    rodapePalco = `Pódio oficial da ${edicao} · Atualização automática na virada de domingo`;
+    const podio = Array.isArray(ultima.podio) ? ultima.podio : [];
+    p1 = podio.find(x => x.posicao === 1) || null;
+    p2 = podio.find(x => x.posicao === 2) || null;
+    p3 = podio.find(x => x.posicao === 3) || null;
+  } else {
+    const top3 = ordenarListaRanking(listaSemanalGeral, "kills", "desc").slice(0, 3);
+    const periodoAtual = (dadosSemanaAtual && (dadosSemanaAtual.periodo_curto || dadosSemanaAtual.periodo)) || "Semana Inaugural";
+    tituloPalco = `🏆 PRIMEIRA SEMANA EM DISPUTA — ${periodoAtual}`;
+    badgePalco = `<span class="badge online">AO VIVO</span>`;
+    rodapePalco = "Líderes parciais · O primeiro pódio oficial será fixado no sábado às 23:59";
+    p1 = top3[0] || null; p2 = top3[1] || null; p3 = top3[2] || null;
+  }
+
+  boxPalco.innerHTML = `
+    <div class="hero-stage-card">
+      <div class="hero-stage-topbar"><div class="srv-title">${esc(tituloPalco)}</div>${badgePalco}</div>
+      <div class="hero-stage-scene">
+        ${construirPlacaPalco(p2, 2)}
+        ${construirPlacaPalco(p1, 1)}
+        ${construirPlacaPalco(p3, 3)}
+        <div class="hero-stage-footer">${esc(rodapePalco)}</div>
+      </div>
+    </div>`;
+
+  if (!temEncerrada) {
+    boxMedalhas.innerHTML = "";
+    boxLista.innerHTML = `
+      <div class="card">
+        <div class="srv-title" style="margin-bottom:6px;">Quadro de Troféus & Histórico de Semanas</div>
+        <div class="empty">Assim que esta primeira semana encerrar no <strong>sábado às 23:59 (BRT)</strong>, o pódio acima ficará fixado oficialmente durante toda a semana seguinte e o quadro de medalhas será inaugurado aqui.</div>
+      </div>`;
+    return;
+  }
+
+  const quadro = {};
+  listaVencedoresSemanais.forEach(sem => {
+    (sem.podio || []).forEach(p => {
+      const nick = aplicarRenomeioNick(p.nick);
+      if (!nick) return;
+      if (!quadro[nick]) quadro[nick] = { nick, ouro: 0, prata: 0, bronze: 0 };
+      if (p.posicao === 1) quadro[nick].ouro++;
+      else if (p.posicao === 2) quadro[nick].prata++;
+      else if (p.posicao === 3) quadro[nick].bronze++;
+    });
+  });
+  const rankingMedalhas = Object.values(quadro).sort(
+    (a, b) => (b.ouro - a.ouro) || (b.prata - a.prata) || (b.bronze - a.bronze) || a.nick.localeCompare(b.nick)
+  );
+
+  boxMedalhas.innerHTML = `
+    <div class="card" style="margin-bottom:20px;">
+      <div class="card-header">
+        <div class="srv-title">Quadro Geral de Troféus Semanais</div>
+        <span style="font-size:.78rem;color:var(--muted);">${listaVencedoresSemanais.length} semana(s) concluída(s)</span>
+      </div>
+      <table>
+        <thead><tr><th>#</th><th>Jogador</th><th>🥇 Ouro (1º)</th><th>🥈 Prata (2º)</th><th>🥉 Bronze (3º)</th><th>Total Pódios</th></tr></thead>
+        <tbody>
+          ${rankingMedalhas.map((m, i) => `
+            <tr>
+              <td>${i + 1}º</td>
+              <td><strong>${esc(m.nick)}</strong></td>
+              <td style="color:var(--gold);font-weight:700;">${m.ouro}</td>
+              <td style="color:var(--silver);font-weight:700;">${m.prata}</td>
+              <td style="color:var(--bronze);font-weight:700;">${m.bronze}</td>
+              <td><strong>${m.ouro + m.prata + m.bronze}</strong></td>
+            </tr>`).join("")}
+        </tbody>
+      </table>
+    </div>`;
+
+  const anteriores = listaVencedoresSemanais.slice(1);
+  if (!anteriores.length) { boxLista.innerHTML = ""; return; }
+
+  boxLista.innerHTML = `
+    <div class="srv-title" style="margin-bottom:6px;font-size:.9rem;color:var(--muted);text-transform:uppercase;">Histórico de Semanas Anteriores</div>
+    <div class="past-weeks-grid">
+      ${anteriores.map(sem => {
+        const podio = Array.isArray(sem.podio) ? sem.podio : [];
+        const s1 = podio.find(x => x.posicao === 1), s2 = podio.find(x => x.posicao === 2), s3 = podio.find(x => x.posicao === 3);
+        const titulo = sem.edicao
+          ? `Semana ${String(sem.edicao).padStart(2, "0")} (${sem.periodo_curto || sem.semana_id || ""})`
+          : (sem.periodo || sem.semana_id || "");
+        const nome = s => esc(s ? aplicarRenomeioNick(s.nick) : "-");
+        return `
+          <div class="past-week-card">
+            <div class="past-week-title"><span>${esc(titulo)}</span><span style="color:var(--green);">ENCERRADA</span></div>
+            <div class="past-podium-row">
+              <div class="past-pill"><span style="color:var(--gold);font-weight:800;">🥇 1º</span><strong>${nome(s1)}</strong></div>
+              <div class="past-pill"><span style="color:var(--silver);font-weight:800;">🥈 2º</span><strong>${nome(s2)}</strong></div>
+              <div class="past-pill"><span style="color:var(--bronze);font-weight:800;">🥉 3º</span><strong>${nome(s3)}</strong></div>
+            </div>
+          </div>`;
+      }).join("")}
+    </div>`;
+}
+
+function atualizarCronometroSemanal() {
+  let fimMs = null;
+  if (dadosSemanaAtual && dadosSemanaAtual.fim_iso) {
+    const dtFim = new Date(dadosSemanaAtual.fim_iso);
+    if (!Number.isNaN(dtFim.getTime())) fimMs = dtFim.getTime();
+  }
+  if (!fimMs) {
+    const brt = new Date(Date.now() - 3 * 3600 * 1000);
+    const diasAteSabado = (6 - brt.getUTCDay() + 7) % 7;
+    const sabado = new Date(Date.UTC(brt.getUTCFullYear(), brt.getUTCMonth(), brt.getUTCDate() + diasAteSabado, 23, 59, 59));
+    fimMs = sabado.getTime() + 3 * 3600 * 1000;
+  }
+  const diff = Math.max(0, fimMs - Date.now());
+  const dias = Math.floor(diff / 86400000);
+  const horas = Math.floor((diff % 86400000) / 3600000);
+  const mins = Math.floor((diff % 3600000) / 60000);
+  const segs = Math.floor((diff % 60000) / 1000);
+  const pad = n => String(n).padStart(2, "0");
+  const texto = `${dias}d ${pad(horas)}h ${pad(mins)}m ${pad(segs)}s`;
+  const a = document.getElementById("cronometro-semanal"); if (a) a.textContent = texto;
+  const b = document.getElementById("cronometro-podio-fixo"); if (b) b.textContent = texto;
+}
+
+function agregarListaJogadores(listaBruta) {
+  const mapa = {};
+  (listaBruta || []).forEach(j => {
+    const nickBruto = String(j.nick || "").trim();
+    if (!nickBruto) return;
+    const nick = aplicarRenomeioNick(nickBruto);
+    if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0, ultimo_visto_ts: "", ultimo_visto_srv: "" };
+    mapa[nick].kills += Number(j.kills || 0);
+    mapa[nick].deaths += Number(j.deaths || 0);
+    mapa[nick].bandeiras += Number(j.bandeiras || 0);
+    const ts = String(j.ultimo_visto_ts || "").trim();
+    const srvTag = String(j.ultimo_visto_srv || "").trim();
+    if (ts && ts >= mapa[nick].ultimo_visto_ts) {
+      mapa[nick].ultimo_visto_ts = ts;
+      if (srvTag) mapa[nick].ultimo_visto_srv = srvTag;
     }
+  });
+  return Object.values(mapa);
+}
 
-    function ajustarVolumeMusica(val) {
-      const audio = document.getElementById("bg-music");
-      if (audio) audio.volume = Number(val);
-    }
+function renderizar(dados) {
+  const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
+  const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
+  const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
+  const semanal = Array.isArray(dados.ranking_semanal) ? dados.ranking_semanal : [];
 
-    function configurarInicioNaPrimeiraInteracao() {
-      const audio = document.getElementById("bg-music");
-      if (!audio) return;
+  dadosSemanaAtual = dados.semana_atual || null;
+  listaVencedoresSemanais = Array.isArray(dados.vencedores_semanais) ? dados.vencedores_semanais : [];
 
-      const tentarIniciar = async (ev) => {
-        if (ev && ev.target && ev.target.closest && ev.target.closest("#btn-musica")) {
-          return;
-        }
-        if (!musicaPausadaPeloUsuario && audio.paused) {
-          audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
-          try {
-            await audio.play();
-            atualizarBotaoMusica();
-          } catch (e) {}
-        }
-        removerOuvintes();
-      };
+  document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
+    const online = String(srv.status || "").toLowerCase() === "online";
+    const tit = tituloSrv(srv.nome, srv.ip, srv.porta);
+    const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
+    const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+    const qOnline = Number(srv.jogadores_online ?? 0);
+    const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
 
-      const removerOuvintes = () => {
-        document.removeEventListener("pointerdown", tentarIniciar);
-        document.removeEventListener("keydown", tentarIniciar);
-      };
-
-      document.addEventListener("pointerdown", tentarIniciar, { passive: true });
-      document.addEventListener("keydown", tentarIniciar, { passive: true });
-    }
-
-    function aplicarRenomeioNick(nick) {
-      const limpo = String(nick || "").trim();
-      if (!limpo) return "";
-      return RENOMEAR_RANKING[limpo.toLowerCase()] || limpo;
-    }
-
-    function formatarUltimoVisto(tsIso, srvTag) {
-      if (!tsIso) {
-        return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
-      }
-      const dt = new Date(tsIso);
-      if (Number.isNaN(dt.getTime())) {
-        return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
-      }
-
-      const agora = new Date();
-      const diffMs = Math.max(0, agora.getTime() - dt.getTime());
-      const diffMin = Math.floor(diffMs / 60000);
-      const horaFmt = dt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
-      const dataFmt = dt.toLocaleDateString("pt-BR");
-
-      const hojeStr = agora.toLocaleDateString("pt-BR");
-      const ontem = new Date(agora.getTime() - 86400000);
-      const ontemStr = ontem.toLocaleDateString("pt-BR");
-
-      let quando;
-      if (diffMin <= 12) {
-        quando = `agora há pouco (${horaFmt})`;
-      } else if (dataFmt === hojeStr) {
-        quando = `hoje às ${horaFmt}`;
-      } else if (dataFmt === ontemStr) {
-        quando = `ontem às ${horaFmt}`;
-      } else {
-        quando = `em ${dataFmt} às ${horaFmt}`;
-      }
-
-      const onde = srvTag ? ` no ${srvTag}` : "";
-      return {
-        texto: `Visto por último: ${quando}${onde}`,
-        recente: diffMin <= 15,
-      };
-    }
-
-    function abrirAba(id, btn) {
-      document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
-      document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
-      document.getElementById(id).classList.add("active");
-      btn.classList.add("active");
-    }
-
-    function tituloSrv(nome, ip, porta) {
-      const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-      if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) {
-        return "FURIA TATICA BRASIL - [USA] #2";
-      }
-      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA] 1#";
-      if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
-      if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
-      return nome || "Servidor";
-    }
-
-    function regiaoSrv(nome, ip, porta) {
-      const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-      if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) {
-        return "usa2";
-      }
-      if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
-      if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
-      if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
-      return "outro";
-    }
-
-    function limparTexto(t) {
-      return String(t ?? "")
-        .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
-        .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
-        .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA] 1#")
-        .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
-        .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
-    }
-
-    function eventoDoServidor(ev, reg, tit) {
-      const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
-      if (reg === "usa2") return txt.includes("[usa] #2") || txt.includes("[usa] 2#") || txt.includes("51.81.49.151") || txt.includes("30081");
-      if (reg === "usa") return !txt.includes("[usa] #2") && !txt.includes("[usa] 2#") && !txt.includes("30081") && (txt.includes("[usa] 1#") || txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557"));
-      if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
-      if (reg === "br") return txt.includes("[br]") || txt.includes("84.75.130.143") || txt.includes("151.242.142.75") || txt.includes("2312");
-      return txt.includes(tit.toLowerCase());
-    }
-
-    function valorMetricas(j, campo) {
-      const k = Number(j.kills || 0);
-      const d = Number(j.deaths || 0);
-      const f = Number(j.bandeiras || 0);
-      if (campo === "deaths") return d;
-      if (campo === "kd") return d > 0 ? k / d : k;
-      if (campo === "bandeiras") return f;
-      return k;
-    }
-
-    function ordenarListaRanking(lista, campo, dir) {
-      const mult = dir === "asc" ? 1 : -1;
-      return [...lista].sort((a, b) => {
-        const va = valorMetricas(a, campo);
-        const vb = valorMetricas(b, campo);
-        if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
-        return (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
-      });
-    }
-
-    function alternarOrdenacao(tipo, campo) {
-      const atual = estadoOrdenacao[tipo];
-      if (!atual) return;
-      if (atual.campo === campo) {
-        atual.dir = atual.dir === "desc" ? "asc" : "desc";
-      } else {
-        atual.campo = campo;
-        atual.dir = "desc";
-      }
-      if (tipo === "semFtb" || tipo === "semGeral") {
-        renderizarRankingsSemanais();
-      } else {
-        renderizarRankings();
-      }
-    }
-
-    function renderizarBotoesSort(tipo, containerId) {
-      const el = document.getElementById(containerId);
-      if (!el) return;
-      const atual = estadoOrdenacao[tipo];
-      const opcoes = [
-        { campo: "kills", rotulo: "Kills" },
-        { campo: "deaths", rotulo: "Deaths" },
-        { campo: "kd", rotulo: "K/D" },
-        { campo: "bandeiras", rotulo: "Flags" },
-      ];
-      el.innerHTML = opcoes.map(op => {
-        const ativo = atual.campo === op.campo;
-        const seta = ativo ? (atual.dir === "desc" ? " ▼" : " ▲") : "";
-        return `<button type="button" class="sort-chip ${ativo ? "active" : ""}" onclick="alternarOrdenacao('${tipo}', '${op.campo}')">${op.rotulo}${seta}</button>`;
-      }).join("");
-    }
-
-    function limparBuscaRanking(inputId = "input-busca-ranking") {
-      const inp = document.getElementById(inputId);
-      if (inp) inp.value = "";
-      if (inputId === "input-busca-semanal") {
-        renderizarRankingsSemanais();
-      } else {
-        renderizarRankings();
-      }
-    }
-
-    function filtrarRankingPorBusca(listaComPosicao, termo) {
-      if (!termo) return listaComPosicao;
-      return listaComPosicao.filter(item => {
-        const nickLow = item.nick.toLowerCase();
-        const srvLow = String(item.ultimo_visto_srv || "").toLowerCase();
-        return nickLow.includes(termo) || srvLow.includes(termo);
-      });
-    }
-
-    function medalhaPosicao(pos) {
-      if (pos === 1) return "🥇 1º";
-      if (pos === 2) return "🥈 2º";
-      if (pos === 3) return "🥉 3º";
-      return `${pos}º`;
-    }
-
-    function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, destacarPodio = false) {
-      if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
-      const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
-      const thSort = (campo, label) => {
-        if (!sort) return `<th>${label}</th>`;
-        const ativo = sort.campo === campo;
-        const seta = ativo ? (sort.dir === "desc" ? " ▼" : " ▲") : "";
-        return `<th class="sortable ${ativo ? "active-sort" : ""}" onclick="alternarOrdenacao('${tipoSort}', '${campo}')" title="Ordenar por ${label}">${label}${seta}</th>`;
-      };
-
-      return `<table><thead><tr><th>#</th><th>Jogador</th>${thSort("kills", "Kills")}${thSort("deaths", "Deaths")}${thSort("kd", "K/D")}${thSort("bandeiras", "Flags")}</tr></thead><tbody>` +
-        lista.map((j, i) => {
-          const pos = j._pos ?? (i + 1);
-          const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
+    const tabJogs = jogs.length
+      ? `<table><thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+        jogs.map(j => {
           const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
           const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-          let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
-          if (mostrarUltimoVisto) {
-            const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
-            jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
-          }
-          return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
-        }).join("") + `</tbody></table>`;
+          return `<tr><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+        }).join("") + `</tbody></table>`
+      : `<div class="empty">${online && qOnline > 0 ? `Há ${qOnline} jogador(es) online (extinfo sem lista nominal nesta coleta).` : "Sem registros de jogadores nesta rodada."}</div>`;
+
+    const feedHtml = evs.length
+      ? `<div class="feed-lista">` + evs.map(e => `<div class="feed-item"><span class="feed-hora">${esc(e.hora || "")}</span><span>${esc(limparTexto(e.texto || ""))}</span></div>`).join("") + `</div>`
+      : `<div class="empty">Nenhum evento recente neste servidor.</div>`;
+
+    return `<div class="card">
+      <div class="card-header"><div class="srv-title">${esc(tit)}</div><span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span></div>
+      <div class="meta-grid">
+        <div class="meta-item"><span>Endereço IP</span><strong>${esc(srv.ip)}:${esc(srv.porta)}</strong></div>
+        <div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
+        <div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
+        <div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
+      </div>
+      ${tabJogs}
+      <div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
+    </div>`;
+  }).join("");
+
+  listaRankGeral = agregarListaJogadores(historico);
+  listaRankFtb = listaRankGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
+  renderizarRankings();
+
+  listaSemanalGeral = agregarListaJogadores(semanal);
+  listaSemanalFtb = listaSemanalGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
+  renderizarRankingsSemanais();
+
+  renderizarVencedoresSemanais();
+  atualizarCronometroSemanal();
+}
+
+async function carregarDados(manual = false) {
+  const info = document.getElementById("info-sync");
+  if (manual) info.textContent = "A atualizar...";
+  try {
+    const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    renderizar(await r.json());
+    const agoraBr = new Date().toLocaleString("pt-BR", {
+      timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric",
+      hour: "2-digit", minute: "2-digit", second: "2-digit",
+    }).replace(",", "");
+    info.textContent = `Última verificação: ${agoraBr} (BRT)`;
+  } catch (err) {
+    info.textContent = `Erro ao ler dados.json: ${err.message}`;
+  } finally {
+    restantes = 60;
+    document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+  }
+}
+
+function limparCorAC(str) {
+  return String(str || "")
+    .replace(/[\x0c\u000c].?/g, "")
+    .replace(/\\f[0-9r]/gi, "")
+    .replace(/[\x00-\x1f\x7f]/g, "")
+    .trim();
+}
+
+function obterNicksIgnorados() {
+  const raw = document.getElementById("input-ignorar").value || "";
+  return new Set(raw.split(/[\s,;]+/).map(s => limparCorAC(s).toLowerCase()).filter(Boolean));
+}
+
+function detectarCabecalhoTabela(tokens) {
+  const lower = tokens.map(t => t.toLowerCase());
+  const idxCn = lower.indexOf("cn");
+  const idxName = lower.indexOf("name") !== -1 ? lower.indexOf("name") : lower.indexOf("nick");
+  const idxFrag = lower.indexOf("frag") !== -1 ? lower.indexOf("frag") : lower.indexOf("frags");
+  const idxDeath = lower.indexOf("death") !== -1 ? lower.indexOf("death") : lower.indexOf("deaths");
+  if (idxCn === -1 || idxName === -1 || idxFrag === -1 || idxDeath === -1) return null;
+  const idxTeam = lower.indexOf("team");
+  const idxFlag = lower.indexOf("flag") !== -1 ? lower.indexOf("flag") : lower.indexOf("flags");
+  const colsAposName = tokens.length - (idxName + 1);
+  if (colsAposName < 2) return null;
+  return { idxCn, idxName, idxTeam, idxFlag, idxFrag, idxDeath, colsAposName };
+}
+
+function parsearLinhaTabela(tokens, cab) {
+  if (tokens.length < cab.idxName + 1 + cab.colsAposName) return null;
+  const cn = Number(tokens[cab.idxCn]);
+  if (!Number.isInteger(cn) || cn < 0 || cn > 64) return null;
+  const nameStart = cab.idxName;
+  const nameEnd = tokens.length - cab.colsAposName;
+  if (nameEnd <= nameStart) return null;
+  const nick = limparCorAC(tokens.slice(nameStart, nameEnd).join(" "));
+  if (!nick || nick.length > 24) return null;
+  const posBase = nameEnd - (cab.idxName + 1);
+  const getCol = idx => idx === -1 ? 0 : Number(tokens[idx + posBase]);
+  const frag = getCol(cab.idxFrag), death = getCol(cab.idxDeath);
+  const flag = cab.idxFlag === -1 ? 0 : getCol(cab.idxFlag);
+  if (!Number.isFinite(frag) || !Number.isFinite(death) || !Number.isFinite(flag)) return null;
+  if (frag < -200 || frag > 2000 || death < 0 || death > 2000 || flag < 0 || flag > 200) return null;
+  return { cn, nick, kills: Math.max(0, Math.trunc(frag)), deaths: Math.max(0, Math.trunc(death)), bandeiras: Math.max(0, Math.trunc(flag)) };
+}
+
+function extrairEstatisticasLog(textoLog, ignoradosSet) {
+  const linhas = String(textoLog || "").split(/\r?\n/);
+  let cabAtual = null;
+  let quadroAtual = new Map();
+  const quadros = [];
+  let totalQuadros = 0;
+
+  function fecharQuadro() {
+    if (quadroAtual.size > 0) { quadros.push(Array.from(quadroAtual.values())); totalQuadros++; }
+    cabAtual = null;
+    quadroAtual = new Map();
+  }
+
+  for (const linhaBruta of linhas) {
+    const linha = linhaBruta.trim();
+    if (!linha) { if (cabAtual) fecharQuadro(); continue; }
+    if (/^team\s+[a-z0-9_-]+\s*:/i.test(linha)) continue;
+
+    const semPrefixo = linha.replace(/^\[[^\]]+\]\s*|\b(info|status|game status)\s*:\s*/gi, "").trim();
+    const tokens = semPrefixo.split(/\s+/).filter(Boolean);
+
+    const cabDetectado = detectarCabecalhoTabela(tokens);
+    if (cabDetectado) {
+      if (cabAtual && quadroAtual.size > 0) fecharQuadro();
+      cabAtual = cabDetectado;
+      quadroAtual = new Map();
+      continue;
     }
 
-    function renderizarRankings() {
-      renderizarBotoesSort("ftb", "sort-bar-ftb");
-      renderizarBotoesSort("geral", "sort-bar-geral");
-
-      const termo = (document.getElementById("input-busca-ranking")?.value || "").trim().toLowerCase();
-
-      const ftbOrdenado = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir)
-        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
-      const geralOrdenado = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir)
-        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
-
-      const ftbFiltrado = filtrarRankingPorBusca(ftbOrdenado, termo);
-      const geralFiltrado = filtrarRankingPorBusca(geralOrdenado, termo);
-
-      const infoFiltro = document.getElementById("info-filtro-ranking");
-      if (infoFiltro) {
-        infoFiltro.textContent = termo
-          ? `Filtro "${termo}": ${ftbFiltrado.length} no FTB · ${geralFiltrado.length} no Geral`
-          : `Mostrando todos (${ftbOrdenado.length} no FTB · ${geralOrdenado.length} no Geral)`;
-      }
-
-      document.getElementById("tabela-ranking-ftb").innerHTML =
-        tabelaRank(
-          ftbFiltrado,
-          termo ? "Nenhum membro FTB encontrado para essa busca." : "Nenhum membro com tag FTB registado ainda.",
-          "ftb",
-          true,
-          false
-        );
-      document.getElementById("tabela-ranking-geral").innerHTML =
-        tabelaRank(
-          geralFiltrado,
-          termo ? "Nenhum jogador encontrado para essa busca." : "Sem estatísticas acumuladas ainda.",
-          "geral",
-          true,
-          false
-        );
-    }
-
-    function renderizarRankingsSemanais() {
-      renderizarBotoesSort("semFtb", "sort-bar-sem-ftb");
-      renderizarBotoesSort("semGeral", "sort-bar-sem-geral");
-
-      const elPeriodo = document.getElementById("texto-periodo-semanal");
-      if (elPeriodo) {
-        if (dadosSemanaAtual && dadosSemanaAtual.periodo) {
-          elPeriodo.textContent = `Período ativo: ${dadosSemanaAtual.periodo} (BRT). Os 3 primeiros do Ranking Semanal Geral entram para Vencedores Semanais!`;
-        } else {
-          elPeriodo.textContent = "Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!";
-        }
-      }
-
-      const termo = (document.getElementById("input-busca-semanal")?.value || "").trim().toLowerCase();
-
-      const semFtbOrdenado = ordenarListaRanking(listaSemanalFtb, estadoOrdenacao.semFtb.campo, estadoOrdenacao.semFtb.dir)
-        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
-      const semGeralOrdenado = ordenarListaRanking(listaSemanalGeral, estadoOrdenacao.semGeral.campo, estadoOrdenacao.semGeral.dir)
-        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
-
-      const semFtbFiltrado = filtrarRankingPorBusca(semFtbOrdenado, termo);
-      const semGeralFiltrado = filtrarRankingPorBusca(semGeralOrdenado, termo);
-
-      const infoSem = document.getElementById("info-filtro-semanal");
-      if (infoSem) {
-        infoSem.textContent = termo
-          ? `Filtro "${termo}": ${semFtbFiltrado.length} no FTB · ${semGeralFiltrado.length} no Geral`
-          : `Semana atual: ${semFtbOrdenado.length} no FTB · ${semGeralOrdenado.length} no Geral`;
-      }
-
-      document.getElementById("tabela-semanal-ftb").innerHTML =
-        tabelaRank(
-          semFtbFiltrado,
-          termo ? "Nenhum membro FTB encontrado nesta semana." : "Nenhum membro FTB pontuou nesta semana ainda.",
-          "semFtb",
-          true,
-          true
-        );
-
-      document.getElementById("tabela-semanal-geral").innerHTML =
-        tabelaRank(
-          semGeralFiltrado,
-          termo ? "Nenhum jogador encontrado nesta semana." : "Nenhum jogador pontuou nesta semana ainda.",
-          "semGeral",
-          true,
-          true
-        );
-    }
-
-    function svgTrofeu(pos) {
-      if (pos === 1) {
-        // Troféu de Ouro
-        return `<svg viewBox="0 0 64 64" width="54" height="54" aria-label="Troféu de Ouro - 1º Lugar">
-          <defs>
-            <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#fef08a"/>
-              <stop offset="50%" stop-color="#facc15"/>
-              <stop offset="100%" stop-color="#ca8a04"/>
-            </linearGradient>
-          </defs>
-          <path d="M18 12h28v14c0 9-6 16-14 16s-14-7-14-16V12z" fill="url(#gGold)"/>
-          <path d="M18 16H10c0 8 4 13 9 14" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
-          <path d="M46 16h8c0 8-4 13-9 14" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
-          <rect x="29" y="41" width="6" height="9" fill="#eab308"/>
-          <rect x="21" y="50" width="22" height="5" rx="2" fill="#ca8a04"/>
-          <text x="32" y="29" text-anchor="middle" font-size="13" font-weight="900" fill="#422006">1º</text>
-        </svg>`;
-      }
-      if (pos === 2) {
-        // Medalha/Troféu de Prata
-        return `<svg viewBox="0 0 64 64" width="50" height="50" aria-label="Troféu de Prata - 2º Lugar">
-          <defs>
-            <linearGradient id="gSilver" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#f8fafc"/>
-              <stop offset="50%" stop-color="#cbd5e1"/>
-              <stop offset="100%" stop-color="#64748b"/>
-            </linearGradient>
-          </defs>
-          <polygon points="22,8 30,22 25,22 17,8" fill="#38bdf8"/>
-          <polygon points="42,8 34,22 39,22 47,8" fill="#0284c7"/>
-          <circle cx="32" cy="38" r="17" fill="url(#gSilver)" stroke="#94a3b8" stroke-width="2"/>
-          <text x="32" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#1e293b">2º</text>
-        </svg>`;
-      }
-      // Medalha/Troféu de Bronze
-      return `<svg viewBox="0 0 64 64" width="50" height="50" aria-label="Troféu de Bronze - 3º Lugar">
-        <defs>
-          <linearGradient id="gBronze" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#fed7aa"/>
-            <stop offset="50%" stop-color="#f59e0b"/>
-            <stop offset="100%" stop-color="#9a3412"/>
-          </linearGradient>
-        </defs>
-        <polygon points="22,8 30,22 25,22 17,8" fill="#22c55e"/>
-        <polygon points="42,8 34,22 39,22 47,8" fill="#15803d"/>
-        <circle cx="32" cy="38" r="17" fill="url(#gBronze)" stroke="#b45309" stroke-width="2"/>
-        <text x="32" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#431407">3º</text>
-      </svg>`;
-    }
-
-    function renderizarVencedoresSemanais() {
-      const boxMedalhas = document.getElementById("quadro-medalhas-box");
-      const boxLista = document.getElementById("lista-vencedores-semanais");
-      if (!boxLista || !boxMedalhas) return;
-
-      if (!listaVencedoresSemanais.length) {
-        boxMedalhas.innerHTML = "";
-        boxLista.innerHTML = `
-          <div class="card">
-            <div class="srv-title" style="margin-bottom:8px;">Galeria de Vencedores Semanais</div>
-            <div class="empty">
-              Ainda não há semanas encerradas no registro. A competição atual está em andamento e, assim que encerrar no <strong>sábado às 23:59 (BRT)</strong>, os 3 primeiros colocados aparecerão aqui com seus troféus!
-            </div>
-          </div>`;
-        return;
-      }
-
-      // Quadro acumulado de troféus/medalhas
-      const quadro = {};
-      listaVencedoresSemanais.forEach(sem => {
-        (sem.podio || []).forEach(p => {
-          const nick = aplicarRenomeioNick(p.nick);
-          if (!nick) return;
-          if (!quadro[nick]) {
-            quadro[nick] = { nick, ouro: 0, prata: 0, bronze: 0, pontos: 0 };
-          }
-          if (p.posicao === 1) { quadro[nick].ouro += 1; quadro[nick].pontos += 3; }
-          else if (p.posicao === 2) { quadro[nick].prata += 1; quadro[nick].pontos += 2; }
-          else if (p.posicao === 3) { quadro[nick].bronze += 1; quadro[nick].pontos += 1; }
-        });
-      });
-
-      const rankingMedalhas = Object.values(quadro).sort(
-        (a, b) => (b.ouro - a.ouro) || (b.prata - a.prata) || (b.bronze - a.bronze) || a.nick.localeCompare(b.nick)
-      );
-
-      boxMedalhas.innerHTML = `
-        <div class="card" style="margin-bottom:20px;">
-          <div class="card-header">
-            <div class="srv-title">Quadro Geral de Troféus Semanais</div>
-            <span style="font-size:0.78rem; color:var(--muted);">${listaVencedoresSemanais.length} semana(s) concluída(s)</span>
-          </div>
-          <table>
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>Jogador</th>
-                <th>🥇 Ouro (1º)</th>
-                <th>🥈 Prata (2º)</th>
-                <th>🥉 Bronze (3º)</th>
-                <th>Total Pódios</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${rankingMedalhas.map((m, idx) => `
-                <tr>
-                  <td>${idx + 1}º</td>
-                  <td><strong>${esc(m.nick)}</strong></td>
-                  <td style="color:var(--gold); font-weight:700;">${m.ouro}</td>
-                  <td style="color:var(--silver); font-weight:700;">${m.prata}</td>
-                  <td style="color:var(--bronze); font-weight:700;">${m.bronze}</td>
-                  <td><strong>${m.ouro + m.prata + m.bronze}</strong></td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        </div>`;
-
-      // Cards de pódio de cada semana (ordem visual: 2º na esquerda, 1º no centro, 3º na direita)
-      boxLista.innerHTML = listaVencedoresSemanais.map(sem => {
-        const podioRaw = Array.isArray(sem.podio) ? sem.podio : [];
-        const p1 = podioRaw.find(x => x.posicao === 1);
-        const p2 = podioRaw.find(x => x.posicao === 2);
-        const p3 = podioRaw.find(x => x.posicao === 3);
-        const ordemVisual = [p2, p1, p3].filter(Boolean);
-
-        const slotsHtml = ordemVisual.map(p => {
-          const nick = aplicarRenomeioNick(p.nick);
-          const tituloPos = p.posicao === 1 ? "1º Lugar — Campeão" : p.posicao === 2 ? "2º Lugar — Vice" : "3º Lugar — Bronze";
-          const k = Number(p.kills || 0);
-          const d = Number(p.deaths || 0);
-          const f = Number(p.bandeiras || 0);
-          const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-          return `
-            <div class="podium-slot pos-${p.posicao}">
-              <div class="trophy-icon">${svgTrofeu(p.posicao)}</div>
-              <span class="podium-rank-label">${tituloPos}</span>
-              <div class="podium-nick">${esc(nick)}</div>
-              <div class="podium-stats">
-                <strong>${k}</strong> Kills · <strong>${d}</strong> Deaths<br/>
-                K/D <strong>${kd}</strong> · <strong>${f}</strong> Flags
-              </div>
-            </div>`;
-        }).join("");
-
-        return `
-          <div class="podium-week-card">
-            <div class="podium-week-header">
-              <div class="srv-title">Semana: ${esc(sem.periodo || sem.semana_id || "")}</div>
-              <span class="badge online">ENCERRADA</span>
-            </div>
-            <div class="podium-grid">${slotsHtml}</div>
-          </div>`;
-      }).join("");
-    }
-
-    function atualizarCronometroSemanal() {
-      const el = document.getElementById("cronometro-semanal");
-      if (!el) return;
-
-      let fimMs = null;
-      if (dadosSemanaAtual && dadosSemanaAtual.fim_iso) {
-        const dtFim = new Date(dadosSemanaAtual.fim_iso);
-        if (!Number.isNaN(dtFim.getTime())) {
-          fimMs = dtFim.getTime();
-        }
-      }
-
-      if (!fimMs) {
-        // Fallback: calcula o próximo Sábado 23:59:59 BRT (-03:00)
-        const agoraUtc = Date.now();
-        const brtAgora = new Date(agoraUtc - 3 * 3600 * 1000);
-        const diaSemana = brtAgora.getUTCDay(); // 0=Dom ... 6=Sáb
-        const diasAteSabado = (6 - diaSemana + 7) % 7;
-        const sabadoBrt = new Date(Date.UTC(
-          brtAgora.getUTCFullYear(),
-          brtAgora.getUTCMonth(),
-          brtAgora.getUTCDate() + diasAteSabado,
-          23, 59, 59
-        ));
-        fimMs = sabadoBrt.getTime() + 3 * 3600 * 1000;
-      }
-
-      const diff = Math.max(0, fimMs - Date.now());
-      const dias = Math.floor(diff / 86400000);
-      const horas = Math.floor((diff % 86400000) / 3600000);
-      const mins = Math.floor((diff % 3600000) / 60000);
-      const segs = Math.floor((diff % 60000) / 1000);
-
-      const pad = n => String(n).padStart(2, "0");
-      el.textContent = `${dias}d ${pad(horas)}h ${pad(mins)}m ${pad(segs)}s`;
-    }
-
-    function agregarListaJogadores(listaBruta) {
-      const mapa = {};
-      (listaBruta || []).forEach(j => {
-        const nickBruto = String(j.nick || "").trim();
-        if (!nickBruto) return;
-        const nickFinal = aplicarRenomeioNick(nickBruto);
-        if (!mapa[nickFinal]) {
-          mapa[nickFinal] = {
-            nick: nickFinal,
-            kills: 0,
-            deaths: 0,
-            bandeiras: 0,
-            ultimo_visto_ts: "",
-            ultimo_visto_srv: "",
-          };
-        }
-        mapa[nickFinal].kills += Number(j.kills || 0);
-        mapa[nickFinal].deaths += Number(j.deaths || 0);
-        mapa[nickFinal].bandeiras += Number(j.bandeiras || 0);
-
-        const ts = String(j.ultimo_visto_ts || "").trim();
-        const srvTag = String(j.ultimo_visto_srv || "").trim();
-        if (ts && ts >= mapa[nickFinal].ultimo_visto_ts) {
-          mapa[nickFinal].ultimo_visto_ts = ts;
-          if (srvTag) mapa[nickFinal].ultimo_visto_srv = srvTag;
-        }
-      });
-      return Object.values(mapa);
-    }
-
-    function renderizar(dados) {
-      const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
-      const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
-      const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
-      const semanal = Array.isArray(dados.ranking_semanal) ? dados.ranking_semanal : [];
-
-      dadosSemanaAtual = dados.semana_atual || null;
-      listaVencedoresSemanais = Array.isArray(dados.vencedores_semanais) ? dados.vencedores_semanais : [];
-
-      document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
-        const online = String(srv.status || "").toLowerCase() === "online";
-        const tit = tituloSrv(srv.nome, srv.ip, srv.porta);
-        const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
-        const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
-        const qOnline = Number(srv.jogadores_online ?? 0);
-        const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
-
-        const tabJogs = jogs.length
-          ? `<table><thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
-            jogs.map(j => {
-              const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
-              const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-              return `<tr><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
-            }).join("") + `</tbody></table>`
-          : `<div class="empty">${online && qOnline > 0 ? `Há ${qOnline} jogador(es) online (extinfo sem lista nominal nesta coleta).` : "Sem registros de jogadores nesta rodada."}</div>`;
-
-        const feedHtml = evs.length
-          ? `<div class="feed-lista">` + evs.map(e => `<div class="feed-item"><span class="feed-hora">${esc(e.hora || "")}</span><span>${esc(limparTexto(e.texto || ""))}</span></div>`).join("") + `</div>`
-          : `<div class="empty">Nenhum evento recente neste servidor.</div>`;
-
-        return `<div class="card">
-          <div class="card-header"><div class="srv-title">${esc(tit)}</div><span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span></div>
-          <div class="meta-grid">
-            <div class="meta-item"><span>Endereço IP</span><strong>${esc(srv.ip)}:${esc(srv.porta)}</strong></div>
-            <div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
-            <div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
-            <div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
-          </div>
-          ${tabJogs}
-          <div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
-        </div>`;
-      }).join("");
-
-      listaRankGeral = agregarListaJogadores(historico);
-      listaRankFtb = listaRankGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
-      renderizarRankings();
-
-      listaSemanalGeral = agregarListaJogadores(semanal);
-      listaSemanalFtb = listaSemanalGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
-      renderizarRankingsSemanais();
-
-      renderizarVencedoresSemanais();
-      atualizarCronometroSemanal();
-    }
-
-    async function carregarDados(manual = false) {
-      const info = document.getElementById("info-sync");
-      if (manual) info.textContent = "A atualizar...";
-      try {
-        const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        const dados = await r.json();
-        renderizar(dados);
-        const agoraBr = new Date().toLocaleString("pt-BR", {
-          timeZone: "America/Sao_Paulo",
-          day: "2-digit",
-          month: "2-digit",
-          year: "numeric",
-          hour: "2-digit",
-          minute: "2-digit",
-          second: "2-digit",
-        }).replace(",", "");
-        info.textContent = `Última verificação: ${agoraBr} (BRT)`;
-      } catch (err) {
-        info.textContent = `Erro ao ler dados.json: ${err.message}`;
-      } finally {
-        restantes = 60;
-        document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+    if (cabAtual) {
+      const parsed = parsearLinhaTabela(tokens, cabAtual);
+      if (parsed) {
+        if (ignoradosSet.has(parsed.nick.toLowerCase())) continue;
+        quadroAtual.set(parsed.nick, { nick: parsed.nick, kills: parsed.kills, deaths: parsed.deaths, bandeiras: parsed.bandeiras });
+        continue;
       }
     }
+  }
+  if (quadroAtual.size > 0) fecharQuadro();
 
-    function limparCorAC(str) {
-      return String(str || "")
-        .replace(/[\x0c\u000c].?/g, "")
-        .replace(/\\f[0-9r]/gi, "")
-        .replace(/[\x00-\x1f\x7f]/g, "")
-        .trim();
+  const acumulado = new Map();
+  for (const listaQuadro of quadros) {
+    for (const jog of listaQuadro) {
+      const prev = acumulado.get(jog.nick) || { nick: jog.nick, kills: 0, deaths: 0, bandeiras: 0 };
+      prev.kills += jog.kills; prev.deaths += jog.deaths; prev.bandeiras += jog.bandeiras;
+      acumulado.set(jog.nick, prev);
     }
+  }
+  const lista = Array.from(acumulado.values()).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths);
+  return { lista, totalQuadros };
+}
 
-    function obterNicksIgnorados() {
-      const raw = document.getElementById("input-ignorar").value || "";
-      return new Set(
-        raw.split(/[\s,;]+/).map(s => limparCorAC(s).toLowerCase()).filter(Boolean)
-      );
+function processarLogManual() {
+  const texto = document.getElementById("input-log").value;
+  const { lista, totalQuadros } = extrairEstatisticasLog(texto, obterNicksIgnorados());
+  ultimoLogProcessado = lista;
+  document.getElementById("feedback-migracao").innerHTML = "";
+  const boxMigrar = document.getElementById("box-migrar-rank");
+  if (!lista.length) {
+    ultimoLogProcessado = [];
+    boxMigrar.style.display = "none";
+    document.getElementById("resultado-log-manual").innerHTML = `<div class="empty">Nenhum quadro ou estatística reconhecida no log informado.</div>`;
+    return;
+  }
+  boxMigrar.style.display = "block";
+  document.getElementById("resultado-log-manual").innerHTML =
+    `<div class="resumo-box">Quadros/blocos lidos: <strong>${totalQuadros}</strong> · Jogadores encontrados: <strong>${lista.length}</strong></div>` +
+    tabelaRank(lista, "Nada encontrado.");
+}
+
+function limparLogManual() {
+  document.getElementById("input-log").value = "";
+  document.getElementById("resultado-log-manual").innerHTML = "";
+  document.getElementById("feedback-migracao").innerHTML = "";
+  document.getElementById("box-migrar-rank").style.display = "none";
+  ultimoLogProcessado = [];
+}
+
+function gerarPayloadRetroativo() {
+  const agora = new Date();
+  const stamp = agora.toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
+  const rand = Math.random().toString(36).slice(2, 7);
+  return {
+    import_id: `manual-${stamp}-${rand}`,
+    gerado_em: agora.toISOString(),
+    jogadores: ultimoLogProcessado.map(j => ({
+      nick: j.nick, kills: Number(j.kills || 0), deaths: Number(j.deaths || 0), bandeiras: Number(j.bandeiras || 0),
+    })),
+  };
+}
+
+function migrarParaRanking() {
+  const fb = document.getElementById("feedback-migracao");
+  if (!ultimoLogProcessado.length) {
+    fb.innerHTML = `<span class="msg-err">Processe um log válido antes de migrar.</span>`;
+    return;
+  }
+  const payload = gerarPayloadRetroativo();
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = "retroativo.json";
+  document.body.appendChild(a); a.click(); a.remove();
+  URL.revokeObjectURL(url);
+  fb.innerHTML = `<span class="msg-ok">Arquivo <strong>retroativo.json</strong> gerado (${ultimoLogProcessado.length} jogadores, ID <code>${esc(payload.import_id)}</code>). Envie-o na raiz do repositório no GitHub e rode o workflow para somar ao Ranking Histórico.</span>`;
+}
+
+function alternarConfigGitHub() {
+  const box = document.getElementById("gh-config-box");
+  box.classList.toggle("open");
+  if (box.classList.contains("open")) {
+    document.getElementById("gh-repo").value = localStorage.getItem("ftb_gh_repo") || "jogstart-afk/ftb-command-hub";
+    document.getElementById("gh-workflow").value = localStorage.getItem("ftb_gh_wf") || "atualizar.yml";
+    document.getElementById("gh-token").value = localStorage.getItem("ftb_gh_token") || "";
+  }
+}
+
+function esquecerTokenGitHub() {
+  localStorage.removeItem("ftb_gh_token");
+  document.getElementById("gh-token").value = "";
+  document.getElementById("feedback-migracao").innerHTML = `<span class="msg-ok">Token removido deste navegador.</span>`;
+}
+
+async function dispararWorkflowGitHub() {
+  const fb = document.getElementById("feedback-migracao");
+  const repo = (document.getElementById("gh-repo").value || "").trim();
+  const wf = (document.getElementById("gh-workflow").value || "atualizar.yml").trim();
+  const token = (document.getElementById("gh-token").value || "").trim();
+
+  if (!repo || !repo.includes("/") || !token) {
+    fb.innerHTML = `<span class="msg-err">Preencha o repositório (ex.: usuario/repo) e o Fine-Grained Token.</span>`;
+    return;
+  }
+  localStorage.setItem("ftb_gh_repo", repo);
+  localStorage.setItem("ftb_gh_wf", wf);
+  localStorage.setItem("ftb_gh_token", token);
+  fb.innerHTML = `<span>Enviando disparo para o GitHub Actions...</span>`;
+
+  try {
+    const resp = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${encodeURIComponent(wf)}/dispatches`, {
+      method: "POST",
+      headers: {
+        "Authorization": `Bearer ${token}`,
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ ref: "main" }),
+    });
+    if (resp.status === 204) {
+      fb.innerHTML = `<span class="msg-ok">Workflow <strong>${esc(wf)}</strong> disparado com sucesso (HTTP 204). Aguarde alguns segundos e clique em <strong>Atualizar agora</strong>.</span>`;
+    } else {
+      const errTxt = await resp.text();
+      fb.innerHTML = `<span class="msg-err">Falha ao disparar (HTTP ${resp.status}): ${esc(errTxt || "verifique token e permissões")}</span>`;
     }
+  } catch (e) {
+    fb.innerHTML = `<span class="msg-err">Erro de rede ao chamar a API do GitHub: ${esc(e.message)}</span>`;
+  }
+}
 
-    function detectarCabecalhoTabela(tokens) {
-      const lower = tokens.map(t => t.toLowerCase());
-      const idxCn = lower.indexOf("cn");
-      const idxName = lower.indexOf("name") !== -1 ? lower.indexOf("name") : lower.indexOf("nick");
-      const idxFrag = lower.indexOf("frag") !== -1 ? lower.indexOf("frag") : lower.indexOf("frags");
-      const idxDeath = lower.indexOf("death") !== -1 ? lower.indexOf("death") : lower.indexOf("deaths");
-      if (idxCn === -1 || idxName === -1 || idxFrag === -1 || idxDeath === -1) return null;
+function atualizarPreviewCor() {
+  const raw = document.getElementById("input-cor").value;
+  document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
+  let cor = "#f8fafc", html = "";
+  raw.split(/(\\f[0-9r])/g).forEach(p => {
+    if (/^\\f[0-9]$/.test(p)) cor = CORES[p[2]] || "#f8fafc";
+    else if (p === "\\fr") cor = "#f8fafc";
+    else html += `<span style="color:${cor}">${esc(p)}</span>`;
+  });
+  document.getElementById("preview-cor").innerHTML = html;
+}
 
-      const idxTeam = lower.indexOf("team");
-      const idxFlag = lower.indexOf("flag") !== -1 ? lower.indexOf("flag") : lower.indexOf("flags");
-      const colsAposName = tokens.length - (idxName + 1);
-      if (colsAposName < 2) return null;
+document.getElementById("bg-music").addEventListener("play", atualizarBotaoMusica);
+document.getElementById("bg-music").addEventListener("pause", atualizarBotaoMusica);
 
-      return { idxCn, idxName, idxTeam, idxFlag, idxFrag, idxDeath, colsAposName };
-    }
-
-    function parsearLinhaTabela(tokens, cab) {
-      if (tokens.length < cab.idxName + 1 + cab.colsAposName) return null;
-      const cn = Number(tokens[cab.idxCn]);
-      if (!Number.isInteger(cn) || cn < 0 || cn > 64) return null;
-
-      const nameStart = cab.idxName;
-      const nameEndExclusive = tokens.length - cab.colsAposName;
-      if (nameEndExclusive <= nameStart) return null;
-
-      const nick = limparCorAC(tokens.slice(nameStart, nameEndExclusive).join(" "));
-      if (!nick || nick.length > 24) return null;
-
-      const posBase = nameEndExclusive - (cab.idxName + 1);
-      const getCol = (idx) => idx === -1 ? 0 : Number(tokens[idx + posBase]);
-
-      const frag = getCol(cab.idxFrag);
-      const death = getCol(cab.idxDeath);
-      const flag = cab.idxFlag === -1 ? 0 : getCol(cab.idxFlag);
-
-      if (!Number.isFinite(frag) || !Number.isFinite(death) || !Number.isFinite(flag)) return null;
-      if (frag < -200 || frag > 2000 || death < 0 || death > 2000 || flag < 0 || flag > 200) return null;
-
-      return {
-        cn,
-        nick,
-        kills: Math.max(0, Math.trunc(frag)),
-        deaths: Math.max(0, Math.trunc(death)),
-        bandeiras: Math.max(0, Math.trunc(flag)),
-      };
-    }
-
-    function extrairEstatisticasLog(textoLog, ignoradosSet) {
-      const linhas = String(textoLog || "").split(/\r?\n/);
-      let cabAtual = null;
-      let quadroAtual = new Map();
-      const quadros = [];
-      let totalQuadros = 0;
-
-      function fecharQuadro() {
-        if (quadroAtual.size > 0) {
-          quadros.push(Array.from(quadroAtual.values()));
-          totalQuadros++;
-        }
-        cabAtual = null;
-        quadroAtual = new Map();
-      }
-
-      for (const linhaBruta of linhas) {
-        const linha = linhaBruta.trim();
-        if (!linha) {
-          if (cabAtual) fecharQuadro();
-          continue;
-        }
-
-        if (/^team\s+[a-z0-9_-]+\s*:/i.test(linha)) {
-          continue;
-        }
-
-        const semPrefixo = linha.replace(/^\[[^\]]+\]\s*|\b(info|status|game status)\s*:\s*/gi, "").trim();
-        const tokens = semPrefixo.split(/\s+/).filter(Boolean);
-
-        const cabDetectado = detectarCabecalhoTabela(tokens);
-        if (cabDetectado) {
-          if (cabAtual && quadroAtual.size > 0) fecharQuadro();
-          cabAtual = cabDetectado;
-          quadroAtual = new Map();
-          continue;
-        }
-
-        if (cabAtual) {
-          const parsed = parsearLinhaTabela(tokens, cabAtual);
-          if (parsed) {
-            if (ignoradosSet.has(parsed.nick.toLowerCase())) continue;
-            quadroAtual.set(parsed.nick, {
-              nick: parsed.nick,
-              kills: parsed.kills,
-              deaths: parsed.deaths,
-              bandeiras: parsed.bandeiras,
-            });
-            continue;
-          }
-        }
-
-        const mF = linha.match(/frag(?:ged)?[:\s]+([^\s]+)\s+.*?(?:by|fragged)\s+([^\s]+)/i);
-        if (mF) {
-          const kNick = limparCorAC(mF[1]);
-          const dNick = limparCorAC(mF[2]);
-          if (kNick && !ignoradosSet.has(kNick.toLowerCase())) {
-            const atual = quadroAtual.get(kNick) || { nick: kNick, kills: 0, deaths: 0, bandeiras: 0 };
-            if (kNick !== dNick) atual.kills += 1;
-            quadroAtual.set(kNick, atual);
-          }
-          if (dNick && !ignoradosSet.has(dNick.toLowerCase())) {
-            const atualD = quadroAtual.get(dNick) || { nick: dNick, kills: 0, deaths: 0, bandeiras: 0 };
-            atualD.deaths += 1;
-            quadroAtual.set(dNick, atualD);
-          }
-        }
-      }
-
-      if (quadroAtual.size > 0) fecharQuadro();
-
-      const acumulado = new Map();
-      for (const listaQuadro of quadros) {
-        for (const jog of listaQuadro) {
-          const prev = acumulado.get(jog.nick) || {
-            nick: jog.nick,
-            kills: 0,
-            deaths: 0,
-            bandeiras: 0,
-          };
-          prev.kills += jog.kills;
-          prev.deaths += jog.deaths;
-          prev.bandeiras += jog.bandeiras;
-          acumulado.set(jog.nick, prev);
-        }
-      }
-
-      const lista = Array.from(acumulado.values()).sort(
-        (a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths
-      );
-
-      return { lista, totalQuadros };
-    }
-
-    function processarLogManual() {
-      const texto = document.getElementById("input-log").value;
-      const ignorados = obterNicksIgnorados();
-      const { lista, totalQuadros } = extrairEstatisticasLog(texto, ignorados);
-
-      ultimoLogProcessado = lista;
-      document.getElementById("feedback-migracao").innerHTML = "";
-
-      const boxMigrar = document.getElementById("box-migrar-rank");
-      if (!lista.length) {
-        ultimoLogProcessado = [];
-        boxMigrar.style.display = "none";
-        document.getElementById("resultado-log-manual").innerHTML =
-          `<div class="empty">Nenhum quadro ou estatística reconhecida no log informado.</div>`;
-        return;
-      }
-
-      boxMigrar.style.display = "block";
-      document.getElementById("resultado-log-manual").innerHTML =
-        `<div class="resumo-box">Quadros/blocos lidos: <strong>${totalQuadros}</strong> · Jogadores encontrados: <strong>${lista.length}</strong></div>` +
-        tabelaRank(lista, "Nada encontrado.");
-    }
-
-    function limparLogManual() {
-      document.getElementById("input-log").value = "";
-      document.getElementById("resultado-log-manual").innerHTML = "";
-      document.getElementById("feedback-migracao").innerHTML = "";
-      document.getElementById("box-migrar-rank").style.display = "none";
-      ultimoLogProcessado = [];
-    }
-
-    function gerarPayloadRetroativo() {
-      const agora = new Date();
-      const stamp = agora.toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
-      const rand = Math.random().toString(36).slice(2, 7);
-      return {
-        import_id: `manual-${stamp}-${rand}`,
-        gerado_em: agora.toISOString(),
-        jogadores: ultimoLogProcessado.map(j => ({
-          nick: j.nick,
-          kills: Number(j.kills || 0),
-          deaths: Number(j.deaths || 0),
-          bandeiras: Number(j.bandeiras || 0),
-        })),
-      };
-    }
-
-    function migrarParaRanking() {
-      const fb = document.getElementById("feedback-migracao");
-      if (!ultimoLogProcessado.length) {
-        fb.innerHTML = `<span class="msg-err">Processe um log válido antes de migrar.</span>`;
-        return;
-      }
-
-      const payload = gerarPayloadRetroativo();
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "retroativo.json";
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
-
-      fb.innerHTML = `<span class="msg-ok">Arquivo <strong>retroativo.json</strong> gerado (${ultimoLogProcessado.length} jogadores, ID <code>${esc(payload.import_id)}</code>). Envie-o na raiz do repositório no GitHub e rode o workflow para somar ao Ranking Histórico.</span>`;
-    }
-
-    function alternarConfigGitHub() {
-      const box = document.getElementById("gh-config-box");
-      box.classList.toggle("open");
-      if (box.classList.contains("open")) {
-        document.getElementById("gh-repo").value = localStorage.getItem("ftb_gh_repo") || "jogstart-afk/ftb-command-hub";
-        document.getElementById("gh-workflow").value = localStorage.getItem("ftb_gh_wf") || "atualizar.yml";
-        document.getElementById("gh-token").value = localStorage.getItem("ftb_gh_token") || "";
-      }
-    }
-
-    function esquecerTokenGitHub() {
-      localStorage.removeItem("ftb_gh_token");
-      document.getElementById("gh-token").value = "";
-      document.getElementById("feedback-migracao").innerHTML = `<span class="msg-ok">Token removido deste navegador.</span>`;
-    }
-
-    async function dispararWorkflowGitHub() {
-      const fb = document.getElementById("feedback-migracao");
-      const repo = (document.getElementById("gh-repo").value || "").trim();
-      const wf = (document.getElementById("gh-workflow").value || "atualizar.yml").trim();
-      const token = (document.getElementById("gh-token").value || "").trim();
-
-      if (!repo || !repo.includes("/") || !token) {
-        fb.innerHTML = `<span class="msg-err">Preencha o repositório (ex.: usuario/repo) e o Fine-Grained Token.</span>`;
-        return;
-      }
-
-      localStorage.setItem("ftb_gh_repo", repo);
-      localStorage.setItem("ftb_gh_wf", wf);
-      localStorage.setItem("ftb_gh_token", token);
-
-      fb.innerHTML = `<span>Enviando disparo para o GitHub Actions...</span>`;
-
-      try {
-        const resp = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${encodeURIComponent(wf)}/dispatches`, {
-          method: "POST",
-          headers: {
-            "Authorization": `Bearer ${token}`,
-            "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({ ref: "main" }),
-        });
-
-        if (resp.status === 204) {
-          fb.innerHTML = `<span class="msg-ok">Workflow <strong>${esc(wf)}</strong> disparado com sucesso (HTTP 204). Aguarde alguns segundos e clique em <strong>Atualizar agora</strong> para ver o ranking atualizado.</span>`;
-        } else {
-          const errTxt = await resp.text();
-          fb.innerHTML = `<span class="msg-err">Falha ao disparar (HTTP ${resp.status}): ${esc(errTxt || "verifique token e permissões")}</span>`;
-        }
-      } catch (e) {
-        fb.innerHTML = `<span class="msg-err">Erro de rede ao chamar a API do GitHub: ${esc(e.message)}</span>`;
-      }
-    }
-
-    function atualizarPreviewCor() {
-      const raw = document.getElementById("input-cor").value;
-      document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
-      let cor = "#f8fafc", html = "";
-      raw.split(/(\\f[0-9r])/g).forEach(p => {
-        if (/^\\f[0-9]$/.test(p)) cor = CORES[p[2]] || "#f8fafc";
-        else if (p === "\\fr") cor = "#f8fafc";
-        else html += `<span style="color:${cor}">${esc(p)}</span>`;
-      });
-      document.getElementById("preview-cor").innerHTML = html;
-    }
-
-    document.getElementById("bg-music").addEventListener("play", atualizarBotaoMusica);
-    document.getElementById("bg-music").addEventListener("pause", atualizarBotaoMusica);
-
-    configurarInicioNaPrimeiraInteracao();
-    atualizarPreviewCor();
-    atualizarCronometroSemanal();
-    carregarDados();
-    setInterval(() => {
-      restantes--;
-      if (restantes <= 0) carregarDados(false);
-      else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
-      atualizarCronometroSemanal();
-    }, 1000);
-  </script>
+configurarInicioNaPrimeiraInteracao();
+atualizarPreviewCor();
+atualizarCronometroSemanal();
+carregarDados();
+setInterval(() => {
+  restantes--;
+  if (restantes <= 0) carregarDados(false);
+  else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+  atualizarCronometroSemanal();
+}, 1000);
+</script>
 </body>
 </html>
