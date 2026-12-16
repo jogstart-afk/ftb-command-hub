@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T00:22:21-03:00",
+  "atualizado_em": "2026-12-16T00:23:21-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,8 +23,8 @@
           "cn": 1,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 33,
-          "deaths": 18,
+          "kills": 36,
+          "deaths": 20,
           "bandeiras": 2,
           "ping": 91,
           "role": 0,
@@ -34,10 +34,10 @@
           "cn": 3,
           "nick": "KimKardashian",
           "time": "CLA",
-          "kills": 26,
-          "deaths": 18,
-          "bandeiras": 6,
-          "ping": 80,
+          "kills": 29,
+          "deaths": 22,
+          "bandeiras": 7,
+          "ping": 81,
           "role": 0,
           "state": 0
         },
@@ -45,10 +45,10 @@
           "cn": 8,
           "nick": "Pantriste(ARG)",
           "time": "CLA",
-          "kills": 17,
-          "deaths": 19,
+          "kills": 19,
+          "deaths": 21,
           "bandeiras": 1,
-          "ping": 182,
+          "ping": 180,
           "role": 0,
           "state": 0
         },
@@ -56,19 +56,19 @@
           "cn": 6,
           "nick": "Microsoft_$ucks",
           "time": "RVSF",
-          "kills": 16,
-          "deaths": 18,
+          "kills": 19,
+          "deaths": 19,
           "bandeiras": 0,
           "ping": 64,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 4,
           "nick": "Peter",
           "time": "CLA",
-          "kills": 15,
-          "deaths": 23,
+          "kills": 16,
+          "deaths": 28,
           "bandeiras": 0,
           "ping": 114,
           "role": 0,
@@ -78,8 +78,8 @@
           "cn": 2,
           "nick": "HeadBuster",
           "time": "RVSF",
-          "kills": 7,
-          "deaths": 16,
+          "kills": 11,
+          "deaths": 17,
           "bandeiras": 0,
           "ping": 280,
           "role": 0,
@@ -89,10 +89,10 @@
           "cn": 0,
           "nick": "Republica",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 8,
-          "bandeiras": 1,
-          "ping": 145,
+          "kills": 4,
+          "deaths": 10,
+          "bandeiras": 2,
+          "ping": 147,
           "role": 0,
           "state": 0
         }
@@ -136,6 +136,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:23:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:23:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Republica pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "00:22:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
@@ -287,14 +295,6 @@
     {
       "hora": "00:01:22",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:01:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:01:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Microsoft_$ucks pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -444,18 +444,18 @@
     },
     {
       "nick": "Republica",
-      "kills": 734,
-      "deaths": 944,
-      "bandeiras": 86,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "kills": 735,
+      "deaths": 946,
+      "bandeiras": 87,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "TrueHeart",
-      "kills": 723,
-      "deaths": 391,
+      "kills": 726,
+      "deaths": 393,
       "bandeiras": 130,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -620,10 +620,10 @@
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 453,
-      "deaths": 534,
+      "kills": 455,
+      "deaths": 536,
       "bandeiras": 65,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1052,10 +1052,10 @@
     },
     {
       "nick": "KimKardashian",
-      "kills": 172,
-      "deaths": 153,
-      "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "kills": 175,
+      "deaths": 157,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1195,20 +1195,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Microsoft_$ucks",
+      "kills": 129,
+      "deaths": 175,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "greenmeteor",
       "kills": 128,
       "deaths": 276,
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Microsoft_$ucks",
-      "kills": 126,
-      "deaths": 174,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ddd",
@@ -1300,10 +1300,10 @@
     },
     {
       "nick": "Peter",
-      "kills": 112,
-      "deaths": 231,
+      "kills": 113,
+      "deaths": 236,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1483,6 +1483,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 88,
+      "deaths": 130,
+      "bandeiras": 22,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "savudin_ProMAX",
       "kills": 88,
       "deaths": 39,
@@ -1521,14 +1529,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 84,
-      "deaths": 129,
-      "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ZZ|Bloodsport",
@@ -5710,18 +5710,18 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 190,
-      "deaths": 110,
+      "kills": 193,
+      "deaths": 112,
       "bandeiras": 25,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "KimKardashian",
-      "kills": 172,
-      "deaths": 153,
-      "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "kills": 175,
+      "deaths": 157,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5734,18 +5734,18 @@
     },
     {
       "nick": "Microsoft_$ucks",
-      "kills": 126,
-      "deaths": 174,
+      "kills": 129,
+      "deaths": 175,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 98,
-      "deaths": 129,
+      "kills": 100,
+      "deaths": 131,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5765,19 +5765,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "HeadBuster",
+      "kills": 31,
+      "deaths": 47,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "unarme",
       "kills": 27,
       "deaths": 64,
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-15T23:51:42-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 27,
-      "deaths": 46,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5798,10 +5798,10 @@
     },
     {
       "nick": "Republica",
-      "kills": 22,
-      "deaths": 33,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "kills": 23,
+      "deaths": 35,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5814,10 +5814,10 @@
     },
     {
       "nick": "Peter",
-      "kills": 16,
-      "deaths": 25,
+      "kills": 17,
+      "deaths": 30,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:22:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:23:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5879,39 +5879,39 @@
       "mapa": "kk_gamertime2",
       "jogadores": {
         "TrueHeart": {
-          "kills": 33,
-          "deaths": 18,
+          "kills": 36,
+          "deaths": 20,
           "bandeiras": 2
         },
         "KimKardashian": {
-          "kills": 26,
-          "deaths": 18,
-          "bandeiras": 6
+          "kills": 29,
+          "deaths": 22,
+          "bandeiras": 7
         },
         "Pantriste(ARG)": {
-          "kills": 17,
-          "deaths": 19,
+          "kills": 19,
+          "deaths": 21,
           "bandeiras": 1
         },
         "Microsoft_$ucks": {
-          "kills": 16,
-          "deaths": 18,
+          "kills": 19,
+          "deaths": 19,
           "bandeiras": 0
         },
         "Peter": {
-          "kills": 15,
-          "deaths": 23,
+          "kills": 16,
+          "deaths": 28,
           "bandeiras": 0
         },
         "HeadBuster": {
-          "kills": 7,
-          "deaths": 16,
+          "kills": 11,
+          "deaths": 17,
           "bandeiras": 0
         },
         "Republica": {
-          "kills": 3,
-          "deaths": 8,
-          "bandeiras": 1
+          "kills": 4,
+          "deaths": 10,
+          "bandeiras": 2
         }
       }
     },
