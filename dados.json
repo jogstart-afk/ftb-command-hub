@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T02:03:24-03:00",
+  "atualizado_em": "2026-12-16T02:04:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,20 +16,9 @@
       "status": "online",
       "mapa": "ac_terros",
       "modo": "CTF",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "TIBSMAN",
-          "time": "CLA",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 24,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
@@ -37,7 +26,7 @@
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0,
-          "ping": 61,
+          "ping": 60,
           "role": 0,
           "state": 1
         },
@@ -49,8 +38,8 @@
           "deaths": 2,
           "bandeiras": 0,
           "ping": 95,
-          "role": 2,
-          "state": 1
+          "role": 0,
+          "state": 0
         }
       ]
     },
@@ -92,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:04:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN saiu da partida."
+    },
     {
       "hora": "02:01:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_terros."
@@ -247,10 +240,6 @@
     {
       "hora": "01:20:33",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_lotus."
-    },
-    {
-      "hora": "01:16:24",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Princ entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -283,7 +272,7 @@
       "kills": 1865,
       "deaths": 2127,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -411,7 +400,7 @@
       "kills": 742,
       "deaths": 402,
       "bandeiras": 134,
-      "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5733,7 +5722,7 @@
       "kills": 209,
       "deaths": 121,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5765,7 +5754,7 @@
       "kills": 106,
       "deaths": 164,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5962,11 +5951,6 @@
       "status": "online",
       "mapa": "ac_terros",
       "jogadores": {
-        "TIBSMAN": {
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 1,
