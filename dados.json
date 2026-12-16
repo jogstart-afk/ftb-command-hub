@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:13:09-03:00",
+  "atualizado_em": "2026-12-16T18:14:11-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_desert3",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 3,
+          "kills": 11,
+          "deaths": 5,
           "bandeiras": 4,
-          "ping": 133,
+          "ping": 136,
           "role": 2,
           "state": 0
         },
@@ -70,39 +70,43 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 8,
+          "kills": 7,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 95,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "FTB|CAMILO",
-          "time": "SPECTATOR",
-          "kills": 3,
-          "deaths": 3,
+          "time": "RVSF",
+          "kills": 5,
+          "deaths": 6,
           "bandeiras": 0,
           "ping": 147,
           "role": 0,
-          "state": 5
+          "state": 0
         },
         {
           "cn": 3,
           "nick": "BADS",
           "time": "CLA",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 97,
+          "deaths": 2,
+          "bandeiras": 1,
+          "ping": 101,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "18:14:11",
+      "texto": "[FURIA TATICA BRASIL - [BR]] BADS pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "18:13:09",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +2 bandeira(s)!"
@@ -258,19 +262,15 @@
     {
       "hora": "11:49:44",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "11:48:34",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6795,
-      "deaths": 4641,
+      "kills": 6797,
+      "deaths": 4644,
       "bandeiras": 600,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -283,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2973,
-      "deaths": 1445,
+      "kills": 2979,
+      "deaths": 1447,
       "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -339,10 +339,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1058,
-      "deaths": 597,
+      "kills": 1060,
+      "deaths": 600,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1940,9 +1940,9 @@
     {
       "nick": "BADS",
       "kills": 54,
-      "deaths": 108,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "deaths": 110,
+      "bandeiras": 15,
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5773,10 +5773,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 525,
-      "deaths": 316,
+      "kills": 527,
+      "deaths": 319,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5829,10 +5829,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 115,
-      "deaths": 71,
+      "kills": 121,
+      "deaths": 73,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6004,20 +6004,20 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 5,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|CAMILO",
-      "kills": 3,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SAULOTORRES",
@@ -6054,9 +6054,9 @@
     {
       "nick": "BADS",
       "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:13:09-03:00",
+      "deaths": 2,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6155,24 +6155,24 @@
       "mapa": "ac_desert3",
       "jogadores": {
         "FTB|buga": {
-          "kills": 5,
-          "deaths": 3,
+          "kills": 11,
+          "deaths": 5,
           "bandeiras": 4
         },
         "TrueHeart": {
-          "kills": 5,
-          "deaths": 8,
+          "kills": 7,
+          "deaths": 11,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 3,
-          "deaths": 3,
+          "kills": 5,
+          "deaths": 6,
           "bandeiras": 0
         },
         "BADS": {
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
+          "deaths": 2,
+          "bandeiras": 1
         }
       }
     }
