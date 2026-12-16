@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:58:12-03:00",
+  "atualizado_em": "2026-12-16T17:59:07-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,23 +26,11 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_casa",
-      "modo": "CTF",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 157,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "uk",
@@ -64,7 +52,7 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "Bot Survivor",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -76,7 +64,7 @@
           "bandeiras": 0,
           "ping": 97,
           "role": 2,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
@@ -85,14 +73,33 @@
           "kills": 3,
           "deaths": 4,
           "bandeiras": 0,
-          "ping": 131,
+          "ping": 133,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|CAMILO",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 150,
+          "role": 0,
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:59:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] FTB|CAMILO saiu da partida."
+    },
+    {
+      "hora": "17:59:07",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
     {
       "hora": "17:58:12",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_casa."
@@ -244,14 +251,6 @@
     {
       "hora": "11:35:35",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_werk."
-    },
-    {
-      "hora": "11:25:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_lotus."
-    },
-    {
-      "hora": "11:14:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
     }
   ],
   "ranking_historico": [
@@ -260,8 +259,8 @@
       "kills": 6792,
       "deaths": 4638,
       "bandeiras": 600,
-      "ultimo_visto_ts": "2026-12-16T17:58:12-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-16T17:59:07-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Mcjef",
@@ -276,7 +275,7 @@
       "kills": 2960,
       "deaths": 1435,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:58:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:59:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -348,7 +347,7 @@
       "kills": 1046,
       "deaths": 582,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T17:58:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:59:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5766,7 +5765,7 @@
       "kills": 513,
       "deaths": 301,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T17:58:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:59:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5822,7 +5821,7 @@
       "kills": 102,
       "deaths": 61,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:58:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:59:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6046,8 +6045,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:58:12-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-16T17:59:07-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Gil/Brasil",
@@ -6120,14 +6119,8 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_casa",
-      "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "uk": {
       "ip": "warden.craftyservers.com",
@@ -6150,6 +6143,11 @@
         "FTB|buga": {
           "kills": 3,
           "deaths": 4,
+          "bandeiras": 0
+        },
+        "FTB|CAMILO": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
