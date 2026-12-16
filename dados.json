@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:05:03-03:00",
+  "atualizado_em": "2026-12-16T18:06:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,32 +50,21 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "Bot Survivor",
+      "mapa": "ac_arctic2",
+      "modo": "CTF",
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 2,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 11,
-          "deaths": 10,
-          "bandeiras": 0,
-          "ping": 97,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 11,
-          "deaths": 11,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 133,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 0,
@@ -86,12 +75,27 @@
           "bandeiras": 0,
           "ping": 148,
           "role": 0,
-          "state": 5
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 97,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "18:06:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arctic2."
+    },
     {
       "hora": "17:59:07",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] FTB|CAMILO saiu da partida."
@@ -247,10 +251,6 @@
     {
       "hora": "11:38:08",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] entrou na partida."
-    },
-    {
-      "hora": "11:35:35",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_werk."
     }
   ],
   "ranking_historico": [
@@ -259,7 +259,7 @@
       "kills": 6792,
       "deaths": 4638,
       "bandeiras": 600,
-      "ultimo_visto_ts": "2026-12-16T18:05:03-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:06:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -275,7 +275,7 @@
       "kills": 2968,
       "deaths": 1442,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T18:05:03-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:06:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -331,7 +331,7 @@
       "kills": 1053,
       "deaths": 589,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T18:05:03-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:06:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5765,7 +5765,7 @@
       "kills": 520,
       "deaths": 308,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T18:05:03-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:06:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5821,7 +5821,7 @@
       "kills": 110,
       "deaths": 68,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:05:03-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:06:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6045,7 +6045,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:05:03-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:06:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6133,19 +6133,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_arctic2",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 11,
-          "deaths": 10,
-          "bandeiras": 0
-        },
         "FTB|buga": {
-          "kills": 11,
-          "deaths": 11,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
