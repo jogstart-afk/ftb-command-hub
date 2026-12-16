@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T02:00:25-03:00",
+  "atualizado_em": "2026-12-16T02:01:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,43 +14,43 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_aqueous",
-      "modo": "Team Keep the Flag",
+      "mapa": "ac_terros",
+      "modo": "CTF",
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 61,
+          "role": 2,
+          "state": 0
+        },
+        {
           "cn": 1,
           "nick": "TIBSMAN",
-          "time": "RVSF",
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 5,
-          "ping": 25,
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 23,
           "role": 0,
-          "state": 0
+          "state": 5
         },
         {
           "cn": 4,
           "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 2,
-          "bandeiras": 1,
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
           "ping": 95,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 61,
-          "role": 2,
-          "state": 1
         }
       ]
     },
@@ -92,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:01:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_terros."
+    },
     {
       "hora": "02:00:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN pontuou +2 bandeira(s)!"
@@ -247,10 +251,6 @@
     {
       "hora": "01:16:24",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Princ entrou na partida."
-    },
-    {
-      "hora": "01:15:23",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
     }
   ],
   "ranking_historico": [
@@ -283,7 +283,7 @@
       "kills": 1865,
       "deaths": 2126,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T02:00:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -411,7 +411,7 @@
       "kills": 742,
       "deaths": 400,
       "bandeiras": 134,
-      "ultimo_visto_ts": "2026-12-16T02:00:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2483,7 +2483,7 @@
       "kills": 30,
       "deaths": 99,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T02:00:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5733,7 +5733,7 @@
       "kills": 209,
       "deaths": 119,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-16T02:00:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5765,7 +5765,7 @@
       "kills": 106,
       "deaths": 163,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T02:00:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5861,7 +5861,7 @@
       "kills": 23,
       "deaths": 42,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-16T02:00:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5960,21 +5960,21 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_aqueous",
+      "mapa": "ac_terros",
       "jogadores": {
-        "TIBSMAN": {
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 5
-        },
-        "TrueHeart": {
-          "kills": 2,
-          "deaths": 2,
-          "bandeiras": 1
-        },
         "FTB|M4Tr!X": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TIBSMAN": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
