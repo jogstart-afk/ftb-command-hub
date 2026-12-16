@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:31:27-03:00",
+  "atualizado_em": "2026-12-16T10:32:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,11 +14,34 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_desert",
+      "modo": "Bot Survivor",
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 1,
+          "nick": "FTB|M4Tr!X",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 61,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 91,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -58,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:32:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "10:32:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
     {
       "hora": "06:43:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] LuckyRedP75 saiu da partida."
@@ -209,14 +240,6 @@
     {
       "hora": "03:49:34",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] jay pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:48:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "03:47:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] jay entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -249,7 +272,7 @@
       "kills": 1957,
       "deaths": 2265,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T03:24:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -329,7 +352,7 @@
       "kills": 897,
       "deaths": 465,
       "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T06:41:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5699,7 +5722,7 @@
       "kills": 364,
       "deaths": 184,
       "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T06:41:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5723,7 +5746,7 @@
       "kills": 198,
       "deaths": 302,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T03:24:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5974,8 +5997,19 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_desert",
+      "jogadores": {
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
