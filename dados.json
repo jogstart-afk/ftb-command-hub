@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:56:05-03:00",
+  "atualizado_em": "2026-12-16T17:57:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,11 +26,23 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_kazemat",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|CAMILO",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 156,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "uk",
@@ -59,8 +71,8 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 97,
           "role": 2,
@@ -70,17 +82,21 @@
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 0,
-          "deaths": 2,
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 131,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:57:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] FTB|CAMILO entrou na partida."
+    },
     {
       "hora": "17:56:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
@@ -236,10 +252,6 @@
     {
       "hora": "11:10:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_dusk."
-    },
-    {
-      "hora": "11:09:07",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -248,8 +260,8 @@
       "kills": 6792,
       "deaths": 4638,
       "bandeiras": 600,
-      "ultimo_visto_ts": "2026-12-15T16:26:58.121258-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
+      "ultimo_visto_ts": "2026-12-16T17:57:03-03:00",
+      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "FTB|Mcjef",
@@ -261,10 +273,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2957,
-      "deaths": 1433,
+      "kills": 2958,
+      "deaths": 1434,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:57:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -333,10 +345,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1044,
-      "deaths": 579,
+      "kills": 1045,
+      "deaths": 580,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:57:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5751,10 +5763,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 511,
-      "deaths": 298,
+      "kills": 512,
+      "deaths": 299,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:57:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5807,10 +5819,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 99,
-      "deaths": 59,
+      "kills": 100,
+      "deaths": 60,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:57:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6030,6 +6042,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:57:03-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "FTB|Gil/Brasil",
       "kills": 0,
       "deaths": 0,
@@ -6100,8 +6120,14 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_kazemat",
+      "jogadores": {
+        "FTB|CAMILO": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "uk": {
       "ip": "warden.craftyservers.com",
@@ -6117,13 +6143,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 2,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 1,
           "bandeiras": 0
         },
         "FTB|buga": {
-          "kills": 0,
-          "deaths": 2,
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
