@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:50:26-03:00",
+  "atualizado_em": "2026-12-16T03:51:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,21 +23,10 @@
           "cn": 0,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 3,
+          "kills": 5,
           "deaths": 3,
-          "bandeiras": 4,
+          "bandeiras": 6,
           "ping": 95,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "jay",
-          "time": "RVSF",
-          "kills": 3,
-          "deaths": 3,
-          "bandeiras": 2,
-          "ping": 138,
           "role": 0,
           "state": 0
         }
@@ -81,6 +70,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:51:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "03:51:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] jay saiu da partida."
+    },
     {
       "hora": "03:50:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
@@ -232,14 +229,6 @@
     {
       "hora": "02:16:24",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "02:15:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:15:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -349,10 +338,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 881,
+      "kills": 883,
       "deaths": 455,
-      "bandeiras": 165,
-      "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
+      "bandeiras": 167,
+      "ultimo_visto_ts": "2026-12-16T03:51:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5711,10 +5700,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 348,
+      "kills": 350,
       "deaths": 174,
-      "bandeiras": 60,
-      "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
+      "bandeiras": 62,
+      "ultimo_visto_ts": "2026-12-16T03:51:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5976,14 +5965,9 @@
       "mapa": "douze_ctf",
       "jogadores": {
         "TrueHeart": {
-          "kills": 3,
+          "kills": 5,
           "deaths": 3,
-          "bandeiras": 4
-        },
-        "jay": {
-          "kills": 3,
-          "deaths": 3,
-          "bandeiras": 2
+          "bandeiras": 6
         }
       }
     },
