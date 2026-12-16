@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:52:26-03:00",
+  "atualizado_em": "2026-12-16T10:53:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_arid",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 23,
-          "deaths": 11,
-          "bandeiras": 19,
-          "ping": 93,
+          "kills": 25,
+          "deaths": 14,
+          "bandeiras": 21,
+          "ping": 195,
           "role": 0,
           "state": 0
         },
@@ -34,23 +34,12 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 11,
-          "deaths": 22,
+          "kills": 14,
+          "deaths": 24,
           "bandeiras": 2,
           "ping": 60,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "hammad",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 619,
-          "role": 0,
-          "state": 5
         }
       ]
     },
@@ -92,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:53:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "10:53:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] hammad saiu da partida."
+    },
     {
       "hora": "10:52:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
@@ -243,14 +240,6 @@
     {
       "hora": "06:10:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "05:22:39",
-      "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux saiu da partida."
-    },
-    {
-      "hora": "05:21:26",
-      "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -280,10 +269,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1977,
-      "deaths": 2298,
+      "kills": 1980,
+      "deaths": 2300,
       "bandeiras": 124,
-      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:53:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -360,10 +349,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 933,
-      "deaths": 485,
-      "bandeiras": 191,
-      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
+      "kills": 935,
+      "deaths": 488,
+      "bandeiras": 193,
+      "ultimo_visto_ts": "2026-12-16T10:53:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5746,10 +5735,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 400,
-      "deaths": 204,
-      "bandeiras": 86,
-      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
+      "kills": 402,
+      "deaths": 207,
+      "bandeiras": 88,
+      "ultimo_visto_ts": "2026-12-16T10:53:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5762,10 +5751,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 218,
-      "deaths": 335,
+      "kills": 221,
+      "deaths": 337,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:53:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6043,19 +6032,14 @@
       "mapa": "ac_arid",
       "jogadores": {
         "TrueHeart": {
-          "kills": 23,
-          "deaths": 11,
-          "bandeiras": 19
+          "kills": 25,
+          "deaths": 14,
+          "bandeiras": 21
         },
         "FTB|M4Tr!X": {
-          "kills": 11,
-          "deaths": 22,
+          "kills": 14,
+          "deaths": 24,
           "bandeiras": 2
-        },
-        "hammad": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
         }
       }
     },
