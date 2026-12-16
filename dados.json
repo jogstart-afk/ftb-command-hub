@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:19:06-03:00",
+  "atualizado_em": "2026-12-16T17:20:07-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,14 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_snow",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 89,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:20:07",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
+    },
     {
       "hora": "17:07:50",
       "texto": "[FURIA TATICA BRASIL - [UK]] USB saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "10:52:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] hammad entrou na partida."
-    },
-    {
-      "hora": "10:51:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -241,7 +253,7 @@
       "kills": 2858,
       "deaths": 1374,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-15T00:30:14.993972-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:20:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5975,6 +5987,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|buga",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:20:07-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|Gil/Brasil",
       "kills": 0,
       "deaths": 0,
@@ -6059,8 +6079,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_snow",
+      "jogadores": {
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
