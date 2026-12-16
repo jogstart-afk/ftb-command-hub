@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:05:21-03:00",
+  "atualizado_em": "2026-12-16T01:06:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "UltraKill",
           "time": "RVSF",
-          "kills": 12,
-          "deaths": 3,
+          "kills": 21,
+          "deaths": 6,
           "bandeiras": 0,
-          "ping": 84,
+          "ping": 86,
           "role": 0,
           "state": 0
         },
@@ -34,23 +34,12 @@
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 9,
+          "kills": 7,
+          "deaths": 17,
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "HeadBuster",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 3,
-          "bandeiras": 0,
-          "ping": 279,
-          "role": 0,
-          "state": 1
         }
       ]
     },
@@ -69,12 +58,12 @@
           "cn": 1,
           "nick": "phiexe",
           "time": "CLA",
-          "kills": 6,
-          "deaths": 6,
-          "bandeiras": 2,
-          "ping": 91,
+          "kills": 7,
+          "deaths": 7,
+          "bandeiras": 6,
+          "ping": 88,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -104,6 +93,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:06:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] HeadBuster saiu da partida."
+    },
+    {
+      "hora": "01:06:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +4 bandeira(s)!"
+    },
     {
       "hora": "01:05:21",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +2 bandeira(s)!"
@@ -255,14 +252,6 @@
     {
       "hora": "00:26:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:26:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Republica pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:25:20",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -292,10 +281,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1811,
-      "deaths": 2026,
+      "kills": 1815,
+      "deaths": 2034,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:06:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1403,6 +1392,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "UltraKill",
+      "kills": 95,
+      "deaths": 62,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T01:06:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "femboy",
       "kills": 94,
       "deaths": 108,
@@ -1489,14 +1486,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "UltraKill",
-      "kills": 86,
-      "deaths": 59,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "aquious",
@@ -3603,6 +3592,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "phiexe",
+      "kills": 7,
+      "deaths": 7,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T01:06:27-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "hangee",
       "kills": 7,
       "deaths": 6,
@@ -3745,14 +3742,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "phiexe",
-      "kills": 6,
-      "deaths": 6,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "bb77",
@@ -5774,10 +5763,18 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 52,
-      "deaths": 63,
+      "kills": 56,
+      "deaths": 71,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:06:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "UltraKill",
+      "kills": 39,
+      "deaths": 15,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T01:06:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5786,14 +5783,6 @@
       "deaths": 44,
       "bandeiras": 8,
       "ultimo_visto_ts": "2026-12-16T00:27:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "UltraKill",
-      "kills": 30,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5854,10 +5843,10 @@
     },
     {
       "nick": "phiexe",
-      "kills": 6,
-      "deaths": 6,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
+      "kills": 7,
+      "deaths": 7,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T01:06:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5919,18 +5908,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "UltraKill": {
-          "kills": 12,
-          "deaths": 3,
+          "kills": 21,
+          "deaths": 6,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 3,
-          "deaths": 9,
-          "bandeiras": 0
-        },
-        "HeadBuster": {
-          "kills": 0,
-          "deaths": 3,
+          "kills": 7,
+          "deaths": 17,
           "bandeiras": 0
         }
       }
@@ -5942,9 +5926,9 @@
       "mapa": "ac_mines",
       "jogadores": {
         "phiexe": {
-          "kills": 6,
-          "deaths": 6,
-          "bandeiras": 2
+          "kills": 7,
+          "deaths": 7,
+          "bandeiras": 6
         }
       }
     },
