@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:53:22-03:00",
+  "atualizado_em": "2026-12-16T01:54:21-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -58,21 +58,10 @@
           "cn": 1,
           "nick": "phiexe",
           "time": "CLA",
-          "kills": 6,
+          "kills": 9,
           "deaths": 10,
-          "bandeiras": 3,
-          "ping": 86,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "TIBSMAN",
-          "time": "RVSF",
-          "kills": 5,
-          "deaths": 6,
-          "bandeiras": 3,
-          "ping": 24,
+          "bandeiras": 9,
+          "ping": 89,
           "role": 0,
           "state": 0
         },
@@ -80,10 +69,21 @@
           "cn": 0,
           "nick": "mega-mix",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 8,
+          "kills": 5,
+          "deaths": 12,
           "bandeiras": 4,
-          "ping": 91,
+          "ping": 95,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "TIBSMAN",
+          "time": "RVSF",
+          "kills": 5,
+          "deaths": 9,
+          "bandeiras": 3,
+          "ping": 25,
           "role": 0,
           "state": 0
         }
@@ -115,6 +115,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:54:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +6 bandeira(s)!"
+    },
     {
       "hora": "01:53:22",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] TIBSMAN pontuou +1 bandeira(s)!"
@@ -270,10 +274,6 @@
     {
       "hora": "01:06:27",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "01:05:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -306,7 +306,7 @@
       "kills": 1865,
       "deaths": 2125,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -434,7 +434,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1598,6 +1598,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "phiexe",
+      "kills": 76,
+      "deaths": 57,
+      "bandeiras": 23,
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "matageys",
       "kills": 76,
       "deaths": 143,
@@ -1628,14 +1636,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "phiexe",
-      "kills": 73,
-      "deaths": 57,
-      "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "deleon",
@@ -2648,9 +2648,9 @@
     {
       "nick": "TIBSMAN",
       "kills": 27,
-      "deaths": 89,
+      "deaths": 92,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -3862,6 +3862,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "mega-mix",
+      "kills": 5,
+      "deaths": 10,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "pichash",
       "kills": 5,
       "deaths": 2,
@@ -4316,14 +4324,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "mega-mix",
-      "kills": 3,
-      "deaths": 6,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "Kafir",
@@ -5756,7 +5756,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5788,7 +5788,7 @@
       "kills": 106,
       "deaths": 162,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5809,10 +5809,10 @@
     },
     {
       "nick": "phiexe",
-      "kills": 73,
+      "kills": 76,
       "deaths": 57,
-      "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "bandeiras": 23,
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5882,9 +5882,9 @@
     {
       "nick": "TIBSMAN",
       "kills": 20,
-      "deaths": 32,
+      "deaths": 35,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5912,6 +5912,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "mega-mix",
+      "kills": 5,
+      "deaths": 10,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-16T01:54:21-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -5926,14 +5934,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:10:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "mega-mix",
-      "kills": 3,
-      "deaths": 6,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-16T01:53:22-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "SAULOTORRES",
@@ -6004,19 +6004,19 @@
       "mapa": "ac_origin",
       "jogadores": {
         "phiexe": {
-          "kills": 6,
+          "kills": 9,
           "deaths": 10,
-          "bandeiras": 3
+          "bandeiras": 9
+        },
+        "mega-mix": {
+          "kills": 5,
+          "deaths": 12,
+          "bandeiras": 4
         },
         "TIBSMAN": {
           "kills": 5,
-          "deaths": 6,
+          "deaths": 9,
           "bandeiras": 3
-        },
-        "mega-mix": {
-          "kills": 3,
-          "deaths": 8,
-          "bandeiras": 4
         }
       }
     },
