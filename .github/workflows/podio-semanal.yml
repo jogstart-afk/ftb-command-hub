@@ -107,9 +107,12 @@ jobs:
           // Lê o período exibido na página (ex.: "13/12 a 19/12") para montar a legenda
           const bodyText = await page.locator('body').innerText();
           const periodo = bodyText.match(/(\d{2}\/\d{2})\s*a\s*(\d{2}\/\d{2})/);
-          const legenda = periodo
-            ? `🏆 **Vencedores da semana ${periodo[1]} a ${periodo[2]}**`
-            : '🏆 **Vencedores da semana**';
+          const datas = periodo ? ` (${periodo[1]} a ${periodo[2]})` : '';
+          const dates = periodo ? ` (${periodo[1]} to ${periodo[2]})` : '';
+          const mensagem =
+            `🏆 **Vencedores da semana${datas} | Weekly winners${dates}**\n\n` +
+            `🇧🇷 Parabéns aos campeões da semana! Foi uma disputa incrível, nos vemos na próxima! 🔥\n` +
+            `🇺🇸 Congratulations to this week's winners! Great competition, see you next week! 🔥`;
 
           await browser.close();
 
@@ -121,7 +124,7 @@ jobs:
           const payload = {
             username: WEBHOOK_NAME || 'FTB Vencedores',
             ...(WEBHOOK_AVATAR ? { avatar_url: WEBHOOK_AVATAR } : {}),
-            content: `${legenda}\nParabéns aos campeões! Ranking completo no site: ${SITE_URL}`,
+            content: mensagem,
             embeds: [{ color: 0xf5c518, image: { url: 'attachment://podio.png' } }],
             allowed_mentions: { parse: [] },
           };
