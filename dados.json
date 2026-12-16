@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:41:26-03:00",
+  "atualizado_em": "2026-12-16T06:42:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,37 +16,15 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "UltraKill",
-          "time": "RVSF",
-          "kills": 10,
-          "deaths": 6,
-          "bandeiras": 0,
-          "ping": 96,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 8,
-          "deaths": 4,
-          "bandeiras": 0,
-          "ping": 93,
-          "role": 0,
-          "state": 1
-        },
         {
           "cn": 3,
           "nick": "LuckyRedP75",
           "time": "CLA",
           "kills": 1,
-          "deaths": 4,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 116,
           "role": 0,
@@ -92,6 +70,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "06:42:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] UltraKill saiu da partida."
+    },
+    {
+      "hora": "06:42:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "06:41:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] LuckyRedP75 entrou na partida."
@@ -243,14 +229,6 @@
     {
       "hora": "03:41:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "03:40:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "03:37:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -4343,14 +4321,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "LuckyRedP75",
-      "kills": 3,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T06:41:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "$MARVEL$_HULK",
       "kills": 3,
       "deaths": 5,
@@ -4373,6 +4343,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "LuckyRedP75",
+      "kills": 3,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "mat",
@@ -5969,14 +5947,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "LuckyRedP75",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T06:41:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "openGL",
       "kills": 0,
       "deaths": 0,
@@ -5999,6 +5969,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:54:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "LuckyRedP75",
+      "kills": 0,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     }
   ],
   "vencedores_semanais": [],
@@ -6010,19 +5988,9 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "UltraKill": {
-          "kills": 10,
-          "deaths": 6,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 8,
-          "deaths": 4,
-          "bandeiras": 0
-        },
         "LuckyRedP75": {
           "kills": 1,
-          "deaths": 4,
+          "deaths": 7,
           "bandeiras": 0
         }
       }
