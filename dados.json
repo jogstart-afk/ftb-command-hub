@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:18:32-03:00",
+  "atualizado_em": "2026-12-16T06:19:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,9 +16,20 @@
       "status": "online",
       "mapa": "ac_complex",
       "modo": "DM",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "kalilinux",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 246,
+          "role": 0,
+          "state": 5
+        },
         {
           "cn": 0,
           "nick": "TrueHeart",
@@ -70,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "06:19:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] kalilinux entrou na partida."
+    },
     {
       "hora": "06:10:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
@@ -225,10 +240,6 @@
     {
       "hora": "02:53:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:48:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -341,7 +352,7 @@
       "kills": 889,
       "deaths": 461,
       "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T06:18:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:19:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5197,8 +5208,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T05:21:26-03:00",
-      "ultimo_visto_srv": "[UK]"
+      "ultimo_visto_ts": "2026-12-16T06:19:28-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "kidchob",
@@ -5711,7 +5722,7 @@
       "kills": 356,
       "deaths": 180,
       "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T06:18:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:19:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5943,8 +5954,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T05:21:26-03:00",
-      "ultimo_visto_srv": "[UK]"
+      "ultimo_visto_ts": "2026-12-16T06:19:28-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "openGL",
@@ -5980,6 +5991,11 @@
       "status": "online",
       "mapa": "ac_complex",
       "jogadores": {
+        "kalilinux": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
