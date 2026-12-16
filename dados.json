@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:34:28-03:00",
+  "atualizado_em": "2026-12-16T01:35:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -49,30 +49,30 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_lotus",
+      "mapa": "ac_arid",
       "modo": "CTF",
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "phiexe",
-          "time": "CLA",
-          "kills": 22,
-          "deaths": 9,
-          "bandeiras": 3,
-          "ping": 93,
+          "cn": 2,
+          "nick": "hanzzy",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 105,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 2,
-          "nick": "hanzzy",
-          "time": "RVSF",
-          "kills": 5,
-          "deaths": 10,
+          "cn": 1,
+          "nick": "phiexe",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 105,
+          "ping": 91,
           "role": 0,
           "state": 0
         }
@@ -104,6 +104,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:35:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_arid."
+    },
     {
       "hora": "01:27:26",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +1 bandeira(s)!"
@@ -259,10 +263,6 @@
     {
       "hora": "00:43:20",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] UltraKill saiu da partida."
-    },
-    {
-      "hora": "00:42:23",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Zorin_$uks pontuou +3 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -295,7 +295,7 @@
       "kills": 1865,
       "deaths": 2125,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -423,7 +423,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2223,7 +2223,7 @@
       "kills": 40,
       "deaths": 26,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -3151,7 +3151,7 @@
       "kills": 15,
       "deaths": 23,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5737,7 +5737,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5769,7 +5769,7 @@
       "kills": 106,
       "deaths": 162,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5809,7 +5809,7 @@
       "kills": 40,
       "deaths": 26,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5865,7 +5865,7 @@
       "kills": 15,
       "deaths": 23,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:34:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:35:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5966,16 +5966,16 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_lotus",
+      "mapa": "ac_arid",
       "jogadores": {
-        "phiexe": {
-          "kills": 22,
-          "deaths": 9,
-          "bandeiras": 3
-        },
         "hanzzy": {
-          "kills": 5,
-          "deaths": 10,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "phiexe": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
