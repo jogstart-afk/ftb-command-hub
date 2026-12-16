@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:56:08-03:00",
+  "atualizado_em": "2026-12-16T18:57:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,10 +13,10 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
-      "jogadores_online": 0,
+      "modo": "TDM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": []
     },
@@ -25,9 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -58,6 +58,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:57:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "18:57:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
+    },
     {
       "hora": "18:53:07",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
@@ -208,14 +216,6 @@
     },
     {
       "hora": "18:21:11",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "18:19:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "18:18:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
     }
   ],
@@ -6109,14 +6109,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
