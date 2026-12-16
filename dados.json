@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:39:29-03:00",
+  "atualizado_em": "2026-12-16T06:40:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,30 +14,30 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_africa",
+      "mapa": "ac_douze",
       "modo": "DM",
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "UltraKill",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 0,
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 89,
+          "ping": 93,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
+          "cn": 1,
+          "nick": "UltraKill",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 95,
           "role": 0,
           "state": 0
         }
@@ -81,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "06:40:29",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
+    },
     {
       "hora": "06:37:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] UltraKill entrou na partida."
@@ -236,10 +240,6 @@
     {
       "hora": "03:26:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para douze_ctf."
-    },
-    {
-      "hora": "03:25:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -349,10 +349,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 889,
-      "deaths": 462,
+      "kills": 891,
+      "deaths": 463,
       "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T06:39:29-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:40:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -846,9 +846,9 @@
     {
       "nick": "UltraKill",
       "kills": 221,
-      "deaths": 106,
+      "deaths": 108,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T06:39:29-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:40:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5719,10 +5719,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 356,
-      "deaths": 181,
+      "kills": 358,
+      "deaths": 182,
       "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T06:39:29-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:40:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5760,9 +5760,9 @@
     {
       "nick": "UltraKill",
       "kills": 165,
-      "deaths": 59,
+      "deaths": 61,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T06:39:29-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:40:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5989,16 +5989,16 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_africa",
+      "mapa": "ac_douze",
       "jogadores": {
-        "UltraKill": {
-          "kills": 4,
-          "deaths": 0,
+        "TrueHeart": {
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 1,
+        "UltraKill": {
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
