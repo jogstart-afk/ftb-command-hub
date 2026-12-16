@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:47:06-03:00",
+  "atualizado_em": "2026-12-16T18:48:13-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,9 +13,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -25,9 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -50,48 +50,34 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_dusk",
-      "modo": "Bot One Shot, One Kill",
-      "jogadores_online": 3,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "UltraKill",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 1,
-          "bandeiras": 6,
-          "ping": 89,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 98,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 1,
-          "nick": "RAJPUT",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 284,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "18:48:13",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "18:48:13",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "18:48:13",
+      "texto": "[FURIA TATICA BRASIL - [BR]] UltraKill saiu da partida."
+    },
+    {
+      "hora": "18:48:13",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart saiu da partida."
+    },
+    {
+      "hora": "18:48:13",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RAJPUT saiu da partida."
+    },
     {
       "hora": "18:47:06",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
@@ -231,26 +217,6 @@
     {
       "hora": "18:15:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] BADS saiu da partida."
-    },
-    {
-      "hora": "18:14:11",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BADS pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "18:13:09",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "18:13:09",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BADS entrou na partida."
-    },
-    {
-      "hora": "18:12:09",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "18:11:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert3."
     }
   ],
   "ranking_historico": [
@@ -6135,14 +6101,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
@@ -6157,24 +6123,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_dusk",
-      "jogadores": {
-        "UltraKill": {
-          "kills": 2,
-          "deaths": 1,
-          "bandeiras": 6
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "RAJPUT": {
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
