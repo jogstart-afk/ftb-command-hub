@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:44:06-03:00",
+  "atualizado_em": "2026-12-16T18:45:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -25,9 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -59,8 +59,8 @@
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 44,
-          "deaths": 32,
+          "kills": 45,
+          "deaths": 33,
           "bandeiras": 3,
           "ping": 134,
           "role": 2,
@@ -70,8 +70,8 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 32,
-          "deaths": 43,
+          "kills": 33,
+          "deaths": 44,
           "bandeiras": 7,
           "ping": 97,
           "role": 0,
@@ -84,7 +84,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 82,
+          "ping": 83,
           "role": 0,
           "state": 5
         }
@@ -92,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:45:04",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
     {
       "hora": "18:44:06",
       "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart pontuou +1 bandeira(s)!"
@@ -247,10 +251,6 @@
     {
       "hora": "17:45:04",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert."
-    },
-    {
-      "hora": "17:41:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kishor saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -272,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3050,
-      "deaths": 1490,
+      "kills": 3051,
+      "deaths": 1491,
       "bandeiras": 83,
-      "ultimo_visto_ts": "2026-12-16T18:44:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -328,10 +328,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1102,
-      "deaths": 668,
+      "kills": 1103,
+      "deaths": 669,
       "bandeiras": 214,
-      "ultimo_visto_ts": "2026-12-16T18:44:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -835,7 +835,7 @@
       "kills": 229,
       "deaths": 112,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T18:44:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5770,10 +5770,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 569,
-      "deaths": 387,
+      "kills": 570,
+      "deaths": 388,
       "bandeiras": 109,
-      "ultimo_visto_ts": "2026-12-16T18:44:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5802,10 +5802,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 192,
-      "deaths": 116,
+      "kills": 193,
+      "deaths": 117,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-16T18:44:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5821,7 +5821,7 @@
       "kills": 173,
       "deaths": 65,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:44:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:45:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6142,7 +6142,7 @@
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
@@ -6160,13 +6160,13 @@
       "mapa": "ac_favela",
       "jogadores": {
         "FTB|buga": {
-          "kills": 44,
-          "deaths": 32,
+          "kills": 45,
+          "deaths": 33,
           "bandeiras": 3
         },
         "TrueHeart": {
-          "kills": 32,
-          "deaths": 43,
+          "kills": 33,
+          "deaths": 44,
           "bandeiras": 7
         },
         "UltraKill": {
