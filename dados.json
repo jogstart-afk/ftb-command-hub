@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:42:12-03:00",
+  "atualizado_em": "2026-12-16T18:42:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,15 +52,15 @@
       "status": "online",
       "mapa": "ac_favela",
       "modo": "CTF",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 38,
-          "deaths": 28,
+          "kills": 39,
+          "deaths": 29,
           "bandeiras": 3,
           "ping": 134,
           "role": 2,
@@ -70,17 +70,32 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 28,
-          "deaths": 37,
+          "kills": 29,
+          "deaths": 38,
           "bandeiras": 5,
           "ping": 97,
           "role": 0,
           "state": 1
+        },
+        {
+          "cn": 0,
+          "nick": "UltraKill",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 86,
+          "role": 0,
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "18:42:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] UltraKill entrou na partida."
+    },
     {
       "hora": "18:42:12",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
@@ -236,10 +251,6 @@
     {
       "hora": "17:34:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
-    },
-    {
-      "hora": "17:34:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -261,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3044,
-      "deaths": 1486,
+      "kills": 3045,
+      "deaths": 1487,
       "bandeiras": 83,
-      "ultimo_visto_ts": "2026-12-16T18:42:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -317,10 +328,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1098,
-      "deaths": 662,
+      "kills": 1099,
+      "deaths": 663,
       "bandeiras": 212,
-      "ultimo_visto_ts": "2026-12-16T18:42:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -824,8 +835,8 @@
       "kills": 229,
       "deaths": 112,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T06:41:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "cabbie",
@@ -5751,10 +5762,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 565,
-      "deaths": 381,
+      "kills": 566,
+      "deaths": 382,
       "bandeiras": 107,
-      "ultimo_visto_ts": "2026-12-16T18:42:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5783,10 +5794,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 186,
-      "deaths": 112,
+      "kills": 187,
+      "deaths": 113,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-16T18:42:12-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5802,8 +5813,8 @@
       "kills": 173,
       "deaths": 65,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T06:41:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-16T18:42:32-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Fcz",
@@ -6133,14 +6144,19 @@
       "mapa": "ac_favela",
       "jogadores": {
         "FTB|buga": {
-          "kills": 38,
-          "deaths": 28,
+          "kills": 39,
+          "deaths": 29,
           "bandeiras": 3
         },
         "TrueHeart": {
-          "kills": 28,
-          "deaths": 37,
+          "kills": 29,
+          "deaths": 38,
           "bandeiras": 5
+        },
+        "UltraKill": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       }
     }
