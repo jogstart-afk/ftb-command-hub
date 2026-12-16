@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T12:44:06-03:00",
+  "atualizado_em": "2026-12-16T12:46:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -38,34 +38,11 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_industrial",
-      "modo": "DM",
-      "jogadores_online": 2,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 1,
-          "nick": "MoriVictima",
-          "time": "CLA",
-          "kills": 10,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 34,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "Legendars1",
-          "time": "RVSF",
-          "kills": 2,
-          "deaths": 10,
-          "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "br",
@@ -81,6 +58,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:46:29",
+      "texto": "[FURIA TATICA BRASIL - [UK]] MoriVictima saiu da partida."
+    },
+    {
+      "hora": "12:46:29",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Legendars1 saiu da partida."
+    },
     {
       "hora": "12:40:08",
       "texto": "[FURIA TATICA BRASIL - [UK]] MoriVictima entrou na partida."
@@ -231,14 +216,6 @@
     },
     {
       "hora": "10:49:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "10:49:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "10:48:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
     }
   ],
@@ -6067,19 +6044,8 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_industrial",
-      "jogadores": {
-        "MoriVictima": {
-          "kills": 10,
-          "deaths": 2,
-          "bandeiras": 0
-        },
-        "Legendars1": {
-          "kills": 2,
-          "deaths": 10,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "br": {
       "ip": "84.75.130.143",
