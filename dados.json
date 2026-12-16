@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:45:27-03:00",
+  "atualizado_em": "2026-12-16T10:46:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,16 +16,16 @@
       "status": "online",
       "mapa": "ac_arid",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 7,
-          "deaths": 3,
-          "bandeiras": 3,
+          "kills": 11,
+          "deaths": 5,
+          "bandeiras": 6,
           "ping": 92,
           "role": 0,
           "state": 0
@@ -34,10 +34,21 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 7,
+          "kills": 4,
+          "deaths": 12,
           "bandeiras": 0,
           "ping": 60,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "MoriVictima",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 103,
           "role": 0,
           "state": 0
         }
@@ -81,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:46:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
+    },
+    {
+      "hora": "10:46:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] MoriVictima entrou na partida."
+    },
     {
       "hora": "10:45:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
@@ -232,14 +251,6 @@
     {
       "hora": "03:52:28",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:51:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "03:51:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] jay saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -269,10 +280,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1969,
-      "deaths": 2283,
+      "kills": 1970,
+      "deaths": 2288,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T10:45:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -349,10 +360,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 917,
-      "deaths": 477,
-      "bandeiras": 175,
-      "ultimo_visto_ts": "2026-12-16T10:45:27-03:00",
+      "kills": 921,
+      "deaths": 479,
+      "bandeiras": 178,
+      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5228,6 +5239,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "MoriVictima",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Muzamil",
       "kills": 0,
       "deaths": 0,
@@ -5719,10 +5738,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 384,
-      "deaths": 196,
-      "bandeiras": 70,
-      "ultimo_visto_ts": "2026-12-16T10:45:27-03:00",
+      "kills": 388,
+      "deaths": 198,
+      "bandeiras": 73,
+      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5743,10 +5762,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 210,
-      "deaths": 320,
+      "kills": 211,
+      "deaths": 325,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T10:45:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5958,6 +5977,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "MoriVictima",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "openGL",
       "kills": 0,
       "deaths": 0,
@@ -6000,13 +6027,18 @@
       "mapa": "ac_arid",
       "jogadores": {
         "TrueHeart": {
-          "kills": 7,
-          "deaths": 3,
-          "bandeiras": 3
+          "kills": 11,
+          "deaths": 5,
+          "bandeiras": 6
         },
         "FTB|M4Tr!X": {
+          "kills": 4,
+          "deaths": 12,
+          "bandeiras": 0
+        },
+        "MoriVictima": {
           "kills": 3,
-          "deaths": 7,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
