@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:58:26-03:00",
+  "atualizado_em": "2026-12-16T01:59:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,21 +23,10 @@
           "cn": 1,
           "nick": "TIBSMAN",
           "time": "RVSF",
-          "kills": 1,
+          "kills": 2,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 26,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 95,
+          "bandeiras": 3,
+          "ping": 24,
           "role": 0,
           "state": 0
         },
@@ -49,6 +38,17 @@
           "deaths": 1,
           "bandeiras": 0,
           "ping": 61,
+          "role": 2,
+          "state": 1
+        },
+        {
+          "cn": 4,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 95,
           "role": 0,
           "state": 1
         }
@@ -92,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:59:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN pontuou +3 bandeira(s)!"
+    },
     {
       "hora": "01:58:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN entrou na partida."
@@ -247,10 +251,6 @@
     {
       "hora": "01:14:23",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] hanzzy entrou na partida."
-    },
-    {
-      "hora": "01:13:24",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -283,7 +283,7 @@
       "kills": 1865,
       "deaths": 2126,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:59:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -409,9 +409,9 @@
     {
       "nick": "TrueHeart",
       "kills": 740,
-      "deaths": 398,
+      "deaths": 399,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:59:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2503,6 +2503,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TIBSMAN",
+      "kills": 29,
+      "deaths": 97,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-16T01:59:25-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "AliBaba",
       "kills": 29,
       "deaths": 37,
@@ -2557,14 +2565,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TIBSMAN",
-      "kills": 28,
-      "deaths": 97,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "forge",
@@ -5731,9 +5731,9 @@
     {
       "nick": "TrueHeart",
       "kills": 207,
-      "deaths": 117,
+      "deaths": 118,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:59:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5765,7 +5765,7 @@
       "kills": 106,
       "deaths": 163,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:59:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5858,10 +5858,10 @@
     },
     {
       "nick": "TIBSMAN",
-      "kills": 21,
+      "kills": 22,
       "deaths": 40,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "bandeiras": 9,
+      "ultimo_visto_ts": "2026-12-16T01:59:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5963,16 +5963,16 @@
       "mapa": "ac_aqueous",
       "jogadores": {
         "TIBSMAN": {
-          "kills": 1,
+          "kills": 2,
           "deaths": 0,
+          "bandeiras": 3
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         },
         "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0
