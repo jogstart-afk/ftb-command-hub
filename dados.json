@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T22:58:27-03:00",
+  "atualizado_em": "2026-12-15T23:11:38-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -18,7 +18,63 @@
       "modo": "CTF",
       "jogadores_online": 5,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 1,
+          "nick": "FTB|Fcz",
+          "time": "RVSF",
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 141,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 4,
+          "nick": "FTB|Gil/Brasil",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 132,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 2,
+          "nick": "openGL",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 127,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 60,
+          "role": 2,
+          "state": 1
+        },
+        {
+          "cn": 5,
+          "nick": "CHUBBY",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 71,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -38,9 +94,9 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_arctic2",
-      "modo": "Team Keep the Flag",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
     },
@@ -58,6 +114,26 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:11:38",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz entrou na partida."
+    },
+    {
+      "hora": "23:11:38",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Gil/Brasil entrou na partida."
+    },
+    {
+      "hora": "23:11:38",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] openGL entrou na partida."
+    },
+    {
+      "hora": "23:11:38",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "23:11:38",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] CHUBBY entrou na partida."
+    },
     {
       "hora": "22:58:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert3."
@@ -226,31 +302,6 @@
       "hora": "13:12:18",
       "tipo": "frag",
       "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 7)."
-    },
-    {
-      "hora": "13:12:18",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:12:18",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 11)."
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch entrou na partida."
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +3 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -283,8 +334,8 @@
       "kills": 1759,
       "deaths": 1963,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-15T04:20:15.718818-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|TATU",
@@ -299,8 +350,8 @@
       "kills": 1370,
       "deaths": 1521,
       "bandeiras": 127,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|Scda",
@@ -555,8 +606,8 @@
       "kills": 471,
       "deaths": 444,
       "bandeiras": 20,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "unarmedd",
@@ -715,8 +766,8 @@
       "kills": 306,
       "deaths": 261,
       "bandeiras": 2,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "h@ze",
@@ -2411,8 +2462,8 @@
       "kills": 32,
       "deaths": 21,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T23:09:50.166255-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "NoPinkNoFloyd",
@@ -5631,7 +5682,48 @@
       "ultimo_visto_srv": ""
     }
   ],
-  "ranking_semanal": [],
+  "ranking_semanal": [
+    {
+      "nick": "CHUBBY",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "FTB|Fcz",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "FTB|Gil/Brasil",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "FTB|M4Tr!X",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "openGL",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-15T23:11:38-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    }
+  ],
   "vencedores_semanais": [],
   "imports_processados": [],
   "ultimo_snapshot": {
@@ -5640,7 +5732,33 @@
       "porta": 30557,
       "status": "online",
       "mapa": "ac_desert3",
-      "jogadores": {}
+      "jogadores": {
+        "FTB|Fcz": {
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "FTB|Gil/Brasil": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "openGL": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "CHUBBY": {
+          "kills": 0,
+          "deaths": 2,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
@@ -5653,7 +5771,7 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_arctic2",
+      "mapa": "-",
       "jogadores": {}
     },
     "br": {
