@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:43:29-03:00",
+  "atualizado_em": "2026-12-16T10:44:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -20,24 +20,24 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "FTB|M4Tr!X",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 60,
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 1,
+          "ping": 92,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
+          "cn": 1,
+          "nick": "FTB|M4Tr!X",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 92,
+          "ping": 60,
           "role": 0,
           "state": 0
         }
@@ -81,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:44:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "10:43:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_arid."
@@ -236,10 +240,6 @@
     {
       "hora": "03:50:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:50:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] jay pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -269,10 +269,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1966,
-      "deaths": 2276,
+      "kills": 1968,
+      "deaths": 2279,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T10:43:29-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:44:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -349,10 +349,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 910,
-      "deaths": 474,
-      "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T10:43:29-03:00",
+      "kills": 913,
+      "deaths": 476,
+      "bandeiras": 173,
+      "ultimo_visto_ts": "2026-12-16T10:44:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5719,10 +5719,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 377,
-      "deaths": 193,
-      "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T10:43:29-03:00",
+      "kills": 380,
+      "deaths": 195,
+      "bandeiras": 68,
+      "ultimo_visto_ts": "2026-12-16T10:44:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5743,10 +5743,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 207,
-      "deaths": 313,
+      "kills": 209,
+      "deaths": 316,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T10:43:29-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:44:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5999,14 +5999,14 @@
       "status": "online",
       "mapa": "ac_arid",
       "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 1
+        },
+        "FTB|M4Tr!X": {
+          "kills": 2,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
