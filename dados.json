@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T02:01:25-03:00",
+  "atualizado_em": "2026-12-16T02:02:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -20,33 +20,33 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 61,
-          "role": 2,
-          "state": 0
-        },
-        {
           "cn": 1,
           "nick": "TIBSMAN",
-          "time": "SPECTATOR",
+          "time": "CLA",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
           "ping": 23,
           "role": 0,
-          "state": 5
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 61,
+          "role": 2,
+          "state": 1
         },
         {
           "cn": 4,
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 95,
           "role": 0,
@@ -281,9 +281,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1865,
-      "deaths": 2126,
+      "deaths": 2127,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:02:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -409,9 +409,9 @@
     {
       "nick": "TrueHeart",
       "kills": 742,
-      "deaths": 400,
+      "deaths": 401,
       "bandeiras": 134,
-      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:02:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2483,7 +2483,7 @@
       "kills": 30,
       "deaths": 99,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:02:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5731,9 +5731,9 @@
     {
       "nick": "TrueHeart",
       "kills": 209,
-      "deaths": 119,
+      "deaths": 120,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:02:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5763,9 +5763,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 106,
-      "deaths": 163,
+      "deaths": 164,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:02:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5861,7 +5861,7 @@
       "kills": 23,
       "deaths": 42,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-16T02:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:02:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5962,19 +5962,19 @@
       "status": "online",
       "mapa": "ac_terros",
       "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "TIBSMAN": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
         "TrueHeart": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
