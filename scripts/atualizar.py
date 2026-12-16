@@ -160,6 +160,21 @@ def limpar_nick(nick: str) -> str:
     return RENOMEAR_NICKS.get(limpo.lower(), limpo)
 
 
+def calcular_semana_br(dt: datetime) -> dict:
+    """Calcula a janela semanal de Domingo 00:00:00 até Sábado 23:59:59 (BRT)."""
+    dias_desde_domingo = (dt.weekday() + 1) % 7
+    inicio = (dt - timedelta(days=dias_desde_domingo)).replace(
+        hour=0, minute=0, second=0, microsecond=0
+    )
+    fim = inicio + timedelta(days=6, hours=23, minutes=59, seconds=59)
+    return {
+        "id": inicio.strftime("%Y-%m-%d"),
+        "inicio_iso": inicio.isoformat(timespec="seconds"),
+        "fim_iso": fim.isoformat(timespec="seconds"),
+        "periodo": f"{inicio.strftime('%d/%m/%Y')} (Dom 00:00) a {fim.strftime('%d/%m/%Y')} (Sáb 23:59)",
+    }
+
+
 def consultar_info_basica(sock: socket.socket, addr: tuple) -> dict | None:
     sock.sendto(b"\x01", addr)
     data, _ = sock.recvfrom(4096)
@@ -185,7 +200,6 @@ def consultar_info_basica(sock: socket.socket, addr: tuple) -> dict | None:
 
 
 def consultar_jogadores_extinfo(sock: socket.socket, addr: tuple) -> list[dict]:
-    # EXT_PLAYERSTATS (-1) com cn = -1 retorna todos os jogadores
     sock.sendto(b"\x00\x01\xff\xff", addr)
     jogadores_por_cn = {}
 
@@ -205,10 +219,10 @@ def consultar_jogadores_extinfo(sock: socket.socket, addr: tuple) -> list[dict]:
             if err != 0:
                 break
             resp_tipo = p.getint()
-            if resp_tipo == -10:  # EXT_PLAYERSTATS_RESP_IDS
+            if resp_tipo == -10:
                 while p.restante() > 0:
                     p.getint()
-            elif resp_tipo == -11:  # EXT_PLAYERSTATS_RESP_STATS
+            elif resp_tipo == -11:
                 cn = p.getint()
                 ping = p.getint()
                 nome = limpar_nick(p.getstring())
@@ -298,14 +312,18 @@ def consultar_servidor(cfg: dict) -> dict:
 
 
 def carregar_dados_anteriores() -> dict:
+    padrao = {
+        "servidores": [],
+        "eventos": [],
+        "ranking_historico": [],
+        "ranking_semanal": [],
+        "semana_atual": None,
+        "vencedores_semanais": [],
+        "imports_processados": [],
+        "ultimo_snapshot": {},
+    }
     if not os.path.exists(ARQUIVO_DADOS):
-        return {
-            "servidores": [],
-            "eventos": [],
-            "ranking_historico": [],
-            "imports_processados": [],
-            "ultimo_snapshot": {},
-        }
+        return padrao
     try:
         with open(ARQUIVO_DADOS, "r", encoding="utf-8") as f:
             dados = json.load(f)
@@ -313,16 +331,10 @@ def carregar_dados_anteriores() -> dict:
                 return dados
     except Exception:
         pass
-    return {
-        "servidores": [],
-        "eventos": [],
-        "ranking_historico": [],
-        "imports_processados": [],
-        "ultimo_snapshot": {},
-    }
+    return padrao
 
 
-def normalizar_historico(lista_raw: list) -> dict[str, dict]:
+def normalizar_lista_ranking(lista_raw: list) -> dict[str, dict]:
     mapa: dict[str, dict] = {}
     for item in lista_raw or []:
         nick = limpar_nick(item.get("nick", ""))
@@ -350,6 +362,13 @@ def normalizar_historico(lista_raw: list) -> dict[str, dict]:
             if srv:
                 reg["ultimo_visto_srv"] = srv
     return mapa
+
+
+def ordenar_ranking(mapa: dict[str, dict]) -> list[dict]:
+    return sorted(
+        mapa.values(),
+        key=lambda x: (-x["kills"], -x["bandeiras"], x["deaths"], x["nick"].lower()),
+    )
 
 
 def processar_retroativo(mapa_hist: dict[str, dict], imports_feitos: list[str]) -> list[str]:
@@ -390,7 +409,7 @@ def processar_retroativo(mapa_hist: dict[str, dict], imports_feitos: list[str]) 
     if import_id:
         imports_feitos.append(import_id)
     os.remove(ARQUIVO_RETROATIVO)
-    print(f"Importação retroativa '{import_id}' aplicada e removida.")
+    print(f"Importação retroativa '{import_id}' aplicada ao histórico e removida.")
     return imports_feitos
 
 
@@ -398,16 +417,69 @@ def main():
     agora_br = datetime.now(FUSO_BR)
     agora_iso = agora_br.isoformat(timespec="seconds")
     hora_fmt = agora_br.strftime("%H:%M:%S")
+    semana_corrente = calcular_semana_br(agora_br)
 
     dados_ant = carregar_dados_anteriores()
-    mapa_hist = normalizar_historico(dados_ant.get("ranking_historico", []))
+    mapa_hist = normalizar_lista_ranking(dados_ant.get("ranking_historico", []))
     imports_feitos = list(dados_ant.get("imports_processados", []) or [])
     imports_feitos = processar_retroativo(mapa_hist, imports_feitos)
 
+    vencedores_semanais = list(dados_ant.get("vencedores_semanais", []) or [])
+    semana_salva = dados_ant.get("semana_atual")
     eventos_antigos = list(dados_ant.get("eventos", []) or [])
+    novos_eventos = []
+
+    # Verifica se virou a semana (Domingo 00:00 BRT)
+    if (
+        isinstance(semana_salva, dict)
+        and semana_salva.get("id")
+        and semana_salva.get("id") != semana_corrente["id"]
+    ):
+        sem_ant_id = str(semana_salva["id"])
+        ja_registrada = any(v.get("semana_id") == sem_ant_id for v in vencedores_semanais)
+
+        if not ja_registrada:
+            mapa_sem_ant = normalizar_lista_ranking(dados_ant.get("ranking_semanal", []))
+            ordenados_ant = [
+                j for j in ordenar_ranking(mapa_sem_ant)
+                if (j["kills"] + j["bandeiras"] + j["deaths"]) > 0
+            ]
+            top3 = ordenados_ant[:3]
+            if top3:
+                podio = []
+                for idx, jog in enumerate(top3, start=1):
+                    k = int(jog["kills"])
+                    d = int(jog["deaths"])
+                    kd = round(k / d, 2) if d > 0 else round(float(k), 2)
+                    podio.append({
+                        "posicao": idx,
+                        "nick": jog["nick"],
+                        "kills": k,
+                        "deaths": d,
+                        "kd": kd,
+                        "bandeiras": int(jog["bandeiras"]),
+                    })
+
+                vencedores_semanais.insert(0, {
+                    "semana_id": sem_ant_id,
+                    "periodo": semana_salva.get("periodo", sem_ant_id),
+                    "encerrado_em": agora_iso,
+                    "podio": podio,
+                })
+
+                nomes_podio = ", ".join(f"{p['posicao']}º {p['nick']}" for p in podio)
+                novos_eventos.append({
+                    "hora": hora_fmt,
+                    "texto": f"[RANKING SEMANAL] Semana encerrada! Pódio: {nomes_podio}.",
+                })
+
+        # Reseta o ranking semanal para a nova semana
+        mapa_semanal = {}
+    else:
+        mapa_semanal = normalizar_lista_ranking(dados_ant.get("ranking_semanal", []))
+
     snapshot_ant = dados_ant.get("ultimo_snapshot", {}) or {}
     novo_snapshot = {}
-    novos_eventos = []
     resultados_servidores = []
 
     for cfg in SERVIDORES:
@@ -438,20 +510,6 @@ def main():
             d = j["deaths"]
             f = j["bandeiras"]
 
-            reg = mapa_hist.setdefault(
-                nick,
-                {
-                    "nick": nick,
-                    "kills": 0,
-                    "deaths": 0,
-                    "bandeiras": 0,
-                    "ultimo_visto_ts": "",
-                    "ultimo_visto_srv": "",
-                },
-            )
-            reg["ultimo_visto_ts"] = agora_iso
-            reg["ultimo_visto_srv"] = tag_curta
-
             if nick not in ant_jogs:
                 novos_eventos.append({"hora": hora_fmt, "texto": f"[{nome_feed}] {nick} entrou na partida."})
                 dk, dd, df = k, d, f
@@ -460,14 +518,32 @@ def main():
                 pk = int(prev.get("kills", 0) or 0)
                 pd = int(prev.get("deaths", 0) or 0)
                 pf = int(prev.get("bandeiras", 0) or 0)
-                # Se o placar resetou (mudança de mapa/nova rodada), soma o valor atual inteiro
                 dk = (k - pk) if k >= pk else k
                 dd = (d - pd) if d >= pd else d
                 df = (f - pf) if f >= pf else f
 
-            reg["kills"] += max(0, dk)
-            reg["deaths"] += max(0, dd)
-            reg["bandeiras"] += max(0, df)
+            dk = max(0, dk)
+            dd = max(0, dd)
+            df = max(0, df)
+
+            # Atualiza Ranking Histórico e Ranking Semanal
+            for alvo_mapa in (mapa_hist, mapa_semanal):
+                reg = alvo_mapa.setdefault(
+                    nick,
+                    {
+                        "nick": nick,
+                        "kills": 0,
+                        "deaths": 0,
+                        "bandeiras": 0,
+                        "ultimo_visto_ts": "",
+                        "ultimo_visto_srv": "",
+                    },
+                )
+                reg["ultimo_visto_ts"] = agora_iso
+                reg["ultimo_visto_srv"] = tag_curta
+                reg["kills"] += dk
+                reg["deaths"] += dd
+                reg["bandeiras"] += df
 
             if df > 0:
                 novos_eventos.append(
@@ -487,17 +563,17 @@ def main():
         }
 
     eventos_finais = (novos_eventos + eventos_antigos)[:MAX_EVENTOS]
-
-    ranking_ordenado = sorted(
-        mapa_hist.values(),
-        key=lambda x: (-x["kills"], -x["bandeiras"], x["deaths"], x["nick"].lower()),
-    )
+    ranking_hist_ordenado = ordenar_ranking(mapa_hist)
+    ranking_sem_ordenado = ordenar_ranking(mapa_semanal)
 
     saida = {
         "atualizado_em": agora_iso,
+        "semana_atual": semana_corrente,
         "servidores": resultados_servidores,
         "eventos": eventos_finais,
-        "ranking_historico": ranking_ordenado,
+        "ranking_historico": ranking_hist_ordenado,
+        "ranking_semanal": ranking_sem_ordenado,
+        "vencedores_semanais": vencedores_semanais,
         "imports_processados": imports_feitos[-50:],
         "ultimo_snapshot": novo_snapshot,
     }
@@ -505,7 +581,11 @@ def main():
     with open(ARQUIVO_DADOS, "w", encoding="utf-8") as f:
         json.dump(saida, f, ensure_ascii=False, indent=2)
 
-    print(f"Atualizado com sucesso em {agora_iso}. Jogadores no ranking: {len(ranking_ordenado)}")
+    print(
+        f"Atualizado em {agora_iso} | Histórico: {len(ranking_hist_ordenado)} | "
+        f"Semanal ({semana_corrente['id']}): {len(ranking_sem_ordenado)} | "
+        f"Semanas encerradas: {len(vencedores_semanais)}"
+    )
 
 
 if __name__ == "__main__":
