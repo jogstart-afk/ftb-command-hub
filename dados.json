@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T05:11:27-03:00",
+  "atualizado_em": "2026-12-16T05:12:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -38,11 +38,23 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_outpost",
+      "modo": "Team Keep the Flag",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "kalilinux",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 1,
+          "ping": 152,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "br",
@@ -58,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "05:12:26",
+      "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux entrou na partida."
+    },
     {
       "hora": "05:04:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] kalilinux saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "02:34:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_aqueous."
-    },
-    {
-      "hora": "02:32:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -5185,8 +5197,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T05:03:30-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-16T05:12:26-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "kidchob",
@@ -5931,8 +5943,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T05:03:30-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-16T05:12:26-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "openGL",
@@ -5980,8 +5992,14 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_outpost",
+      "jogadores": {
+        "kalilinux": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 1
+        }
+      }
     },
     "br": {
       "ip": "84.75.130.143",
