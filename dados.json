@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T14:34:07-03:00",
+  "atualizado_em": "2026-12-16T17:07:50-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -38,23 +38,11 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_casa",
-      "modo": "CTF",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "USB",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 186,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "br",
@@ -70,6 +58,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:07:50",
+      "texto": "[FURIA TATICA BRASIL - [UK]] USB saiu da partida."
+    },
     {
       "hora": "14:34:07",
       "texto": "[FURIA TATICA BRASIL - [UK]] Mapa alterado para ac_casa."
@@ -225,10 +217,6 @@
     {
       "hora": "10:51:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "10:50:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -6064,14 +6052,8 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_casa",
-      "jogadores": {
-        "USB": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "br": {
       "ip": "84.75.130.143",
