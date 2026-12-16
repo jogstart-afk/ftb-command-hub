@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:22:05-03:00",
+  "atualizado_em": "2026-12-16T18:23:09-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -60,9 +60,9 @@
           "nick": "FTB|buga",
           "time": "CLA",
           "kills": 33,
-          "deaths": 13,
+          "deaths": 14,
           "bandeiras": 12,
-          "ping": 132,
+          "ping": 133,
           "role": 2,
           "state": 0
         },
@@ -70,9 +70,9 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 15,
+          "kills": 16,
           "deaths": 31,
-          "bandeiras": 1,
+          "bandeiras": 2,
           "ping": 96,
           "role": 0,
           "state": 0
@@ -81,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:23:09",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "18:22:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +2 bandeira(s)!"
@@ -236,10 +240,6 @@
     {
       "hora": "14:33:07",
       "texto": "[FURIA TATICA BRASIL - [UK]] USB entrou na partida."
-    },
-    {
-      "hora": "12:46:29",
-      "texto": "[FURIA TATICA BRASIL - [UK]] MoriVictima saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -262,9 +262,9 @@
     {
       "nick": "FTB|buga",
       "kills": 3001,
-      "deaths": 1455,
+      "deaths": 1456,
       "bandeiras": 78,
-      "ultimo_visto_ts": "2026-12-16T18:22:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:23:09-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -317,10 +317,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1068,
+      "kills": 1069,
       "deaths": 620,
-      "bandeiras": 206,
-      "ultimo_visto_ts": "2026-12-16T18:22:05-03:00",
+      "bandeiras": 207,
+      "ultimo_visto_ts": "2026-12-16T18:23:09-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5751,10 +5751,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 535,
+      "kills": 536,
       "deaths": 339,
-      "bandeiras": 101,
-      "ultimo_visto_ts": "2026-12-16T18:22:05-03:00",
+      "bandeiras": 102,
+      "ultimo_visto_ts": "2026-12-16T18:23:09-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5800,9 +5800,9 @@
     {
       "nick": "FTB|buga",
       "kills": 143,
-      "deaths": 81,
+      "deaths": 82,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-16T18:22:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:23:09-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6134,13 +6134,13 @@
       "jogadores": {
         "FTB|buga": {
           "kills": 33,
-          "deaths": 13,
+          "deaths": 14,
           "bandeiras": 12
         },
         "TrueHeart": {
-          "kills": 15,
+          "kills": 16,
           "deaths": 31,
-          "bandeiras": 1
+          "bandeiras": 2
         }
       }
     }
