@@ -69,7 +69,15 @@ jobs:
           // Recorta a regiao do podio: junta a maior imagem visivel + os textos "KILLS" e "Lideres parciais"
           let png;
           if (PODIUM_SELECTOR) {
-            png = await page.locator(PODIUM_SELECTOR).first().screenshot({ type: 'png' });
+            const alvo = page.locator(PODIUM_SELECTOR).first();
+            await alvo.waitFor({ state: 'visible', timeout: 30_000 });
+            // espera a imagem de fundo (CSS) do podio carregar
+            await alvo.evaluate(async (el) => {
+              const urls = [...(getComputedStyle(el).backgroundImage + ' ' + getComputedStyle(el, '::before').backgroundImage).matchAll(/url\(["']?(.*?)["']?\)/g)].map((m) => m[1]);
+              await Promise.all(urls.map((u) => new Promise((ok) => { const i = new Image(); i.onload = i.onerror = ok; i.src = u; })));
+            });
+            await page.waitForTimeout(1500);
+            png = await alvo.screenshot({ type: 'png' });
           } else {
             const box = await page.evaluate(() => {
               const visivel = (e) => e.offsetParent !== null && e.getBoundingClientRect().width > 0;
@@ -129,11 +137,10 @@ jobs:
 
       - name: Capturar e enviar
         env:
-          # Se voce nao definir a variavel SITE_URL, usa o endereco do GitHub Pages deste repositorio
-          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://jogstart-afk.github.io/ftb-command-hub/' }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           WEBHOOK_AVATAR: ${{ vars.WEBHOOK_AVATAR }}
-          PODIUM_SELECTOR: ${{ vars.PODIUM_SELECTOR }}
+          PODIUM_SELECTOR: ${{ vars.PODIUM_SELECTOR || '#palco-ultimo-podio .hero-stage-scene' }}
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && !inputs.enviar) && '1' || '' }}
         run: node podio.mjs
 
