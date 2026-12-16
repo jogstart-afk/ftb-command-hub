@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:04:20-03:00",
+  "atualizado_em": "2026-12-16T01:05:21-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,10 +23,10 @@
           "cn": 3,
           "nick": "UltraKill",
           "time": "RVSF",
-          "kills": 4,
-          "deaths": 1,
+          "kills": 12,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 87,
+          "ping": 84,
           "role": 0,
           "state": 0
         },
@@ -34,8 +34,8 @@
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 3,
+          "kills": 3,
+          "deaths": 9,
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
@@ -46,11 +46,11 @@
           "nick": "HeadBuster",
           "time": "CLA",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 279,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -69,10 +69,10 @@
           "cn": 1,
           "nick": "phiexe",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 90,
+          "kills": 6,
+          "deaths": 6,
+          "bandeiras": 2,
+          "ping": 91,
           "role": 0,
           "state": 0
         }
@@ -104,6 +104,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:05:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +2 bandeira(s)!"
+    },
     {
       "hora": "01:04:20",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
@@ -259,10 +263,6 @@
     {
       "hora": "00:25:20",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:24:19",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -292,10 +292,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1809,
-      "deaths": 2020,
+      "kills": 1811,
+      "deaths": 2026,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1149,9 +1149,9 @@
     {
       "nick": "HeadBuster",
       "kills": 135,
-      "deaths": 206,
+      "deaths": 208,
       "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1491,6 +1491,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "UltraKill",
+      "kills": 86,
+      "deaths": 59,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "aquious",
       "kills": 85,
       "deaths": 66,
@@ -1577,14 +1585,6 @@
       "bandeiras": 15,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "UltraKill",
-      "kills": 78,
-      "deaths": 57,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "matageys",
@@ -3747,6 +3747,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "phiexe",
+      "kills": 6,
+      "deaths": 6,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "bb77",
       "kills": 6,
       "deaths": 6,
@@ -3881,14 +3889,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "phiexe",
-      "kills": 5,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "claudei",
@@ -5751,9 +5751,9 @@
     {
       "nick": "HeadBuster",
       "kills": 78,
-      "deaths": 123,
+      "deaths": 125,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5774,10 +5774,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 50,
-      "deaths": 57,
+      "kills": 52,
+      "deaths": 63,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5786,6 +5786,14 @@
       "deaths": 44,
       "bandeiras": 8,
       "ultimo_visto_ts": "2026-12-16T00:27:20-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "UltraKill",
+      "kills": 30,
+      "deaths": 12,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5821,14 +5829,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "UltraKill",
-      "kills": 22,
-      "deaths": 10,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "ezpz",
       "kills": 18,
       "deaths": 7,
@@ -5854,10 +5854,10 @@
     },
     {
       "nick": "phiexe",
-      "kills": 5,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:04:20-03:00",
+      "kills": 6,
+      "deaths": 6,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5919,18 +5919,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "UltraKill": {
-          "kills": 4,
-          "deaths": 1,
+          "kills": 12,
+          "deaths": 3,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 1,
-          "deaths": 3,
+          "kills": 3,
+          "deaths": 9,
           "bandeiras": 0
         },
         "HeadBuster": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
@@ -5942,9 +5942,9 @@
       "mapa": "ac_mines",
       "jogadores": {
         "phiexe": {
-          "kills": 5,
-          "deaths": 5,
-          "bandeiras": 0
+          "kills": 6,
+          "deaths": 6,
+          "bandeiras": 2
         }
       }
     },
