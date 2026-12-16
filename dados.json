@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T05:01:25-03:00",
+  "atualizado_em": "2026-12-16T05:02:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,8 +50,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_ingress",
-      "modo": "DM",
+      "mapa": "ac_mines",
+      "modo": "Survivor",
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
@@ -62,7 +62,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 198,
+          "ping": 197,
           "role": 0,
           "state": 0
         }
@@ -70,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "05:02:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_mines."
+    },
     {
       "hora": "05:00:25",
       "texto": "[FURIA TATICA BRASIL - [BR]] kalilinux entrou na partida."
@@ -225,10 +229,6 @@
     {
       "hora": "02:31:35",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "02:30:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_industrial."
     }
   ],
   "ranking_historico": [
@@ -5197,7 +5197,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T05:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T05:02:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5943,7 +5943,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T05:01:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T05:02:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5999,7 +5999,7 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_ingress",
+      "mapa": "ac_mines",
       "jogadores": {
         "kalilinux": {
           "kills": 0,
