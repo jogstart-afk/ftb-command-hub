@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:22:32-03:00",
+  "atualizado_em": "2026-12-16T03:23:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,43 +14,32 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_arctic",
-      "modo": "TDM",
-      "jogadores_online": 4,
+      "mapa": "ac_africa",
+      "modo": "Hunt the Flag",
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 47,
-          "deaths": 56,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 60,
           "role": 2,
-          "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "[:|||:]",
-          "time": "CLA",
-          "kills": 43,
-          "deaths": 33,
-          "bandeiras": 0,
-          "ping": 166,
-          "role": 0,
           "state": 0
         },
         {
           "cn": 1,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 37,
-          "deaths": 15,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 95,
+          "ping": 92,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -92,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:23:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_africa."
+    },
+    {
+      "hora": "03:23:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] saiu da partida."
+    },
     {
       "hora": "03:11:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] entrou na partida."
@@ -243,14 +240,6 @@
     {
       "hora": "02:07:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "02:06:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:06:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -283,7 +272,7 @@
       "kills": 1957,
       "deaths": 2265,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T03:22:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:23:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -363,7 +352,7 @@
       "kills": 876,
       "deaths": 452,
       "bandeiras": 160,
-      "ultimo_visto_ts": "2026-12-16T03:22:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:23:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5725,7 +5714,7 @@
       "kills": 343,
       "deaths": 171,
       "bandeiras": 55,
-      "ultimo_visto_ts": "2026-12-16T03:22:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:23:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5749,7 +5738,7 @@
       "kills": 198,
       "deaths": 302,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T03:22:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:23:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5984,21 +5973,16 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_arctic",
+      "mapa": "ac_africa",
       "jogadores": {
         "FTB|M4Tr!X": {
-          "kills": 47,
-          "deaths": 56,
-          "bandeiras": 0
-        },
-        "[:|||:]": {
-          "kills": 43,
-          "deaths": 33,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "TrueHeart": {
-          "kills": 37,
-          "deaths": 15,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
