@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T00:38:21-03:00",
+  "atualizado_em": "2026-12-16T00:39:21-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,8 +14,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "Pistol Frenzy",
+      "mapa": "ac_ingress",
+      "modo": "Team Keep the Flag",
       "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
@@ -23,21 +23,10 @@
           "cn": 6,
           "nick": "Microsoft_$ucks",
           "time": "RVSF",
-          "kills": 48,
-          "deaths": 20,
-          "bandeiras": 0,
-          "ping": 65,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "Zorin_$uks",
-          "time": "RVSF",
-          "kills": 35,
-          "deaths": 16,
-          "bandeiras": 0,
-          "ping": 143,
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 1,
+          "ping": 64,
           "role": 0,
           "state": 0
         },
@@ -45,10 +34,21 @@
           "cn": 8,
           "nick": "Pantriste(ARG)",
           "time": "CLA",
-          "kills": 19,
-          "deaths": 41,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 180,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "Zorin_$uks",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 141,
           "role": 0,
           "state": 0
         },
@@ -56,8 +56,8 @@
           "cn": 2,
           "nick": "HeadBuster",
           "time": "RVSF",
-          "kills": 10,
-          "deaths": 18,
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 277,
           "role": 0,
@@ -72,7 +72,7 @@
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
-          "state": 5
+          "state": 1
         }
       ]
     },
@@ -114,6 +114,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:39:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_ingress."
+    },
+    {
+      "hora": "00:39:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Microsoft_$ucks pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "00:36:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SAULOTORRES saiu da partida."
@@ -265,14 +273,6 @@
     {
       "hora": "00:07:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Republica saiu da partida."
-    },
-    {
-      "hora": "00:06:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Pantriste(ARG) pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:06:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Republica pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -305,7 +305,7 @@
       "kills": 1759,
       "deaths": 1964,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -577,7 +577,7 @@
       "kills": 483,
       "deaths": 590,
       "bandeiras": 65,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1008,8 +1008,8 @@
       "nick": "Microsoft_$ucks",
       "kills": 182,
       "deaths": 205,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1329,7 +1329,7 @@
       "kills": 105,
       "deaths": 149,
       "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2417,7 +2417,7 @@
       "kills": 33,
       "deaths": 16,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5714,8 +5714,8 @@
       "nick": "Microsoft_$ucks",
       "kills": 182,
       "deaths": 205,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5739,7 +5739,7 @@
       "kills": 128,
       "deaths": 185,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5763,7 +5763,7 @@
       "kills": 48,
       "deaths": 66,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5771,7 +5771,7 @@
       "kills": 33,
       "deaths": 16,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5875,7 +5875,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:38:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:39:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     }
   ],
@@ -5886,26 +5886,26 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_ingress",
       "jogadores": {
         "Microsoft_$ucks": {
-          "kills": 48,
-          "deaths": 20,
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 1
+        },
+        "Pantriste(ARG)": {
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         },
         "Zorin_$uks": {
-          "kills": 35,
-          "deaths": 16,
-          "bandeiras": 0
-        },
-        "Pantriste(ARG)": {
-          "kills": 19,
-          "deaths": 41,
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         },
         "HeadBuster": {
-          "kills": 10,
-          "deaths": 18,
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
