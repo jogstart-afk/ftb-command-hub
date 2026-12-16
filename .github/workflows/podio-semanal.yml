@@ -1,60 +1,142 @@
 name: Podio semanal no Discord
 
+# UNICO ARQUIVO NECESSARIO. Salve em: .github/workflows/podio-semanal.yml
+# UNICA configuracao obrigatoria: o secret DISCORD_WEBHOOK.
+
 on:
   schedule:
+    # 03:05 UTC = 00:05 BRT de domingo (depois do podio fixar no sabado 23:59)
     - cron: '5 3 * * 0'
   workflow_dispatch:
     inputs:
       enviar:
-        description: 'Enviar imagem para o Discord?'
-        required: true
-        default: false
+        description: 'Enviar de verdade ao Discord? (desmarque para so testar a imagem)'
         type: boolean
+        default: false
 
 jobs:
-  capturar-e-enviar:
+  postar:
     runs-on: ubuntu-latest
     steps:
-      - name: Instalar Playwright e navegador
-        run: |
-          npm install playwright
-          npx playwright install chromium --with-deps
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
 
-      - name: Capturar print do Podio
+      - name: Instalar navegador
         run: |
-          node -e '
-          const { chromium } = require("playwright");
-          (async () => {
-            const browser = await chromium.launch();
-            const page = await browser.newPage({ viewport: { width: 1280, height: 1400 } });
-            await page.goto("https://jogstart-afk.github.io/ftb-command-hub/", { waitUntil: "networkidle" });
-            await page.waitForTimeout(4000);
-            const aba = page.locator("button:has-text(\"Vencedores Semanais\")").first();
-            if (await aba.isVisible()) {
-              await aba.click();
-              await page.waitForTimeout(1500);
-            }
-            const secao = page.locator("section:visible, div.card:visible").filter({ hasText: /Vencedores Semanais|FIXADO|Disputa pelo/i }).first();
-            if (await secao.count() > 0) {
-              await secao.screenshot({ path: "podio.png" });
-            } else {
-              await page.screenshot({ path: "podio.png", clip: { x: 0, y: 200, width: 1280, height: 700 } });
-            }
-            await browser.close();
-          })();
-          '
+          npm i playwright@1.49.0
+          npx playwright install --with-deps chromium
 
-      - name: Salvar imagem em Artifacts
+      - name: Criar script
+        run: |
+          cat > podio.mjs <<'EOF'
+          // Captura o pódio da aba "Vencedores Semanais" e posta no Discord via webhook.
+          // Variáveis de ambiente:
+          //   SITE_URL         (obrigatória) URL completa do site
+          //   DISCORD_WEBHOOK  (obrigatória) URL do webhook do Discord
+          //   PODIUM_SELECTOR  (opcional)    seletor CSS do bloco do pódio, se a detecção automática falhar
+          //   WEBHOOK_NAME     (opcional)    nome exibido no Discord
+          //   WEBHOOK_AVATAR   (opcional)    URL de imagem do avatar
+          //   DRY_RUN=1        (opcional)    só salva o PNG, não envia
+
+          import { chromium } from 'playwright';
+          import { writeFile } from 'node:fs/promises';
+
+          const { SITE_URL, DISCORD_WEBHOOK, PODIUM_SELECTOR, WEBHOOK_NAME, WEBHOOK_AVATAR, DRY_RUN } = process.env;
+
+          if (!SITE_URL) throw new Error('Sem SITE_URL');
+          if (!DISCORD_WEBHOOK && !DRY_RUN) throw new Error('Defina DISCORD_WEBHOOK');
+
+          const browser = await chromium.launch();
+          const page = await browser.newPage({
+            viewport: { width: 1100, height: 1400 },
+            deviceScaleFactor: 2,
+            locale: 'pt-BR',
+            timezoneId: 'America/Sao_Paulo',
+          });
+
+          await page.goto(SITE_URL, { waitUntil: 'networkidle', timeout: 60_000 });
+
+          // Abre a aba "Vencedores Semanais"
+          await page.getByText('Vencedores Semanais', { exact: true }).first().click();
+          await page.waitForTimeout(1500);
+
+          // Espera as imagens (incluindo o fundo) terminarem de carregar
+          await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0));
+          await page.evaluate(() => document.fonts.ready);
+          await page.waitForTimeout(1500);
+
+          // Recorta a regiao do podio: junta a maior imagem visivel + os textos "KILLS" e "Lideres parciais"
+          let png;
+          if (PODIUM_SELECTOR) {
+            png = await page.locator(PODIUM_SELECTOR).first().screenshot({ type: 'png' });
+          } else {
+            const box = await page.evaluate(() => {
+              const visivel = (e) => e.offsetParent !== null && e.getBoundingClientRect().width > 0;
+              const imgs = [...document.querySelectorAll('img')].filter(visivel);
+              imgs.sort((a, b) => b.clientWidth * b.clientHeight - a.clientWidth * a.clientHeight);
+              if (!imgs[0]) return null;
+              const rects = [imgs[0].getBoundingClientRect()];
+              for (const e of document.querySelectorAll('body *')) {
+                if (e.children.length || !visivel(e)) continue;
+                if (/KILLS|L[ií]deres parciais/i.test(e.textContent)) rects.push(e.getBoundingClientRect());
+              }
+              const x1 = Math.min(...rects.map((r) => r.left));
+              const y1 = Math.min(...rects.map((r) => r.top));
+              const x2 = Math.max(...rects.map((r) => r.right));
+              const y2 = Math.max(...rects.map((r) => r.bottom));
+              return { x: x1 + scrollX, y: y1 + scrollY, width: x2 - x1, height: y2 - y1 };
+            });
+            if (!box) throw new Error('Podio nao encontrado. Defina PODIUM_SELECTOR.');
+            png = await page.screenshot({ type: 'png', fullPage: true, clip: box });
+          }
+          await writeFile('podio.png', png);
+
+          // Lê o período exibido na página (ex.: "13/12 a 19/12") para montar a legenda
+          const bodyText = await page.locator('body').innerText();
+          const periodo = bodyText.match(/(\d{2}\/\d{2})\s*a\s*(\d{2}\/\d{2})/);
+          const legenda = periodo
+            ? `🏆 **Vencedores da semana ${periodo[1]} a ${periodo[2]}**`
+            : '🏆 **Vencedores da semana**';
+
+          await browser.close();
+
+          if (DRY_RUN) {
+            console.log('DRY_RUN: imagem salva em podio.png, nada enviado.');
+            process.exit(0);
+          }
+
+          const payload = {
+            username: WEBHOOK_NAME || 'FTB Vencedores',
+            ...(WEBHOOK_AVATAR ? { avatar_url: WEBHOOK_AVATAR } : {}),
+            content: `${legenda}\nParabéns aos campeões! Ranking completo no site: ${SITE_URL}`,
+            embeds: [{ color: 0xf5c518, image: { url: 'attachment://podio.png' } }],
+            allowed_mentions: { parse: [] },
+          };
+
+          const form = new FormData();
+          form.append('payload_json', JSON.stringify(payload));
+          form.append('files[0]', new Blob([png], { type: 'image/png' }), 'podio.png');
+
+          const res = await fetch(DISCORD_WEBHOOK, { method: 'POST', body: form });
+          if (!res.ok) throw new Error(`Discord respondeu ${res.status}: ${await res.text()}`);
+          console.log('Pódio enviado ao Discord.');
+          EOF
+
+      - name: Capturar e enviar
+        env:
+          # Se voce nao definir a variavel SITE_URL, usa o endereco do GitHub Pages deste repositorio
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          WEBHOOK_AVATAR: ${{ vars.WEBHOOK_AVATAR }}
+          PODIUM_SELECTOR: ${{ vars.PODIUM_SELECTOR }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && !inputs.enviar) && '1' || '' }}
+        run: node podio.mjs
+
+      - name: Guardar imagem para conferir
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: podio
           path: podio.png
-
-      - name: Enviar para o Discord
-        if: github.event_name == 'schedule' || github.event.inputs.enviar == 'true'
-        env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        run: |
-          curl -X POST "$DISCORD_WEBHOOK" \
-            -F 'payload_json={"content":"🏆 **Pódio Semanal Atualizado — Fúria Tática Brasil (FTB)**"}' \
-            -F "file=@podio.png"
+          if-no-files-found: ignore
