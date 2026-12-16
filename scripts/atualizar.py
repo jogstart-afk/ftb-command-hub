@@ -11,6 +11,13 @@ FUSO_BR = timezone(timedelta(hours=-3))
 MAX_EVENTOS = 40
 TIMEOUT_UDP = 2.5
 
+# True = imprime os pacotes extinfo brutos no log do GitHub Actions.
+# Depois que a lista nominal voltar a funcionar, troque para False.
+DEBUG_RAW = True
+
+# Marca que o servidor coloca no início do registro de cada jogador (extinfo)
+MARCA_STATS = 0xF5
+
 # Travas anti-salto por ciclo de coleta
 MAX_DELTA_KILLS = 50
 MAX_DELTA_DEATHS = 50
@@ -205,62 +212,103 @@ def consultar_info_basica(sock: socket.socket, addr: tuple) -> dict | None:
     }
 
 
-def consultar_jogadores_extinfo(sock: socket.socket, addr: tuple) -> list[dict]:
-    sock.sendto(b"\x00\x01\xff\xff", addr)
-    jogadores_por_cn = {}
+def parsear_pacote_stats(data: bytes) -> list[dict]:
+    """Lê os registros de jogadores de UM pacote extinfo.
 
-    for _ in range(32):
-        try:
-            data, _ = sock.recvfrom(4096)
-        except socket.timeout:
-            break
+    Cada registro começa com 0xF5:
+      cn | ping | nome | equipe (texto: CLA/RVSF/...) | frags | flags |
+      deaths | teamkills | precisão | vida | armadura | arma | role | state |
+      3 bytes de IP
+    """
+    jogadores = []
+    if not data or len(data) < 8:
+        return jogadores
 
-        p = LeitorCube(data)
-        try:
-            if p.getint() != 0 or p.getint() != 1:
-                continue
-            p.getint()  # ack (-1)
-            p.getint()  # versão extinfo
-            err = p.getint()
-            if err != 0:
-                break
-            resp_tipo = p.getint()
-            if resp_tipo == -10:
-                while p.restante() > 0:
-                    p.getint()
-            elif resp_tipo == -11:
-                cn = p.getint()
-                ping = p.getint()
-                nome = limpar_nick(p.getstring())
-                time = limpar_nick(p.getstring())
-                frags = p.getint()
-                flags = p.getint()
-                deaths = p.getint()
-                teamkills = p.getint()
-                acc = p.getint()
-                health = p.getint()
-                armour = p.getint()
-                gun = p.getint()
-                role = p.getint()
-                state = p.getint()
-
-                if nome and nome.lower() not in NICKS_IGNORADOS:
-                    jogadores_por_cn[cn] = {
-                        "cn": cn,
-                        "nick": nome,
-                        "time": time,
-                        "kills": max(0, int(frags)),
-                        "deaths": max(0, int(deaths)),
-                        "bandeiras": max(0, int(flags)),
-                        "ping": ping,
-                        "role": role,
-                        "state": state,
-                    }
-        except EOFError:
+    pos = 0
+    while pos < len(data):
+        if data[pos] != MARCA_STATS:
+            pos += 1
             continue
 
+        r = LeitorCube(data, pos + 1)
+        try:
+            cn = r.getint()
+            ping = r.getint()
+            nome = limpar_nick(r.getstring())
+            equipe = r.getstring().strip()
+            frags = r.getint()
+            flags = r.getint()
+            deaths = r.getint()
+            tks = r.getint()
+            r.getint()  # precisão
+            r.getint()  # vida
+            r.getint()  # armadura
+            r.getint()  # arma
+            role = r.getint()
+            state = r.getint()
+            r.pos = min(len(data), r.pos + 3)  # 3 bytes do IP
+        except EOFError:
+            pos += 1
+            continue
+
+        valido = (
+            0 <= cn <= 64
+            and -2 <= ping <= 9999
+            and 1 <= len(nome) <= 24
+            and nome.isprintable()
+            and 1 <= len(equipe) <= 12
+            and equipe.isprintable()
+            and -200 <= frags <= 2000
+            and 0 <= flags <= 200
+            and 0 <= deaths <= 2000
+            and 0 <= tks <= 2000
+        )
+        if not valido:
+            pos += 1
+            continue
+
+        jogadores.append({
+            "cn": cn,
+            "nick": nome,
+            "time": equipe,
+            "kills": max(0, frags),
+            "deaths": max(0, deaths),
+            "bandeiras": max(0, flags),
+            "ping": ping,
+            "role": role,
+            "state": state,
+        })
+        pos = r.pos
+
+    return jogadores
+
+
+def consultar_jogadores_extinfo(sock: socket.socket, addr: tuple, online: int = 0) -> list[dict]:
+    por_cn = {}
+    sock.settimeout(0.8)
+
+    for req in (b"\x00\x01\xff\x01", b"\x00\x01\xff"):
+        try:
+            sock.sendto(req, addr)
+        except OSError:
+            continue
+
+        for _ in range(40):
+            try:
+                data, _ = sock.recvfrom(8192)
+            except (socket.timeout, OSError):
+                break
+            if DEBUG_RAW:
+                print(f"[{addr[0]}:{addr[1]}] EXT RAW ({len(data)} bytes): {data.hex(' ')}")
+            for j in parsear_pacote_stats(data):
+                if j["nick"].lower() not in NICKS_IGNORADOS:
+                    por_cn[j["cn"]] = j
+
+        if online > 0 and len(por_cn) >= online:
+            break
+
     return sorted(
-        jogadores_por_cn.values(),
+        por_cn.values(),
         key=lambda j: (-j["kills"], -j["bandeiras"], j["deaths"], j["nick"].lower()),
     )
 
@@ -281,7 +329,7 @@ def consultar_servidor(cfg: dict) -> dict:
             res = consultar_info_basica(sock, addr)
             if res is not None:
                 info = res
-                jogadores = consultar_jogadores_extinfo(sock, addr)
+                jogadores = consultar_jogadores_extinfo(sock, addr, info["jogadores_online"])
                 break
         except Exception:
             continue
@@ -301,6 +349,11 @@ def consultar_servidor(cfg: dict) -> dict:
             "jogadores_max": cfg.get("jogadores_max", 16),
             "jogadores": [],
         }
+
+    print(
+        f"[{cfg['nome']}] ONLINE | mapa={info['mapa']} | modo={info['modo']} | "
+        f"online={info['jogadores_online']} | extinfo_jogadores={len(jogadores)}"
+    )
 
     q_online = max(info["jogadores_online"], len(jogadores))
     return {
