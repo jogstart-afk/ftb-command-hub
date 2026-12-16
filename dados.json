@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:49:26-03:00",
+  "atualizado_em": "2026-12-16T10:50:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -24,9 +24,9 @@
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 17,
-          "deaths": 7,
-          "bandeiras": 14,
-          "ping": 92,
+          "deaths": 9,
+          "bandeiras": 15,
+          "ping": 93,
           "role": 0,
           "state": 0
         },
@@ -34,9 +34,9 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 6,
+          "kills": 9,
           "deaths": 18,
-          "bandeiras": 1,
+          "bandeiras": 2,
           "ping": 60,
           "role": 0,
           "state": 0
@@ -81,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:50:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "10:50:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "10:49:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
@@ -232,14 +240,6 @@
     {
       "hora": "05:04:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] kalilinux saiu da partida."
-    },
-    {
-      "hora": "05:02:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_mines."
-    },
-    {
-      "hora": "05:00:25",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kalilinux entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -269,10 +269,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1972,
+      "kills": 1975,
       "deaths": 2294,
-      "bandeiras": 123,
-      "ultimo_visto_ts": "2026-12-16T10:49:26-03:00",
+      "bandeiras": 124,
+      "ultimo_visto_ts": "2026-12-16T10:50:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -350,9 +350,9 @@
     {
       "nick": "TrueHeart",
       "kills": 927,
-      "deaths": 481,
-      "bandeiras": 186,
-      "ultimo_visto_ts": "2026-12-16T10:49:26-03:00",
+      "deaths": 483,
+      "bandeiras": 187,
+      "ultimo_visto_ts": "2026-12-16T10:50:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5728,9 +5728,9 @@
     {
       "nick": "TrueHeart",
       "kills": 394,
-      "deaths": 200,
-      "bandeiras": 81,
-      "ultimo_visto_ts": "2026-12-16T10:49:26-03:00",
+      "deaths": 202,
+      "bandeiras": 82,
+      "ultimo_visto_ts": "2026-12-16T10:50:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5742,19 +5742,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|M4Tr!X",
+      "kills": 216,
+      "deaths": 331,
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-16T10:50:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Pantriste(ARG)",
       "kills": 215,
       "deaths": 267,
       "bandeiras": 9,
       "ultimo_visto_ts": "2026-12-16T01:03:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|M4Tr!X",
-      "kills": 213,
-      "deaths": 331,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T10:49:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6017,13 +6017,13 @@
       "jogadores": {
         "TrueHeart": {
           "kills": 17,
-          "deaths": 7,
-          "bandeiras": 14
+          "deaths": 9,
+          "bandeiras": 15
         },
         "FTB|M4Tr!X": {
-          "kills": 6,
+          "kills": 9,
           "deaths": 18,
-          "bandeiras": 1
+          "bandeiras": 2
         }
       }
     },
