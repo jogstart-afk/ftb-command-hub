@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T00:28:21-03:00",
+  "atualizado_em": "2026-12-16T00:29:21-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,8 +14,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_alcove",
-      "modo": "Team Keep the Flag",
+      "mapa": "ac_douze",
+      "modo": "Pistol Frenzy",
       "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
@@ -23,10 +23,21 @@
           "cn": 6,
           "nick": "Microsoft_$ucks",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 0,
+          "kills": 4,
+          "deaths": 2,
           "bandeiras": 0,
           "ping": 65,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "Peter",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 115,
           "role": 0,
           "state": 0
         },
@@ -34,10 +45,10 @@
           "cn": 2,
           "nick": "HeadBuster",
           "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 278,
+          "ping": 283,
           "role": 0,
           "state": 0
         },
@@ -45,34 +56,23 @@
           "cn": 8,
           "nick": "Pantriste(ARG)",
           "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 177,
+          "ping": 178,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 1,
-          "nick": "TrueHeart",
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
           "time": "SPECTATOR",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 92,
+          "ping": 11,
           "role": 0,
           "state": 5
-        },
-        {
-          "cn": 4,
-          "nick": "Peter",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 115,
-          "role": 0,
-          "state": 1
         }
       ]
     },
@@ -114,6 +114,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:29:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
+    },
+    {
+      "hora": "00:29:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "00:29:21",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "00:28:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_alcove."
@@ -261,18 +273,6 @@
     {
       "hora": "00:05:28",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Microsoft_$ucks pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:05:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] curname saiu da partida."
-    },
-    {
-      "hora": "00:04:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:04:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Pantriste(ARG) pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -305,7 +305,7 @@
       "kills": 1759,
       "deaths": 1964,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-15T23:35:41-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -581,20 +581,20 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Pantriste(ARG)",
+      "kills": 465,
+      "deaths": 552,
+      "bandeiras": 65,
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "unarmedd",
       "kills": 465,
       "deaths": 193,
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Pantriste(ARG)",
-      "kills": 464,
-      "deaths": 549,
-      "bandeiras": 65,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "[:|||:]",
@@ -1141,20 +1141,20 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Microsoft_$ucks",
+      "kills": 138,
+      "deaths": 187,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "neaen",
       "kills": 136,
       "deaths": 102,
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Microsoft_$ucks",
-      "kills": 135,
-      "deaths": 185,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "musician",
@@ -1197,6 +1197,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Peter",
+      "kills": 124,
+      "deaths": 248,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "REUS",
       "kills": 123,
       "deaths": 80,
@@ -1219,14 +1227,6 @@
       "bandeiras": 14,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Peter",
-      "kills": 121,
-      "deaths": 248,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Noobicus",
@@ -1397,20 +1397,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 96,
+      "deaths": 134,
+      "bandeiras": 22,
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "|BME|adam",
       "kills": 96,
       "deaths": 93,
       "bandeiras": 9,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 95,
-      "deaths": 131,
-      "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "femboy",
@@ -5704,10 +5704,10 @@
     },
     {
       "nick": "Microsoft_$ucks",
-      "kills": 135,
-      "deaths": 185,
+      "kills": 138,
+      "deaths": 187,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5720,10 +5720,10 @@
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 109,
-      "deaths": 144,
+      "kills": 110,
+      "deaths": 147,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5744,10 +5744,10 @@
     },
     {
       "nick": "HeadBuster",
-      "kills": 38,
-      "deaths": 48,
+      "kills": 39,
+      "deaths": 51,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5756,6 +5756,14 @@
       "deaths": 44,
       "bandeiras": 8,
       "ultimo_visto_ts": "2026-12-16T00:27:20-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "Peter",
+      "kills": 28,
+      "deaths": 42,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5772,14 +5780,6 @@
       "deaths": 68,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-15T23:47:41-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Peter",
-      "kills": 25,
-      "deaths": 42,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5843,7 +5843,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-15T23:35:41-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:29:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     }
   ],
@@ -5854,31 +5854,31 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_alcove",
+      "mapa": "ac_douze",
       "jogadores": {
         "Microsoft_$ucks": {
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "HeadBuster": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "Pantriste(ARG)": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 4,
+          "deaths": 2,
           "bandeiras": 0
         },
         "Peter": {
-          "kills": 0,
+          "kills": 3,
           "deaths": 1,
+          "bandeiras": 0
+        },
+        "HeadBuster": {
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "Pantriste(ARG)": {
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
