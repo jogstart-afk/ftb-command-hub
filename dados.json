@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:46:33-03:00",
+  "atualizado_em": "2026-12-16T10:47:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,16 +16,16 @@
       "status": "online",
       "mapa": "ac_arid",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 11,
-          "deaths": 5,
-          "bandeiras": 6,
+          "kills": 14,
+          "deaths": 6,
+          "bandeiras": 8,
           "ping": 92,
           "role": 0,
           "state": 0
@@ -34,23 +34,12 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 12,
+          "kills": 5,
+          "deaths": 15,
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
           "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "MoriVictima",
-          "time": "CLA",
-          "kills": 3,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 103,
-          "role": 0,
-          "state": 0
         }
       ]
     },
@@ -92,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:47:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "10:47:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] MoriVictima saiu da partida."
+    },
     {
       "hora": "10:46:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
@@ -243,14 +240,6 @@
     {
       "hora": "03:54:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:53:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:52:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -280,10 +269,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1970,
-      "deaths": 2288,
+      "kills": 1971,
+      "deaths": 2291,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:47:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -360,10 +349,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 921,
-      "deaths": 479,
-      "bandeiras": 178,
-      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
+      "kills": 924,
+      "deaths": 480,
+      "bandeiras": 180,
+      "ultimo_visto_ts": "2026-12-16T10:47:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5738,10 +5727,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 388,
-      "deaths": 198,
-      "bandeiras": 73,
-      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
+      "kills": 391,
+      "deaths": 199,
+      "bandeiras": 75,
+      "ultimo_visto_ts": "2026-12-16T10:47:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5762,10 +5751,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 211,
-      "deaths": 325,
+      "kills": 212,
+      "deaths": 328,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T10:46:33-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:47:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6027,18 +6016,13 @@
       "mapa": "ac_arid",
       "jogadores": {
         "TrueHeart": {
-          "kills": 11,
-          "deaths": 5,
-          "bandeiras": 6
+          "kills": 14,
+          "deaths": 6,
+          "bandeiras": 8
         },
         "FTB|M4Tr!X": {
-          "kills": 4,
-          "deaths": 12,
-          "bandeiras": 0
-        },
-        "MoriVictima": {
-          "kills": 3,
-          "deaths": 0,
+          "kills": 5,
+          "deaths": 15,
           "bandeiras": 0
         }
       }
