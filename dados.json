@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T11:48:34-03:00",
+  "atualizado_em": "2026-12-16T11:49:44-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,34 +14,11 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "Bot Survivor",
-      "jogadores_online": 2,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 1,
-          "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 60,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 91,
-          "role": 0,
-          "state": 1
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -81,6 +58,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "11:49:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "11:49:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "11:48:34",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
@@ -232,14 +217,6 @@
     {
       "hora": "10:43:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_arid."
-    },
-    {
-      "hora": "10:42:49",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_africa."
-    },
-    {
-      "hora": "10:32:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -6029,19 +6006,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
