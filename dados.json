@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:25:25-03:00",
+  "atualizado_em": "2026-12-16T03:26:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,21 +14,21 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_africa",
-      "modo": "Hunt the Flag",
+      "mapa": "douze_ctf",
+      "modo": "CTF",
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "TrueHeart",
-          "time": "SPECTATOR",
+          "time": "RVSF",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 92,
+          "ping": 93,
           "role": 0,
-          "state": 5
+          "state": 0
         }
       ]
     },
@@ -70,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:26:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para douze_ctf."
+    },
     {
       "hora": "03:25:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
@@ -225,10 +229,6 @@
     {
       "hora": "02:09:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:08:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -341,7 +341,7 @@
       "kills": 876,
       "deaths": 452,
       "bandeiras": 160,
-      "ultimo_visto_ts": "2026-12-16T03:25:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:26:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5703,7 +5703,7 @@
       "kills": 343,
       "deaths": 171,
       "bandeiras": 55,
-      "ultimo_visto_ts": "2026-12-16T03:25:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:26:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5962,7 +5962,7 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_africa",
+      "mapa": "douze_ctf",
       "jogadores": {
         "TrueHeart": {
           "kills": 0,
