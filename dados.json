@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:52:05-03:00",
+  "atualizado_em": "2026-12-16T18:53:07-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,33 +13,21 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
-      "mapa": "ac_rampart",
-      "modo": "Team Keep the Flag",
-      "jogadores_online": 1,
+      "status": "offline",
+      "mapa": "-",
+      "modo": "-",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 1,
-          "nick": "FTB|Ze_Faquinha",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 153,
-          "role": 0,
-          "state": 5
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -70,6 +58,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:53:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "18:53:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
     {
       "hora": "18:52:05",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -220,14 +216,6 @@
     },
     {
       "hora": "18:18:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "18:18:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "18:17:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
     }
   ],
@@ -6121,20 +6109,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
-      "mapa": "ac_rampart",
-      "jogadores": {
-        "FTB|Ze_Faquinha": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "status": "offline",
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
