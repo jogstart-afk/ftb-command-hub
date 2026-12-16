@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:12:22-03:00",
+  "atualizado_em": "2026-12-16T01:13:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "UltraKill",
           "time": "RVSF",
-          "kills": 70,
-          "deaths": 25,
+          "kills": 78,
+          "deaths": 29,
           "bandeiras": 0,
-          "ping": 84,
+          "ping": 86,
           "role": 0,
           "state": 0
         },
@@ -34,12 +34,23 @@
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 28,
-          "deaths": 57,
+          "kills": 32,
+          "deaths": 65,
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
-          "state": 0
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "TrueHeart",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 22,
+          "role": 0,
+          "state": 5
         }
       ]
     },
@@ -59,9 +70,9 @@
           "nick": "phiexe",
           "time": "CLA",
           "kills": 5,
-          "deaths": 3,
+          "deaths": 5,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 98,
           "role": 0,
           "state": 0
         }
@@ -93,6 +104,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:13:24",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
     {
       "hora": "01:12:22",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] hanzzy saiu da partida."
@@ -248,10 +263,6 @@
     {
       "hora": "00:29:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "00:28:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_alcove."
     }
   ],
   "ranking_historico": [
@@ -281,10 +292,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1836,
-      "deaths": 2074,
+      "kills": 1840,
+      "deaths": 2082,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:12:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -412,7 +423,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1088,6 +1099,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "UltraKill",
+      "kills": 152,
+      "deaths": 85,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Terror",
       "kills": 148,
       "deaths": 113,
@@ -1110,14 +1129,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "UltraKill",
-      "kills": 144,
-      "deaths": 81,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T01:12:22-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "-Nalga-",
@@ -3162,9 +3173,9 @@
     {
       "nick": "phiexe",
       "kills": 14,
-      "deaths": 13,
+      "deaths": 15,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:12:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5718,7 +5729,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T00:28:21-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5739,10 +5750,18 @@
     },
     {
       "nick": "UltraKill",
-      "kills": 88,
-      "deaths": 34,
+      "kills": 96,
+      "deaths": 38,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:12:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "FTB|M4Tr!X",
+      "kills": 81,
+      "deaths": 119,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5759,14 +5778,6 @@
       "deaths": 125,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|M4Tr!X",
-      "kills": 77,
-      "deaths": 111,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:12:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5836,9 +5847,9 @@
     {
       "nick": "phiexe",
       "kills": 14,
-      "deaths": 13,
+      "deaths": 15,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:12:22-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:13:24-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5924,13 +5935,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "UltraKill": {
-          "kills": 70,
-          "deaths": 25,
+          "kills": 78,
+          "deaths": 29,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 28,
-          "deaths": 57,
+          "kills": 32,
+          "deaths": 65,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
@@ -5943,7 +5959,7 @@
       "jogadores": {
         "phiexe": {
           "kills": 5,
-          "deaths": 3,
+          "deaths": 5,
           "bandeiras": 0
         }
       }
