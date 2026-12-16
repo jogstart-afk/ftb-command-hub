@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:39:27-03:00",
+  "atualizado_em": "2026-12-16T01:40:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,12 +55,23 @@
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 1,
+          "nick": "phiexe",
+          "time": "CLA",
+          "kills": 6,
+          "deaths": 5,
+          "bandeiras": 1,
+          "ping": 88,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 3,
           "nick": "TIBSMAN",
           "time": "RVSF",
           "kills": 2,
-          "deaths": 2,
-          "bandeiras": 0,
+          "deaths": 4,
+          "bandeiras": 1,
           "ping": 26,
           "role": 0,
           "state": 0
@@ -70,22 +81,11 @@
           "nick": "hanzzy",
           "time": "RVSF",
           "kills": 2,
-          "deaths": 3,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 104,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "phiexe",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 92,
-          "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -115,6 +115,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:40:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "01:40:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] TIBSMAN pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "01:38:24",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] TIBSMAN entrou na partida."
@@ -266,14 +274,6 @@
     {
       "hora": "00:46:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Zorin_$uks pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:44:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Zorin_$uks pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "00:44:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] a entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -306,7 +306,7 @@
       "kills": 1865,
       "deaths": 2125,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -434,7 +434,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2078,6 +2078,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "phiexe",
+      "kills": 46,
+      "deaths": 31,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "gunshot",
       "kills": 46,
       "deaths": 35,
@@ -2204,14 +2212,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "phiexe",
-      "kills": 42,
-      "deaths": 31,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "Pentos",
@@ -3078,20 +3078,20 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "hanzzy",
-      "kills": 17,
-      "deaths": 26,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
-      "ultimo_visto_srv": "[USA] #2"
-    },
-    {
       "nick": "KINGnar",
       "kills": 17,
       "deaths": 28,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "hanzzy",
+      "kills": 17,
+      "deaths": 30,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
+      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "Elliot",
@@ -3438,6 +3438,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TIBSMAN",
+      "kills": 9,
+      "deaths": 61,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "<|&e#SZxXszEzzL",
       "kills": 9,
       "deaths": 9,
@@ -3452,14 +3460,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TIBSMAN",
-      "kills": 9,
-      "deaths": 59,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "ZZ|Rom's",
@@ -5748,7 +5748,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5780,7 +5780,7 @@
       "kills": 106,
       "deaths": 162,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5817,10 +5817,10 @@
     },
     {
       "nick": "phiexe",
-      "kills": 42,
+      "kills": 46,
       "deaths": 31,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5874,9 +5874,9 @@
     {
       "nick": "hanzzy",
       "kills": 17,
-      "deaths": 26,
+      "deaths": 30,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5914,9 +5914,9 @@
     {
       "nick": "TIBSMAN",
       "kills": 2,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:39:27-03:00",
+      "deaths": 4,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T01:40:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5987,19 +5987,19 @@
       "status": "online",
       "mapa": "ac_arid",
       "jogadores": {
+        "phiexe": {
+          "kills": 6,
+          "deaths": 5,
+          "bandeiras": 1
+        },
         "TIBSMAN": {
           "kills": 2,
-          "deaths": 2,
-          "bandeiras": 0
+          "deaths": 4,
+          "bandeiras": 1
         },
         "hanzzy": {
           "kills": 2,
-          "deaths": 3,
-          "bandeiras": 0
-        },
-        "phiexe": {
-          "kills": 2,
-          "deaths": 5,
+          "deaths": 7,
           "bandeiras": 0
         }
       }
