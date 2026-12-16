@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:31:07-03:00",
+  "atualizado_em": "2026-12-16T17:32:06-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,19 +50,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_favela",
-      "modo": "CTF",
+      "mapa": "ac_alcove",
+      "modo": "Team Keep the Flag",
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "FTB|buga",
+          "cn": 0,
+          "nick": "Terror",
           "time": "RVSF",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 134,
+          "ping": 97,
           "role": 0,
           "state": 0
         }
@@ -70,6 +70,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:32:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_alcove."
+    },
+    {
+      "hora": "17:32:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Terror entrou na partida."
+    },
+    {
+      "hora": "17:32:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
     {
       "hora": "17:31:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] Terror saiu da partida."
@@ -217,18 +229,6 @@
     {
       "hora": "10:57:28",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "10:56:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "10:55:34",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert3."
-    },
-    {
-      "hora": "10:54:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_origin."
     }
   ],
   "ranking_historico": [
@@ -1077,7 +1077,7 @@
       "kills": 148,
       "deaths": 118,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T17:30:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:32:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6055,7 +6055,7 @@
       "kills": 0,
       "deaths": 5,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:30:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:32:06-03:00",
       "ultimo_visto_srv": "[BR]"
     }
   ],
@@ -6087,9 +6087,9 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_favela",
+      "mapa": "ac_alcove",
       "jogadores": {
-        "FTB|buga": {
+        "Terror": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
