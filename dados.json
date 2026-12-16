@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T12:36:28-03:00",
+  "atualizado_em": "2026-12-16T12:37:52-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -38,11 +38,23 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_industrial",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "Legendars1",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 131,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "br",
@@ -58,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:37:52",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Legendars1 entrou na partida."
+    },
     {
       "hora": "12:23:26",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] DIDI saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "10:47:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "10:47:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] MoriVictima saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -5205,6 +5217,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Legendars1",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T12:37:52-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "mohamed",
       "kills": 0,
       "deaths": 0,
@@ -5967,6 +5987,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Legendars1",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T12:37:52-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 0,
       "deaths": 0,
@@ -6028,8 +6056,14 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_industrial",
+      "jogadores": {
+        "Legendars1": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "br": {
       "ip": "84.75.130.143",
