@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T02:40:25-03:00",
+  "atualizado_em": "2026-12-16T02:41:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,32 +14,32 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_aqueous",
-      "modo": "TDM",
+      "mapa": "ac_depot",
+      "modo": "CTF",
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 0,
+          "bandeiras": 1,
+          "ping": 92,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 61,
           "role": 2,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -81,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:41:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_depot."
+    },
+    {
+      "hora": "02:41:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "02:34:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_aqueous."
@@ -232,14 +240,6 @@
     {
       "hora": "01:56:25",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:54:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +6 bandeira(s)!"
-    },
-    {
-      "hora": "01:53:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] TIBSMAN pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -270,9 +270,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1884,
-      "deaths": 2174,
+      "deaths": 2177,
       "bandeiras": 121,
-      "ultimo_visto_ts": "2026-12-16T02:40:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:41:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -373,10 +373,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 796,
+      "kills": 799,
       "deaths": 418,
-      "bandeiras": 155,
-      "ultimo_visto_ts": "2026-12-16T02:40:25-03:00",
+      "bandeiras": 156,
+      "ultimo_visto_ts": "2026-12-16T02:41:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5711,10 +5711,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 263,
+      "kills": 266,
       "deaths": 137,
-      "bandeiras": 50,
-      "ultimo_visto_ts": "2026-12-16T02:40:25-03:00",
+      "bandeiras": 51,
+      "ultimo_visto_ts": "2026-12-16T02:41:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5752,9 +5752,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 125,
-      "deaths": 211,
+      "deaths": 214,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-16T02:40:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T02:41:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5949,16 +5949,16 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_aqueous",
+      "mapa": "ac_depot",
       "jogadores": {
+        "TrueHeart": {
+          "kills": 3,
+          "deaths": 0,
+          "bandeiras": 1
+        },
         "FTB|M4Tr!X": {
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
