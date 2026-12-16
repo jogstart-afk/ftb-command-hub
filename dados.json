@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:46:11-03:00",
+  "atualizado_em": "2026-12-16T18:47:06-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,9 +13,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -25,9 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -52,28 +52,39 @@
       "status": "online",
       "mapa": "ac_dusk",
       "modo": "Bot One Shot, One Kill",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 0,
+          "nick": "UltraKill",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 6,
+          "ping": 89,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 98,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
-          "cn": 0,
-          "nick": "UltraKill",
-          "time": "CLA",
+          "cn": 1,
+          "nick": "RAJPUT",
+          "time": "RVSF",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 95,
+          "ping": 284,
           "role": 0,
           "state": 0
         }
@@ -81,6 +92,22 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:47:06",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "18:47:06",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "18:47:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] UltraKill pontuou +6 bandeira(s)!"
+    },
+    {
+      "hora": "18:47:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RAJPUT entrou na partida."
+    },
     {
       "hora": "18:46:11",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
@@ -224,22 +251,6 @@
     {
       "hora": "18:11:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert3."
-    },
-    {
-      "hora": "18:06:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arctic2."
-    },
-    {
-      "hora": "17:59:07",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "17:59:07",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "17:58:12",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_casa."
     }
   ],
   "ranking_historico": [
@@ -318,9 +329,9 @@
     {
       "nick": "TrueHeart",
       "kills": 1103,
-      "deaths": 669,
+      "deaths": 670,
       "bandeiras": 214,
-      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -821,10 +832,10 @@
     },
     {
       "nick": "UltraKill",
-      "kills": 229,
+      "kills": 231,
       "deaths": 113,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5280,7 +5291,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5760,9 +5771,9 @@
     {
       "nick": "TrueHeart",
       "kills": 570,
-      "deaths": 388,
+      "deaths": 389,
       "bandeiras": 109,
-      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5807,10 +5818,10 @@
     },
     {
       "nick": "UltraKill",
-      "kills": 173,
+      "kills": 175,
       "deaths": 66,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:46:11-03:00",
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6082,7 +6093,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T18:43:16-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6124,14 +6135,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
@@ -6148,14 +6159,19 @@
       "status": "online",
       "mapa": "ac_dusk",
       "jogadores": {
+        "UltraKill": {
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 6
+        },
         "TrueHeart": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         },
-        "UltraKill": {
+        "RAJPUT": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
