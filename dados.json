@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:31:32-03:00",
+  "atualizado_em": "2026-12-16T06:32:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,9 +16,20 @@
       "status": "online",
       "mapa": "ac_africa",
       "modo": "DM",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "kalilinux",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 214,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "TrueHeart",
@@ -49,9 +60,9 @@
       "nome": "FURIA TATICA BRASIL - [UK]",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -70,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "06:32:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] kalilinux entrou na partida."
+    },
+    {
+      "hora": "06:32:28",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Servidor ficou OFFLINE."
+    },
     {
       "hora": "06:30:28",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_africa."
@@ -221,14 +240,6 @@
     {
       "hora": "03:11:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] entrou na partida."
-    },
-    {
-      "hora": "03:08:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_arctic."
-    },
-    {
-      "hora": "03:03:33",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -341,7 +352,7 @@
       "kills": 889,
       "deaths": 461,
       "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T06:31:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5005,7 +5016,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-16T06:25:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5711,7 +5722,7 @@
       "kills": 356,
       "deaths": 180,
       "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T06:31:32-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5927,7 +5938,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-16T06:25:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:32:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5980,6 +5991,11 @@
       "status": "online",
       "mapa": "ac_africa",
       "jogadores": {
+        "kalilinux": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
@@ -5997,7 +6013,7 @@
     "uk": {
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
