@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:09:28-03:00",
+  "atualizado_em": "2026-12-16T06:10:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,11 +14,23 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_complex",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 91,
+          "role": 0,
+          "state": 5
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -58,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "06:10:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
     {
       "hora": "05:22:39",
       "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "02:48:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:43:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -329,7 +341,7 @@
       "kills": 889,
       "deaths": 461,
       "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T04:12:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:10:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5699,7 +5711,7 @@
       "kills": 356,
       "deaths": 180,
       "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T04:12:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:10:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5966,8 +5978,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_complex",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
