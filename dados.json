@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T23:38:43-03:00",
+  "atualizado_em": "2026-12-15T23:39:48-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -20,57 +20,46 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 5,
-          "nick": "CHUBBY",
-          "time": "CLA",
-          "kills": 10,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 71,
-          "role": 0,
-          "state": 1
-        },
-        {
           "cn": 3,
           "nick": "KimKardashian",
           "time": "RVSF",
-          "kills": 9,
-          "deaths": 5,
-          "bandeiras": 2,
+          "kills": 12,
+          "deaths": 7,
+          "bandeiras": 3,
           "ping": 80,
           "role": 0,
-          "state": 1
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "CHUBBY",
+          "time": "CLA",
+          "kills": 12,
+          "deaths": 8,
+          "bandeiras": 0,
+          "ping": 69,
+          "role": 0,
+          "state": 0
         },
         {
           "cn": 8,
           "nick": "Pantriste(ARG)",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 4,
+          "kills": 11,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 180,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 6,
-          "nick": "Microsoft_$ucks",
-          "time": "RVSF",
-          "kills": 6,
-          "deaths": 9,
-          "bandeiras": 0,
-          "ping": 64,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 1,
           "nick": "FTB|Fcz",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 7,
+          "kills": 9,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 147,
+          "ping": 144,
           "role": 0,
           "state": 0
         },
@@ -78,32 +67,43 @@
           "cn": 0,
           "nick": "Evil",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 5,
+          "kills": 8,
+          "deaths": 7,
           "bandeiras": 2,
           "ping": 146,
           "role": 0,
           "state": 0
         },
         {
+          "cn": 6,
+          "nick": "Microsoft_$ucks",
+          "time": "RVSF",
+          "kills": 8,
+          "deaths": 13,
+          "bandeiras": 0,
+          "ping": 65,
+          "role": 0,
+          "state": 1
+        },
+        {
           "cn": 10,
           "nick": "FTB|Mcjef",
           "time": "RVSF",
-          "kills": 4,
-          "deaths": 4,
+          "kills": 7,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 157,
+          "ping": 158,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 4,
           "nick": "Killerfrog",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 7,
+          "kills": 4,
+          "deaths": 10,
           "bandeiras": 1,
-          "ping": 181,
+          "ping": 180,
           "role": 0,
           "state": 1
         },
@@ -111,12 +111,12 @@
           "cn": 2,
           "nick": "unarme",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 5,
+          "kills": 4,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 132,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 7,
@@ -169,6 +169,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:39:48",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "23:38:43",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian pontuou +1 bandeira(s)!"
@@ -324,10 +328,6 @@
     {
       "hora": "23:15:37",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] KimKardashian entrou na partida."
-    },
-    {
-      "hora": "23:15:37",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Microsoft_$ucks entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -341,10 +341,10 @@
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 4001,
-      "deaths": 3437,
+      "kills": 4004,
+      "deaths": 3441,
       "bandeiras": 182,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -576,7 +576,7 @@
       "kills": 588,
       "deaths": 324,
       "bandeiras": 109,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -604,20 +604,20 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "CHUBBY",
+      "kills": 510,
+      "deaths": 512,
+      "bandeiras": 20,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "joy",
       "kills": 508,
       "deaths": 192,
       "bandeiras": 24,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "CHUBBY",
-      "kills": 508,
-      "deaths": 509,
-      "bandeiras": 20,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "|PTVTNC|ookla",
@@ -676,6 +676,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "FTB|Fcz",
+      "kills": 396,
+      "deaths": 299,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "nubaum{BR}",
       "kills": 392,
       "deaths": 400,
@@ -684,27 +692,19 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "FTB|Fcz",
-      "kills": 392,
-      "deaths": 295,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "Evil",
-      "kills": 386,
-      "deaths": 548,
+      "kills": 390,
+      "deaths": 550,
       "bandeiras": 51,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 381,
-      "deaths": 433,
+      "kills": 385,
+      "deaths": 436,
       "bandeiras": 58,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -868,20 +868,20 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "unarme",
+      "kills": 246,
+      "deaths": 523,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Nsfrvr",
       "kills": 246,
       "deaths": 290,
       "bandeiras": 6,
       "ultimo_visto_ts": "2026-12-13T22:54:51.605439-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "unarme",
-      "kills": 245,
-      "deaths": 521,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "YAM",
@@ -1180,20 +1180,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Killerfrog",
+      "kills": 136,
+      "deaths": 319,
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "neaen",
       "kills": 136,
       "deaths": 102,
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Killerfrog",
-      "kills": 135,
-      "deaths": 316,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "musician",
@@ -1740,6 +1740,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "KimKardashian",
+      "kills": 67,
+      "deaths": 48,
+      "bandeiras": 9,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "AngryJoe",
       "kills": 67,
       "deaths": 106,
@@ -1794,14 +1802,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "KimKardashian",
-      "kills": 64,
-      "deaths": 46,
-      "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ZZ|ShootMup",
@@ -2044,6 +2044,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Microsoft_$ucks",
+      "kills": 50,
+      "deaths": 57,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Uol",
       "kills": 50,
       "deaths": 49,
@@ -2082,14 +2090,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Microsoft_$ucks",
-      "kills": 48,
-      "deaths": 53,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "unmamado",
@@ -5727,18 +5727,18 @@
   "ranking_semanal": [
     {
       "nick": "FTB|Fcz",
-      "kills": 86,
-      "deaths": 34,
+      "kills": 90,
+      "deaths": 38,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "KimKardashian",
-      "kills": 64,
-      "deaths": 46,
-      "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "kills": 67,
+      "deaths": 48,
+      "bandeiras": 9,
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5746,63 +5746,63 @@
       "kills": 55,
       "deaths": 43,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Microsoft_$ucks",
-      "kills": 48,
-      "deaths": 53,
+      "kills": 50,
+      "deaths": 57,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "CHUBBY",
-      "kills": 37,
-      "deaths": 65,
+      "kills": 39,
+      "deaths": 68,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 26,
-      "deaths": 28,
+      "kills": 30,
+      "deaths": 31,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Killerfrog",
-      "kills": 19,
-      "deaths": 39,
+      "kills": 20,
+      "deaths": 42,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "unarme",
-      "kills": 16,
-      "deaths": 39,
+      "kills": 17,
+      "deaths": 41,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Evil",
-      "kills": 4,
-      "deaths": 4,
+      "kills": 8,
+      "deaths": 6,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|Mcjef",
-      "kills": 4,
-      "deaths": 4,
+      "kills": 7,
+      "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-15T23:38:43-03:00",
+      "ultimo_visto_ts": "2026-12-15T23:39:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5839,49 +5839,49 @@
       "status": "online",
       "mapa": "hg_green_xmas",
       "jogadores": {
-        "CHUBBY": {
-          "kills": 10,
-          "deaths": 5,
-          "bandeiras": 0
-        },
         "KimKardashian": {
-          "kills": 9,
-          "deaths": 5,
-          "bandeiras": 2
+          "kills": 12,
+          "deaths": 7,
+          "bandeiras": 3
+        },
+        "CHUBBY": {
+          "kills": 12,
+          "deaths": 8,
+          "bandeiras": 0
         },
         "Pantriste(ARG)": {
-          "kills": 7,
-          "deaths": 4,
-          "bandeiras": 0
-        },
-        "Microsoft_$ucks": {
-          "kills": 6,
-          "deaths": 9,
+          "kills": 11,
+          "deaths": 7,
           "bandeiras": 0
         },
         "FTB|Fcz": {
-          "kills": 5,
-          "deaths": 7,
+          "kills": 9,
+          "deaths": 11,
           "bandeiras": 0
         },
         "Evil": {
-          "kills": 4,
-          "deaths": 5,
+          "kills": 8,
+          "deaths": 7,
           "bandeiras": 2
         },
+        "Microsoft_$ucks": {
+          "kills": 8,
+          "deaths": 13,
+          "bandeiras": 0
+        },
         "FTB|Mcjef": {
-          "kills": 4,
-          "deaths": 4,
+          "kills": 7,
+          "deaths": 8,
           "bandeiras": 0
         },
         "Killerfrog": {
-          "kills": 3,
-          "deaths": 7,
+          "kills": 4,
+          "deaths": 10,
           "bandeiras": 1
         },
         "unarme": {
-          "kills": 3,
-          "deaths": 5,
+          "kills": 4,
+          "deaths": 7,
           "bandeiras": 0
         },
         "TrueHeart": {
