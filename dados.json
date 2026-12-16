@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T04:59:25-03:00",
+  "atualizado_em": "2026-12-16T05:00:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,14 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_ingress",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "kalilinux",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 266,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "05:00:25",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kalilinux entrou na partida."
+    },
     {
       "hora": "04:13:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "02:30:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_industrial."
-    },
-    {
-      "hora": "02:20:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert."
     }
   ],
   "ranking_historico": [
@@ -5181,6 +5193,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "kalilinux",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T05:00:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "kidchob",
       "kills": 0,
       "deaths": 0,
@@ -5919,6 +5939,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "kalilinux",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T05:00:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "openGL",
       "kills": 0,
       "deaths": 0,
@@ -5971,8 +5999,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_ingress",
+      "jogadores": {
+        "kalilinux": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
