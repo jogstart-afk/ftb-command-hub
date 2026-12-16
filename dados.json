@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:49:09-03:00",
+  "atualizado_em": "2026-12-16T18:50:05-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,11 +14,34 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_rampart",
+      "modo": "Team Keep the Flag",
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 2,
+          "ping": 90,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|Ze_Faquinha",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 170,
+          "role": 0,
+          "state": 5
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -58,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "18:50:05",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
+    {
+      "hora": "18:50:05",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Ze_Faquinha entrou na partida."
+    },
     {
       "hora": "18:48:13",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
@@ -209,14 +240,6 @@
     {
       "hora": "18:16:06",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "18:15:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "18:15:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BADS saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -297,8 +320,8 @@
       "kills": 1103,
       "deaths": 670,
       "bandeiras": 214,
-      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-16T18:50:05-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "RPaladin",
@@ -1009,8 +1032,8 @@
       "kills": 162,
       "deaths": 288,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T21:59:27.193221-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-16T18:50:05-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "[MARIN_JORDAN]",
@@ -5739,8 +5762,8 @@
       "kills": 570,
       "deaths": 389,
       "bandeiras": 109,
-      "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-16T18:50:05-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Microsoft_$ucks",
@@ -6039,6 +6062,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|Ze_Faquinha",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T18:50:05-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "hammad",
       "kills": 0,
       "deaths": 0,
@@ -6102,8 +6133,19 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_rampart",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 2
+        },
+        "FTB|Ze_Faquinha": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
