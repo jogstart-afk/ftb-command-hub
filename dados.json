@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:14:23-03:00",
+  "atualizado_em": "2026-12-16T01:15:23-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,19 +14,19 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_nocturne",
-      "modo": "CTF",
+      "mapa": "ac_douze",
+      "modo": "DM",
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 3,
-          "nick": "UltraKill",
-          "time": "CLA",
-          "kills": 1,
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 87,
+          "ping": 60,
           "role": 0,
           "state": 0
         },
@@ -42,15 +42,15 @@
           "state": 1
         },
         {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "RVSF",
+          "cn": 3,
+          "nick": "UltraKill",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 60,
+          "ping": 88,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -69,21 +69,21 @@
           "cn": 1,
           "nick": "phiexe",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 7,
+          "kills": 11,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 116,
+          "ping": 88,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "hanzzy",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 1,
+          "kills": 6,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 103,
+          "ping": 104,
           "role": 0,
           "state": 0
         }
@@ -115,6 +115,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:15:23",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
+    },
     {
       "hora": "01:14:23",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_nocturne."
@@ -270,10 +274,6 @@
     {
       "hora": "00:31:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Zorin_$uks entrou na partida."
-    },
-    {
-      "hora": "00:29:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
     }
   ],
   "ranking_historico": [
@@ -306,7 +306,7 @@
       "kills": 1840,
       "deaths": 2082,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -434,7 +434,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1114,7 +1114,7 @@
       "kills": 152,
       "deaths": 85,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2926,6 +2926,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "phiexe",
+      "kills": 20,
+      "deaths": 18,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "TheGibber",
       "kills": 20,
       "deaths": 13,
@@ -3092,14 +3100,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "phiexe",
-      "kills": 16,
-      "deaths": 17,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "Disarmed",
@@ -4590,6 +4590,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "hanzzy",
+      "kills": 2,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "Noobinho",
       "kills": 2,
       "deaths": 8,
@@ -5614,14 +5622,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "hanzzy",
-      "kills": 0,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
-      "ultimo_visto_srv": "[USA] #2"
-    },
-    {
       "nick": "Young",
       "kills": 0,
       "deaths": 4,
@@ -5740,7 +5740,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5764,7 +5764,7 @@
       "kills": 96,
       "deaths": 38,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5772,7 +5772,7 @@
       "kills": 81,
       "deaths": 119,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5848,20 +5848,20 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "phiexe",
+      "kills": 20,
+      "deaths": 18,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "ezpz",
       "kills": 18,
       "deaths": 7,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:10:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "phiexe",
-      "kills": 16,
-      "deaths": 17,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "a",
@@ -5896,6 +5896,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "hanzzy",
+      "kills": 2,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T01:15:23-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "FTB|Gil/Brasil",
       "kills": 0,
       "deaths": 0,
@@ -5926,14 +5934,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:54:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "hanzzy",
-      "kills": 0,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:14:23-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     }
   ],
   "vencedores_semanais": [],
@@ -5943,10 +5943,10 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_nocturne",
+      "mapa": "ac_douze",
       "jogadores": {
-        "UltraKill": {
-          "kills": 1,
+        "FTB|M4Tr!X": {
+          "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
@@ -5955,9 +5955,9 @@
           "deaths": 0,
           "bandeiras": 0
         },
-        "FTB|M4Tr!X": {
+        "UltraKill": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
@@ -5969,13 +5969,13 @@
       "mapa": "ac_scaffold",
       "jogadores": {
         "phiexe": {
-          "kills": 7,
-          "deaths": 7,
+          "kills": 11,
+          "deaths": 8,
           "bandeiras": 0
         },
         "hanzzy": {
-          "kills": 4,
-          "deaths": 1,
+          "kills": 6,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
