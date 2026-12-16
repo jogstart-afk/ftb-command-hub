@@ -18,6 +18,9 @@
       --blue: #38bdf8;
       --red: #ef4444;
       --accent: #38bdf8;
+      --gold: #facc15;
+      --silver: #cbd5e1;
+      --bronze: #f59e0b;
     }
     * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); padding: 20px; }
@@ -175,6 +178,42 @@
       font-size: 0.8rem;
       color: var(--muted);
     }
+    .weekly-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(250, 204, 21, 0.08));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+    .weekly-banner-title {
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: #f8fafc;
+      margin-bottom: 4px;
+    }
+    .weekly-banner-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .weekly-timer-pill {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      color: var(--text);
+      text-align: right;
+    }
+    .weekly-timer-pill strong {
+      color: var(--gold);
+      font-family: Consolas, monospace;
+      font-size: 0.96rem;
+    }
     .player-cell {
       display: flex;
       flex-direction: column;
@@ -189,7 +228,7 @@
       color: var(--green);
     }
     .rank-scroll-geral {
-      max-height: 920px; /* Cabeçalho + ~20 linhas com subtítulo "Visto por último" */
+      max-height: 920px;
       overflow-y: auto;
       padding-right: 4px;
     }
@@ -247,6 +286,91 @@
       background: #050811; border: 1px solid var(--border); padding: 14px;
       border-radius: 8px; font-family: Consolas, monospace; margin-top: 10px;
     }
+
+    /* Estilos do Pódio e Troféus - Vencedores Semanais */
+    .podium-week-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .podium-week-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .podium-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      align-items: end;
+    }
+    @media (max-width: 780px) {
+      .podium-grid { grid-template-columns: 1fr; align-items: stretch; }
+      .podium-slot.pos-1 { order: -1; }
+    }
+    .podium-slot {
+      background: var(--panel-2);
+      border-radius: 12px;
+      padding: 16px 14px;
+      text-align: center;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .podium-slot.pos-1 {
+      border: 1.5px solid rgba(250, 204, 21, 0.65);
+      background: linear-gradient(180deg, rgba(250, 204, 21, 0.14) 0%, var(--panel-2) 100%);
+      padding-top: 22px;
+      padding-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(250, 204, 21, 0.08);
+    }
+    .podium-slot.pos-2 {
+      border: 1.5px solid rgba(203, 213, 225, 0.5);
+      background: linear-gradient(180deg, rgba(203, 213, 225, 0.10) 0%, var(--panel-2) 100%);
+    }
+    .podium-slot.pos-3 {
+      border: 1.5px solid rgba(245, 158, 11, 0.5);
+      background: linear-gradient(180deg, rgba(245, 158, 11, 0.10) 0%, var(--panel-2) 100%);
+    }
+    .trophy-icon {
+      width: 54px;
+      height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .podium-rank-label {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .pos-1 .podium-rank-label { background: rgba(250, 204, 21, 0.18); color: var(--gold); }
+    .pos-2 .podium-rank-label { background: rgba(203, 213, 225, 0.18); color: var(--silver); }
+    .pos-3 .podium-rank-label { background: rgba(245, 158, 11, 0.18); color: var(--bronze); }
+    .podium-nick {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #f8fafc;
+      word-break: break-word;
+    }
+    .podium-stats {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .podium-stats strong { color: var(--text); }
   </style>
 </head>
 <body>
@@ -311,20 +435,24 @@
 
     <div class="tabs">
       <button class="tab-btn active" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
-      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
+      <button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
       <button class="tab-btn" type="button" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
       <button class="tab-btn" type="button" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
     </div>
 
+    <!-- ABA 1: SERVIDORES -->
     <div id="aba-servidores" class="tab-content active">
       <div class="grid-2" id="cards-servidores"></div>
     </div>
 
+    <!-- ABA 2: RANKING HISTÓRICO -->
     <div id="aba-ranking" class="tab-content">
       <div class="rank-search-bar">
         <div class="rank-search-input-wrap">
-          <input type="text" id="input-busca-ranking" placeholder="Buscar jogador pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
-          <button type="button" class="btn-secondary" onclick="limparBuscaRanking()">Limpar</button>
+          <input type="text" id="input-busca-ranking" placeholder="Buscar no histórico pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
+          <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-ranking')">Limpar</button>
         </div>
         <div class="rank-search-info" id="info-filtro-ranking">Mostrando todos os jogadores</div>
       </div>
@@ -332,14 +460,14 @@
       <div class="grid-2">
         <div class="card">
           <div class="card-header">
-            <div class="srv-title">Ranking Membros FTB</div>
+            <div class="srv-title">Histórico — Membros FTB</div>
             <div class="sort-bar" id="sort-bar-ftb"></div>
           </div>
           <div id="tabela-ranking-ftb"></div>
         </div>
         <div class="card">
           <div class="card-header">
-            <div class="srv-title">Ranking Geral</div>
+            <div class="srv-title">Histórico — Geral</div>
             <div class="sort-bar" id="sort-bar-geral"></div>
           </div>
           <div class="rank-scroll-geral" id="tabela-ranking-geral"></div>
@@ -347,11 +475,57 @@
       </div>
     </div>
 
+    <!-- ABA 3: RANKING SEMANAL -->
+    <div id="aba-ranking-semanal" class="tab-content">
+      <div class="weekly-banner">
+        <div>
+          <div class="weekly-banner-title">Competição Semanal — Disputa pelo Pódio</div>
+          <div class="weekly-banner-sub" id="texto-periodo-semanal">Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!</div>
+        </div>
+        <div class="weekly-timer-pill">
+          <div style="font-size:0.74rem; color:var(--muted);">Reset e premiação em</div>
+          <strong id="cronometro-semanal">--d --h --m --s</strong>
+        </div>
+      </div>
+
+      <div class="rank-search-bar">
+        <div class="rank-search-input-wrap">
+          <input type="text" id="input-busca-semanal" placeholder="Buscar na semana pelo nick ou servidor..." oninput="renderizarRankingsSemanais()" />
+          <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-semanal')">Limpar</button>
+        </div>
+        <div class="rank-search-info" id="info-filtro-semanal">Mostrando participantes da semana</div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div class="srv-title">Semanal — Membros FTB</div>
+            <div class="sort-bar" id="sort-bar-sem-ftb"></div>
+          </div>
+          <div id="tabela-semanal-ftb"></div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="srv-title">Semanal — Geral (Vale Troféu)</div>
+            <div class="sort-bar" id="sort-bar-sem-geral"></div>
+          </div>
+          <div class="rank-scroll-geral" id="tabela-semanal-geral"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABA 4: VENCEDORES SEMANAIS -->
+    <div id="aba-vencedores" class="tab-content">
+      <div id="quadro-medalhas-box"></div>
+      <div id="lista-vencedores-semanais"></div>
+    </div>
+
+    <!-- ABA 5: LEITOR MANUAL DE LOGS -->
     <div id="aba-logs" class="tab-content">
       <div class="card">
-        <div class="srv-title">Leitor Manual de Logs & Migração para o Ranking</div>
+        <div class="srv-title">Leitor Manual de Logs & Migração para o Ranking Histórico</div>
         <p class="helper" style="margin-top:6px;">
-          Cole trechos ou arquivos de log do servidor (quadros de pontuação com cabeçalho <code>cn name ... frag death</code>). O leitor usa o último quadro de cada jogador por partida e soma partidas diferentes.
+          Cole trechos ou arquivos de log do servidor (quadros de pontuação com cabeçalho <code>cn name ... frag death</code>). O leitor usa o último quadro de cada jogador por partida e soma partidas diferentes ao Ranking Histórico.
         </p>
 
         <label for="input-ignorar">Nicks ignorados (separados por vírgula ou espaço)</label>
@@ -368,7 +542,7 @@
         <div id="resultado-log-manual" style="margin-top:16px;"></div>
 
         <div class="migrar-box" id="box-migrar-rank" style="display:none;">
-          <div class="srv-title" style="margin-bottom:8px;">Migrar Dados Lidos para o Ranking</div>
+          <div class="srv-title" style="margin-bottom:8px;">Migrar Dados Lidos para o Ranking Histórico</div>
           <p class="helper">
             Como o site é estático no GitHub Pages, baixe o <strong>retroativo.json</strong> e envie na raiz do repositório (junto ao <code>dados.json</code>) para o <code>atualizar.py</code> somar uma única vez, ou dispare o workflow direto via token.
           </p>
@@ -405,6 +579,7 @@
       </div>
     </div>
 
+    <!-- ABA 6: ESTÚDIO DE CORES -->
     <div id="aba-cores" class="tab-content">
       <div class="card">
         <div class="srv-title">Estúdio de Cores (\f)</div>
@@ -420,11 +595,19 @@
     let ultimoLogProcessado = [];
     let listaRankGeral = [];
     let listaRankFtb = [];
+    let listaSemanalGeral = [];
+    let listaSemanalFtb = [];
+    let dadosSemanaAtual = null;
+    let listaVencedoresSemanais = [];
     let musicaPausadaPeloUsuario = false;
+
     const estadoOrdenacao = {
       ftb: { campo: "kills", dir: "desc" },
       geral: { campo: "kills", dir: "desc" },
+      semFtb: { campo: "kills", dir: "desc" },
+      semGeral: { campo: "kills", dir: "desc" },
     };
+
     const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
     const RENOMEAR_RANKING = {
       "ftb|gil-2sgt'": "FTB|Gil/Brasil",
@@ -614,7 +797,11 @@
         atual.campo = campo;
         atual.dir = "desc";
       }
-      renderizarRankings();
+      if (tipo === "semFtb" || tipo === "semGeral") {
+        renderizarRankingsSemanais();
+      } else {
+        renderizarRankings();
+      }
     }
 
     function renderizarBotoesSort(tipo, containerId) {
@@ -634,10 +821,14 @@
       }).join("");
     }
 
-    function limparBuscaRanking() {
-      const inp = document.getElementById("input-busca-ranking");
+    function limparBuscaRanking(inputId = "input-busca-ranking") {
+      const inp = document.getElementById(inputId);
       if (inp) inp.value = "";
-      renderizarRankings();
+      if (inputId === "input-busca-semanal") {
+        renderizarRankingsSemanais();
+      } else {
+        renderizarRankings();
+      }
     }
 
     function filtrarRankingPorBusca(listaComPosicao, termo) {
@@ -649,7 +840,14 @@
       });
     }
 
-    function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false) {
+    function medalhaPosicao(pos) {
+      if (pos === 1) return "🥇 1º";
+      if (pos === 2) return "🥈 2º";
+      if (pos === 3) return "🥉 3º";
+      return `${pos}º`;
+    }
+
+    function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, destacarPodio = false) {
       if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
       const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
       const thSort = (campo, label) => {
@@ -662,6 +860,7 @@
       return `<table><thead><tr><th>#</th><th>Jogador</th>${thSort("kills", "Kills")}${thSort("deaths", "Deaths")}${thSort("kd", "K/D")}${thSort("bandeiras", "Flags")}</tr></thead><tbody>` +
         lista.map((j, i) => {
           const pos = j._pos ?? (i + 1);
+          const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
           const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
           const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
           let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
@@ -669,7 +868,7 @@
             const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
             jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
           }
-          return `<tr><td>${pos}º</td><td>${jogadorHtml}</td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+          return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
         }).join("") + `</tbody></table>`;
     }
 
@@ -699,21 +898,300 @@
           ftbFiltrado,
           termo ? "Nenhum membro FTB encontrado para essa busca." : "Nenhum membro com tag FTB registado ainda.",
           "ftb",
-          true
+          true,
+          false
         );
       document.getElementById("tabela-ranking-geral").innerHTML =
         tabelaRank(
           geralFiltrado,
           termo ? "Nenhum jogador encontrado para essa busca." : "Sem estatísticas acumuladas ainda.",
           "geral",
+          true,
+          false
+        );
+    }
+
+    function renderizarRankingsSemanais() {
+      renderizarBotoesSort("semFtb", "sort-bar-sem-ftb");
+      renderizarBotoesSort("semGeral", "sort-bar-sem-geral");
+
+      const elPeriodo = document.getElementById("texto-periodo-semanal");
+      if (elPeriodo) {
+        if (dadosSemanaAtual && dadosSemanaAtual.periodo) {
+          elPeriodo.textContent = `Período ativo: ${dadosSemanaAtual.periodo} (BRT). Os 3 primeiros do Ranking Semanal Geral entram para Vencedores Semanais!`;
+        } else {
+          elPeriodo.textContent = "Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!";
+        }
+      }
+
+      const termo = (document.getElementById("input-busca-semanal")?.value || "").trim().toLowerCase();
+
+      const semFtbOrdenado = ordenarListaRanking(listaSemanalFtb, estadoOrdenacao.semFtb.campo, estadoOrdenacao.semFtb.dir)
+        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
+      const semGeralOrdenado = ordenarListaRanking(listaSemanalGeral, estadoOrdenacao.semGeral.campo, estadoOrdenacao.semGeral.dir)
+        .map((j, idx) => ({ ...j, _pos: idx + 1 }));
+
+      const semFtbFiltrado = filtrarRankingPorBusca(semFtbOrdenado, termo);
+      const semGeralFiltrado = filtrarRankingPorBusca(semGeralOrdenado, termo);
+
+      const infoSem = document.getElementById("info-filtro-semanal");
+      if (infoSem) {
+        infoSem.textContent = termo
+          ? `Filtro "${termo}": ${semFtbFiltrado.length} no FTB · ${semGeralFiltrado.length} no Geral`
+          : `Semana atual: ${semFtbOrdenado.length} no FTB · ${semGeralOrdenado.length} no Geral`;
+      }
+
+      document.getElementById("tabela-semanal-ftb").innerHTML =
+        tabelaRank(
+          semFtbFiltrado,
+          termo ? "Nenhum membro FTB encontrado nesta semana." : "Nenhum membro FTB pontuou nesta semana ainda.",
+          "semFtb",
+          true,
           true
         );
+
+      document.getElementById("tabela-semanal-geral").innerHTML =
+        tabelaRank(
+          semGeralFiltrado,
+          termo ? "Nenhum jogador encontrado nesta semana." : "Nenhum jogador pontuou nesta semana ainda.",
+          "semGeral",
+          true,
+          true
+        );
+    }
+
+    function svgTrofeu(pos) {
+      if (pos === 1) {
+        // Troféu de Ouro
+        return `<svg viewBox="0 0 64 64" width="54" height="54" aria-label="Troféu de Ouro - 1º Lugar">
+          <defs>
+            <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fef08a"/>
+              <stop offset="50%" stop-color="#facc15"/>
+              <stop offset="100%" stop-color="#ca8a04"/>
+            </linearGradient>
+          </defs>
+          <path d="M18 12h28v14c0 9-6 16-14 16s-14-7-14-16V12z" fill="url(#gGold)"/>
+          <path d="M18 16H10c0 8 4 13 9 14" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+          <path d="M46 16h8c0 8-4 13-9 14" fill="none" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+          <rect x="29" y="41" width="6" height="9" fill="#eab308"/>
+          <rect x="21" y="50" width="22" height="5" rx="2" fill="#ca8a04"/>
+          <text x="32" y="29" text-anchor="middle" font-size="13" font-weight="900" fill="#422006">1º</text>
+        </svg>`;
+      }
+      if (pos === 2) {
+        // Medalha/Troféu de Prata
+        return `<svg viewBox="0 0 64 64" width="50" height="50" aria-label="Troféu de Prata - 2º Lugar">
+          <defs>
+            <linearGradient id="gSilver" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f8fafc"/>
+              <stop offset="50%" stop-color="#cbd5e1"/>
+              <stop offset="100%" stop-color="#64748b"/>
+            </linearGradient>
+          </defs>
+          <polygon points="22,8 30,22 25,22 17,8" fill="#38bdf8"/>
+          <polygon points="42,8 34,22 39,22 47,8" fill="#0284c7"/>
+          <circle cx="32" cy="38" r="17" fill="url(#gSilver)" stroke="#94a3b8" stroke-width="2"/>
+          <text x="32" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#1e293b">2º</text>
+        </svg>`;
+      }
+      // Medalha/Troféu de Bronze
+      return `<svg viewBox="0 0 64 64" width="50" height="50" aria-label="Troféu de Bronze - 3º Lugar">
+        <defs>
+          <linearGradient id="gBronze" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fed7aa"/>
+            <stop offset="50%" stop-color="#f59e0b"/>
+            <stop offset="100%" stop-color="#9a3412"/>
+          </linearGradient>
+        </defs>
+        <polygon points="22,8 30,22 25,22 17,8" fill="#22c55e"/>
+        <polygon points="42,8 34,22 39,22 47,8" fill="#15803d"/>
+        <circle cx="32" cy="38" r="17" fill="url(#gBronze)" stroke="#b45309" stroke-width="2"/>
+        <text x="32" y="43" text-anchor="middle" font-size="14" font-weight="900" fill="#431407">3º</text>
+      </svg>`;
+    }
+
+    function renderizarVencedoresSemanais() {
+      const boxMedalhas = document.getElementById("quadro-medalhas-box");
+      const boxLista = document.getElementById("lista-vencedores-semanais");
+      if (!boxLista || !boxMedalhas) return;
+
+      if (!listaVencedoresSemanais.length) {
+        boxMedalhas.innerHTML = "";
+        boxLista.innerHTML = `
+          <div class="card">
+            <div class="srv-title" style="margin-bottom:8px;">Galeria de Vencedores Semanais</div>
+            <div class="empty">
+              Ainda não há semanas encerradas no registro. A competição atual está em andamento e, assim que encerrar no <strong>sábado às 23:59 (BRT)</strong>, os 3 primeiros colocados aparecerão aqui com seus troféus!
+            </div>
+          </div>`;
+        return;
+      }
+
+      // Quadro acumulado de troféus/medalhas
+      const quadro = {};
+      listaVencedoresSemanais.forEach(sem => {
+        (sem.podio || []).forEach(p => {
+          const nick = aplicarRenomeioNick(p.nick);
+          if (!nick) return;
+          if (!quadro[nick]) {
+            quadro[nick] = { nick, ouro: 0, prata: 0, bronze: 0, pontos: 0 };
+          }
+          if (p.posicao === 1) { quadro[nick].ouro += 1; quadro[nick].pontos += 3; }
+          else if (p.posicao === 2) { quadro[nick].prata += 1; quadro[nick].pontos += 2; }
+          else if (p.posicao === 3) { quadro[nick].bronze += 1; quadro[nick].pontos += 1; }
+        });
+      });
+
+      const rankingMedalhas = Object.values(quadro).sort(
+        (a, b) => (b.ouro - a.ouro) || (b.prata - a.prata) || (b.bronze - a.bronze) || a.nick.localeCompare(b.nick)
+      );
+
+      boxMedalhas.innerHTML = `
+        <div class="card" style="margin-bottom:20px;">
+          <div class="card-header">
+            <div class="srv-title">Quadro Geral de Troféus Semanais</div>
+            <span style="font-size:0.78rem; color:var(--muted);">${listaVencedoresSemanais.length} semana(s) concluída(s)</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Jogador</th>
+                <th>🥇 Ouro (1º)</th>
+                <th>🥈 Prata (2º)</th>
+                <th>🥉 Bronze (3º)</th>
+                <th>Total Pódios</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rankingMedalhas.map((m, idx) => `
+                <tr>
+                  <td>${idx + 1}º</td>
+                  <td><strong>${esc(m.nick)}</strong></td>
+                  <td style="color:var(--gold); font-weight:700;">${m.ouro}</td>
+                  <td style="color:var(--silver); font-weight:700;">${m.prata}</td>
+                  <td style="color:var(--bronze); font-weight:700;">${m.bronze}</td>
+                  <td><strong>${m.ouro + m.prata + m.bronze}</strong></td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>`;
+
+      // Cards de pódio de cada semana (ordem visual: 2º na esquerda, 1º no centro, 3º na direita)
+      boxLista.innerHTML = listaVencedoresSemanais.map(sem => {
+        const podioRaw = Array.isArray(sem.podio) ? sem.podio : [];
+        const p1 = podioRaw.find(x => x.posicao === 1);
+        const p2 = podioRaw.find(x => x.posicao === 2);
+        const p3 = podioRaw.find(x => x.posicao === 3);
+        const ordemVisual = [p2, p1, p3].filter(Boolean);
+
+        const slotsHtml = ordemVisual.map(p => {
+          const nick = aplicarRenomeioNick(p.nick);
+          const tituloPos = p.posicao === 1 ? "1º Lugar — Campeão" : p.posicao === 2 ? "2º Lugar — Vice" : "3º Lugar — Bronze";
+          const k = Number(p.kills || 0);
+          const d = Number(p.deaths || 0);
+          const f = Number(p.bandeiras || 0);
+          const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+          return `
+            <div class="podium-slot pos-${p.posicao}">
+              <div class="trophy-icon">${svgTrofeu(p.posicao)}</div>
+              <span class="podium-rank-label">${tituloPos}</span>
+              <div class="podium-nick">${esc(nick)}</div>
+              <div class="podium-stats">
+                <strong>${k}</strong> Kills · <strong>${d}</strong> Deaths<br/>
+                K/D <strong>${kd}</strong> · <strong>${f}</strong> Flags
+              </div>
+            </div>`;
+        }).join("");
+
+        return `
+          <div class="podium-week-card">
+            <div class="podium-week-header">
+              <div class="srv-title">Semana: ${esc(sem.periodo || sem.semana_id || "")}</div>
+              <span class="badge online">ENCERRADA</span>
+            </div>
+            <div class="podium-grid">${slotsHtml}</div>
+          </div>`;
+      }).join("");
+    }
+
+    function atualizarCronometroSemanal() {
+      const el = document.getElementById("cronometro-semanal");
+      if (!el) return;
+
+      let fimMs = null;
+      if (dadosSemanaAtual && dadosSemanaAtual.fim_iso) {
+        const dtFim = new Date(dadosSemanaAtual.fim_iso);
+        if (!Number.isNaN(dtFim.getTime())) {
+          fimMs = dtFim.getTime();
+        }
+      }
+
+      if (!fimMs) {
+        // Fallback: calcula o próximo Sábado 23:59:59 BRT (-03:00)
+        const agoraUtc = Date.now();
+        const brtAgora = new Date(agoraUtc - 3 * 3600 * 1000);
+        const diaSemana = brtAgora.getUTCDay(); // 0=Dom ... 6=Sáb
+        const diasAteSabado = (6 - diaSemana + 7) % 7;
+        const sabadoBrt = new Date(Date.UTC(
+          brtAgora.getUTCFullYear(),
+          brtAgora.getUTCMonth(),
+          brtAgora.getUTCDate() + diasAteSabado,
+          23, 59, 59
+        ));
+        fimMs = sabadoBrt.getTime() + 3 * 3600 * 1000;
+      }
+
+      const diff = Math.max(0, fimMs - Date.now());
+      const dias = Math.floor(diff / 86400000);
+      const horas = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const segs = Math.floor((diff % 60000) / 1000);
+
+      const pad = n => String(n).padStart(2, "0");
+      el.textContent = `${dias}d ${pad(horas)}h ${pad(mins)}m ${pad(segs)}s`;
+    }
+
+    function agregarListaJogadores(listaBruta) {
+      const mapa = {};
+      (listaBruta || []).forEach(j => {
+        const nickBruto = String(j.nick || "").trim();
+        if (!nickBruto) return;
+        const nickFinal = aplicarRenomeioNick(nickBruto);
+        if (!mapa[nickFinal]) {
+          mapa[nickFinal] = {
+            nick: nickFinal,
+            kills: 0,
+            deaths: 0,
+            bandeiras: 0,
+            ultimo_visto_ts: "",
+            ultimo_visto_srv: "",
+          };
+        }
+        mapa[nickFinal].kills += Number(j.kills || 0);
+        mapa[nickFinal].deaths += Number(j.deaths || 0);
+        mapa[nickFinal].bandeiras += Number(j.bandeiras || 0);
+
+        const ts = String(j.ultimo_visto_ts || "").trim();
+        const srvTag = String(j.ultimo_visto_srv || "").trim();
+        if (ts && ts >= mapa[nickFinal].ultimo_visto_ts) {
+          mapa[nickFinal].ultimo_visto_ts = ts;
+          if (srvTag) mapa[nickFinal].ultimo_visto_srv = srvTag;
+        }
+      });
+      return Object.values(mapa);
     }
 
     function renderizar(dados) {
       const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
       const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
       const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
+      const semanal = Array.isArray(dados.ranking_semanal) ? dados.ranking_semanal : [];
+
+      dadosSemanaAtual = dados.semana_atual || null;
+      listaVencedoresSemanais = Array.isArray(dados.vencedores_semanais) ? dados.vencedores_semanais : [];
 
       document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
         const online = String(srv.status || "").toLowerCase() === "online";
@@ -749,36 +1227,16 @@
         </div>`;
       }).join("");
 
-      const mapa = {};
-      historico.forEach(j => {
-        const nickBruto = String(j.nick || "").trim();
-        if (!nickBruto) return;
-        const nickFinal = aplicarRenomeioNick(nickBruto);
-        if (!mapa[nickFinal]) {
-          mapa[nickFinal] = {
-            nick: nickFinal,
-            kills: 0,
-            deaths: 0,
-            bandeiras: 0,
-            ultimo_visto_ts: "",
-            ultimo_visto_srv: "",
-          };
-        }
-        mapa[nickFinal].kills += Number(j.kills || 0);
-        mapa[nickFinal].deaths += Number(j.deaths || 0);
-        mapa[nickFinal].bandeiras += Number(j.bandeiras || 0);
-
-        const ts = String(j.ultimo_visto_ts || "").trim();
-        const srvTag = String(j.ultimo_visto_srv || "").trim();
-        if (ts && ts >= mapa[nickFinal].ultimo_visto_ts) {
-          mapa[nickFinal].ultimo_visto_ts = ts;
-          if (srvTag) mapa[nickFinal].ultimo_visto_srv = srvTag;
-        }
-      });
-
-      listaRankGeral = Object.values(mapa);
+      listaRankGeral = agregarListaJogadores(historico);
       listaRankFtb = listaRankGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
       renderizarRankings();
+
+      listaSemanalGeral = agregarListaJogadores(semanal);
+      listaSemanalFtb = listaSemanalGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
+      renderizarRankingsSemanais();
+
+      renderizarVencedoresSemanais();
+      atualizarCronometroSemanal();
     }
 
     async function carregarDados(manual = false) {
@@ -1028,7 +1486,7 @@
       a.remove();
       URL.revokeObjectURL(url);
 
-      fb.innerHTML = `<span class="msg-ok">Arquivo <strong>retroativo.json</strong> gerado (${ultimoLogProcessado.length} jogadores, ID <code>${esc(payload.import_id)}</code>). Envie-o na raiz do repositório no GitHub e rode o workflow para somar ao ranking.</span>`;
+      fb.innerHTML = `<span class="msg-ok">Arquivo <strong>retroativo.json</strong> gerado (${ultimoLogProcessado.length} jogadores, ID <code>${esc(payload.import_id)}</code>). Envie-o na raiz do repositório no GitHub e rode o workflow para somar ao Ranking Histórico.</span>`;
     }
 
     function alternarConfigGitHub() {
@@ -1104,11 +1562,13 @@
 
     configurarInicioNaPrimeiraInteracao();
     atualizarPreviewCor();
+    atualizarCronometroSemanal();
     carregarDados();
     setInterval(() => {
       restantes--;
       if (restantes <= 0) carregarDados(false);
       else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+      atualizarCronometroSemanal();
     }, 1000);
   </script>
 </body>
