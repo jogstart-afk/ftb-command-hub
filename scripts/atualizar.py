@@ -11,6 +11,11 @@ FUSO_BR = timezone(timedelta(hours=-3))
 MAX_EVENTOS = 40
 TIMEOUT_UDP = 2.5
 
+# Travas anti-salto por ciclo de coleta
+MAX_DELTA_KILLS = 50
+MAX_DELTA_DEATHS = 50
+MAX_DELTA_FLAGS = 20
+
 SERVIDORES = [
     {
         "id": "usa",
@@ -172,6 +177,7 @@ def calcular_semana_br(dt: datetime) -> dict:
         "inicio_iso": inicio.isoformat(timespec="seconds"),
         "fim_iso": fim.isoformat(timespec="seconds"),
         "periodo": f"{inicio.strftime('%d/%m/%Y')} (Dom 00:00) a {fim.strftime('%d/%m/%Y')} (Sáb 23:59)",
+        "periodo_curto": f"{inicio.strftime('%d/%m')} a {fim.strftime('%d/%m')}",
     }
 
 
@@ -382,9 +388,18 @@ def processar_retroativo(mapa_hist: dict[str, dict], imports_feitos: list[str]) 
         print(f"Aviso ao ler {ARQUIVO_RETROATIVO}: {e}")
         return imports_feitos
 
-    import_id = str(retro.get("import_id", "")).strip()
-    if import_id and import_id in imports_feitos:
-        os.remove(ARQUIVO_RETROATIVO)
+    if not isinstance(retro, dict):
+        print(f"Aviso: {ARQUIVO_RETROATIVO} inválido; ignorado.")
+        return imports_feitos
+
+    # Exige import_id não vazio para aplicar e registrar em imports_processados
+    import_id = str(retro.get("import_id", "") or "").strip()
+    if not import_id:
+        print(f"Aviso: {ARQUIVO_RETROATIVO} sem 'import_id'; ignorado por segurança.")
+        return imports_feitos
+
+    if import_id in imports_feitos:
+        print(f"Importação retroativa '{import_id}' já registrada em imports_processados; ignorada.")
         return imports_feitos
 
     for j in retro.get("jogadores", []) or []:
@@ -406,10 +421,8 @@ def processar_retroativo(mapa_hist: dict[str, dict], imports_feitos: list[str]) 
         reg["deaths"] += max(0, int(j.get("deaths", 0) or 0))
         reg["bandeiras"] += max(0, int(j.get("bandeiras", 0) or 0))
 
-    if import_id:
-        imports_feitos.append(import_id)
-    os.remove(ARQUIVO_RETROATIVO)
-    print(f"Importação retroativa '{import_id}' aplicada ao histórico e removida.")
+    imports_feitos.append(import_id)
+    print(f"Importação retroativa '{import_id}' aplicada ao histórico e registrada em dados.json.")
     return imports_feitos
 
 
@@ -429,7 +442,6 @@ def main():
     eventos_antigos = list(dados_ant.get("eventos", []) or [])
     novos_eventos = []
 
-    # Verifica se virou a semana (Domingo 00:00 BRT)
     if (
         isinstance(semana_salva, dict)
         and semana_salva.get("id")
@@ -460,9 +472,12 @@ def main():
                         "bandeiras": int(jog["bandeiras"]),
                     })
 
+                numero_edicao = len(vencedores_semanais) + 1
                 vencedores_semanais.insert(0, {
+                    "edicao": numero_edicao,
                     "semana_id": sem_ant_id,
                     "periodo": semana_salva.get("periodo", sem_ant_id),
+                    "periodo_curto": semana_salva.get("periodo_curto", sem_ant_id),
                     "encerrado_em": agora_iso,
                     "podio": podio,
                 })
@@ -473,7 +488,6 @@ def main():
                     "texto": f"[RANKING SEMANAL] Semana encerrada! Pódio: {nomes_podio}.",
                 })
 
-        # Reseta o ranking semanal para a nova semana
         mapa_semanal = {}
     else:
         mapa_semanal = normalizar_lista_ranking(dados_ant.get("ranking_semanal", []))
@@ -491,9 +505,21 @@ def main():
         tag_curta = cfg["tag_curta"]
 
         ant_srv = snapshot_ant.get(srv_id, {}) or {}
-        ant_jogs = ant_srv.get("jogadores", {}) or {}
-        ant_mapa = ant_srv.get("mapa", "-")
-        ant_status = ant_srv.get("status", "offline")
+        endpoint_mudou = (
+            ant_srv.get("ip") not in (None, "") and ant_srv.get("ip") != cfg["ip"]
+        ) or (
+            ant_srv.get("porta") is not None and ant_srv.get("porta") != cfg["porta"]
+        )
+
+        # Se o IP ou a porta do servidor mudou, descarta o snapshot anterior desta rodada
+        if endpoint_mudou:
+            ant_jogs = {}
+            ant_mapa = "-"
+            ant_status = "offline"
+        else:
+            ant_jogs = ant_srv.get("jogadores", {}) or {}
+            ant_mapa = ant_srv.get("mapa", "-")
+            ant_status = ant_srv.get("status", "offline")
 
         if srv["status"] == "online" and ant_status == "offline":
             novos_eventos.append({"hora": hora_fmt, "texto": f"[{nome_feed}] Servidor ficou ONLINE."})
@@ -506,27 +532,31 @@ def main():
         atuais_jogs = {}
         for j in srv["jogadores"]:
             nick = j["nick"]
-            k = j["kills"]
-            d = j["deaths"]
-            f = j["bandeiras"]
+            k = int(j["kills"] or 0)
+            d = int(j["deaths"] or 0)
+            f = int(j["bandeiras"] or 0)
 
             if nick not in ant_jogs:
                 novos_eventos.append({"hora": hora_fmt, "texto": f"[{nome_feed}] {nick} entrou na partida."})
-                dk, dd, df = k, d, f
+                # Registra o snapshot inicial na entrada e conta deltas a partir da próxima coleta
+                dk, dd, df = 0, 0, 0
             else:
                 prev = ant_jogs[nick]
                 pk = int(prev.get("kills", 0) or 0)
                 pd = int(prev.get("deaths", 0) or 0)
                 pf = int(prev.get("bandeiras", 0) or 0)
-                dk = (k - pk) if k >= pk else k
-                dd = (d - pd) if d >= pd else d
-                df = (f - pf) if f >= pf else f
+
+                dk = (k - pk) if k >= pk else 0
+                dd = (d - pd) if d >= pd else 0
+                df = (f - pf) if f >= pf else 0
+
+                if dk > MAX_DELTA_KILLS or dd > MAX_DELTA_DEATHS or df > MAX_DELTA_FLAGS:
+                    dk, dd, df = 0, 0, 0
 
             dk = max(0, dk)
             dd = max(0, dd)
             df = max(0, df)
 
-            # Atualiza Ranking Histórico e Ranking Semanal
             for alvo_mapa in (mapa_hist, mapa_semanal):
                 reg = alvo_mapa.setdefault(
                     nick,
@@ -557,6 +587,8 @@ def main():
                 novos_eventos.append({"hora": hora_fmt, "texto": f"[{nome_feed}] {nick_ant} saiu da partida."})
 
         novo_snapshot[srv_id] = {
+            "ip": cfg["ip"],
+            "porta": cfg["porta"],
             "status": srv["status"],
             "mapa": srv["mapa"],
             "jogadores": atuais_jogs,
