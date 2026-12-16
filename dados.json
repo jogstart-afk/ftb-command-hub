@@ -1,49 +1,258 @@
 {
-  "atualizado_em": "15/12/2026 20:30:24 (BRT)",
+  "atualizado_em": "2026-12-15T22:52:03-03:00",
+  "semana_atual": {
+    "id": "2026-12-13",
+    "inicio_iso": "2026-12-13T00:00:00-03:00",
+    "fim_iso": "2026-12-19T23:59:59-03:00",
+    "periodo": "13/12/2026 (Dom 00:00) a 19/12/2026 (Sáb 23:59)",
+    "periodo_curto": "13/12 a 19/12"
+  },
   "servidores": [
     {
-      "status": "online",
+      "id": "usa",
+      "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "jogadores_online": 0,
-      "jogadores_max": 16,
-      "mapa": "-",
+      "status": "online",
+      "mapa": "ac_aqueous",
       "modo": "TDM",
-      "jogadores": [],
-      "nome": "FURIA TATICA BRASIL - [USA]"
+      "jogadores_online": 5,
+      "jogadores_max": 16,
+      "jogadores": []
     },
     {
-      "status": "online",
+      "id": "usa2",
+      "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "jogadores_online": 0,
-      "jogadores_max": 16,
+      "status": "online",
       "mapa": "-",
       "modo": "TDM",
-      "jogadores": [],
-      "nome": "FURIA TATICA BRASIL - [USA] 2#"
+      "jogadores_online": 0,
+      "jogadores_max": 16,
+      "jogadores": []
     },
     {
-      "status": "online",
+      "id": "uk",
+      "nome": "FURIA TATICA BRASIL - [UK]",
       "ip": "warden.craftyservers.com",
       "porta": 28607,
-      "jogadores_online": 0,
+      "status": "online",
+      "mapa": "ac_depot",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores": [],
-      "nome": "FURIA TATICA BRASIL - [UK]"
+      "jogadores": []
     },
     {
-      "status": "online",
+      "id": "br",
+      "nome": "FURIA TATICA BRASIL - [BR]",
       "ip": "84.75.130.143",
       "porta": 2312,
-      "jogadores_online": 0,
-      "jogadores_max": 16,
+      "status": "online",
       "mapa": "-",
       "modo": "TDM",
-      "jogadores": [],
-      "nome": "FURIA TATICA BRASIL - [BR]"
+      "jogadores_online": 0,
+      "jogadores_max": 16,
+      "jogadores": []
+    }
+  ],
+  "eventos": [
+    {
+      "hora": "22:52:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "22:52:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "22:52:03",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "22:52:03",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "20:22:10",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "16:35:15",
+      "tipo": "server",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "16:27:12",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO saiu da partida."
+    },
+    {
+      "hora": "16:16:54",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO entrou na partida."
+    },
+    {
+      "hora": "13:44:19",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
+    },
+    {
+      "hora": "13:44:19",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar saiu da partida."
+    },
+    {
+      "hora": "13:44:19",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch saiu da partida."
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 3)."
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:18:20",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +1 frag(s) (total: 5)."
+    },
+    {
+      "hora": "13:17:24",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:17:24",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "13:17:24",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:17:24",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +2 frag(s) (total: 4)."
+    },
+    {
+      "hora": "13:16:22",
+      "tipo": "saida",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) saiu da partida."
+    },
+    {
+      "hora": "13:16:22",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:16:22",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +2 frag(s) (total: 2)."
+    },
+    {
+      "hora": "13:15:21",
+      "tipo": "mapa",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_outpost."
+    },
+    {
+      "hora": "13:14:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 10)."
+    },
+    {
+      "hora": "13:14:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +4 frag(s) (total: 12)."
+    },
+    {
+      "hora": "13:14:17",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "13:14:17",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +1 frag(s) (total: 16)."
+    },
+    {
+      "hora": "13:13:16",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +3 frag(s) (total: 8)."
+    },
+    {
+      "hora": "13:13:16",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 9)."
+    },
+    {
+      "hora": "13:13:16",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:13:16",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +4 frag(s) (total: 15)."
+    },
+    {
+      "hora": "13:12:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +2 frag(s) (total: 5)."
+    },
+    {
+      "hora": "13:12:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 7)."
+    },
+    {
+      "hora": "13:12:18",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "13:12:18",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 11)."
+    },
+    {
+      "hora": "13:11:19",
+      "tipo": "entrada",
+      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch entrou na partida."
+    },
+    {
+      "hora": "13:11:19",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 5)."
+    },
+    {
+      "hora": "13:11:19",
+      "tipo": "flag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +3 bandeira(s)!"
+    },
+    {
+      "hora": "13:11:19",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 9)."
+    },
+    {
+      "hora": "13:10:19",
+      "tipo": "frag",
+      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 1)."
     }
   ],
   "ranking_historico": [
@@ -1392,14 +1601,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "unarmed",
-      "kills": 72,
-      "deaths": 187,
-      "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
       "nick": "Sneeze",
       "kills": 72,
       "deaths": 133,
@@ -2736,7 +2937,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "test_08",
+      "nick": "nuevuperfil",
       "kills": 18,
       "deaths": 21,
       "bandeiras": 0,
@@ -2744,7 +2945,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "nuevuperfil",
+      "nick": "test_08",
       "kills": 18,
       "deaths": 21,
       "bandeiras": 0,
@@ -3224,7 +3425,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "ZeNis",
+      "nick": "VinnyGumGum",
       "kills": 9,
       "deaths": 11,
       "bandeiras": 0,
@@ -3232,7 +3433,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "VinnyGumGum",
+      "nick": "ZeNis",
       "kills": 9,
       "deaths": 11,
       "bandeiras": 0,
@@ -3312,7 +3513,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "VelhaMartinha",
+      "nick": "deleon#afk",
       "kills": 8,
       "deaths": 6,
       "bandeiras": 0,
@@ -3320,7 +3521,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "deleon#afk",
+      "nick": "VelhaMartinha",
       "kills": 8,
       "deaths": 6,
       "bandeiras": 0,
@@ -3392,7 +3593,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "|40+|xD-Max-99",
+      "nick": "ryoushinn",
       "kills": 7,
       "deaths": 3,
       "bandeiras": 0,
@@ -3400,7 +3601,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "ryoushinn",
+      "nick": "|40+|xD-Max-99",
       "kills": 7,
       "deaths": 3,
       "bandeiras": 0,
@@ -3440,7 +3641,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "MR67LOL",
+      "nick": "chiefCommander",
       "kills": 7,
       "deaths": 18,
       "bandeiras": 0,
@@ -3448,7 +3649,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "chiefCommander",
+      "nick": "MR67LOL",
       "kills": 7,
       "deaths": 18,
       "bandeiras": 0,
@@ -3728,6 +3929,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "giovy",
+      "kills": 5,
+      "deaths": 16,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T03:25:02.950847-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
       "nick": "gothic",
       "kills": 5,
       "deaths": 16,
@@ -3742,14 +3951,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "giovy",
-      "kills": 5,
-      "deaths": 16,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T03:25:02.950847-03:00",
-      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "najeeb",
@@ -3856,14 +4057,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "MrScoot",
-      "kills": 4,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
       "nick": "ccc",
       "kills": 4,
       "deaths": 4,
@@ -3873,6 +4066,14 @@
     },
     {
       "nick": "e",
+      "kills": 4,
+      "deaths": 4,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "MrScoot",
       "kills": 4,
       "deaths": 4,
       "bandeiras": 0,
@@ -3904,7 +4105,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "XSTREME",
+      "nick": "adam_121",
       "kills": 4,
       "deaths": 6,
       "bandeiras": 0,
@@ -3912,7 +4113,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "adam_121",
+      "nick": "XSTREME",
       "kills": 4,
       "deaths": 6,
       "bandeiras": 0,
@@ -4088,7 +4289,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "mat",
+      "nick": "DIDI",
       "kills": 3,
       "deaths": 7,
       "bandeiras": 0,
@@ -4104,7 +4305,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "DIDI",
+      "nick": "mat",
       "kills": 3,
       "deaths": 7,
       "bandeiras": 0,
@@ -4168,14 +4369,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Hybrid(PT)",
-      "kills": 2,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
       "nick": "Bumma",
       "kills": 2,
       "deaths": 1,
@@ -4184,15 +4377,23 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "|Dr.K!|",
+      "nick": "Hybrid(PT)",
       "kills": 2,
-      "deaths": 2,
+      "deaths": 1,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "ShoutMe",
+      "nick": "Bancho",
+      "kills": 2,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T01:40:49.635106-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "Damb",
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
@@ -4208,7 +4409,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Damb",
+      "nick": "ShoutMe",
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
@@ -4216,15 +4417,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Bancho",
+      "nick": "|Dr.K!|",
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T01:40:49.635106-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
     },
     {
-      "nick": "zaki",
+      "nick": "g'|-i2RNbEe'^A7",
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
@@ -4232,7 +4433,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "g'|-i2RNbEe'^A7",
+      "nick": "Lucas",
+      "kills": 2,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "MALI{CoE}",
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
@@ -4256,15 +4465,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "MALI{CoE}",
-      "kills": 2,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Lucas",
+      "nick": "zaki",
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
@@ -4296,7 +4497,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Jihadi",
+      "nick": "dying_cancer",
       "kills": 2,
       "deaths": 6,
       "bandeiras": 0,
@@ -4304,7 +4505,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "dying_cancer",
+      "nick": "Jihadi",
       "kills": 2,
       "deaths": 6,
       "bandeiras": 0,
@@ -4464,7 +4665,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Shaders",
+      "nick": "JerryGarcia",
+      "kills": 1,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "mo7",
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
@@ -4480,7 +4689,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "mo7",
+      "nick": "Shaders",
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
@@ -4488,15 +4697,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "JerryGarcia",
+      "nick": "$sNaggeD#",
       "kills": 1,
-      "deaths": 0,
+      "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
     },
     {
-      "nick": "$sNaggeD#",
+      "nick": "DedoGaming",
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
@@ -4512,7 +4721,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "FB_ladrao",
+      "nick": "Exilion",
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
@@ -4520,7 +4729,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Exilion",
+      "nick": "FB_ladrao",
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
@@ -4536,14 +4745,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "verse",
-      "kills": 1,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
       "nick": "Luixz",
       "kills": 1,
       "deaths": 1,
@@ -4552,7 +4753,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "DedoGaming",
+      "nick": "RichieEB",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "verse",
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
@@ -4576,22 +4785,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "RichieEB",
-      "kills": 1,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Volkanovski",
-      "kills": 1,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
       "nick": "8647NOW",
       "kills": 1,
       "deaths": 2,
@@ -4608,7 +4801,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "voonsapeka",
+      "nick": "Volkanovski",
+      "kills": 1,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Bassam",
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
@@ -4624,7 +4825,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Bassam",
+      "nick": "voonsapeka",
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
@@ -4656,7 +4857,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "EWEE2323",
+      "nick": "EGBT",
       "kills": 1,
       "deaths": 6,
       "bandeiras": 0,
@@ -4664,7 +4865,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "EGBT",
+      "nick": "EWEE2323",
       "kills": 1,
       "deaths": 6,
       "bandeiras": 0,
@@ -4680,7 +4881,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "dom",
+      "nick": "Alex",
       "kills": 1,
       "deaths": 8,
       "bandeiras": 0,
@@ -4688,7 +4889,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Alex",
+      "nick": "dom",
       "kills": 1,
       "deaths": 8,
       "bandeiras": 0,
@@ -4752,7 +4953,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Zut",
+      "nick": "abilio",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 11,
@@ -4760,7 +4961,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "abilio",
+      "nick": "Zut",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 11,
@@ -4792,7 +4993,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "hyro",
+      "nick": "batman",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 4,
@@ -4800,7 +5001,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "batman",
+      "nick": "hyro",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 4,
@@ -4840,15 +5041,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Flexxy_69-",
+      "nick": "elias",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-14T09:10:04.768129-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
-      "nick": "Try",
+      "nick": "Flexxy_69-",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
@@ -4864,12 +5065,68 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "elias",
+      "nick": "Try",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-14T09:10:04.768129-03:00",
-      "ultimo_visto_srv": "[UK]"
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "ander",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T18:40:17.132434-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "bezinho3",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T01:11:50.319624-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "F",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T18:51:55.076665-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
+      "nick": "goatednigger",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T11:12:25.866010-03:00",
+      "ultimo_visto_srv": "[USA] 2#"
+    },
+    {
+      "nick": "hadotaker",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T04:24:01.973620-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "itz_koroshAC",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T00:49:46.637598-03:00",
+      "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "jjjjjjjjjjjjjjj",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
       "nick": "kidchob",
@@ -4888,51 +5145,11 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "TADJOU005",
+      "nick": "Muzamil",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
-      "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "F",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T18:51:55.076665-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
-    },
-    {
-      "nick": "voixed",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:59:48.853301-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "itz_koroshAC",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T00:49:46.637598-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "bezinho3",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T01:11:50.319624-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "jjjjjjjjjjjjjjj",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
+      "ultimo_visto_ts": "2026-12-14T23:49:49.994979-03:00",
       "ultimo_visto_srv": "[USA]"
     },
     {
@@ -4944,12 +5161,12 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "hadotaker",
+      "nick": "TADJOU005",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T04:24:01.973620-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "unknown",
@@ -4960,55 +5177,15 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
-      "nick": "goatednigger",
+      "nick": "voixed",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T11:12:25.866010-03:00",
-      "ultimo_visto_srv": "[USA] 2#"
-    },
-    {
-      "nick": "ander",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T18:40:17.132434-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "Muzamil",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T23:49:49.994979-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "kayo",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "klnawhnr",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T23:47:52.845718-03:00",
-      "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "wemmbu",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T22:20:49.976182-03:00",
+      "ultimo_visto_ts": "2026-12-13T21:59:48.853301-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "dex-chan",
+      "nick": "-_-",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5016,7 +5193,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "L|1",
+      "nick": "ADES",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T21:38:46.044701-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Andres",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5024,7 +5209,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Czechia",
+      "nick": "asdaads",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5032,15 +5217,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "yann",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "jimso",
+      "nick": "BEERUSDESTROYER",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5056,7 +5233,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "saivpubg",
+      "nick": "Cronox887",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5064,7 +5241,23 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "hsgaming1878",
+      "nick": "Czechia",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "dex-chan",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "DORO",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5088,7 +5281,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Cronox887",
+      "nick": "hsgaming1878",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5096,7 +5289,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "DORO",
+      "nick": "jimso",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5104,47 +5297,23 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Mustix",
+      "nick": "kayo",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "-_-",
+      "nick": "klnawhnr",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-13T23:47:52.845718-03:00",
+      "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "sersa",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "asdaads",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "saha",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Andres",
+      "nick": "lucas",
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
@@ -5160,6 +5329,62 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "L|1",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Mustix",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "saha",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "saivpubg",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "sersa",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "wemmbu",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-13T22:20:49.976182-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "yann",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
       "nick": "zain",
       "kills": 0,
       "deaths": 1,
@@ -5168,63 +5393,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "BEERUSDESTROYER",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "lucas",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ADES",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-13T21:38:46.044701-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "mi'",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "BANG_INDRIVER",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "nikhil",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "man",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "vitin",
+      "nick": "andrew",
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
@@ -5240,7 +5409,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "andrew",
+      "nick": "BANG_INDRIVER",
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
@@ -5248,7 +5417,39 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "GPRO_10",
+      "nick": "man",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "mi'",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "nikhil",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "vitin",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Col_Flagg",
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
@@ -5264,15 +5465,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Col_Flagg",
-      "kills": 0,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "pablo",
+      "nick": "GPRO_10",
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
@@ -5296,7 +5489,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "pika",
+      "nick": "pablo",
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
@@ -5304,7 +5497,7 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "wassim",
+      "nick": "pika",
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
@@ -5320,9 +5513,9 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Young",
+      "nick": "wassim",
       "kills": 0,
-      "deaths": 4,
+      "deaths": 3,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
@@ -5344,15 +5537,15 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Asep226",
+      "nick": "Young",
       "kills": 0,
-      "deaths": 6,
+      "deaths": 4,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "LaonD",
+      "nick": "Asep226",
       "kills": 0,
       "deaths": 6,
       "bandeiras": 0,
@@ -5369,6 +5562,14 @@
     },
     {
       "nick": "cors_238",
+      "kills": 0,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "",
+      "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "LaonD",
       "kills": 0,
       "deaths": 6,
       "bandeiras": 0,
@@ -5432,209 +5633,37 @@
       "ultimo_visto_srv": ""
     }
   ],
-  "eventos": [
-    {
-      "hora": "20:22:10",
-      "tipo": "server",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+  "ranking_semanal": [],
+  "vencedores_semanais": [],
+  "imports_processados": [],
+  "ultimo_snapshot": {
+    "usa": {
+      "ip": "diamond.craftyservers.com",
+      "porta": 30557,
+      "status": "online",
+      "mapa": "ac_aqueous",
+      "jogadores": {}
     },
-    {
-      "hora": "16:35:15",
-      "tipo": "server",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    "usa2": {
+      "ip": "51.81.49.151",
+      "porta": 30081,
+      "status": "online",
+      "mapa": "-",
+      "jogadores": {}
     },
-    {
-      "hora": "16:27:12",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO saiu da partida."
+    "uk": {
+      "ip": "warden.craftyservers.com",
+      "porta": 28607,
+      "status": "online",
+      "mapa": "ac_depot",
+      "jogadores": {}
     },
-    {
-      "hora": "16:16:54",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA] 2#] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "13:44:19",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed saiu da partida."
-    },
-    {
-      "hora": "13:44:19",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar saiu da partida."
-    },
-    {
-      "hora": "13:44:19",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch saiu da partida."
-    },
-    {
-      "hora": "13:18:20",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:18:20",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 3)."
-    },
-    {
-      "hora": "13:18:20",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:18:20",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "13:17:24",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:17:24",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "13:17:24",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:17:24",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +2 frag(s) (total: 4)."
-    },
-    {
-      "hora": "13:16:22",
-      "tipo": "saida",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) saiu da partida."
-    },
-    {
-      "hora": "13:16:22",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:16:22",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +2 frag(s) (total: 2)."
-    },
-    {
-      "hora": "13:15:21",
-      "tipo": "mapa",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Mapa alterado para ac_outpost."
-    },
-    {
-      "hora": "13:14:17",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 10)."
-    },
-    {
-      "hora": "13:14:17",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +4 frag(s) (total: 12)."
-    },
-    {
-      "hora": "13:14:17",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "13:14:17",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +1 frag(s) (total: 16)."
-    },
-    {
-      "hora": "13:13:16",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +3 frag(s) (total: 8)."
-    },
-    {
-      "hora": "13:13:16",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 9)."
-    },
-    {
-      "hora": "13:13:16",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:13:16",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +4 frag(s) (total: 15)."
-    },
-    {
-      "hora": "13:12:18",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch fez +2 frag(s) (total: 5)."
-    },
-    {
-      "hora": "13:12:18",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +2 frag(s) (total: 7)."
-    },
-    {
-      "hora": "13:12:18",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "13:12:18",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 11)."
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "entrada",
-      "texto": "[FURIA TATICA BRASIL - [USA]] Epoch entrou na partida."
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 5)."
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "13:11:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 9)."
-    },
-    {
-      "hora": "13:10:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] unarmed fez +1 frag(s) (total: 1)."
-    },
-    {
-      "hora": "13:10:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] neymar fez +1 frag(s) (total: 4)."
-    },
-    {
-      "hora": "13:10:19",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "13:10:19",
-      "tipo": "frag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) fez +2 frag(s) (total: 7)."
-    },
-    {
-      "hora": "13:09:18",
-      "tipo": "flag",
-      "texto": "[FURIA TATICA BRASIL - [USA]] (.) pontuou +4 bandeira(s)!"
+    "br": {
+      "ip": "84.75.130.143",
+      "porta": 2312,
+      "status": "online",
+      "mapa": "-",
+      "jogadores": {}
     }
-  ],
-  "retroativos_aplicados": [
-    "20261213-020846"
-  ]
+  }
 }
