@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:34:07-03:00",
+  "atualizado_em": "2026-12-16T17:35:07-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,48 +50,67 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_alcove",
-      "modo": "Team Keep the Flag",
-      "jogadores_online": 3,
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "FTB|buga",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
+          "time": "CLA",
+          "kills": 4,
+          "deaths": 2,
           "bandeiras": 0,
           "ping": 136,
           "role": 2,
-          "state": 5
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 97,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "kishor",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 299,
+          "role": 0,
+          "state": 0
         },
         {
           "cn": 0,
           "nick": "Terror",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 110,
+          "ping": 109,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 97,
-          "role": 0,
-          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:35:07",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
+    {
+      "hora": "17:35:07",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kishor entrou na partida."
+    },
     {
       "hora": "17:34:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
@@ -243,14 +262,6 @@
     {
       "hora": "11:02:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "11:00:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "10:59:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -272,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 2863,
-      "deaths": 1375,
+      "kills": 2867,
+      "deaths": 1377,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -352,10 +363,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 977,
-      "deaths": 513,
+      "kills": 979,
+      "deaths": 514,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T17:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1097,9 +1108,9 @@
     {
       "nick": "Terror",
       "kills": 148,
-      "deaths": 118,
+      "deaths": 121,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T17:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5255,6 +5266,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "kishor",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "mohamed",
       "kills": 0,
       "deaths": 0,
@@ -5754,10 +5773,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 444,
-      "deaths": 232,
+      "kills": 446,
+      "deaths": 233,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T17:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5929,6 +5948,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|buga",
+      "kills": 9,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "mega-mix",
       "kills": 8,
       "deaths": 13,
@@ -5959,14 +5986,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|buga",
-      "kills": 5,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:34:07-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Princ",
@@ -6033,6 +6052,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "kishor",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "openGL",
       "kills": 0,
       "deaths": 0,
@@ -6075,9 +6102,9 @@
     {
       "nick": "Terror",
       "kills": 0,
-      "deaths": 5,
+      "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:35:07-03:00",
       "ultimo_visto_srv": "[BR]"
     }
   ],
@@ -6109,21 +6136,26 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_alcove",
+      "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 0,
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "kishor": {
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0
         },
         "Terror": {
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
