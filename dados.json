@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T06:36:26-03:00",
+  "atualizado_em": "2026-12-16T06:37:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -20,26 +20,26 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "kalilinux",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 213,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 0,
           "nick": "TrueHeart",
-          "time": "SPECTATOR",
+          "time": "CLA",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
           "ping": 93,
           "role": 0,
-          "state": 5
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "UltraKill",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 93,
+          "role": 0,
+          "state": 0
         }
       ]
     },
@@ -81,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "06:37:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] UltraKill entrou na partida."
+    },
+    {
+      "hora": "06:37:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] kalilinux saiu da partida."
+    },
     {
       "hora": "06:33:27",
       "texto": "[FURIA TATICA BRASIL - [UK]] Servidor ficou ONLINE."
@@ -232,14 +240,6 @@
     {
       "hora": "03:25:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "03:23:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_africa."
-    },
-    {
-      "hora": "03:23:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -352,7 +352,7 @@
       "kills": 889,
       "deaths": 461,
       "bandeiras": 172,
-      "ultimo_visto_ts": "2026-12-16T06:36:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:37:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -864,7 +864,7 @@
       "kills": 217,
       "deaths": 106,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T01:25:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:37:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5722,7 +5722,7 @@
       "kills": 356,
       "deaths": 180,
       "bandeiras": 67,
-      "ultimo_visto_ts": "2026-12-16T06:36:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:37:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5762,7 +5762,7 @@
       "kills": 161,
       "deaths": 59,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:25:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T06:37:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5991,12 +5991,12 @@
       "status": "online",
       "mapa": "ac_africa",
       "jogadores": {
-        "kalilinux": {
+        "TrueHeart": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "TrueHeart": {
+        "UltraKill": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
