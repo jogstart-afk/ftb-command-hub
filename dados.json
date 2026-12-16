@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:30:06-03:00",
+  "atualizado_em": "2026-12-16T17:31:07-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,35 +52,28 @@
       "status": "online",
       "mapa": "ac_favela",
       "modo": "CTF",
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 1,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 134,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "Terror",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 110,
-          "role": 0,
-          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:31:07",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Terror saiu da partida."
+    },
     {
       "hora": "17:27:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Terror entrou na partida."
@@ -236,10 +229,6 @@
     {
       "hora": "10:54:28",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_origin."
-    },
-    {
-      "hora": "10:53:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -264,7 +253,7 @@
       "kills": 2863,
       "deaths": 1375,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:30:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:31:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5954,7 +5943,7 @@
       "kills": 5,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:30:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:31:07-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6101,13 +6090,8 @@
       "mapa": "ac_favela",
       "jogadores": {
         "FTB|buga": {
-          "kills": 5,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "Terror": {
           "kills": 0,
-          "deaths": 5,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
