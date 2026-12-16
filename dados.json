@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:27:05-03:00",
+  "atualizado_em": "2026-12-16T18:28:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,25 +56,25 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 133,
-          "role": 2,
-          "state": 0
-        },
-        {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 98,
           "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|buga",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 133,
+          "role": 2,
           "state": 0
         }
       ]
@@ -262,9 +262,9 @@
     {
       "nick": "FTB|buga",
       "kills": 3006,
-      "deaths": 1457,
+      "deaths": 1458,
       "bandeiras": 80,
-      "ultimo_visto_ts": "2026-12-16T18:27:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:28:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -320,7 +320,7 @@
       "kills": 1070,
       "deaths": 625,
       "bandeiras": 207,
-      "ultimo_visto_ts": "2026-12-16T18:27:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:28:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5754,7 +5754,7 @@
       "kills": 537,
       "deaths": 344,
       "bandeiras": 102,
-      "ultimo_visto_ts": "2026-12-16T18:27:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:28:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5800,9 +5800,9 @@
     {
       "nick": "FTB|buga",
       "kills": 148,
-      "deaths": 83,
+      "deaths": 84,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T18:27:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:28:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6132,14 +6132,14 @@
       "status": "online",
       "mapa": "ac_africa",
       "jogadores": {
-        "FTB|buga": {
+        "TrueHeart": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "TrueHeart": {
+        "FTB|buga": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
