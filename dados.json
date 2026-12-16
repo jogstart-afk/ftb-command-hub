@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:51:25-03:00",
+  "atualizado_em": "2026-12-16T01:52:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,24 +55,24 @@
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 1,
+          "nick": "phiexe",
+          "time": "CLA",
+          "kills": 6,
+          "deaths": 7,
+          "bandeiras": 3,
+          "ping": 84,
+          "role": 0,
+          "state": 1
+        },
+        {
           "cn": 3,
           "nick": "TIBSMAN",
           "time": "RVSF",
           "kills": 4,
-          "deaths": 3,
+          "deaths": 6,
           "bandeiras": 2,
-          "ping": 25,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "phiexe",
-          "time": "CLA",
-          "kills": 3,
-          "deaths": 3,
-          "bandeiras": 0,
-          "ping": 84,
+          "ping": 27,
           "role": 0,
           "state": 0
         },
@@ -80,10 +80,10 @@
           "cn": 0,
           "nick": "mega-mix",
           "time": "CLA",
-          "kills": 1,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 95,
+          "kills": 2,
+          "deaths": 7,
+          "bandeiras": 2,
+          "ping": 91,
           "role": 0,
           "state": 1
         }
@@ -115,6 +115,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:52:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +3 bandeira(s)!"
+    },
+    {
+      "hora": "01:52:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] mega-mix pontuou +2 bandeira(s)!"
+    },
     {
       "hora": "01:51:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_aqueous."
@@ -266,14 +274,6 @@
     {
       "hora": "01:04:20",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Pantriste(ARG) saiu da partida."
-    },
-    {
-      "hora": "01:04:20",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Microsoft_$ucks saiu da partida."
-    },
-    {
-      "hora": "01:01:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] UltraKill entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -306,7 +306,7 @@
       "kills": 1865,
       "deaths": 2125,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -434,7 +434,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1630,6 +1630,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "phiexe",
+      "kills": 73,
+      "deaths": 54,
+      "bandeiras": 17,
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "deleon",
       "kills": 73,
       "deaths": 45,
@@ -1700,14 +1708,6 @@
       "bandeiras": 5,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "phiexe",
-      "kills": 70,
-      "deaths": 50,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "Zorin_$uks",
@@ -2672,9 +2672,9 @@
     {
       "nick": "TIBSMAN",
       "kills": 26,
-      "deaths": 86,
+      "deaths": 89,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -4438,6 +4438,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "mega-mix",
+      "kills": 2,
+      "deaths": 5,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "Bolsonaro13",
       "kills": 2,
       "deaths": 7,
@@ -4916,14 +4924,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "mega-mix",
-      "kills": 1,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "voonsapeka",
@@ -5756,7 +5756,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5788,7 +5788,7 @@
       "kills": 106,
       "deaths": 162,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5809,10 +5809,10 @@
     },
     {
       "nick": "phiexe",
-      "kills": 70,
-      "deaths": 50,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "kills": 73,
+      "deaths": 54,
+      "bandeiras": 17,
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5882,9 +5882,9 @@
     {
       "nick": "TIBSMAN",
       "kills": 19,
-      "deaths": 29,
+      "deaths": 32,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5928,20 +5928,20 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "mega-mix",
+      "kills": 2,
+      "deaths": 5,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-16T01:52:31-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "SAULOTORRES",
       "kills": 2,
       "deaths": 4,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "mega-mix",
-      "kills": 1,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:51:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "FTB|Gil/Brasil",
@@ -6003,20 +6003,20 @@
       "status": "online",
       "mapa": "ac_origin",
       "jogadores": {
+        "phiexe": {
+          "kills": 6,
+          "deaths": 7,
+          "bandeiras": 3
+        },
         "TIBSMAN": {
           "kills": 4,
-          "deaths": 3,
+          "deaths": 6,
           "bandeiras": 2
         },
-        "phiexe": {
-          "kills": 3,
-          "deaths": 3,
-          "bandeiras": 0
-        },
         "mega-mix": {
-          "kills": 1,
-          "deaths": 5,
-          "bandeiras": 0
+          "kills": 2,
+          "deaths": 7,
+          "bandeiras": 2
         }
       }
     },
