@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:51:27-03:00",
+  "atualizado_em": "2026-12-16T10:52:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,16 +16,16 @@
       "status": "online",
       "mapa": "ac_arid",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 21,
-          "deaths": 9,
-          "bandeiras": 18,
+          "kills": 23,
+          "deaths": 11,
+          "bandeiras": 19,
           "ping": 93,
           "role": 0,
           "state": 0
@@ -34,12 +34,23 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 9,
-          "deaths": 21,
+          "kills": 11,
+          "deaths": 22,
           "bandeiras": 2,
           "ping": 60,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "hammad",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 619,
+          "role": 0,
+          "state": 5
         }
       ]
     },
@@ -81,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "10:52:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "10:52:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] hammad entrou na partida."
+    },
     {
       "hora": "10:51:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +3 bandeira(s)!"
@@ -232,14 +251,6 @@
     {
       "hora": "05:21:26",
       "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux entrou na partida."
-    },
-    {
-      "hora": "05:13:26",
-      "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux saiu da partida."
-    },
-    {
-      "hora": "05:12:26",
-      "texto": "[FURIA TATICA BRASIL - [UK]] kalilinux entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -269,10 +280,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1975,
-      "deaths": 2297,
+      "kills": 1977,
+      "deaths": 2298,
       "bandeiras": 124,
-      "ultimo_visto_ts": "2026-12-16T10:51:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -349,10 +360,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 931,
-      "deaths": 483,
-      "bandeiras": 190,
-      "ultimo_visto_ts": "2026-12-16T10:51:27-03:00",
+      "kills": 933,
+      "deaths": 485,
+      "bandeiras": 191,
+      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5196,6 +5207,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "hammad",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "itz_koroshAC",
       "kills": 0,
       "deaths": 0,
@@ -5727,10 +5746,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 398,
-      "deaths": 202,
-      "bandeiras": 85,
-      "ultimo_visto_ts": "2026-12-16T10:51:27-03:00",
+      "kills": 400,
+      "deaths": 204,
+      "bandeiras": 86,
+      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5743,10 +5762,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 216,
-      "deaths": 334,
+      "kills": 218,
+      "deaths": 335,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-16T10:51:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5966,6 +5985,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "hammad",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 0,
       "deaths": 0,
@@ -6016,14 +6043,19 @@
       "mapa": "ac_arid",
       "jogadores": {
         "TrueHeart": {
-          "kills": 21,
-          "deaths": 9,
-          "bandeiras": 18
+          "kills": 23,
+          "deaths": 11,
+          "bandeiras": 19
         },
         "FTB|M4Tr!X": {
-          "kills": 9,
-          "deaths": 21,
+          "kills": 11,
+          "deaths": 22,
           "bandeiras": 2
+        },
+        "hammad": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       }
     },
