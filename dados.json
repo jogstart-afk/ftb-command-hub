@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T02:04:26-03:00",
+  "atualizado_em": "2026-12-16T02:05:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,7 +14,7 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_terros",
+      "mapa": "ac_dusk",
       "modo": "CTF",
       "jogadores_online": 2,
       "jogadores_max": 16,
@@ -23,23 +23,23 @@
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 0,
+          "kills": 3,
           "deaths": 1,
-          "bandeiras": 0,
+          "bandeiras": 1,
           "ping": 60,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 4,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 0,
+          "kills": 1,
           "deaths": 2,
-          "bandeiras": 0,
+          "bandeiras": 1,
           "ping": 95,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -81,6 +81,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:05:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_dusk."
+    },
+    {
+      "hora": "02:05:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "02:05:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "02:04:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN saiu da partida."
@@ -228,18 +240,6 @@
     {
       "hora": "01:23:25",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:22:31",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:20:33",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Princ saiu da partida."
-    },
-    {
-      "hora": "01:20:33",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_lotus."
     }
   ],
   "ranking_historico": [
@@ -269,10 +269,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1865,
+      "kills": 1868,
       "deaths": 2127,
-      "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
+      "bandeiras": 114,
+      "ultimo_visto_ts": "2026-12-16T02:05:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -388,19 +388,19 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "TrueHeart",
+      "kills": 743,
+      "deaths": 402,
+      "bandeiras": 135,
+      "ultimo_visto_ts": "2026-12-16T02:05:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Republica",
       "kills": 743,
       "deaths": 955,
       "bandeiras": 89,
       "ultimo_visto_ts": "2026-12-16T00:27:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 742,
-      "deaths": 402,
-      "bandeiras": 134,
-      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5719,10 +5719,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 209,
+      "kills": 210,
       "deaths": 121,
-      "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
+      "bandeiras": 30,
+      "ultimo_visto_ts": "2026-12-16T02:05:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5751,10 +5751,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 106,
+      "kills": 109,
       "deaths": 164,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T02:04:26-03:00",
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T02:05:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5949,17 +5949,17 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_terros",
+      "mapa": "ac_dusk",
       "jogadores": {
         "FTB|M4Tr!X": {
-          "kills": 0,
+          "kills": 3,
           "deaths": 1,
-          "bandeiras": 0
+          "bandeiras": 1
         },
         "TrueHeart": {
-          "kills": 0,
+          "kills": 1,
           "deaths": 2,
-          "bandeiras": 0
+          "bandeiras": 1
         }
       }
     },
