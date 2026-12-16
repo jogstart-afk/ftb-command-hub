@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:10:27-03:00",
+  "atualizado_em": "2026-12-16T03:11:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_arctic",
       "modo": "TDM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 8,
-          "deaths": 2,
+          "kills": 10,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 96,
           "role": 0,
           "state": 0
         },
@@ -34,11 +34,22 @@
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 8,
+          "kills": 5,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 60,
+          "ping": 63,
           "role": 2,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "[:|||:]",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 165,
+          "role": 0,
           "state": 0
         }
       ]
@@ -81,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:11:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] [:|||:] entrou na partida."
+    },
     {
       "hora": "03:08:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_arctic."
@@ -236,10 +251,6 @@
     {
       "hora": "02:06:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:05:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_dusk."
     }
   ],
   "ranking_historico": [
@@ -269,10 +280,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1912,
-      "deaths": 2217,
+      "kills": 1915,
+      "deaths": 2220,
       "bandeiras": 122,
-      "ultimo_visto_ts": "2026-12-16T03:10:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:11:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -357,10 +368,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 847,
-      "deaths": 439,
+      "kills": 849,
+      "deaths": 440,
       "bandeiras": 160,
-      "ultimo_visto_ts": "2026-12-16T03:10:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:11:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -568,8 +579,8 @@
       "kills": 462,
       "deaths": 526,
       "bandeiras": 58,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-16T03:11:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Hobbit",
@@ -5711,10 +5722,10 @@
   "ranking_semanal": [
     {
       "nick": "TrueHeart",
-      "kills": 314,
-      "deaths": 158,
+      "kills": 316,
+      "deaths": 159,
       "bandeiras": 55,
-      "ultimo_visto_ts": "2026-12-16T03:10:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:11:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5751,10 +5762,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 153,
-      "deaths": 254,
+      "kills": 156,
+      "deaths": 257,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T03:10:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T03:11:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5918,6 +5929,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "[:|||:]",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T03:11:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "FD*Sheriff",
       "kills": 0,
       "deaths": 0,
@@ -5968,13 +5987,18 @@
       "mapa": "ac_arctic",
       "jogadores": {
         "TrueHeart": {
-          "kills": 8,
-          "deaths": 2,
+          "kills": 10,
+          "deaths": 3,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 2,
-          "deaths": 8,
+          "kills": 5,
+          "deaths": 11,
+          "bandeiras": 0
+        },
+        "[:|||:]": {
+          "kills": 3,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
