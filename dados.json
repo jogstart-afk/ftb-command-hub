@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:57:25-03:00",
+  "atualizado_em": "2026-12-16T01:58:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_aqueous",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
+          "cn": 1,
+          "nick": "TIBSMAN",
           "time": "RVSF",
-          "kills": 0,
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 61,
+          "ping": 26,
           "role": 0,
           "state": 0
         },
@@ -40,6 +40,17 @@
           "ping": 95,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 61,
+          "role": 0,
+          "state": 1
         }
       ]
     },
@@ -49,23 +60,11 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_origin",
-      "modo": "Bot One Shot, One Kill",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 3,
-          "nick": "TIBSMAN",
-          "time": "CLA",
-          "kills": 5,
-          "deaths": 14,
-          "bandeiras": 3,
-          "ping": 25,
-          "role": 0,
-          "state": 1
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "uk",
@@ -93,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:58:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TIBSMAN entrou na partida."
+    },
+    {
+      "hora": "01:58:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] TIBSMAN saiu da partida."
+    },
     {
       "hora": "01:57:25",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] phiexe saiu da partida."
@@ -244,14 +251,6 @@
     {
       "hora": "01:13:24",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "01:12:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] hanzzy saiu da partida."
-    },
-    {
-      "hora": "01:10:22",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] hanzzy entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -282,9 +281,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 1865,
-      "deaths": 2125,
+      "deaths": 2126,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:57:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -412,7 +411,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:57:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2564,8 +2563,8 @@
       "kills": 28,
       "deaths": 97,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T01:57:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "forge",
@@ -5734,7 +5733,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:57:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5764,9 +5763,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 106,
-      "deaths": 162,
+      "deaths": 163,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:57:25-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5862,8 +5861,8 @@
       "kills": 21,
       "deaths": 40,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:57:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-16T01:58:26-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ezpz",
@@ -5963,14 +5962,19 @@
       "status": "online",
       "mapa": "ac_aqueous",
       "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
+        "TIBSMAN": {
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0
         },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
@@ -5979,14 +5983,8 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_origin",
-      "jogadores": {
-        "TIBSMAN": {
-          "kills": 5,
-          "deaths": 14,
-          "bandeiras": 3
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "uk": {
       "ip": "warden.craftyservers.com",
