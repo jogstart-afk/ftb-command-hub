@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:29:05-03:00",
+  "atualizado_em": "2026-12-16T18:30:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,11 +50,22 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_africa",
-      "modo": "Team Keep the Flag",
+      "mapa": "ac_favela",
+      "modo": "CTF",
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "FTB|buga",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 133,
+          "role": 2,
+          "state": 0
+        },
         {
           "cn": 2,
           "nick": "TrueHeart",
@@ -62,25 +73,18 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 98,
+          "ping": 94,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 133,
-          "role": 2,
           "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "18:30:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_favela."
+    },
     {
       "hora": "18:26:06",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_africa."
@@ -236,10 +240,6 @@
     {
       "hora": "17:20:07",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
-    },
-    {
-      "hora": "17:07:50",
-      "texto": "[FURIA TATICA BRASIL - [UK]] USB saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -264,7 +264,7 @@
       "kills": 3006,
       "deaths": 1458,
       "bandeiras": 80,
-      "ultimo_visto_ts": "2026-12-16T18:29:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:30:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -320,7 +320,7 @@
       "kills": 1070,
       "deaths": 625,
       "bandeiras": 207,
-      "ultimo_visto_ts": "2026-12-16T18:29:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:30:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5754,7 +5754,7 @@
       "kills": 537,
       "deaths": 344,
       "bandeiras": 102,
-      "ultimo_visto_ts": "2026-12-16T18:29:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:30:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5802,7 +5802,7 @@
       "kills": 148,
       "deaths": 84,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T18:29:05-03:00",
+      "ultimo_visto_ts": "2026-12-16T18:30:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6130,16 +6130,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_africa",
+      "mapa": "ac_favela",
       "jogadores": {
-        "TrueHeart": {
+        "FTB|buga": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "FTB|buga": {
+        "TrueHeart": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
