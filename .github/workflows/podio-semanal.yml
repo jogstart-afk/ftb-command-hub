@@ -76,10 +76,14 @@ jobs:
               const imgs = [...document.querySelectorAll('img')].filter(visivel);
               imgs.sort((a, b) => b.clientWidth * b.clientHeight - a.clientWidth * a.clientHeight);
               if (!imgs[0]) return null;
-              const rects = [imgs[0].getBoundingClientRect()];
+              const ir = imgs[0].getBoundingClientRect();
+              const rects = [ir];
+              const toca = (r) => r.left < ir.right + 40 && r.right > ir.left - 40 && r.top < ir.bottom + 40 && r.bottom > ir.top - 40;
               for (const e of document.querySelectorAll('body *')) {
                 if (e.children.length || !visivel(e)) continue;
-                if (/KILLS|L[ií]deres parciais/i.test(e.textContent)) rects.push(e.getBoundingClientRect());
+                if (!/KILLS|L[ií]deres parciais/.test(e.textContent)) continue;
+                const r = e.getBoundingClientRect();
+                if (toca(r)) rects.push(r); // so textos que estao sobre a imagem do podio
               }
               const x1 = Math.min(...rects.map((r) => r.left));
               const y1 = Math.min(...rects.map((r) => r.top));
