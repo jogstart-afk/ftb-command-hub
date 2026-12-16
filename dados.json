@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T17:55:06-03:00",
+  "atualizado_em": "2026-12-16T17:56:05-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,37 +50,41 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_desert",
-      "modo": "DM",
+      "mapa": "ac_douze",
+      "modo": "Bot Survivor",
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 31,
-          "deaths": 28,
-          "bandeiras": 0,
-          "ping": 136,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 31,
-          "deaths": 30,
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 97,
           "role": 2,
           "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|buga",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 131,
+          "role": 0,
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:56:05",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
     {
       "hora": "17:45:04",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert."
@@ -236,10 +240,6 @@
     {
       "hora": "11:09:07",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "11:07:09",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -264,7 +264,7 @@
       "kills": 2957,
       "deaths": 1433,
       "bandeiras": 66,
-      "ultimo_visto_ts": "2026-12-16T17:55:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -336,7 +336,7 @@
       "kills": 1044,
       "deaths": 579,
       "bandeiras": 205,
-      "ultimo_visto_ts": "2026-12-16T17:55:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5754,7 +5754,7 @@
       "kills": 511,
       "deaths": 298,
       "bandeiras": 100,
-      "ultimo_visto_ts": "2026-12-16T17:55:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5810,7 +5810,7 @@
       "kills": 99,
       "deaths": 59,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T17:55:06-03:00",
+      "ultimo_visto_ts": "2026-12-16T17:56:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6114,16 +6114,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_desert",
+      "mapa": "ac_douze",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 31,
-          "deaths": 28,
+        "TrueHeart": {
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
-        "TrueHeart": {
-          "kills": 31,
-          "deaths": 30,
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
