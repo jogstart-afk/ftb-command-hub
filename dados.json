@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:19:27-03:00",
+  "atualizado_em": "2026-12-16T01:20:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "UltraKill",
           "time": "CLA",
-          "kills": 26,
-          "deaths": 14,
+          "kills": 39,
+          "deaths": 15,
           "bandeiras": 0,
-          "ping": 90,
+          "ping": 87,
           "role": 0,
           "state": 0
         },
@@ -34,23 +34,12 @@
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 17,
-          "deaths": 15,
+          "kills": 19,
+          "deaths": 24,
           "bandeiras": 0,
           "ping": 60,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "Princ",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 9,
-          "bandeiras": 0,
-          "ping": 256,
-          "role": 0,
-          "state": 1
         },
         {
           "cn": 4,
@@ -59,7 +48,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 95,
+          "ping": 97,
           "role": 0,
           "state": 5
         }
@@ -71,19 +60,19 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_scaffold",
-      "modo": "DM",
+      "mapa": "ac_lotus",
+      "modo": "CTF",
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 2,
           "nick": "hanzzy",
-          "time": "CLA",
-          "kills": 16,
-          "deaths": 10,
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 101,
+          "ping": 104,
           "role": 0,
           "state": 0
         },
@@ -91,12 +80,12 @@
           "cn": 1,
           "nick": "phiexe",
           "time": "CLA",
-          "kills": 11,
-          "deaths": 8,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 94,
+          "ping": 96,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -126,6 +115,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:20:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Princ saiu da partida."
+    },
+    {
+      "hora": "01:20:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_lotus."
+    },
     {
       "hora": "01:16:24",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Princ entrou na partida."
@@ -277,14 +274,6 @@
     {
       "hora": "00:36:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SAULOTORRES saiu da partida."
-    },
-    {
-      "hora": "00:35:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] SAULOTORRES entrou na partida."
-    },
-    {
-      "hora": "00:32:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Peter saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -314,10 +303,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1857,
-      "deaths": 2097,
+      "kills": 1859,
+      "deaths": 2106,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -445,7 +434,7 @@
       "kills": 740,
       "deaths": 398,
       "bandeiras": 133,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -977,6 +966,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "UltraKill",
+      "kills": 191,
+      "deaths": 100,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "NoHeavenNoHell",
       "kills": 190,
       "deaths": 199,
@@ -1047,14 +1044,6 @@
       "bandeiras": 7,
       "ultimo_visto_ts": "2026-12-13T22:32:49.419902-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "UltraKill",
-      "kills": 178,
-      "deaths": 99,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "unamed",
@@ -2941,7 +2930,7 @@
       "kills": 20,
       "deaths": 18,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -3317,7 +3306,7 @@
       "kills": 12,
       "deaths": 13,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5759,7 +5748,7 @@
       "kills": 207,
       "deaths": 117,
       "bandeiras": 28,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5780,18 +5769,18 @@
     },
     {
       "nick": "UltraKill",
-      "kills": 122,
-      "deaths": 52,
+      "kills": 135,
+      "deaths": 53,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 98,
-      "deaths": 134,
+      "kills": 100,
+      "deaths": 143,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5871,7 +5860,7 @@
       "kills": 20,
       "deaths": 18,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5895,7 +5884,7 @@
       "kills": 12,
       "deaths": 13,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-16T01:20:33-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5973,18 +5962,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "UltraKill": {
-          "kills": 26,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        "FTB|M4Tr!X": {
-          "kills": 17,
+          "kills": 39,
           "deaths": 15,
           "bandeiras": 0
         },
-        "Princ": {
-          "kills": 4,
-          "deaths": 9,
+        "FTB|M4Tr!X": {
+          "kills": 19,
+          "deaths": 24,
           "bandeiras": 0
         },
         "TrueHeart": {
@@ -5998,16 +5982,16 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_scaffold",
+      "mapa": "ac_lotus",
       "jogadores": {
         "hanzzy": {
-          "kills": 16,
-          "deaths": 10,
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         "phiexe": {
-          "kills": 11,
-          "deaths": 8,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
