@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T00:43:20-03:00",
+  "atualizado_em": "2026-12-16T00:44:22-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_ingress",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 5,
+      "jogadores_online": 7,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "Zorin_$uks",
           "time": "RVSF",
-          "kills": 19,
-          "deaths": 11,
-          "bandeiras": 3,
-          "ping": 142,
+          "kills": 24,
+          "deaths": 12,
+          "bandeiras": 6,
+          "ping": 148,
           "role": 0,
           "state": 1
         },
@@ -34,19 +34,19 @@
           "cn": 6,
           "nick": "Microsoft_$ucks",
           "time": "RVSF",
-          "kills": 14,
-          "deaths": 11,
+          "kills": 16,
+          "deaths": 16,
           "bandeiras": 2,
-          "ping": 64,
+          "ping": 65,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 8,
           "nick": "Pantriste(ARG)",
           "time": "CLA",
-          "kills": 13,
-          "deaths": 15,
+          "kills": 16,
+          "deaths": 20,
           "bandeiras": 0,
           "ping": 180,
           "role": 0,
@@ -56,12 +56,23 @@
           "cn": 2,
           "nick": "HeadBuster",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 11,
+          "kills": 5,
+          "deaths": 14,
           "bandeiras": 0,
-          "ping": 279,
+          "ping": 281,
           "role": 0,
-          "state": 1
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "a",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 135,
+          "role": 0,
+          "state": 0
         },
         {
           "cn": 0,
@@ -114,6 +125,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:44:22",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Zorin_$uks pontuou +3 bandeira(s)!"
+    },
+    {
+      "hora": "00:44:22",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] a entrou na partida."
+    },
     {
       "hora": "00:43:20",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] UltraKill saiu da partida."
@@ -265,14 +284,6 @@
     {
       "hora": "00:11:21",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ezpz saiu da partida."
-    },
-    {
-      "hora": "00:11:21",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] jay saiu da partida."
-    },
-    {
-      "hora": "00:10:24",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -305,7 +316,7 @@
       "kills": 1759,
       "deaths": 1964,
       "bandeiras": 113,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -566,10 +577,10 @@
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 494,
-      "deaths": 604,
+      "kills": 497,
+      "deaths": 609,
       "bandeiras": 65,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -941,20 +952,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Microsoft_$ucks",
+      "kills": 196,
+      "deaths": 220,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Zenyatta",
       "kills": 195,
       "deaths": 168,
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Microsoft_$ucks",
-      "kills": 194,
-      "deaths": 215,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Lula's_Soldier",
@@ -1285,6 +1296,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "HeadBuster",
+      "kills": 109,
+      "deaths": 160,
+      "bandeiras": 22,
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "khamzatchi",
       "kills": 109,
       "deaths": 54,
@@ -1315,14 +1334,6 @@
       "bandeiras": 30,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "HeadBuster",
-      "kills": 106,
-      "deaths": 157,
-      "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": ".vM|Shinwell",
@@ -1617,8 +1628,8 @@
       "kills": 73,
       "deaths": 64,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-13T22:29:47.521541-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "deleon",
@@ -1917,6 +1928,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Zorin_$uks",
+      "kills": 55,
+      "deaths": 26,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "x2verdud",
       "kills": 55,
       "deaths": 58,
@@ -2003,14 +2022,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "2026-12-13T22:47:48.487357-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Zorin_$uks",
-      "kills": 50,
-      "deaths": 25,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Uol",
@@ -5712,10 +5723,10 @@
     },
     {
       "nick": "Microsoft_$ucks",
-      "kills": 194,
-      "deaths": 215,
+      "kills": 196,
+      "deaths": 220,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5728,10 +5739,10 @@
     },
     {
       "nick": "Pantriste(ARG)",
-      "kills": 139,
-      "deaths": 199,
+      "kills": 142,
+      "deaths": 204,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5760,18 +5771,18 @@
     },
     {
       "nick": "Zorin_$uks",
-      "kills": 50,
-      "deaths": 25,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "kills": 55,
+      "deaths": 26,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "HeadBuster",
-      "kills": 49,
-      "deaths": 74,
+      "kills": 52,
+      "deaths": 77,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5839,6 +5850,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "a",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "FTB|Gil/Brasil",
       "kills": 0,
       "deaths": 0,
@@ -5875,7 +5894,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T00:43:20-03:00",
+      "ultimo_visto_ts": "2026-12-16T00:44:22-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     }
   ],
@@ -5889,23 +5908,28 @@
       "mapa": "ac_ingress",
       "jogadores": {
         "Zorin_$uks": {
-          "kills": 19,
-          "deaths": 11,
-          "bandeiras": 3
+          "kills": 24,
+          "deaths": 12,
+          "bandeiras": 6
         },
         "Microsoft_$ucks": {
-          "kills": 14,
-          "deaths": 11,
+          "kills": 16,
+          "deaths": 16,
           "bandeiras": 2
         },
         "Pantriste(ARG)": {
-          "kills": 13,
-          "deaths": 15,
+          "kills": 16,
+          "deaths": 20,
           "bandeiras": 0
         },
         "HeadBuster": {
+          "kills": 5,
+          "deaths": 14,
+          "bandeiras": 0
+        },
+        "a": {
           "kills": 2,
-          "deaths": 11,
+          "deaths": 1,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
