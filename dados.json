@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T02:47:27-03:00",
+  "atualizado_em": "2026-12-17T02:48:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,23 +14,11 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_desert2",
-      "modo": "DM",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "silkroad",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 59,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -70,6 +58,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:48:32",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] silkroad saiu da partida."
+    },
     {
       "hora": "02:47:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] silkroad entrou na partida."
@@ -225,10 +217,6 @@
     {
       "hora": "01:01:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "01:00:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -6546,14 +6534,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_desert2",
-      "jogadores": {
-        "silkroad": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
