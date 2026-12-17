@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:29:33-03:00",
+  "atualizado_em": "2026-12-17T17:29:59-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,7 +52,7 @@
       "status": "online",
       "mapa": "ac_power",
       "modo": "CTF",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -62,9 +62,20 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 176,
+          "ping": 173,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Reptiloid",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 46,
+          "role": 0,
+          "state": 5
         },
         {
           "cn": 0,
@@ -81,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:29:59",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid entrou na partida."
+    },
     {
       "hora": "17:29:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] BRASIL[BR] entrou na partida."
@@ -236,10 +251,6 @@
     {
       "hora": "16:47:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil entrou na partida."
-    },
-    {
-      "hora": "16:45:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
     }
   ],
   "ranking_historico": [
@@ -264,7 +275,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:29:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -792,7 +803,7 @@
       "kills": 261,
       "deaths": 164,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5488,7 +5499,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:29:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6202,7 +6213,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:29:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6314,7 +6325,7 @@
       "kills": 154,
       "deaths": 92,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7106,7 +7117,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:29:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7413,6 +7424,11 @@
       "mapa": "ac_power",
       "jogadores": {
         "BRASIL[BR]": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "Reptiloid": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
