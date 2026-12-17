@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:39:27-03:00",
+  "atualizado_em": "2026-12-17T14:40:51-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -49,60 +49,19 @@
       "nome": "FURIA TATICA BRASIL - [BR]",
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores_online": 4,
+      "status": "offline",
+      "mapa": "-",
+      "modo": "-",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 2,
-          "nick": "Bahea96",
-          "time": "CLA",
-          "kills": 12,
-          "deaths": 6,
-          "bandeiras": 0,
-          "ping": 122,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "yokiu",
-          "time": "RVSF",
-          "kills": 7,
-          "deaths": 11,
-          "bandeiras": 0,
-          "ping": 246,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 131,
-          "role": 2,
-          "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "John",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 286,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "14:40:51",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
     {
       "hora": "14:39:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] John entrou na partida."
@@ -258,10 +217,6 @@
     {
       "hora": "14:20:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] hassan saiu da partida."
-    },
-    {
-      "hora": "14:20:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] miko saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -7215,30 +7170,9 @@
     "br": {
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
-      "mapa": "ac_douze",
-      "jogadores": {
-        "Bahea96": {
-          "kills": 12,
-          "deaths": 6,
-          "bandeiras": 0
-        },
-        "yokiu": {
-          "kills": 7,
-          "deaths": 11,
-          "bandeiras": 0
-        },
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "John": {
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        }
-      }
+      "status": "offline",
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
