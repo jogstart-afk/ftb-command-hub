@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:57:33-03:00",
+  "atualizado_em": "2026-12-17T15:58:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,19 +52,19 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Reptiloid",
           "time": "RVSF",
-          "kills": 152,
+          "kills": 155,
           "deaths": 90,
           "bandeiras": 0,
-          "ping": 192,
+          "ping": 189,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 0,
@@ -84,25 +84,18 @@
           "kills": 20,
           "deaths": 24,
           "bandeiras": 0,
-          "ping": 341,
+          "ping": 270,
           "role": 0,
           "state": 1
-        },
-        {
-          "cn": 1,
-          "nick": "wassim",
-          "time": "RVSF",
-          "kills": 3,
-          "deaths": 11,
-          "bandeiras": 0,
-          "ping": 269,
-          "role": 0,
-          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "15:58:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] wassim saiu da partida."
+    },
     {
       "hora": "15:57:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] O*Zuk saiu da partida."
@@ -258,10 +251,6 @@
     {
       "hora": "15:07:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "14:49:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -286,7 +275,7 @@
       "kills": 3547,
       "deaths": 1765,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:58:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -810,19 +799,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 260,
+      "deaths": 161,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T15:58:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Zorin_Joe",
       "kills": 259,
       "deaths": 544,
       "bandeiras": 14,
       "ultimo_visto_ts": "2026-12-17T12:51:04-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 257,
-      "deaths": 161,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2214,7 +2203,7 @@
       "kills": 45,
       "deaths": 99,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:58:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6184,7 +6173,7 @@
       "kills": 689,
       "deaths": 391,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:58:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6284,19 +6273,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 153,
+      "deaths": 89,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:58:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Republica",
       "kills": 151,
       "deaths": 167,
       "bandeiras": 11,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 150,
-      "deaths": 89,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6664,7 +6653,7 @@
       "kills": 20,
       "deaths": 22,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:58:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7339,7 +7328,7 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Reptiloid": {
-          "kills": 152,
+          "kills": 155,
           "deaths": 90,
           "bandeiras": 0
         },
@@ -7351,11 +7340,6 @@
         "shubmangill": {
           "kills": 20,
           "deaths": 24,
-          "bandeiras": 0
-        },
-        "wassim": {
-          "kills": 3,
-          "deaths": 11,
           "bandeiras": 0
         }
       }
