@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:44:08-03:00",
+  "atualizado_em": "2026-12-17T17:45:10-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_rampart",
       "modo": "Bot One Shot, One Kill",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "RoberPops",
-          "time": "CLA",
+          "cn": 2,
+          "nick": "BRASIL[BR]",
+          "time": "RVSF",
           "kills": 1,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 90,
+          "deaths": 5,
+          "bandeiras": 2,
+          "ping": 173,
           "role": 0,
           "state": 0
         },
@@ -76,22 +76,19 @@
           "ping": 139,
           "role": 2,
           "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "BRASIL[BR]",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 173,
-          "role": 0,
-          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:45:10",
+      "texto": "[FURIA TATICA BRASIL - [BR]] BRASIL[BR] pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "17:45:10",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RoberPops saiu da partida."
+    },
     {
       "hora": "17:44:08",
       "texto": "[FURIA TATICA BRASIL - [BR]] kiwipollaCL saiu da partida."
@@ -243,14 +240,6 @@
     {
       "hora": "17:01:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "17:00:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Eyas saiu da partida."
-    },
-    {
-      "hora": "16:59:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -275,7 +264,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:44:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:45:10-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4071,6 +4060,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "BRASIL[BR]",
+      "kills": 5,
+      "deaths": 20,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T17:45:10-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "starrysky",
       "kills": 5,
       "deaths": 3,
@@ -4517,14 +4514,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "BRASIL[BR]",
-      "kills": 4,
-      "deaths": 20,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:44:08-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "mebissempai",
@@ -6237,7 +6226,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:44:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:45:10-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6921,6 +6910,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "BRASIL[BR]",
+      "kills": 5,
+      "deaths": 20,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T17:45:10-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "gander_abuser",
       "kills": 5,
       "deaths": 9,
@@ -6974,14 +6971,6 @@
       "deaths": 10,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T16:15:37-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "BRASIL[BR]",
-      "kills": 4,
-      "deaths": 20,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:44:08-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7471,19 +7460,14 @@
       "status": "online",
       "mapa": "ac_rampart",
       "jogadores": {
-        "RoberPops": {
+        "BRASIL[BR]": {
           "kills": 1,
-          "deaths": 2,
-          "bandeiras": 0
+          "deaths": 5,
+          "bandeiras": 2
         },
         "FTB|buga": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        "BRASIL[BR]": {
-          "kills": 0,
-          "deaths": 5,
           "bandeiras": 0
         }
       }
