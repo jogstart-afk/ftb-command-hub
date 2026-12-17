@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:53:27-03:00",
+  "atualizado_em": "2026-12-17T15:54:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 6,
+      "jogadores_online": 7,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Reptiloid",
           "time": "RVSF",
-          "kills": 143,
-          "deaths": 69,
+          "kills": 144,
+          "deaths": 72,
           "bandeiras": 0,
-          "ping": 191,
+          "ping": 190,
           "role": 0,
           "state": 0
         },
@@ -70,23 +70,34 @@
           "cn": 5,
           "nick": "Naninha^^",
           "time": "RVSF",
-          "kills": 34,
+          "kills": 36,
           "deaths": 28,
           "bandeiras": 0,
           "ping": 143,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 2,
           "nick": "DES|Mali",
           "time": "CLA",
-          "kills": 23,
-          "deaths": 40,
+          "kills": 26,
+          "deaths": 45,
           "bandeiras": 0,
           "ping": 150,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "CLA",
+          "kills": 21,
+          "deaths": 6,
+          "bandeiras": 0,
+          "ping": 135,
+          "role": 2,
+          "state": 1
         },
         {
           "cn": 7,
@@ -95,25 +106,29 @@
           "kills": 20,
           "deaths": 24,
           "bandeiras": 0,
-          "ping": 319,
+          "ping": 289,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 14,
-          "deaths": 4,
+          "cn": 1,
+          "nick": "wassim",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 135,
-          "role": 2,
-          "state": 1
+          "ping": 1481,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "15:54:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] wassim entrou na partida."
+    },
     {
       "hora": "15:53:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] UN saiu da partida."
@@ -269,10 +284,6 @@
     {
       "hora": "14:44:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] Bahea96 saiu da partida."
-    },
-    {
-      "hora": "14:44:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] giovy saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -294,10 +305,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3540,
-      "deaths": 1763,
+      "kills": 3547,
+      "deaths": 1765,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -382,10 +393,10 @@
     },
     {
       "nick": "Naninha^^",
-      "kills": 1001,
+      "kills": 1003,
       "deaths": 1400,
       "bandeiras": 71,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -854,10 +865,10 @@
     },
     {
       "nick": "Reptiloid",
-      "kills": 248,
-      "deaths": 140,
+      "kills": 249,
+      "deaths": 143,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2225,7 +2236,7 @@
       "kills": 45,
       "deaths": 99,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2869,6 +2880,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "DES|Mali",
+      "kills": 26,
+      "deaths": 45,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "lastshot",
       "kills": 26,
       "deaths": 72,
@@ -2979,14 +2998,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "DES|Mali",
-      "kills": 23,
-      "deaths": 40,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SpAzZ",
@@ -4753,8 +4764,8 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
-      "ultimo_visto_srv": "[UK]"
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Xim_norris",
@@ -6184,10 +6195,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 682,
-      "deaths": 389,
+      "kills": 689,
+      "deaths": 391,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6304,10 +6315,10 @@
     },
     {
       "nick": "Reptiloid",
-      "kills": 141,
-      "deaths": 68,
+      "kills": 142,
+      "deaths": 71,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6552,10 +6563,10 @@
     },
     {
       "nick": "Naninha^^",
-      "kills": 32,
+      "kills": 34,
       "deaths": 26,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6615,6 +6626,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "DES|Mali",
+      "kills": 26,
+      "deaths": 45,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "hanzzy",
       "kills": 25,
       "deaths": 51,
@@ -6647,14 +6666,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "DES|Mali",
-      "kills": 23,
-      "deaths": 40,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "MoriVictima",
       "kills": 20,
       "deaths": 15,
@@ -6667,7 +6678,7 @@
       "kills": 20,
       "deaths": 22,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6891,8 +6902,8 @@
       "kills": 2,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
-      "ultimo_visto_srv": "[UK]"
+      "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SAULOTORRES",
@@ -7334,18 +7345,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Reptiloid": {
-          "kills": 143,
-          "deaths": 69,
+          "kills": 144,
+          "deaths": 72,
           "bandeiras": 0
         },
         "Naninha^^": {
-          "kills": 34,
+          "kills": 36,
           "deaths": 28,
           "bandeiras": 0
         },
         "DES|Mali": {
-          "kills": 23,
-          "deaths": 40,
+          "kills": 26,
+          "deaths": 45,
+          "bandeiras": 0
+        },
+        "FTB|buga": {
+          "kills": 21,
+          "deaths": 6,
           "bandeiras": 0
         },
         "shubmangill": {
@@ -7353,9 +7369,9 @@
           "deaths": 24,
           "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 14,
-          "deaths": 4,
+        "wassim": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
