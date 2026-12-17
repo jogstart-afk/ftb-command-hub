@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:09:29-03:00",
+  "atualizado_em": "2026-12-17T15:10:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,14 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_coal",
+      "modo": "Team Keep the Flag",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 134,
+          "role": 2,
+          "state": 5
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "15:10:30",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
+    },
     {
       "hora": "15:08:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
@@ -213,10 +229,6 @@
     {
       "hora": "14:23:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Enemy entrou na partida."
-    },
-    {
-      "hora": "14:23:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ETioLaVara saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -241,7 +253,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:48:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:10:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6099,7 +6111,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:48:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:10:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7179,8 +7191,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_coal",
+      "jogadores": {
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
