@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:56:27-03:00",
+  "atualizado_em": "2026-12-17T16:57:51-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,48 +50,49 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_werk",
+      "mapa": "ac_casa",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 2,
-          "nick": "winter",
-          "time": "CLA",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 134,
-          "role": 0,
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "RVSF",
+          "kills": 7,
+          "deaths": 1,
+          "bandeiras": 1,
+          "ping": 139,
+          "role": 2,
           "state": 0
         },
         {
           "cn": 1,
           "nick": "FTB|CAMILO",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 1,
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 5,
+          "bandeiras": 0,
           "ping": 149,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 139,
-          "role": 2,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:57:51",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
+    },
+    {
+      "hora": "16:57:51",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "16:57:51",
+      "texto": "[FURIA TATICA BRASIL - [BR]] winter saiu da partida."
+    },
     {
       "hora": "16:56:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
@@ -239,27 +240,15 @@
     {
       "hora": "15:52:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] UN entrou na partida."
-    },
-    {
-      "hora": "15:52:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
-    },
-    {
-      "hora": "15:49:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
-    },
-    {
-      "hora": "15:48:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] saim saiu da partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7101,
-      "deaths": 4867,
+      "kills": 7102,
+      "deaths": 4872,
       "bandeiras": 603,
-      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +261,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3846,
+      "kills": 3853,
       "deaths": 1924,
-      "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
+      "bandeiras": 85,
+      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6186,10 +6175,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 988,
+      "kills": 995,
       "deaths": 550,
-      "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
+      "bandeiras": 19,
+      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6226,10 +6215,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 309,
-      "deaths": 229,
+      "kills": 310,
+      "deaths": 234,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7373,21 +7362,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_werk",
+      "mapa": "ac_casa",
       "jogadores": {
-        "winter": {
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "FTB|CAMILO": {
-          "kills": 0,
-          "deaths": 0,
+        "FTB|buga": {
+          "kills": 7,
+          "deaths": 1,
           "bandeiras": 1
         },
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 1,
+        "FTB|CAMILO": {
+          "kills": 1,
+          "deaths": 5,
           "bandeiras": 0
         }
       }
