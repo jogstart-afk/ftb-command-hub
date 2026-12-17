@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:13:03-03:00",
+  "atualizado_em": "2026-12-17T12:13:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -39,31 +39,20 @@
       "porta": 28607,
       "status": "online",
       "mapa": "ac_arid",
-      "modo": "Survivor",
-      "jogadores_online": 2,
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "wassim",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 1756,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "MALEK",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 374,
+          "ping": 372,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -73,48 +62,71 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores_online": 3,
+      "mapa": "ac_arabian",
+      "modo": "CTF",
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 0,
+          "nick": "BADS",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 55,
+          "role": 0,
+          "state": 5
+        },
         {
           "cn": 3,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 63,
-          "deaths": 23,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
           "state": 0
         },
         {
-          "cn": 2,
-          "nick": "zaidy",
+          "cn": 1,
+          "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 43,
-          "deaths": 22,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 139,
+          "ping": 67,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 1,
-          "nick": "FTB|M4Tr!X",
-          "time": "CLA",
-          "kills": 18,
-          "deaths": 40,
+          "cn": 2,
+          "nick": "zaidy",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 70,
+          "ping": 183,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "12:13:28",
+      "texto": "[FURIA TATICA BRASIL - [UK]] wassim saiu da partida."
+    },
+    {
+      "hora": "12:13:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arabian."
+    },
+    {
+      "hora": "12:13:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] BADS entrou na partida."
+    },
     {
       "hora": "12:12:28",
       "texto": "[FURIA TATICA BRASIL - [UK]] wassim entrou na partida."
@@ -262,18 +274,6 @@
     {
       "hora": "01:42:29",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] tanner saiu da partida."
-    },
-    {
-      "hora": "01:41:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroadprincss entrou na partida."
-    },
-    {
-      "hora": "01:41:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroad saiu da partida."
-    },
-    {
-      "hora": "01:40:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroad entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -298,7 +298,7 @@
       "kills": 3200,
       "deaths": 1547,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -306,7 +306,7 @@
       "kills": 2045,
       "deaths": 2412,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -970,7 +970,7 @@
       "kills": 196,
       "deaths": 167,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1970,7 +1970,7 @@
       "kills": 54,
       "deaths": 110,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5226,7 +5226,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -5988,7 +5988,7 @@
       "kills": 342,
       "deaths": 173,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6004,7 +6004,7 @@
       "kills": 286,
       "deaths": 449,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6164,7 +6164,7 @@
       "kills": 41,
       "deaths": 22,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6460,7 +6460,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -6492,7 +6492,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T18:14:11-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6703,14 +6703,9 @@
       "status": "online",
       "mapa": "ac_arid",
       "jogadores": {
-        "wassim": {
-          "kills": 2,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "MALEK": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
@@ -6719,21 +6714,26 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_arabian",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 63,
-          "deaths": 23,
+        "BADS": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
-        "zaidy": {
-          "kills": 43,
-          "deaths": 22,
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 18,
-          "deaths": 40,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "zaidy": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
