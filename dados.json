@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:44:26-03:00",
+  "atualizado_em": "2026-12-17T16:44:53-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,17 +50,17 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ultra_twintowers_1.2",
-      "modo": "TDM",
-      "jogadores_online": 4,
+      "mapa": "ac_mines",
+      "modo": "CTF",
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 111,
-          "deaths": 48,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
@@ -70,8 +70,8 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 54,
-          "deaths": 31,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 149,
           "role": 0,
@@ -81,21 +81,10 @@
           "cn": 2,
           "nick": "winter",
           "time": "CLA",
-          "kills": 18,
-          "deaths": 42,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 134,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "unarme",
-          "time": "RVSF",
-          "kills": 3,
-          "deaths": 19,
-          "bandeiras": 0,
-          "ping": 133,
+          "ping": 130,
           "role": 0,
           "state": 0
         }
@@ -103,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:44:53",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_mines."
+    },
+    {
+      "hora": "16:44:53",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarme saiu da partida."
+    },
     {
       "hora": "16:37:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 saiu da partida."
@@ -254,14 +251,6 @@
     {
       "hora": "15:39:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] s0cio saiu da partida."
-    },
-    {
-      "hora": "15:36:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] shubmangill entrou na partida."
-    },
-    {
-      "hora": "15:36:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -270,7 +259,7 @@
       "kills": 7049,
       "deaths": 4829,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:44:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -286,7 +275,7 @@
       "kills": 3791,
       "deaths": 1887,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:44:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -654,7 +643,7 @@
       "kills": 381,
       "deaths": 530,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:44:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6200,7 +6189,7 @@
       "kills": 933,
       "deaths": 513,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:44:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6248,7 +6237,7 @@
       "kills": 257,
       "deaths": 191,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:44:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6680,7 +6669,7 @@
       "kills": 24,
       "deaths": 54,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:44:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7376,26 +7365,21 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ultra_twintowers_1.2",
+      "mapa": "ac_mines",
       "jogadores": {
         "FTB|buga": {
-          "kills": 111,
-          "deaths": 48,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 54,
-          "deaths": 31,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "winter": {
-          "kills": 18,
-          "deaths": 42,
-          "bandeiras": 0
-        },
-        "unarme": {
-          "kills": 3,
-          "deaths": 19,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
