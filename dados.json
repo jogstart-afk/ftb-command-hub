@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:12:28-03:00",
+  "atualizado_em": "2026-12-17T14:13:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,9 +52,31 @@
       "status": "online",
       "mapa": "ac_shine",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "Mel",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 1,
+          "ping": 265,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "hassan",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 254,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "FTB|buga",
@@ -65,44 +87,19 @@
           "ping": 130,
           "role": 2,
           "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "hassan",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 307,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "Mel",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 272,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "osito",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 98,
-          "role": 0,
-          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:13:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "14:13:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] osito saiu da partida."
+    },
     {
       "hora": "14:12:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_shine."
@@ -254,14 +251,6 @@
     {
       "hora": "13:25:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "13:25:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "13:25:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -286,7 +275,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4242,6 +4231,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Mel",
+      "kills": 4,
+      "deaths": 3,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T14:13:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "plumber",
       "kills": 4,
       "deaths": 3,
@@ -4608,14 +4605,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Mel",
-      "kills": 2,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:12:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Bancho",
@@ -5016,6 +5005,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "hassan",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:13:28-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "KlausKinky",
@@ -5480,14 +5477,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "hassan",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:12:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "itz_koroshAC",
@@ -6088,7 +6077,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:13:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6636,6 +6625,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Mel",
+      "kills": 4,
+      "deaths": 3,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T14:13:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -6666,14 +6663,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "Mel",
-      "kills": 2,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:12:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SAULOTORRES",
@@ -6722,6 +6711,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
       "ultimo_visto_srv": "[UK]"
+    },
+    {
+      "nick": "hassan",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:13:28-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "anderPENE2",
@@ -6874,14 +6871,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "hassan",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:12:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Laggin'andHell",
@@ -7082,22 +7071,17 @@
       "status": "online",
       "mapa": "ac_shine",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
+        "Mel": {
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 1
         },
         "hassan": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
-        "Mel": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "osito": {
+        "FTB|buga": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
