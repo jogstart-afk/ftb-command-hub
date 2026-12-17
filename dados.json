@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:30:58-03:00",
+  "atualizado_em": "2026-12-17T17:31:42-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,26 +50,60 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_power",
-      "modo": "CTF",
-      "jogadores_online": 2,
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 2,
+          "nick": "BRASIL[BR]",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 174,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 141,
+          "ping": 139,
           "role": 2,
-          "state": 1
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "TK",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 272,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:31:42",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
+    {
+      "hora": "17:31:42",
+      "texto": "[FURIA TATICA BRASIL - [BR]] BRASIL[BR] entrou na partida."
+    },
+    {
+      "hora": "17:31:42",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TK entrou na partida."
+    },
     {
       "hora": "17:30:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] BRASIL[BR] saiu da partida."
@@ -217,18 +251,6 @@
     {
       "hora": "16:56:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "16:55:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_werk."
-    },
-    {
-      "hora": "16:55:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] >gtrx< saiu da partida."
-    },
-    {
-      "hora": "16:51:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -253,7 +275,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:30:58-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5477,7 +5499,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5671,6 +5693,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
       "ultimo_visto_srv": "[UK]"
+    },
+    {
+      "nick": "TK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "UltraInstinct",
@@ -6191,7 +6221,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:30:58-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7095,7 +7125,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7283,6 +7313,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "TK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "UltraInstinct",
       "kills": 0,
       "deaths": 0,
@@ -7399,11 +7437,21 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_power",
+      "mapa": "ac_douze",
       "jogadores": {
+        "BRASIL[BR]": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "FTB|buga": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TK": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
