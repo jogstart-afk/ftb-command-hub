@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:45:32-03:00",
+  "atualizado_em": "2026-12-17T16:46:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,37 +56,37 @@
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "RVSF",
+          "kills": 8,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 135,
+          "role": 2,
+          "state": 0
+        },
+        {
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 1,
+          "kills": 8,
+          "deaths": 4,
           "bandeiras": 0,
           "ping": 149,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 2,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 135,
-          "role": 2,
-          "state": 1
-        },
-        {
           "cn": 2,
           "nick": "winter",
           "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
+          "kills": 1,
+          "deaths": 6,
           "bandeiras": 0,
           "ping": 129,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
@@ -256,10 +256,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7052,
-      "deaths": 4830,
+      "kills": 7057,
+      "deaths": 4833,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:46:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3793,
-      "deaths": 1889,
+      "kills": 3799,
+      "deaths": 1891,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:46:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -640,10 +640,10 @@
     },
     {
       "nick": "winter",
-      "kills": 381,
-      "deaths": 531,
+      "kills": 382,
+      "deaths": 536,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:46:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6186,10 +6186,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 935,
-      "deaths": 515,
+      "kills": 941,
+      "deaths": 517,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:46:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6234,10 +6234,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 260,
-      "deaths": 192,
+      "kills": 265,
+      "deaths": 195,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:46:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6649,6 +6649,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "winter",
+      "kills": 25,
+      "deaths": 60,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:46:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "TIBSMAN",
       "kills": 24,
       "deaths": 42,
@@ -6663,14 +6671,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-15T23:57:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "winter",
-      "kills": 24,
-      "deaths": 55,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:45:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "MoriVictima",
@@ -7367,19 +7367,19 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 3,
-          "deaths": 1,
+        "FTB|buga": {
+          "kills": 8,
+          "deaths": 4,
           "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 2,
-          "deaths": 2,
+        "FTB|CAMILO": {
+          "kills": 8,
+          "deaths": 4,
           "bandeiras": 0
         },
         "winter": {
-          "kills": 0,
-          "deaths": 1,
+          "kills": 1,
+          "deaths": 6,
           "bandeiras": 0
         }
       }
