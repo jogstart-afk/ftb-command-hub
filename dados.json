@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:40:51-03:00",
+  "atualizado_em": "2026-12-17T14:41:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -49,15 +49,19 @@
       "nome": "FURIA TATICA BRASIL - [BR]",
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "14:41:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
+    },
     {
       "hora": "14:40:51",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
@@ -213,10 +217,6 @@
     {
       "hora": "14:20:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] William entrou na partida."
-    },
-    {
-      "hora": "14:20:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] hassan saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -7170,7 +7170,7 @@
     "br": {
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     }
