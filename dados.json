@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:54:27-03:00",
+  "atualizado_em": "2026-12-17T16:55:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,19 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores_online": 4,
+      "mapa": "ac_werk",
+      "modo": "CTF",
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 3,
-          "nick": ">gtrx<",
-          "time": "RVSF",
-          "kills": 65,
-          "deaths": 39,
+          "cn": 2,
+          "nick": "winter",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 111,
+          "ping": 134,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|CAMILO",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 149,
           "role": 0,
           "state": 0
         },
@@ -70,39 +81,25 @@
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 55,
-          "deaths": 37,
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 135,
+          "ping": 139,
           "role": 2,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 52,
-          "deaths": 38,
-          "bandeiras": 0,
-          "ping": 149,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "winter",
-          "time": "CLA",
-          "kills": 19,
-          "deaths": 54,
-          "bandeiras": 0,
-          "ping": 128,
-          "role": 0,
           "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:55:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_werk."
+    },
+    {
+      "hora": "16:55:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] >gtrx< saiu da partida."
+    },
     {
       "hora": "16:51:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
@@ -254,14 +251,6 @@
     {
       "hora": "15:47:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] saim entrou na partida."
-    },
-    {
-      "hora": "15:44:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Naninha^^ entrou na partida."
-    },
-    {
-      "hora": "15:44:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] grim saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -270,7 +259,7 @@
       "kills": 7101,
       "deaths": 4867,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -286,7 +275,7 @@
       "kills": 3846,
       "deaths": 1924,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -646,7 +635,7 @@
       "kills": 400,
       "deaths": 584,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6200,7 +6189,7 @@
       "kills": 988,
       "deaths": 550,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6240,7 +6229,7 @@
       "kills": 309,
       "deaths": 229,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6528,7 +6517,7 @@
       "kills": 43,
       "deaths": 108,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7384,26 +7373,21 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_werk",
       "jogadores": {
-        ">gtrx<": {
-          "kills": 65,
-          "deaths": 39,
-          "bandeiras": 0
-        },
-        "FTB|buga": {
-          "kills": 55,
-          "deaths": 37,
+        "winter": {
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 52,
-          "deaths": 38,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
-        "winter": {
-          "kills": 19,
-          "deaths": 54,
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
