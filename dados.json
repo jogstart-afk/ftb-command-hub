@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:29:27-03:00",
+  "atualizado_em": "2026-12-17T14:30:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,39 @@
       "status": "online",
       "mapa": "ac_industrial",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 3,
+          "nick": "yokiu",
+          "time": "CLA",
+          "kills": 4,
+          "deaths": 1,
+          "bandeiras": 3,
+          "ping": 255,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 2,
           "nick": "Enemy",
           "time": "RVSF",
           "kills": 4,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 1,
           "ping": 129,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 3,
-          "nick": "yokiu",
+          "cn": 1,
+          "nick": "DIDI",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 1,
-          "bandeiras": 2,
-          "ping": 240,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 139,
           "role": 0,
           "state": 0
         },
@@ -95,7 +106,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 301,
+          "ping": 299,
           "role": 0,
           "state": 5
         }
@@ -103,6 +114,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "14:30:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yokiu pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "14:30:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
+    },
     {
       "hora": "14:29:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Enemy pontuou +1 bandeira(s)!"
@@ -254,14 +273,6 @@
     {
       "hora": "14:12:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_shine."
-    },
-    {
-      "hora": "14:11:52",
-      "texto": "[FURIA TATICA BRASIL - [BR]] osito entrou na partida."
-    },
-    {
-      "hora": "14:11:52",
-      "texto": "[FURIA TATICA BRASIL - [BR]] hassan entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -286,7 +297,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2476,9 +2487,9 @@
     {
       "nick": "Enemy",
       "kills": 34,
-      "deaths": 56,
+      "deaths": 57,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3178,6 +3189,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "yokiu",
+      "kills": 17,
+      "deaths": 11,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Barney_IRELAND",
       "kills": 17,
       "deaths": 57,
@@ -3248,14 +3267,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "yokiu",
-      "kills": 16,
-      "deaths": 11,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Disarmed",
@@ -4246,7 +4257,7 @@
       "kills": 4,
       "deaths": 11,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T13:42:23-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5542,7 +5553,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6136,7 +6147,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6589,10 +6600,10 @@
     },
     {
       "nick": "yokiu",
-      "kills": 16,
+      "kills": 17,
       "deaths": 11,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6638,9 +6649,9 @@
     {
       "nick": "Enemy",
       "kills": 9,
-      "deaths": 10,
+      "deaths": 11,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6800,7 +6811,7 @@
       "kills": 1,
       "deaths": 4,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T13:42:23-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7000,7 +7011,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:29:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7194,15 +7205,20 @@
       "status": "online",
       "mapa": "ac_industrial",
       "jogadores": {
-        "Enemy": {
+        "yokiu": {
           "kills": 4,
           "deaths": 1,
+          "bandeiras": 3
+        },
+        "Enemy": {
+          "kills": 4,
+          "deaths": 2,
           "bandeiras": 1
         },
-        "yokiu": {
-          "kills": 3,
-          "deaths": 1,
-          "bandeiras": 2
+        "DIDI": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         "FTB|buga": {
           "kills": 0,
