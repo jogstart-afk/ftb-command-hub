@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:40:28-03:00",
+  "atualizado_em": "2026-12-17T13:41:23-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 5,
           "nick": "openGL",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 2,
+          "kills": 11,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 130,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "DYD|Mali",
-          "time": "RVSF",
-          "kills": 1,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 135,
           "role": 0,
           "state": 0
         },
@@ -81,10 +70,32 @@
           "cn": 4,
           "nick": "TheGibber",
           "time": "CLA",
-          "kills": 1,
+          "kills": 5,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 111,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "DYD|Mali",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 5,
+          "bandeiras": 0,
+          "ping": 155,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "DIDI",
+          "time": "RVSF",
+          "kills": 0,
           "deaths": 1,
           "bandeiras": 0,
-          "ping": 110,
+          "ping": 133,
           "role": 0,
           "state": 0
         },
@@ -103,6 +114,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "13:41:23",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
+    },
     {
       "hora": "13:40:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
@@ -258,10 +273,6 @@
     {
       "hora": "12:46:02",
       "texto": "[FURIA TATICA BRASIL - [BR]] MoriVictima entrou na partida."
-    },
-    {
-      "hora": "12:46:02",
-      "texto": "[FURIA TATICA BRASIL - [BR]] chalie saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -286,7 +297,7 @@
       "kills": 3524,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1498,6 +1509,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "openGL",
+      "kills": 89,
+      "deaths": 51,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "savudin_ProMAX",
       "kills": 88,
       "deaths": 39,
@@ -1560,14 +1579,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "openGL",
-      "kills": 83,
-      "deaths": 50,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Dany_Russo",
@@ -1850,6 +1861,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TheGibber",
+      "kills": 64,
+      "deaths": 65,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "punisher",
       "kills": 64,
       "deaths": 73,
@@ -1912,14 +1931,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 60,
-      "deaths": 62,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "curname",
@@ -4306,6 +4317,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "DYD|Mali",
+      "kills": 4,
+      "deaths": 5,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "adam_121",
       "kills": 4,
       "deaths": 6,
@@ -4446,8 +4465,8 @@
       "kills": 3,
       "deaths": 7,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-16T12:22:36-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Kafir",
@@ -4592,14 +4611,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "DYD|Mali",
-      "kills": 2,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Hybrid(PT)",
@@ -6056,7 +6067,7 @@
       "kills": 666,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6300,6 +6311,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "openGL",
+      "kills": 57,
+      "deaths": 30,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NERF",
       "kills": 57,
       "deaths": 61,
@@ -6316,19 +6335,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "openGL",
-      "kills": 51,
-      "deaths": 29,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "Evil",
       "kills": 49,
       "deaths": 58,
       "bandeiras": 10,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "TheGibber",
+      "kills": 44,
+      "deaths": 52,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6345,14 +6364,6 @@
       "deaths": 65,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 40,
-      "deaths": 49,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6588,6 +6599,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "DYD|Mali",
+      "kills": 4,
+      "deaths": 5,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -6618,14 +6637,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "DYD|Mali",
-      "kills": 2,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SAULOTORRES",
@@ -6712,8 +6723,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-16T12:22:36-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-17T13:41:23-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "naitik",
@@ -6995,17 +7006,22 @@
       "mapa": "ac_douze",
       "jogadores": {
         "openGL": {
-          "kills": 5,
-          "deaths": 2,
-          "bandeiras": 0
-        },
-        "DYD|Mali": {
-          "kills": 1,
-          "deaths": 1,
+          "kills": 11,
+          "deaths": 3,
           "bandeiras": 0
         },
         "TheGibber": {
-          "kills": 1,
+          "kills": 5,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "DYD|Mali": {
+          "kills": 3,
+          "deaths": 5,
+          "bandeiras": 0
+        },
+        "DIDI": {
+          "kills": 0,
           "deaths": 1,
           "bandeiras": 0
         },
