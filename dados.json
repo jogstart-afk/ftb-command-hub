@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:53:27-03:00",
+  "atualizado_em": "2026-12-17T13:54:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,24 +52,39 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
-          "time": "SPECTATOR",
-          "kills": 0,
+          "time": "CLA",
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
-          "state": 5
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "yveltal",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 269,
+          "role": 0,
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:54:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yveltal entrou na partida."
+    },
     {
       "hora": "13:52:24",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
@@ -225,10 +240,6 @@
     {
       "hora": "12:52:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_aqueous."
-    },
-    {
-      "hora": "12:52:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Zorin_Joe saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -250,10 +261,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3524,
+      "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5553,6 +5564,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "yveltal",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "-_-",
       "kills": 0,
       "deaths": 1,
@@ -6020,10 +6039,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 666,
+      "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:53:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6899,6 +6918,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "yveltal",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "proplayers24536",
       "kills": 0,
       "deaths": 1,
@@ -6970,8 +6997,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 0,
+          "kills": 2,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "yveltal": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
