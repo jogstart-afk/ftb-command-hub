@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:19:27-03:00",
+  "atualizado_em": "2026-12-17T16:20:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,48 +50,67 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_stellar",
+      "modo": "CTF",
       "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 1,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 146,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "enermed",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 95,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 53,
-          "deaths": 29,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
           "state": 0
         },
         {
-          "cn": 1,
-          "nick": "FTB|CAMILO",
+          "cn": 4,
+          "nick": "Endrmen459",
           "time": "RVSF",
-          "kills": 47,
-          "deaths": 34,
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 149,
+          "ping": 126,
           "role": 0,
           "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "enermed",
-          "time": "RVSF",
-          "kills": 28,
-          "deaths": 29,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:20:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_stellar."
+    },
+    {
+      "hora": "16:20:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 entrou na partida."
+    },
     {
       "hora": "16:16:34",
       "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br saiu da partida."
@@ -243,14 +262,6 @@
     {
       "hora": "15:29:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] diego entrou na partida."
-    },
-    {
-      "hora": "15:28:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] s0cio entrou na partida."
-    },
-    {
-      "hora": "15:26:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -259,7 +270,7 @@
       "kills": 6964,
       "deaths": 4780,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -275,7 +286,7 @@
       "kills": 3641,
       "deaths": 1809,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2787,7 +2798,7 @@
       "kills": 28,
       "deaths": 29,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5479,6 +5490,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "Endrmen459",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -6181,7 +6200,7 @@
       "kills": 783,
       "deaths": 435,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6269,7 +6288,7 @@
       "kills": 172,
       "deaths": 142,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6589,7 +6608,7 @@
       "kills": 28,
       "deaths": 29,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:19:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7049,6 +7068,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Endrmen459",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Fati_here2016",
       "kills": 0,
       "deaths": 0,
@@ -7349,21 +7376,26 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_stellar",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 53,
-          "deaths": 29,
-          "bandeiras": 0
-        },
         "FTB|CAMILO": {
-          "kills": 47,
-          "deaths": 34,
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
         "enermed": {
-          "kills": 28,
-          "deaths": 29,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "Endrmen459": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
