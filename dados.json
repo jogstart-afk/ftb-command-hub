@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:51:23-03:00",
+  "atualizado_em": "2026-12-17T13:52:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,9 +50,9 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_complex",
-      "modo": "TDM",
-      "jogadores_online": 2,
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -64,23 +64,20 @@
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
-          "state": 1
-        },
-        {
-          "cn": 5,
-          "nick": "openGL",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:52:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
+    {
+      "hora": "13:52:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] openGL saiu da partida."
+    },
     {
       "hora": "13:50:24",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_complex."
@@ -232,14 +229,6 @@
     {
       "hora": "12:52:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] Zorin_Joe saiu da partida."
-    },
-    {
-      "hora": "12:52:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] MoriVictima saiu da partida."
-    },
-    {
-      "hora": "12:51:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -264,7 +253,7 @@
       "kills": 3524,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:51:23-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:52:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6034,7 +6023,7 @@
       "kills": 666,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:51:23-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:52:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6978,14 +6967,9 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_complex",
+      "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "openGL": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
