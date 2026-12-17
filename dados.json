@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:29:59-03:00",
+  "atualizado_em": "2026-12-17T17:30:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,31 +52,9 @@
       "status": "online",
       "mapa": "ac_power",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 2,
-          "nick": "BRASIL[BR]",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 173,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "Reptiloid",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 46,
-          "role": 0,
-          "state": 5
-        },
         {
           "cn": 0,
           "nick": "FTB|buga",
@@ -92,6 +70,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:30:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] BRASIL[BR] saiu da partida."
+    },
+    {
+      "hora": "17:30:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid saiu da partida."
+    },
     {
       "hora": "17:29:59",
       "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid entrou na partida."
@@ -243,14 +229,6 @@
     {
       "hora": "16:51:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
-    },
-    {
-      "hora": "16:47:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] >gtrx< entrou na partida."
-    },
-    {
-      "hora": "16:47:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -275,7 +253,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:30:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6213,7 +6191,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:30:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7423,16 +7401,6 @@
       "status": "online",
       "mapa": "ac_power",
       "jogadores": {
-        "BRASIL[BR]": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "Reptiloid": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "FTB|buga": {
           "kills": 0,
           "deaths": 1,
