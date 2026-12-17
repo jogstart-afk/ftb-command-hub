@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:31:29-03:00",
+  "atualizado_em": "2026-12-17T14:32:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,28 @@
       "status": "online",
       "mapa": "ac_industrial",
       "modo": "CTF",
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 2,
           "nick": "Enemy",
           "time": "RVSF",
-          "kills": 7,
-          "deaths": 4,
-          "bandeiras": 1,
-          "ping": 128,
+          "kills": 9,
+          "deaths": 5,
+          "bandeiras": 3,
+          "ping": 129,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 3,
           "nick": "yokiu",
           "time": "CLA",
-          "kills": 6,
-          "deaths": 2,
+          "kills": 5,
+          "deaths": 4,
           "bandeiras": 3,
-          "ping": 285,
+          "ping": 251,
           "role": 0,
           "state": 0
         },
@@ -89,31 +89,28 @@
           "state": 1
         },
         {
-          "cn": 4,
-          "nick": "miko",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 298,
-          "role": 0,
-          "state": 5
-        },
-        {
           "cn": 1,
           "nick": "DIDI",
           "time": "CLA",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 5,
           "bandeiras": 0,
-          "ping": 138,
+          "ping": 139,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:32:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Enemy pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "14:32:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] miko saiu da partida."
+    },
     {
       "hora": "14:30:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] yokiu pontuou +1 bandeira(s)!"
@@ -265,14 +262,6 @@
     {
       "hora": "14:13:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "14:13:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] osito saiu da partida."
-    },
-    {
-      "hora": "14:12:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_shine."
     }
   ],
   "ranking_historico": [
@@ -297,7 +286,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2381,6 +2370,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "Enemy",
+      "kills": 39,
+      "deaths": 60,
+      "bandeiras": 8,
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "moose_abuser",
       "kills": 39,
       "deaths": 32,
@@ -2435,14 +2432,6 @@
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Enemy",
-      "kills": 37,
-      "deaths": 59,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Cristolfe",
@@ -3111,9 +3100,9 @@
     {
       "nick": "yokiu",
       "kills": 19,
-      "deaths": 12,
+      "deaths": 14,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4255,9 +4244,9 @@
     {
       "nick": "DIDI",
       "kills": 4,
-      "deaths": 13,
+      "deaths": 16,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6147,7 +6136,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6585,9 +6574,9 @@
     {
       "nick": "yokiu",
       "kills": 19,
-      "deaths": 12,
+      "deaths": 14,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6615,19 +6604,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Enemy",
+      "kills": 14,
+      "deaths": 14,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Friend_0f_P",
       "kills": 13,
       "deaths": 43,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Enemy",
-      "kills": 12,
-      "deaths": 13,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6809,9 +6798,9 @@
     {
       "nick": "DIDI",
       "kills": 1,
-      "deaths": 6,
+      "deaths": 9,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7206,13 +7195,13 @@
       "mapa": "ac_industrial",
       "jogadores": {
         "Enemy": {
-          "kills": 7,
-          "deaths": 4,
-          "bandeiras": 1
+          "kills": 9,
+          "deaths": 5,
+          "bandeiras": 3
         },
         "yokiu": {
-          "kills": 6,
-          "deaths": 2,
+          "kills": 5,
+          "deaths": 4,
           "bandeiras": 3
         },
         "FTB|buga": {
@@ -7220,14 +7209,9 @@
           "deaths": 0,
           "bandeiras": 0
         },
-        "miko": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "DIDI": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 5,
           "bandeiras": 0
         }
       }
