@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:30:31-03:00",
+  "atualizado_em": "2026-12-17T16:31:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,25 +56,25 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 3,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 148,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 3,
+          "kills": 14,
+          "deaths": 8,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 11,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 148,
+          "role": 0,
           "state": 0
         },
         {
@@ -82,31 +82,31 @@
           "nick": "winter",
           "time": "CLA",
           "kills": 1,
-          "deaths": 1,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 132,
+          "ping": 129,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "Endrmen459",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 133,
-          "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 3,
           "nick": "unarme",
           "time": "CLA",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 130,
+          "ping": 132,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 4,
+          "nick": "Endrmen459",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 131,
           "role": 0,
           "state": 0
         }
@@ -278,10 +278,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6998,
-      "deaths": 4798,
+      "kills": 7006,
+      "deaths": 4799,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -294,10 +294,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3683,
-      "deaths": 1842,
+      "kills": 3694,
+      "deaths": 1847,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -679,9 +679,9 @@
     {
       "nick": "winter",
       "kills": 364,
-      "deaths": 489,
+      "deaths": 492,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -839,9 +839,9 @@
     {
       "nick": "unarme",
       "kills": 256,
-      "deaths": 548,
+      "deaths": 550,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4821,14 +4821,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Endrmen459",
-      "kills": 2,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "dying_cancer",
       "kills": 2,
       "deaths": 6,
@@ -4843,6 +4835,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Endrmen459",
+      "kills": 2,
+      "deaths": 8,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Noobinho",
@@ -6208,10 +6208,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 825,
-      "deaths": 468,
+      "kills": 836,
+      "deaths": 473,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6256,10 +6256,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 206,
-      "deaths": 160,
+      "kills": 214,
+      "deaths": 161,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6633,9 +6633,9 @@
     {
       "nick": "unarme",
       "kills": 27,
-      "deaths": 66,
+      "deaths": 68,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6823,19 +6823,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "winter",
-      "kills": 7,
-      "deaths": 13,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "DYD|Mali",
       "kills": 7,
       "deaths": 16,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:44:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "winter",
+      "kills": 7,
+      "deaths": 16,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6961,9 +6961,9 @@
     {
       "nick": "Endrmen459",
       "kills": 2,
-      "deaths": 5,
+      "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:30:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:31:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7389,29 +7389,29 @@
       "status": "online",
       "mapa": "ultra_twintowers_1.2",
       "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 3,
-          "deaths": 0,
+        "FTB|buga": {
+          "kills": 14,
+          "deaths": 8,
           "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 3,
-          "deaths": 3,
+        "FTB|CAMILO": {
+          "kills": 11,
+          "deaths": 1,
           "bandeiras": 0
         },
         "winter": {
           "kills": 1,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "Endrmen459": {
-          "kills": 0,
-          "deaths": 1,
+          "deaths": 4,
           "bandeiras": 0
         },
         "unarme": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "Endrmen459": {
+          "kills": 0,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
