@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:06:26-03:00",
+  "atualizado_em": "2026-12-17T15:07:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -49,15 +49,19 @@
       "nome": "FURIA TATICA BRASIL - [BR]",
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "15:07:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
     {
       "hora": "14:49:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
@@ -213,10 +217,6 @@
     {
       "hora": "14:23:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] mohammad saiu da partida."
-    },
-    {
-      "hora": "14:22:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -7178,7 +7178,7 @@
     "br": {
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     }
