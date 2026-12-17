@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:05:02-03:00",
+  "atualizado_em": "2026-12-17T12:05:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -38,11 +38,23 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_arid",
+      "modo": "Team Keep the Flag",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "MALEK",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 523,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "br",
@@ -59,7 +71,7 @@
           "cn": 3,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 14,
+          "kills": 20,
           "deaths": 5,
           "bandeiras": 0,
           "ping": 137,
@@ -70,8 +82,8 @@
           "cn": 2,
           "nick": "zaidy",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 6,
+          "kills": 6,
+          "deaths": 8,
           "bandeiras": 0,
           "ping": 139,
           "role": 0,
@@ -82,20 +94,20 @@
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
           "kills": 5,
-          "deaths": 7,
+          "deaths": 10,
           "bandeiras": 0,
           "ping": 70,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 0,
           "nick": "chatoul",
           "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 30,
+          "ping": 32,
           "role": 0,
           "state": 0
         }
@@ -103,6 +115,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:05:29",
+      "texto": "[FURIA TATICA BRASIL - [UK]] MALEK entrou na partida."
+    },
     {
       "hora": "12:05:02",
       "texto": "[FURIA TATICA BRASIL - [BR]] chatoul entrou na partida."
@@ -258,10 +274,6 @@
     {
       "hora": "01:27:26",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] tanner entrou na partida."
-    },
-    {
-      "hora": "01:14:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -283,18 +295,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3151,
+      "kills": 3157,
       "deaths": 1529,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2032,
-      "deaths": 2379,
+      "deaths": 2382,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1098,6 +1110,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "zaidy",
+      "kills": 159,
+      "deaths": 153,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Marmota",
       "kills": 158,
       "deaths": 154,
@@ -1112,14 +1132,6 @@
       "bandeiras": 9,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "zaidy",
-      "kills": 158,
-      "deaths": 151,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "+Imposto",
@@ -4906,6 +4918,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "chatoul",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "DedoGaming",
       "kills": 1,
       "deaths": 1,
@@ -5330,14 +5350,6 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "chatoul",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -5400,6 +5412,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "MALEK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "mohamed",
@@ -5973,18 +5993,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 293,
+      "kills": 299,
       "deaths": 155,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 273,
-      "deaths": 416,
+      "deaths": 419,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6357,10 +6377,10 @@
     },
     {
       "nick": "zaidy",
-      "kills": 3,
-      "deaths": 6,
+      "kills": 4,
+      "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6394,6 +6414,14 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-17T01:38:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
+    },
+    {
+      "nick": "chatoul",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "anderPENE2",
@@ -6484,14 +6512,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "chatoul",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "FD*Sheriff",
       "kills": 0,
       "deaths": 0,
@@ -6538,6 +6558,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "MALEK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:05:29-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "mario",
@@ -6665,8 +6693,14 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_arid",
+      "jogadores": {
+        "MALEK": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "br": {
       "ip": "84.75.130.143",
@@ -6675,23 +6709,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 14,
+          "kills": 20,
           "deaths": 5,
           "bandeiras": 0
         },
         "zaidy": {
-          "kills": 5,
-          "deaths": 6,
+          "kills": 6,
+          "deaths": 8,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 5,
-          "deaths": 7,
+          "deaths": 10,
           "bandeiras": 0
         },
         "chatoul": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
