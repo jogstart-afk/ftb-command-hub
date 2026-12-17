@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:07:29-03:00",
+  "atualizado_em": "2026-12-17T12:08:06-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -49,8 +49,8 @@
           "time": "CLA",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 4,
-          "ping": 756,
+          "bandeiras": 7,
+          "ping": 619,
           "role": 0,
           "state": 0
         }
@@ -71,8 +71,8 @@
           "cn": 3,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 38,
-          "deaths": 9,
+          "kills": 42,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
@@ -82,19 +82,19 @@
           "cn": 2,
           "nick": "zaidy",
           "time": "CLA",
-          "kills": 15,
-          "deaths": 11,
+          "kills": 20,
+          "deaths": 12,
           "bandeiras": 0,
-          "ping": 147,
+          "ping": 140,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
           "kills": 7,
-          "deaths": 21,
+          "deaths": 24,
           "bandeiras": 0,
           "ping": 70,
           "role": 0,
@@ -104,6 +104,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:08:06",
+      "texto": "[FURIA TATICA BRASIL - [UK]] MALEK pontuou +3 bandeira(s)!"
+    },
     {
       "hora": "12:07:29",
       "texto": "[FURIA TATICA BRASIL - [UK]] MALEK pontuou +1 bandeira(s)!"
@@ -259,10 +263,6 @@
     {
       "hora": "01:37:27",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_nocturne."
-    },
-    {
-      "hora": "01:36:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Oppy-D2 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -284,18 +284,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3175,
-      "deaths": 1533,
+      "kills": 3179,
+      "deaths": 1535,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2034,
-      "deaths": 2393,
+      "deaths": 2396,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1068,10 +1068,10 @@
     },
     {
       "nick": "zaidy",
-      "kills": 168,
-      "deaths": 156,
+      "kills": 173,
+      "deaths": 157,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5211,6 +5211,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "MALEK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "GyroxJxz",
       "kills": 0,
       "deaths": 0,
@@ -5241,14 +5249,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "MALEK",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
-      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": ".Dark^",
@@ -5982,18 +5982,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 317,
-      "deaths": 159,
+      "kills": 321,
+      "deaths": 161,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 275,
-      "deaths": 430,
+      "deaths": 433,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6261,6 +6261,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "zaidy",
+      "kills": 18,
+      "deaths": 12,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "TiAg0",
       "kills": 17,
       "deaths": 7,
@@ -6274,14 +6282,6 @@
       "deaths": 8,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "zaidy",
-      "kills": 13,
-      "deaths": 11,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6437,20 +6437,20 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "MALEK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-17T12:08:06-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "DIDI",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-16T12:22:36-03:00",
       "ultimo_visto_srv": "[USA] #2"
-    },
-    {
-      "nick": "MALEK",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T12:07:29-03:00",
-      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "naitik",
@@ -6687,7 +6687,7 @@
         "MALEK": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 4
+          "bandeiras": 7
         }
       }
     },
@@ -6698,18 +6698,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 38,
-          "deaths": 9,
+          "kills": 42,
+          "deaths": 11,
           "bandeiras": 0
         },
         "zaidy": {
-          "kills": 15,
-          "deaths": 11,
+          "kills": 20,
+          "deaths": 12,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 7,
-          "deaths": 21,
+          "deaths": 24,
           "bandeiras": 0
         }
       }
