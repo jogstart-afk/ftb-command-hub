@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:20:32-03:00",
+  "atualizado_em": "2026-12-17T16:21:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,11 +50,22 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_stellar",
-      "modo": "CTF",
-      "jogadores_online": 4,
+      "mapa": "ac_desert",
+      "modo": "DM",
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 135,
+          "role": 2,
+          "state": 0
+        },
         {
           "cn": 1,
           "nick": "FTB|CAMILO",
@@ -67,35 +78,13 @@
           "state": 0
         },
         {
-          "cn": 2,
-          "nick": "enermed",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 135,
-          "role": 2,
-          "state": 0
-        },
-        {
           "cn": 4,
           "nick": "Endrmen459",
           "time": "RVSF",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0,
-          "ping": 126,
+          "ping": 127,
           "role": 0,
           "state": 1
         }
@@ -103,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:21:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert."
+    },
+    {
+      "hora": "16:21:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] enermed saiu da partida."
+    },
     {
       "hora": "16:20:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_stellar."
@@ -254,14 +251,6 @@
     {
       "hora": "15:30:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] DES|Mali saiu da partida."
-    },
-    {
-      "hora": "15:29:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DES|Mali entrou na partida."
-    },
-    {
-      "hora": "15:29:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] diego entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -270,7 +259,7 @@
       "kills": 6964,
       "deaths": 4780,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:21:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -283,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3641,
-      "deaths": 1809,
+      "kills": 3643,
+      "deaths": 1810,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:21:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5494,7 +5483,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:21:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6197,10 +6186,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 783,
-      "deaths": 435,
+      "kills": 785,
+      "deaths": 436,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:21:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6288,7 +6277,7 @@
       "kills": 172,
       "deaths": 142,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:21:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7072,7 +7061,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:21:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7376,20 +7365,15 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_stellar",
+      "mapa": "ac_desert",
       "jogadores": {
+        "FTB|buga": {
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
+        },
         "FTB|CAMILO": {
           "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "enermed": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "FTB|buga": {
-          "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
