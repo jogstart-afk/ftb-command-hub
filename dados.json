@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T23:50:26-03:00",
+  "atualizado_em": "2026-12-16T23:51:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,57 +52,91 @@
       "status": "online",
       "mapa": "ac_village",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Mr.Right",
-          "time": "SPECTATOR",
-          "kills": 0,
+          "time": "CLA",
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 337,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "Republica",
+          "time": "RVSF",
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 336,
+          "ping": 161,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "Redwood",
           "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 54,
           "role": 0,
           "state": 0
         },
         {
+          "cn": 5,
+          "nick": "Wy6!Emoposer",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 18,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 2,
           "nick": "SirCowboyakozzz",
-          "time": "SPECTATOR",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 85,
+          "deaths": 2,
+          "bandeiras": 1,
+          "ping": 89,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 5,
-          "nick": "Wy6!Emoposer",
-          "time": "RVSF",
+          "cn": 0,
+          "nick": "Pantriste(ARG)",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 23,
+          "ping": 195,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "23:51:25",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Republica entrou na partida."
+    },
+    {
+      "hora": "23:51:25",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:51:25",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Pantriste(ARG) entrou na partida."
+    },
     {
       "hora": "23:50:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_village."
@@ -250,18 +284,6 @@
     {
       "hora": "23:34:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] gander_abuser entrou na partida."
-    },
-    {
-      "hora": "23:34:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
-    },
-    {
-      "hora": "23:34:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "23:34:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mr.Right saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -395,10 +417,10 @@
     },
     {
       "nick": "Redwood",
-      "kills": 808,
-      "deaths": 705,
+      "kills": 810,
+      "deaths": 706,
       "bandeiras": 60,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -422,7 +444,7 @@
       "kills": 773,
       "deaths": 986,
       "bandeiras": 89,
-      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -494,7 +516,7 @@
       "kills": 618,
       "deaths": 740,
       "bandeiras": 68,
-      "ultimo_visto_ts": "2026-12-16T23:49:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -532,9 +554,9 @@
     {
       "nick": "SirCowboyakozzz",
       "kills": 546,
-      "deaths": 424,
-      "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
+      "deaths": 426,
+      "bandeiras": 19,
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -651,10 +673,10 @@
     },
     {
       "nick": "Wy6!Emoposer",
-      "kills": 369,
-      "deaths": 281,
+      "kills": 370,
+      "deaths": 284,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3354,6 +3376,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Mr.Right",
+      "kills": 11,
+      "deaths": 5,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "EnforcexH",
       "kills": 11,
       "deaths": 23,
@@ -3696,14 +3726,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Mr.Right",
-      "kills": 7,
-      "deaths": 3,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SkW|Teiroz",
@@ -5880,7 +5902,7 @@
       "kills": 263,
       "deaths": 335,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-16T23:49:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5909,10 +5931,10 @@
     },
     {
       "nick": "Wy6!Emoposer",
-      "kills": 125,
-      "deaths": 87,
+      "kills": 126,
+      "deaths": 90,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5950,9 +5972,9 @@
     {
       "nick": "SirCowboyakozzz",
       "kills": 66,
-      "deaths": 63,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
+      "deaths": 65,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5960,7 +5982,7 @@
       "kills": 61,
       "deaths": 75,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5997,10 +6019,10 @@
     },
     {
       "nick": "Redwood",
-      "kills": 36,
-      "deaths": 29,
+      "kills": 38,
+      "deaths": 30,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6100,6 +6122,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Mr.Right",
+      "kills": 11,
+      "deaths": 5,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-16T23:51:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "mega-mix",
       "kills": 8,
       "deaths": 13,
@@ -6130,14 +6160,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Mr.Right",
-      "kills": 7,
-      "deaths": 3,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T23:50:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|CAMILO",
@@ -6411,23 +6433,33 @@
       "mapa": "ac_village",
       "jogadores": {
         "Mr.Right": {
-          "kills": 0,
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "Republica": {
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0
         },
         "Redwood": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "Wy6!Emoposer": {
+          "kills": 1,
+          "deaths": 3,
           "bandeiras": 0
         },
         "SirCowboyakozzz": {
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
+          "deaths": 2,
+          "bandeiras": 1
         },
-        "Wy6!Emoposer": {
+        "Pantriste(ARG)": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
