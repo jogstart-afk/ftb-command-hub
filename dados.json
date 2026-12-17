@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:38:02-03:00",
+  "atualizado_em": "2026-12-17T17:38:48-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,28 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "TK",
           "time": "CLA",
-          "kills": 13,
-          "deaths": 8,
+          "kills": 17,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 623,
+          "ping": 338,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "kiwipollaCL",
+          "time": "CLA",
+          "kills": 7,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 127,
           "role": 0,
           "state": 0
         },
@@ -71,20 +82,9 @@
           "nick": "BRASIL[BR]",
           "time": "RVSF",
           "kills": 4,
-          "deaths": 12,
+          "deaths": 13,
           "bandeiras": 0,
-          "ping": 183,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 4,
-          "nick": "kiwipollaCL",
-          "time": "CLA",
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 126,
+          "ping": 174,
           "role": 0,
           "state": 0
         },
@@ -286,7 +286,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3250,6 +3250,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TK",
+      "kills": 17,
+      "deaths": 11,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "whybot",
       "kills": 17,
       "deaths": 13,
@@ -3424,14 +3432,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-14T03:26:01.769538-03:00",
       "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "TK",
-      "kills": 13,
-      "deaths": 8,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Robinho0o0",
@@ -3848,6 +3848,14 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "kiwipollaCL",
+      "kills": 7,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ryoushinn",
@@ -4474,14 +4482,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "BRASIL[BR]",
-      "kills": 4,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "JohnnySins",
       "kills": 4,
       "deaths": 12,
@@ -4496,6 +4496,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "BRASIL[BR]",
+      "kills": 4,
+      "deaths": 13,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Ze_Faquinha",
@@ -4591,14 +4599,6 @@
       "deaths": 1,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "kiwipollaCL",
-      "kills": 3,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6240,7 +6240,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6764,6 +6764,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "TK",
+      "kills": 17,
+      "deaths": 11,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "REUS",
       "kills": 15,
       "deaths": 8,
@@ -6777,14 +6785,6 @@
       "deaths": 14,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TK",
-      "kills": 13,
-      "deaths": 8,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6874,6 +6874,14 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "kiwipollaCL",
+      "kills": 7,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "DYD|Mali",
@@ -6974,9 +6982,9 @@
     {
       "nick": "BRASIL[BR]",
       "kills": 4,
-      "deaths": 12,
+      "deaths": 13,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:38:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6985,14 +6993,6 @@
       "deaths": 1,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "kiwipollaCL",
-      "kills": 3,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:38:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7467,18 +7467,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TK": {
-          "kills": 13,
-          "deaths": 8,
+          "kills": 17,
+          "deaths": 11,
+          "bandeiras": 0
+        },
+        "kiwipollaCL": {
+          "kills": 7,
+          "deaths": 3,
           "bandeiras": 0
         },
         "BRASIL[BR]": {
           "kills": 4,
-          "deaths": 12,
-          "bandeiras": 0
-        },
-        "kiwipollaCL": {
-          "kills": 3,
-          "deaths": 2,
+          "deaths": 13,
           "bandeiras": 0
         },
         "FTB|buga": {
