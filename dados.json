@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:12:27-03:00",
+  "atualizado_em": "2026-12-17T17:13:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,17 @@
       "status": "online",
       "mapa": "ac_gothic",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 139,
-          "role": 2,
-          "state": 0
-        },
         {
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 149,
+          "bandeiras": 2,
+          "ping": 154,
           "role": 0,
           "state": 0
         }
@@ -81,6 +70,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:13:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "17:13:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
     {
       "hora": "17:12:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_gothic."
@@ -232,14 +229,6 @@
     {
       "hora": "16:23:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] unarme saiu da partida."
-    },
-    {
-      "hora": "16:22:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
-    },
-    {
-      "hora": "16:21:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert."
     }
   ],
   "ranking_historico": [
@@ -247,8 +236,8 @@
       "nick": "FTB|CAMILO",
       "kills": 7116,
       "deaths": 4906,
-      "bandeiras": 608,
-      "ultimo_visto_ts": "2026-12-17T17:12:27-03:00",
+      "bandeiras": 610,
+      "ultimo_visto_ts": "2026-12-17T17:13:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6225,8 +6214,8 @@
       "nick": "FTB|CAMILO",
       "kills": 324,
       "deaths": 268,
-      "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-17T17:12:27-03:00",
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-17T17:13:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7380,15 +7369,10 @@
       "status": "online",
       "mapa": "ac_gothic",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "FTB|CAMILO": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 2
         }
       }
     }
