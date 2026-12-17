@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:55:31-03:00",
+  "atualizado_em": "2026-12-17T16:56:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,7 +52,7 @@
       "status": "online",
       "mapa": "ac_werk",
       "modo": "CTF",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -72,7 +72,7 @@
           "time": "RVSF",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0,
+          "bandeiras": 1,
           "ping": 149,
           "role": 0,
           "state": 0
@@ -86,12 +86,16 @@
           "bandeiras": 0,
           "ping": 139,
           "role": 2,
-          "state": 1
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:56:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "16:55:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_werk."
@@ -247,10 +251,6 @@
     {
       "hora": "15:48:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] saim saiu da partida."
-    },
-    {
-      "hora": "15:47:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] saim entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -258,8 +258,8 @@
       "nick": "FTB|CAMILO",
       "kills": 7101,
       "deaths": 4867,
-      "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
+      "bandeiras": 603,
+      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -275,7 +275,7 @@
       "kills": 3846,
       "deaths": 1924,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -635,7 +635,7 @@
       "kills": 400,
       "deaths": 584,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6189,7 +6189,7 @@
       "kills": 988,
       "deaths": 550,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6228,8 +6228,8 @@
       "nick": "FTB|CAMILO",
       "kills": 309,
       "deaths": 229,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6517,7 +6517,7 @@
       "kills": 43,
       "deaths": 108,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:55:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7383,7 +7383,7 @@
         "FTB|CAMILO": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 1
         },
         "FTB|buga": {
           "kills": 0,
