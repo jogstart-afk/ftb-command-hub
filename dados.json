@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:22:29-03:00",
+  "atualizado_em": "2026-12-17T14:23:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,7 +52,7 @@
       "status": "online",
       "mapa": "ac_shine",
       "modo": "CTF",
-      "jogadores_online": 6,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -62,29 +62,18 @@
           "kills": 18,
           "deaths": 9,
           "bandeiras": 13,
-          "ping": 264,
+          "ping": 265,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 3,
           "nick": "yokiu",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 18,
+          "kills": 9,
+          "deaths": 19,
           "bandeiras": 0,
-          "ping": 214,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 6,
-          "nick": "ETioLaVara",
-          "time": "CLA",
-          "kills": 4,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 117,
+          "ping": 234,
           "role": 0,
           "state": 0
         },
@@ -92,12 +81,23 @@
           "cn": 5,
           "nick": "jOE=;;;;;;;;;>",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 6,
+          "kills": 3,
+          "deaths": 8,
           "bandeiras": 0,
           "ping": 82,
           "role": 0,
-          "state": 1
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "Enemy",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 125,
+          "role": 0,
+          "state": 0
         },
         {
           "cn": 0,
@@ -109,22 +109,23 @@
           "ping": 130,
           "role": 2,
           "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "mohammad",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 14,
-          "role": 0,
-          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:23:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Enemy entrou na partida."
+    },
+    {
+      "hora": "14:23:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ETioLaVara saiu da partida."
+    },
+    {
+      "hora": "14:23:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] mohammad saiu da partida."
+    },
     {
       "hora": "14:22:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
@@ -272,18 +273,6 @@
     {
       "hora": "13:49:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] TheGibber saiu da partida."
-    },
-    {
-      "hora": "13:45:24",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DYD|Mali saiu da partida."
-    },
-    {
-      "hora": "13:43:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
-    },
-    {
-      "hora": "13:42:23",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Husk entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -308,7 +297,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2860,8 +2849,8 @@
       "kills": 25,
       "deaths": 46,
       "bandeiras": 4,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Mary",
@@ -3084,7 +3073,7 @@
       "kills": 20,
       "deaths": 10,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4088,6 +4077,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "yokiu",
+      "kills": 5,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "wwww",
       "kills": 5,
       "deaths": 7,
@@ -4560,14 +4557,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "yokiu",
-      "kills": 3,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "GUMBA.NOOMA",
       "kills": 3,
       "deaths": 7,
@@ -4806,6 +4795,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "jOE=;;;;;;;;;>",
+      "kills": 2,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Noobinho",
@@ -5190,14 +5187,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "jOE=;;;;;;;;;>",
-      "kills": 1,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "mansour",
@@ -6158,7 +6147,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6582,7 +6571,7 @@
       "kills": 20,
       "deaths": 10,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6706,6 +6695,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "yokiu",
+      "kills": 5,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "gander_abuser",
       "kills": 5,
       "deaths": 9,
@@ -6762,14 +6759,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "yokiu",
-      "kills": 3,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "wassim",
       "kills": 2,
       "deaths": 0,
@@ -6784,6 +6773,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "jOE=;;;;;;;;;>",
+      "kills": 2,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Legendars1",
@@ -6839,14 +6836,6 @@
       "deaths": 3,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:45:06-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "jOE=;;;;;;;;;>",
-      "kills": 1,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6935,6 +6924,14 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Enemy",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7214,26 +7211,21 @@
           "bandeiras": 13
         },
         "yokiu": {
-          "kills": 7,
-          "deaths": 18,
-          "bandeiras": 0
-        },
-        "ETioLaVara": {
-          "kills": 4,
-          "deaths": 2,
+          "kills": 9,
+          "deaths": 19,
           "bandeiras": 0
         },
         "jOE=;;;;;;;;;>": {
-          "kills": 2,
-          "deaths": 6,
+          "kills": 3,
+          "deaths": 8,
           "bandeiras": 0
         },
-        "FTB|buga": {
+        "Enemy": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "mohammad": {
+        "FTB|buga": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
