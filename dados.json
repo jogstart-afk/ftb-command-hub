@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:27:25-03:00",
+  "atualizado_em": "2026-12-17T13:28:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,15 +52,15 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 40,
-          "deaths": 20,
+          "kills": 55,
+          "deaths": 26,
           "bandeiras": 0,
           "ping": 134,
           "role": 2,
@@ -70,10 +70,21 @@
           "cn": 3,
           "nick": "Old.Warrior.Hun",
           "time": "CLA",
-          "kills": 29,
-          "deaths": 21,
+          "kills": 35,
+          "deaths": 27,
           "bandeiras": 0,
-          "ping": 127,
+          "ping": 126,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "NERF",
+          "time": "RVSF",
+          "kills": 23,
+          "deaths": 26,
+          "bandeiras": 0,
+          "ping": 103,
           "role": 0,
           "state": 0
         },
@@ -81,28 +92,32 @@
           "cn": 4,
           "nick": "TheGibber",
           "time": "RVSF",
-          "kills": 17,
-          "deaths": 18,
+          "kills": 19,
+          "deaths": 25,
           "bandeiras": 0,
           "ping": 110,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 2,
-          "nick": "NERF",
-          "time": "RVSF",
-          "kills": 16,
-          "deaths": 21,
+          "cn": 1,
+          "nick": "Plasto",
+          "time": "CLA",
+          "kills": 5,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 103,
+          "ping": 96,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:28:32",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Plasto entrou na partida."
+    },
     {
       "hora": "13:25:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
@@ -258,10 +273,6 @@
     {
       "hora": "12:42:03",
       "texto": "[FURIA TATICA BRASIL - [BR]] Plasto entrou na partida."
-    },
-    {
-      "hora": "12:41:24",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DES|Mali entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -283,10 +294,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3440,
-      "deaths": 1713,
+      "kills": 3455,
+      "deaths": 1719,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2754,6 +2765,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TheGibber",
+      "kills": 27,
+      "deaths": 26,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Black.Lotus",
       "kills": 27,
       "deaths": 42,
@@ -2808,14 +2827,6 @@
       "bandeiras": 18,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 25,
-      "deaths": 19,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Enemy",
@@ -2904,6 +2915,14 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
       "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "NERF",
+      "kills": 23,
+      "deaths": 28,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "santimda",
@@ -3106,6 +3125,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Old.Warrior.Hun",
+      "kills": 18,
+      "deaths": 18,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "nuevuperfil",
       "kills": 18,
       "deaths": 21,
@@ -3216,14 +3243,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "NERF",
-      "kills": 16,
-      "deaths": 23,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Republic",
@@ -3423,14 +3442,6 @@
       "deaths": 16,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Old.Warrior.Hun",
-      "kills": 12,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3638,7 +3649,7 @@
       "kills": 9,
       "deaths": 20,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6045,10 +6056,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 582,
-      "deaths": 339,
+      "kills": 597,
+      "deaths": 345,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6452,11 +6463,27 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Old.Warrior.Hun",
+      "kills": 18,
+      "deaths": 18,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "REUS",
       "kills": 15,
       "deaths": 8,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "NERF",
+      "kills": 14,
+      "deaths": 17,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6473,14 +6500,6 @@
       "deaths": 16,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Old.Warrior.Hun",
-      "kills": 12,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6508,11 +6527,11 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "NERF",
+      "nick": "TheGibber",
       "kills": 7,
-      "deaths": 12,
+      "deaths": 13,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6537,14 +6556,6 @@
       "deaths": 23,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T17:40:12-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 5,
-      "deaths": 6,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:27:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6824,7 +6835,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:28:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6971,23 +6982,28 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 40,
-          "deaths": 20,
+          "kills": 55,
+          "deaths": 26,
           "bandeiras": 0
         },
         "Old.Warrior.Hun": {
-          "kills": 29,
-          "deaths": 21,
-          "bandeiras": 0
-        },
-        "TheGibber": {
-          "kills": 17,
-          "deaths": 18,
+          "kills": 35,
+          "deaths": 27,
           "bandeiras": 0
         },
         "NERF": {
-          "kills": 16,
-          "deaths": 21,
+          "kills": 23,
+          "deaths": 26,
+          "bandeiras": 0
+        },
+        "TheGibber": {
+          "kills": 19,
+          "deaths": 25,
+          "bandeiras": 0
+        },
+        "Plasto": {
+          "kills": 5,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
