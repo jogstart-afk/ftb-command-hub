@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:22:27-03:00",
+  "atualizado_em": "2026-12-17T17:23:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,7 +52,7 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -70,8 +70,8 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 31,
-          "deaths": 39,
+          "kills": 36,
+          "deaths": 42,
           "bandeiras": 0,
           "ping": 149,
           "role": 0,
@@ -81,10 +81,10 @@
           "cn": 2,
           "nick": "Vanilla",
           "time": "CLA",
-          "kills": 1,
-          "deaths": 17,
+          "kills": 4,
+          "deaths": 21,
           "bandeiras": 0,
-          "ping": 113,
+          "ping": 107,
           "role": 0,
           "state": 1
         }
@@ -256,10 +256,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7147,
-      "deaths": 4945,
+      "kills": 7152,
+      "deaths": 4948,
       "bandeiras": 610,
-      "ultimo_visto_ts": "2026-12-17T17:22:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -275,7 +275,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:22:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4631,6 +4631,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Vanilla",
+      "kills": 3,
+      "deaths": 16,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "scar",
       "kills": 3,
       "deaths": 21,
@@ -6183,14 +6191,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "Vanilla",
-      "kills": 0,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:22:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "AMBATUBAS",
       "kills": 0,
       "deaths": 18,
@@ -6205,7 +6205,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:22:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6234,10 +6234,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 355,
-      "deaths": 307,
+      "kills": 360,
+      "deaths": 310,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T17:22:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6961,6 +6961,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Vanilla",
+      "kills": 3,
+      "deaths": 16,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "SAULOTORRES",
       "kills": 2,
       "deaths": 4,
@@ -7367,14 +7375,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Vanilla",
-      "kills": 0,
-      "deaths": 12,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:22:27-03:00",
-      "ultimo_visto_srv": "[BR]"
     }
   ],
   "vencedores_semanais": [],
@@ -7413,13 +7413,13 @@
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 31,
-          "deaths": 39,
+          "kills": 36,
+          "deaths": 42,
           "bandeiras": 0
         },
         "Vanilla": {
-          "kills": 1,
-          "deaths": 17,
+          "kills": 4,
+          "deaths": 21,
           "bandeiras": 0
         }
       }
