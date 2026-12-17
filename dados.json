@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:12:30-03:00",
+  "atualizado_em": "2026-12-17T16:13:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 17,
-          "deaths": 8,
+          "kills": 27,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 137,
+          "ping": 136,
           "role": 2,
           "state": 0
         },
@@ -70,8 +70,8 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 8,
-          "deaths": 9,
+          "kills": 17,
+          "deaths": 12,
           "bandeiras": 0,
           "ping": 149,
           "role": 0,
@@ -81,39 +81,32 @@
           "cn": 2,
           "nick": "enermed",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 3,
+          "kills": 4,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 95,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "Reptiloid",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 90,
           "role": 0,
           "state": 0
         },
         {
           "cn": 4,
           "nick": "sniper_br",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 6,
           "bandeiras": 0,
-          "ping": 65,
+          "ping": 136,
           "role": 0,
-          "state": 5
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:13:30",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid saiu da partida."
+    },
     {
       "hora": "16:12:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid entrou na partida."
@@ -269,19 +262,15 @@
     {
       "hora": "15:26:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Lady_Connie entrou na partida."
-    },
-    {
-      "hora": "15:24:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] grim entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6925,
-      "deaths": 4755,
+      "kills": 6934,
+      "deaths": 4758,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -294,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3605,
-      "deaths": 1788,
+      "kills": 3615,
+      "deaths": 1791,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1310,10 +1299,10 @@
     },
     {
       "nick": "sniper_br",
-      "kills": 118,
-      "deaths": 145,
+      "kills": 119,
+      "deaths": 151,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4421,6 +4410,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "enermed",
+      "kills": 4,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -4570,14 +4567,6 @@
       "deaths": 1,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "enermed",
-      "kills": 3,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6200,10 +6189,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 747,
-      "deaths": 414,
+      "kills": 757,
+      "deaths": 417,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6327,19 +6316,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 142,
+      "deaths": 120,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "openGL",
       "kills": 139,
       "deaths": 60,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:51:23-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "FTB|CAMILO",
-      "kills": 133,
-      "deaths": 117,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6871,6 +6860,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "enermed",
+      "kills": 4,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -6900,14 +6897,6 @@
       "deaths": 2,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "enermed",
-      "kills": 3,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6980,6 +6969,14 @@
       "deaths": 3,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:45:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "sniper_br",
+      "kills": 1,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:13:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7239,14 +7236,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "sniper_br",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:12:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "UltraInstinct",
       "kills": 0,
       "deaths": 0,
@@ -7374,28 +7363,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 17,
-          "deaths": 8,
+          "kills": 27,
+          "deaths": 11,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 8,
-          "deaths": 9,
+          "kills": 17,
+          "deaths": 12,
           "bandeiras": 0
         },
         "enermed": {
-          "kills": 3,
-          "deaths": 3,
-          "bandeiras": 0
-        },
-        "Reptiloid": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 4,
+          "deaths": 7,
           "bandeiras": 0
         },
         "sniper_br": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 1,
+          "deaths": 6,
           "bandeiras": 0
         }
       }
