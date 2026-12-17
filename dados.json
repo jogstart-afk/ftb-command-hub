@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:05:53-03:00",
+  "atualizado_em": "2026-12-17T17:06:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -60,20 +60,20 @@
           "nick": "FTB|buga",
           "time": "RVSF",
           "kills": 36,
-          "deaths": 9,
+          "deaths": 10,
           "bandeiras": 7,
           "ping": 139,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 9,
+          "kills": 10,
           "deaths": 26,
-          "bandeiras": 3,
-          "ping": 149,
+          "bandeiras": 4,
+          "ping": 148,
           "role": 0,
           "state": 0
         }
@@ -81,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:06:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "17:05:53",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
@@ -236,19 +240,15 @@
     {
       "hora": "16:12:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid entrou na partida."
-    },
-    {
-      "hora": "16:12:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] sniper_br entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7110,
+      "kills": 7111,
       "deaths": 4893,
-      "bandeiras": 606,
-      "ultimo_visto_ts": "2026-12-17T17:05:53-03:00",
+      "bandeiras": 607,
+      "ultimo_visto_ts": "2026-12-17T17:06:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -262,9 +262,9 @@
     {
       "nick": "FTB|buga",
       "kills": 3882,
-      "deaths": 1932,
+      "deaths": 1933,
       "bandeiras": 91,
-      "ultimo_visto_ts": "2026-12-17T17:05:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:06:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6184,9 +6184,9 @@
     {
       "nick": "FTB|buga",
       "kills": 1024,
-      "deaths": 558,
+      "deaths": 559,
       "bandeiras": 25,
-      "ultimo_visto_ts": "2026-12-17T17:05:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:06:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6223,10 +6223,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 318,
+      "kills": 319,
       "deaths": 255,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T17:05:53-03:00",
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-17T17:06:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7382,13 +7382,13 @@
       "jogadores": {
         "FTB|buga": {
           "kills": 36,
-          "deaths": 9,
+          "deaths": 10,
           "bandeiras": 7
         },
         "FTB|CAMILO": {
-          "kills": 9,
+          "kills": 10,
           "deaths": 26,
-          "bandeiras": 3
+          "bandeiras": 4
         }
       }
     }
