@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:14:28-03:00",
+  "atualizado_em": "2026-12-17T17:15:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,25 +56,25 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 149,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 2,
+          "kills": 6,
+          "deaths": 5,
           "bandeiras": 0,
           "ping": 141,
           "role": 2,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 5,
+          "deaths": 6,
+          "bandeiras": 0,
+          "ping": 149,
+          "role": 0,
           "state": 0
         }
       ]
@@ -245,10 +245,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7118,
-      "deaths": 4907,
+      "kills": 7121,
+      "deaths": 4912,
       "bandeiras": 610,
-      "ultimo_visto_ts": "2026-12-17T17:14:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:15:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -261,10 +261,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3898,
-      "deaths": 1938,
+      "kills": 3903,
+      "deaths": 1941,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:14:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:15:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6183,10 +6183,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 1040,
-      "deaths": 564,
+      "kills": 1045,
+      "deaths": 567,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:14:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:15:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6214,19 +6214,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 329,
+      "deaths": 274,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-17T17:15:31-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Pantriste(ARG)",
       "kills": 326,
       "deaths": 476,
       "bandeiras": 17,
       "ultimo_visto_ts": "2026-12-17T00:41:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "FTB|CAMILO",
-      "kills": 326,
-      "deaths": 269,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T17:14:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7380,14 +7380,14 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 2,
-          "deaths": 1,
+        "FTB|buga": {
+          "kills": 6,
+          "deaths": 5,
           "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 1,
-          "deaths": 2,
+        "FTB|CAMILO": {
+          "kills": 5,
+          "deaths": 6,
           "bandeiras": 0
         }
       }
