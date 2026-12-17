@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:31:53-03:00",
+  "atualizado_em": "2026-12-17T15:32:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 6,
+      "jogadores_online": 7,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Reptiloid",
           "time": "RVSF",
-          "kills": 38,
-          "deaths": 16,
+          "kills": 42,
+          "deaths": 18,
           "bandeiras": 0,
-          "ping": 199,
+          "ping": 206,
           "role": 0,
           "state": 0
         },
@@ -70,10 +70,10 @@
           "cn": 5,
           "nick": "s0cio",
           "time": "CLA",
-          "kills": 23,
-          "deaths": 13,
+          "kills": 25,
+          "deaths": 14,
           "bandeiras": 0,
-          "ping": 86,
+          "ping": 87,
           "role": 0,
           "state": 0
         },
@@ -82,20 +82,31 @@
           "nick": "grim",
           "time": "RVSF",
           "kills": 18,
-          "deaths": 29,
+          "deaths": 31,
           "bandeiras": 0,
-          "ping": 308,
+          "ping": 306,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 4,
           "nick": "Lady_Connie",
           "time": "CLA",
           "kills": 13,
-          "deaths": 29,
+          "deaths": 30,
           "bandeiras": 0,
-          "ping": 137,
+          "ping": 131,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 6,
+          "nick": "diego",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 8,
+          "bandeiras": 0,
+          "ping": 176,
           "role": 0,
           "state": 1
         },
@@ -114,6 +125,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:32:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] diego entrou na partida."
+    },
     {
       "hora": "15:31:53",
       "texto": "[FURIA TATICA BRASIL - [BR]] diego saiu da partida."
@@ -269,10 +284,6 @@
     {
       "hora": "14:30:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] yokiu pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "14:30:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -297,7 +308,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1165,20 +1176,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Reptiloid",
+      "kills": 147,
+      "deaths": 89,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Atrimos",
       "kills": 146,
       "deaths": 116,
       "bandeiras": 14,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 143,
-      "deaths": 87,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "-Nalga-",
@@ -1861,6 +1872,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "s0cio",
+      "kills": 65,
+      "deaths": 57,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "mimi",
       "kills": 65,
       "deaths": 56,
@@ -1875,14 +1894,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "s0cio",
-      "kills": 63,
-      "deaths": 56,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "barbarossa",
@@ -2215,9 +2226,9 @@
     {
       "nick": "Lady_Connie",
       "kills": 44,
-      "deaths": 118,
+      "deaths": 119,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3175,9 +3186,9 @@
     {
       "nick": "grim",
       "kills": 18,
-      "deaths": 29,
+      "deaths": 31,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6065,7 +6076,7 @@
       "kills": 0,
       "deaths": 4,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:30:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6171,7 +6182,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6391,6 +6402,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "s0cio",
+      "kills": 65,
+      "deaths": 57,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NarizdeBatata",
       "kills": 64,
       "deaths": 108,
@@ -6404,14 +6423,6 @@
       "deaths": 56,
       "bandeiras": 5,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "s0cio",
-      "kills": 63,
-      "deaths": 56,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6495,6 +6506,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 40,
+      "deaths": 17,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "moose_abuser",
       "kills": 39,
       "deaths": 32,
@@ -6516,14 +6535,6 @@
       "deaths": 27,
       "bandeiras": 5,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 36,
-      "deaths": 15,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6641,9 +6652,9 @@
     {
       "nick": "grim",
       "kills": 18,
-      "deaths": 29,
+      "deaths": 31,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6705,9 +6716,9 @@
     {
       "nick": "Lady_Connie",
       "kills": 11,
-      "deaths": 27,
+      "deaths": 28,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:31:53-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7251,7 +7262,7 @@
       "kills": 0,
       "deaths": 4,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:30:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     }
   ],
@@ -7286,23 +7297,28 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Reptiloid": {
-          "kills": 38,
-          "deaths": 16,
+          "kills": 42,
+          "deaths": 18,
           "bandeiras": 0
         },
         "s0cio": {
-          "kills": 23,
-          "deaths": 13,
+          "kills": 25,
+          "deaths": 14,
           "bandeiras": 0
         },
         "grim": {
           "kills": 18,
-          "deaths": 29,
+          "deaths": 31,
           "bandeiras": 0
         },
         "Lady_Connie": {
           "kills": 13,
-          "deaths": 29,
+          "deaths": 30,
+          "bandeiras": 0
+        },
+        "diego": {
+          "kills": 1,
+          "deaths": 8,
           "bandeiras": 0
         },
         "FTB|buga": {
