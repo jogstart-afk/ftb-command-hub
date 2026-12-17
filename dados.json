@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:26:31-03:00",
+  "atualizado_em": "2026-12-17T01:27:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,11 +26,23 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_wasteland",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "tanner",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 64,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "uk",
@@ -58,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:27:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] tanner entrou na partida."
+    },
     {
       "hora": "01:14:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "00:52:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:52:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -5365,6 +5377,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "tanner",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T01:27:26-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "UltraInstinct",
       "kills": 0,
       "deaths": 0,
@@ -6439,6 +6459,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "tanner",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T01:27:26-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "UltraInstinct",
       "kills": 0,
       "deaths": 0,
@@ -6493,8 +6521,14 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_wasteland",
+      "jogadores": {
+        "tanner": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "uk": {
       "ip": "warden.craftyservers.com",
