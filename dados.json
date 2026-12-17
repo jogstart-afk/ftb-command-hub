@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T23:34:26-03:00",
+  "atualizado_em": "2026-12-16T23:35:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,96 +50,74 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "vm_vine",
+      "mapa": "ac_casa",
       "modo": "CTF",
-      "jogadores_online": 10,
+      "jogadores_online": 8,
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 3,
+          "nick": "gander_abuser",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 1,
+          "ping": 334,
+          "role": 0,
+          "state": 1
+        },
+        {
           "cn": 2,
           "nick": "SirCowboyakozzz",
-          "time": "RVSF",
-          "kills": 20,
-          "deaths": 14,
-          "bandeiras": 0,
-          "ping": 248,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 5,
-          "nick": "Wy6!Emoposer",
-          "time": "RVSF",
-          "kills": 19,
-          "deaths": 20,
-          "bandeiras": 1,
-          "ping": 18,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 1,
-          "nick": "Redwood",
-          "time": "RVSF",
-          "kills": 17,
-          "deaths": 15,
-          "bandeiras": 2,
-          "ping": 53,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 7,
-          "nick": "FTB|Fcz",
           "time": "CLA",
-          "kills": 16,
-          "deaths": 14,
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 142,
+          "ping": 201,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 10,
           "nick": "Republica",
-          "time": "CLA",
-          "kills": 16,
-          "deaths": 15,
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0,
           "ping": 161,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "Coleman",
           "time": "CLA",
-          "kills": 9,
-          "deaths": 10,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 256,
+          "ping": 260,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 4,
           "nick": "goose_abuser",
           "time": "RVSF",
-          "kills": 8,
-          "deaths": 9,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 49,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 3,
-          "nick": "gander_abuser",
-          "time": "CLA",
-          "kills": 7,
-          "deaths": 4,
-          "bandeiras": 1,
-          "ping": 340,
+          "cn": 1,
+          "nick": "Redwood",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 53,
           "role": 0,
           "state": 0
         },
@@ -147,21 +125,21 @@
           "cn": 8,
           "nick": "Sneeze",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 8,
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 82,
+          "ping": 83,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 6,
-          "nick": "Friend_0f_P",
+          "cn": 5,
+          "nick": "Wy6!Emoposer",
           "time": "RVSF",
           "kills": 1,
-          "deaths": 8,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 75,
+          "ping": 17,
           "role": 0,
           "state": 0
         }
@@ -169,6 +147,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:35:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
+    },
+    {
+      "hora": "23:35:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Fcz saiu da partida."
+    },
+    {
+      "hora": "23:35:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Friend_0f_P saiu da partida."
+    },
     {
       "hora": "23:34:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
@@ -316,18 +306,6 @@
     {
       "hora": "23:23:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] lPinochol entrou na partida."
-    },
-    {
-      "hora": "23:22:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:22:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Zorin_$uks pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:22:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] goose_abuser pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -464,7 +442,7 @@
       "kills": 808,
       "deaths": 705,
       "bandeiras": 60,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -488,7 +466,7 @@
       "kills": 773,
       "deaths": 986,
       "bandeiras": 89,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -624,7 +602,7 @@
       "kills": 512,
       "deaths": 388,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -800,7 +778,7 @@
       "kills": 304,
       "deaths": 245,
       "bandeiras": 27,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1680,7 +1658,7 @@
       "kills": 76,
       "deaths": 141,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3376,7 +3354,7 @@
       "kills": 12,
       "deaths": 16,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3688,7 +3666,7 @@
       "kills": 8,
       "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5320,7 +5298,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5994,7 +5972,7 @@
       "kills": 61,
       "deaths": 75,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6002,7 +5980,7 @@
       "kills": 60,
       "deaths": 51,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6026,7 +6004,7 @@
       "kills": 36,
       "deaths": 29,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6034,7 +6012,7 @@
       "kills": 32,
       "deaths": 27,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6122,7 +6100,7 @@
       "kills": 12,
       "deaths": 16,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6154,7 +6132,7 @@
       "kills": 8,
       "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6210,7 +6188,7 @@
       "kills": 4,
       "deaths": 8,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6314,7 +6292,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-16T23:34:26-03:00",
+      "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6442,56 +6420,46 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "vm_vine",
+      "mapa": "ac_casa",
       "jogadores": {
-        "SirCowboyakozzz": {
-          "kills": 20,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        "Wy6!Emoposer": {
-          "kills": 19,
-          "deaths": 20,
+        "gander_abuser": {
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 1
         },
-        "Redwood": {
-          "kills": 17,
-          "deaths": 15,
-          "bandeiras": 2
-        },
-        "FTB|Fcz": {
-          "kills": 16,
-          "deaths": 14,
+        "SirCowboyakozzz": {
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         "Republica": {
-          "kills": 16,
-          "deaths": 15,
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         },
         "Coleman": {
-          "kills": 9,
-          "deaths": 10,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         "goose_abuser": {
-          "kills": 8,
-          "deaths": 9,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
-        "gander_abuser": {
-          "kills": 7,
-          "deaths": 4,
-          "bandeiras": 1
+        "Redwood": {
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0
         },
         "Sneeze": {
-          "kills": 4,
-          "deaths": 8,
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
         },
-        "Friend_0f_P": {
+        "Wy6!Emoposer": {
           "kills": 1,
-          "deaths": 8,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
