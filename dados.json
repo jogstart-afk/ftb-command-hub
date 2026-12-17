@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:41:33-03:00",
+  "atualizado_em": "2026-12-17T14:42:50-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,14 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_syria_3.2",
+      "modo": "CTF",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "Bahea96",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 121,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:42:50",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Bahea96 entrou na partida."
+    },
     {
       "hora": "14:41:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
@@ -213,10 +229,6 @@
     {
       "hora": "14:20:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] jOE=;;;;;;;;;> entrou na partida."
-    },
-    {
-      "hora": "14:20:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] William entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -713,7 +725,7 @@
       "kills": 297,
       "deaths": 362,
       "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:42:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6595,7 +6607,7 @@
       "kills": 12,
       "deaths": 6,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:42:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7171,8 +7183,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_syria_3.2",
+      "jogadores": {
+        "Bahea96": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
