@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T02:46:32-03:00",
+  "atualizado_em": "2026-12-17T02:47:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,11 +14,23 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_desert2",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "silkroad",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 59,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -58,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:47:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] silkroad entrou na partida."
+    },
     {
       "hora": "01:46:26",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroadprincss saiu da partida."
@@ -213,10 +229,6 @@
     {
       "hora": "01:00:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:00:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Oppy-D2 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -5377,8 +5389,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:40:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-17T02:47:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "TADJOU005",
@@ -6483,8 +6495,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:40:25-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-17T02:47:27-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "UltraInstinct",
@@ -6534,8 +6546,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_desert2",
+      "jogadores": {
+        "silkroad": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
