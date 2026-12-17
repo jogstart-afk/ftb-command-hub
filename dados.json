@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T19:54:54-03:00",
+  "atualizado_em": "2026-12-17T19:55:50-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -44,13 +44,13 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
+          "cn": 1,
           "nick": "izaqui",
           "time": "CLA",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 178,
+          "bandeiras": 1,
+          "ping": 187,
           "role": 0,
           "state": 0
         }
@@ -71,30 +71,19 @@
           "cn": 1,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 6,
-          "deaths": 1,
-          "bandeiras": 0,
+          "kills": 13,
+          "deaths": 4,
+          "bandeiras": 1,
           "ping": 135,
           "role": 2,
-          "state": 0
-        },
-        {
-          "cn": 12,
-          "nick": "IsraelGenocida",
-          "time": "CLA",
-          "kills": 5,
-          "deaths": 2,
-          "bandeiras": 1,
-          "ping": 170,
-          "role": 0,
           "state": 1
         },
         {
           "cn": 8,
           "nick": "TiAg0",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 1,
+          "kills": 11,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 156,
           "role": 0,
@@ -104,10 +93,21 @@
           "cn": 7,
           "nick": "Oni",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 2,
+          "kills": 10,
+          "deaths": 5,
           "bandeiras": 0,
-          "ping": 120,
+          "ping": 103,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 12,
+          "nick": "IsraelGenocida",
+          "time": "CLA",
+          "kills": 9,
+          "deaths": 4,
+          "bandeiras": 1,
+          "ping": 166,
           "role": 0,
           "state": 0
         },
@@ -115,54 +115,65 @@
           "cn": 10,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 2,
+          "kills": 8,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 149,
+          "ping": 148,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "CHUBBY",
+          "time": "SPECTATOR",
+          "kills": 5,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 50,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 14,
+          "nick": "BlackCatBones",
+          "time": "CLA",
+          "kills": 5,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 125,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "Zorin_Joe",
+          "time": "CLA",
+          "kills": 5,
+          "deaths": 9,
+          "bandeiras": 0,
+          "ping": 95,
+          "role": 0,
+          "state": 1
         },
         {
           "cn": 5,
           "nick": "RyansPrivates",
           "time": "CLA",
           "kills": 3,
-          "deaths": 5,
+          "deaths": 9,
           "bandeiras": 0,
           "ping": 111,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 3,
-          "nick": "Zorin_Joe",
-          "time": "CLA",
-          "kills": 3,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 14,
-          "nick": "BlackCatBones",
+          "cn": 2,
+          "nick": "FTB|Scda",
           "time": "CLA",
           "kills": 2,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 125,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 6,
-          "nick": "Rasputin",
-          "time": "RVSF",
-          "kills": 1,
           "deaths": 3,
           "bandeiras": 0,
-          "ping": 121,
+          "ping": 163,
           "role": 0,
           "state": 0
         },
@@ -170,23 +181,45 @@
           "cn": 15,
           "nick": "couillevelue",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 4,
+          "kills": 2,
+          "deaths": 6,
           "bandeiras": 0,
-          "ping": 92,
+          "ping": 93,
           "role": 0,
-          "state": 0
+          "state": 1
+        },
+        {
+          "cn": 6,
+          "nick": "Rasputin",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 7,
+          "bandeiras": 0,
+          "ping": 132,
+          "role": 0,
+          "state": 1
         },
         {
           "cn": 9,
           "nick": "osito",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 4,
+          "kills": 2,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 113,
+          "ping": 112,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "mario",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 8,
+          "bandeiras": 0,
+          "ping": 145,
+          "role": 0,
+          "state": 1
         },
         {
           "cn": 13,
@@ -195,36 +228,26 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 103,
+          "ping": 105,
           "role": 0,
           "state": 5
-        },
-        {
-          "cn": 2,
-          "nick": "FTB|Scda",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 207,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "mario",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 4,
-          "bandeiras": 0,
-          "ping": 141,
-          "role": 0,
-          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "19:55:50",
+      "texto": "[FURIA TATICA BRASIL - [UK]] izaqui pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "19:55:50",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "19:55:50",
+      "texto": "[FURIA TATICA BRASIL - [BR]] CHUBBY entrou na partida."
+    },
     {
       "hora": "19:54:54",
       "texto": "[FURIA TATICA BRASIL - [UK]] izaqui entrou na partida."
@@ -372,27 +395,23 @@
     {
       "hora": "19:41:39",
       "texto": "[FURIA TATICA BRASIL - [BR]] SirCowboyakozzz entrou na partida."
-    },
-    {
-      "hora": "19:41:39",
-      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates entrou na partida."
-    },
-    {
-      "hora": "19:41:39",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Friend_0f_P entrou na partida."
-    },
-    {
-      "hora": "19:41:39",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Oni entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7152,
-      "deaths": 4948,
+      "kills": 7157,
+      "deaths": 4950,
       "bandeiras": 610,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "FTB|buga",
+      "kills": 4022,
+      "deaths": 2008,
+      "bandeiras": 97,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -404,19 +423,11 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "FTB|buga",
-      "kills": 4015,
-      "deaths": 2005,
-      "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "FTB|M4Tr!X",
       "kills": 2184,
       "deaths": 2553,
       "bandeiras": 129,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -437,18 +448,18 @@
     },
     {
       "nick": "TiAg0",
-      "kills": 1361,
-      "deaths": 649,
+      "kills": 1367,
+      "deaths": 651,
       "bandeiras": 73,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Scda",
-      "kills": 1298,
-      "deaths": 1501,
+      "kills": 1300,
+      "deaths": 1503,
       "bandeiras": 49,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -664,7 +675,7 @@
       "kills": 568,
       "deaths": 578,
       "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-17T19:53:39-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -829,10 +840,10 @@
     },
     {
       "nick": "mario",
-      "kills": 341,
-      "deaths": 458,
+      "kills": 342,
+      "deaths": 462,
       "bandeiras": 20,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -933,10 +944,10 @@
     },
     {
       "nick": "Zorin_Joe",
-      "kills": 262,
-      "deaths": 549,
+      "kills": 264,
+      "deaths": 553,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -964,6 +975,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "IsraelGenocida",
+      "kills": 253,
+      "deaths": 238,
+      "bandeiras": 22,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ShotGunWillie",
       "kills": 251,
       "deaths": 1877,
@@ -974,17 +993,17 @@
     {
       "nick": "RyansPrivates",
       "kills": 250,
-      "deaths": 299,
+      "deaths": 303,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "IsraelGenocida",
-      "kills": 249,
-      "deaths": 236,
-      "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "nick": "Oni",
+      "kills": 246,
+      "deaths": 231,
+      "bandeiras": 30,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1002,14 +1021,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Oni",
-      "kills": 241,
-      "deaths": 228,
-      "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "UltraKill",
@@ -2444,6 +2455,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "couillevelue",
+      "kills": 41,
+      "deaths": 76,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Pentos",
       "kills": 41,
       "deaths": 30,
@@ -2466,14 +2485,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "couillevelue",
-      "kills": 40,
-      "deaths": 74,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "pussyjuice",
@@ -2988,6 +2999,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "osito",
+      "kills": 26,
+      "deaths": 48,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "migyek",
       "kills": 26,
       "deaths": 33,
@@ -3026,14 +3045,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "osito",
-      "kills": 25,
-      "deaths": 44,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "hanzzy",
@@ -3332,6 +3343,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Rasputin",
+      "kills": 18,
+      "deaths": 41,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Plasto",
       "kills": 18,
       "deaths": 42,
@@ -3410,14 +3429,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Rasputin",
-      "kills": 17,
-      "deaths": 37,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Elliot",
@@ -3580,6 +3591,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "BlackCatBones",
+      "kills": 13,
+      "deaths": 9,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Robinho0o0",
       "kills": 13,
       "deaths": 19,
@@ -3738,14 +3757,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "BlackCatBones",
-      "kills": 10,
-      "deaths": 7,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Sunclass",
@@ -5676,6 +5687,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "izaqui",
+      "kills": 0,
+      "deaths": 8,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "beet",
       "kills": 0,
       "deaths": 0,
@@ -6340,14 +6359,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "izaqui",
-      "kills": 0,
-      "deaths": 8,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[UK]"
-    },
-    {
       "nick": "malkematouk",
       "kills": 0,
       "deaths": 8,
@@ -6399,10 +6410,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 1157,
-      "deaths": 631,
-      "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "kills": 1164,
+      "deaths": 634,
+      "bandeiras": 31,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6418,7 +6429,7 @@
       "kills": 425,
       "deaths": 590,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6431,10 +6442,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 360,
-      "deaths": 310,
+      "kills": 365,
+      "deaths": 312,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6455,10 +6466,10 @@
     },
     {
       "nick": "TiAg0",
-      "kills": 231,
-      "deaths": 117,
+      "kills": 237,
+      "deaths": 119,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6570,7 +6581,7 @@
       "kills": 97,
       "deaths": 134,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T19:53:39-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6632,9 +6643,9 @@
     {
       "nick": "RyansPrivates",
       "kills": 69,
-      "deaths": 56,
+      "deaths": 60,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6686,19 +6697,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Zorin_Joe",
+      "kills": 58,
+      "deaths": 117,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NERF",
       "kills": 57,
       "deaths": 61,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Zorin_Joe",
-      "kills": 56,
-      "deaths": 113,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6731,6 +6742,14 @@
       "deaths": 65,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Oni",
+      "kills": 43,
+      "deaths": 46,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6782,19 +6801,11 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Oni",
-      "kills": 38,
-      "deaths": 43,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "FTB|Scda",
-      "kills": 35,
-      "deaths": 30,
+      "kills": 37,
+      "deaths": 32,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6870,6 +6881,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "IsraelGenocida",
+      "kills": 27,
+      "deaths": 24,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "yokiu",
       "kills": 26,
       "deaths": 25,
@@ -6878,19 +6897,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "osito",
+      "kills": 26,
+      "deaths": 48,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "DES|Mali",
       "kills": 26,
       "deaths": 45,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "osito",
-      "kills": 25,
-      "deaths": 44,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6926,14 +6945,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "IsraelGenocida",
-      "kills": 23,
-      "deaths": 22,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "TK",
       "kills": 23,
       "deaths": 19,
@@ -6966,6 +6977,22 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "couillevelue",
+      "kills": 19,
+      "deaths": 29,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "mario",
+      "kills": 18,
+      "deaths": 45,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ezpz",
       "kills": 18,
       "deaths": 7,
@@ -6974,11 +7001,11 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "couillevelue",
+      "nick": "Rasputin",
       "kills": 18,
-      "deaths": 27,
+      "deaths": 41,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6987,22 +7014,6 @@
       "deaths": 8,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-17T17:43:32-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "mario",
-      "kills": 17,
-      "deaths": 41,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Rasputin",
-      "kills": 17,
-      "deaths": 37,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7019,6 +7030,14 @@
       "deaths": 14,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "BlackCatBones",
+      "kills": 13,
+      "deaths": 9,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7059,14 +7078,6 @@
       "deaths": 28,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "BlackCatBones",
-      "kills": 10,
-      "deaths": 7,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7382,6 +7393,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "izaqui",
+      "kills": 0,
+      "deaths": 8,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T19:55:50-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": ".BRV3!0*",
       "kills": 0,
       "deaths": 0,
@@ -7660,14 +7679,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "izaqui",
-      "kills": 0,
-      "deaths": 8,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T19:54:54-03:00",
-      "ultimo_visto_srv": "[UK]"
     }
   ],
   "vencedores_semanais": [],
@@ -7696,7 +7707,7 @@
         "izaqui": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 1
         }
       }
     },
@@ -7707,73 +7718,78 @@
       "mapa": "ac_syria_3.1",
       "jogadores": {
         "FTB|buga": {
-          "kills": 6,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "IsraelGenocida": {
-          "kills": 5,
-          "deaths": 2,
+          "kills": 13,
+          "deaths": 4,
           "bandeiras": 1
         },
         "TiAg0": {
-          "kills": 5,
-          "deaths": 1,
+          "kills": 11,
+          "deaths": 3,
           "bandeiras": 0
         },
         "Oni": {
-          "kills": 5,
-          "deaths": 2,
+          "kills": 10,
+          "deaths": 5,
           "bandeiras": 0
         },
+        "IsraelGenocida": {
+          "kills": 9,
+          "deaths": 4,
+          "bandeiras": 1
+        },
         "FTB|CAMILO": {
-          "kills": 3,
-          "deaths": 2,
+          "kills": 8,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "CHUBBY": {
+          "kills": 5,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "BlackCatBones": {
+          "kills": 5,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "Zorin_Joe": {
+          "kills": 5,
+          "deaths": 9,
           "bandeiras": 0
         },
         "RyansPrivates": {
           "kills": 3,
-          "deaths": 5,
+          "deaths": 9,
           "bandeiras": 0
         },
-        "Zorin_Joe": {
-          "kills": 3,
-          "deaths": 5,
-          "bandeiras": 0
-        },
-        "BlackCatBones": {
+        "FTB|Scda": {
           "kills": 2,
-          "deaths": 2,
-          "bandeiras": 0
-        },
-        "Rasputin": {
-          "kills": 1,
           "deaths": 3,
           "bandeiras": 0
         },
         "couillevelue": {
-          "kills": 1,
-          "deaths": 4,
+          "kills": 2,
+          "deaths": 6,
+          "bandeiras": 0
+        },
+        "Rasputin": {
+          "kills": 2,
+          "deaths": 7,
           "bandeiras": 0
         },
         "osito": {
+          "kills": 2,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        "mario": {
           "kills": 1,
-          "deaths": 4,
+          "deaths": 8,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        "FTB|Scda": {
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "mario": {
-          "kills": 0,
-          "deaths": 4,
           "bandeiras": 0
         }
       }
