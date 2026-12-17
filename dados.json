@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:54:31-03:00",
+  "atualizado_em": "2026-12-17T13:55:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,35 +52,28 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 2,
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 2,
+          "time": "SPECTATOR",
+          "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "yveltal",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 269,
-          "role": 0,
-          "state": 1
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:55:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yveltal saiu da partida."
+    },
     {
       "hora": "13:54:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] yveltal entrou na partida."
@@ -236,10 +229,6 @@
     {
       "hora": "13:25:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|CR7 saiu da partida."
-    },
-    {
-      "hora": "12:52:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_aqueous."
     }
   ],
   "ranking_historico": [
@@ -264,7 +253,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:55:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6042,7 +6031,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:55:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6997,13 +6986,8 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 2,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "yveltal": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
