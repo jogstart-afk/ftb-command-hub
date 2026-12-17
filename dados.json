@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T11:52:29-03:00",
+  "atualizado_em": "2026-12-17T11:53:01-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,26 +50,18 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 135,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "11:53:01",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
     {
       "hora": "11:51:39",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
@@ -225,10 +217,6 @@
     {
       "hora": "01:13:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "01:11:25",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -6615,14 +6603,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "jogadores": {
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
