@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:42:47-03:00",
+  "atualizado_em": "2026-12-17T17:43:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,24 +56,24 @@
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 4,
+          "nick": "kiwipollaCL",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 4,
+          "ping": 128,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 1,
           "nick": "RoberPops",
           "time": "CLA",
           "kills": 1,
           "deaths": 1,
           "bandeiras": 1,
-          "ping": 102,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 4,
-          "nick": "kiwipollaCL",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 2,
-          "ping": 153,
+          "ping": 90,
           "role": 0,
           "state": 0
         },
@@ -93,16 +93,20 @@
           "nick": "BRASIL[BR]",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 175,
+          "ping": 178,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:43:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kiwipollaCL pontuou +2 bandeira(s)!"
+    },
     {
       "hora": "17:42:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] RoberPops pontuou +1 bandeira(s)!"
@@ -258,10 +262,6 @@
     {
       "hora": "16:59:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "16:59:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -286,7 +286,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3218,6 +3218,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "kiwipollaCL",
+      "kills": 17,
+      "deaths": 8,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Barney_IRELAND",
       "kills": 17,
       "deaths": 57,
@@ -3288,14 +3296,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "kiwipollaCL",
-      "kills": 16,
-      "deaths": 8,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Disarmed",
@@ -4514,20 +4514,20 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "BRASIL[BR]",
-      "kills": 4,
-      "deaths": 17,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "SlyTheEmpaler",
       "kills": 4,
       "deaths": 17,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "BRASIL[BR]",
+      "kills": 4,
+      "deaths": 18,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "king.johan",
@@ -4590,7 +4590,7 @@
       "kills": 3,
       "deaths": 3,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6248,7 +6248,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6781,10 +6781,10 @@
     },
     {
       "nick": "kiwipollaCL",
-      "kills": 16,
+      "kills": 17,
       "deaths": 8,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6990,9 +6990,9 @@
     {
       "nick": "BRASIL[BR]",
       "kills": 4,
-      "deaths": 17,
+      "deaths": 18,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7000,7 +7000,7 @@
       "kills": 3,
       "deaths": 3,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:43:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7482,15 +7482,15 @@
       "status": "online",
       "mapa": "ac_rampart",
       "jogadores": {
+        "kiwipollaCL": {
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 4
+        },
         "RoberPops": {
           "kills": 1,
           "deaths": 1,
           "bandeiras": 1
-        },
-        "kiwipollaCL": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 2
         },
         "FTB|buga": {
           "kills": 0,
@@ -7499,7 +7499,7 @@
         },
         "BRASIL[BR]": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
