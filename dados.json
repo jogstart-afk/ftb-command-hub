@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:04:28-03:00",
+  "atualizado_em": "2026-12-17T12:05:02-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,15 +52,15 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 10,
-          "deaths": 4,
+          "kills": 14,
+          "deaths": 5,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
@@ -71,9 +71,9 @@
           "nick": "zaidy",
           "time": "CLA",
           "kills": 5,
-          "deaths": 4,
+          "deaths": 6,
           "bandeiras": 0,
-          "ping": 140,
+          "ping": 139,
           "role": 0,
           "state": 0
         },
@@ -81,17 +81,32 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 1,
-          "deaths": 5,
+          "kills": 5,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 70,
           "role": 0,
           "state": 1
+        },
+        {
+          "cn": 0,
+          "nick": "chatoul",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 30,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "12:05:02",
+      "texto": "[FURIA TATICA BRASIL - [BR]] chatoul entrou na partida."
+    },
     {
       "hora": "12:02:42",
       "texto": "[FURIA TATICA BRASIL - [BR]] zaidy entrou na partida."
@@ -247,10 +262,6 @@
     {
       "hora": "01:14:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup saiu da partida."
-    },
-    {
-      "hora": "01:14:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -272,18 +283,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3147,
-      "deaths": 1528,
+      "kills": 3151,
+      "deaths": 1529,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:04:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2028,
-      "deaths": 2377,
+      "kills": 2032,
+      "deaths": 2379,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:04:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1105,9 +1116,9 @@
     {
       "nick": "zaidy",
       "kills": 158,
-      "deaths": 149,
+      "deaths": 151,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:04:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5319,6 +5330,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "chatoul",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -5954,18 +5973,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 289,
-      "deaths": 154,
+      "kills": 293,
+      "deaths": 155,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:04:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 269,
-      "deaths": 414,
+      "kills": 273,
+      "deaths": 416,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:04:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6339,9 +6358,9 @@
     {
       "nick": "zaidy",
       "kills": 3,
-      "deaths": 4,
+      "deaths": 6,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:04:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6462,6 +6481,14 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T23:27:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "chatoul",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:05:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6648,18 +6675,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 10,
-          "deaths": 4,
+          "kills": 14,
+          "deaths": 5,
           "bandeiras": 0
         },
         "zaidy": {
           "kills": 5,
-          "deaths": 4,
+          "deaths": 6,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 1,
-          "deaths": 5,
+          "kills": 5,
+          "deaths": 7,
+          "bandeiras": 0
+        },
+        "chatoul": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
