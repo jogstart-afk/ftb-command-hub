@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:26:28-03:00",
+  "atualizado_em": "2026-12-17T16:27:38-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,39 +52,50 @@
       "status": "online",
       "mapa": "ac_desert",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 22,
-          "deaths": 11,
-          "bandeiras": 0,
-          "ping": 148,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 20,
-          "deaths": 22,
+          "kills": 29,
+          "deaths": 24,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
           "state": 0
         },
         {
+          "cn": 1,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 25,
+          "deaths": 15,
+          "bandeiras": 0,
+          "ping": 148,
+          "role": 0,
+          "state": 1
+        },
+        {
           "cn": 2,
           "nick": "winter",
           "time": "RVSF",
-          "kills": 4,
-          "deaths": 4,
+          "kills": 5,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 139,
+          "ping": 133,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "unarme",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 130,
           "role": 0,
           "state": 0
         },
@@ -95,7 +106,7 @@
           "kills": 0,
           "deaths": 2,
           "bandeiras": 0,
-          "ping": 126,
+          "ping": 127,
           "role": 0,
           "state": 1
         }
@@ -103,6 +114,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:27:38",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
+    },
     {
       "hora": "16:25:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] winter entrou na partida."
@@ -258,19 +273,15 @@
     {
       "hora": "15:34:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
-    },
-    {
-      "hora": "15:33:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Lady_Connie saiu da partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6985,
-      "deaths": 4791,
+      "kills": 6988,
+      "deaths": 4795,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -283,10 +294,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3661,
-      "deaths": 1831,
+      "kills": 3670,
+      "deaths": 1833,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -683,10 +694,10 @@
     },
     {
       "nick": "winter",
-      "kills": 359,
-      "deaths": 478,
+      "kills": 360,
+      "deaths": 482,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -830,7 +841,7 @@
       "kills": 256,
       "deaths": 546,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T16:22:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5806,7 +5817,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6197,10 +6208,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 803,
-      "deaths": 457,
+      "kills": 812,
+      "deaths": 459,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6245,10 +6256,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 193,
-      "deaths": 153,
+      "kills": 196,
+      "deaths": 157,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6624,7 +6635,7 @@
       "kills": 27,
       "deaths": 64,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:22:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6924,19 +6935,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "winter",
+      "kills": 3,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "diego",
       "kills": 3,
       "deaths": 14,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T15:34:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "winter",
-      "kills": 2,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7304,7 +7315,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:26:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:27:38-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7378,19 +7389,24 @@
       "status": "online",
       "mapa": "ac_desert",
       "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 22,
-          "deaths": 11,
+        "FTB|buga": {
+          "kills": 29,
+          "deaths": 24,
           "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 20,
-          "deaths": 22,
+        "FTB|CAMILO": {
+          "kills": 25,
+          "deaths": 15,
           "bandeiras": 0
         },
         "winter": {
-          "kills": 4,
-          "deaths": 4,
+          "kills": 5,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        "unarme": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         },
         "Endrmen459": {
