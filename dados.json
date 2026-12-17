@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:45:27-03:00",
+  "atualizado_em": "2026-12-17T01:46:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,23 +26,11 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_nocturne",
-      "modo": "Team Keep the Flag",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 1,
-          "nick": "silkroadprincss",
-          "time": "CLA",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 20,
-          "ping": 62,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "uk",
@@ -70,6 +58,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:46:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroadprincss saiu da partida."
+    },
     {
       "hora": "01:45:27",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroadprincss pontuou +4 bandeira(s)!"
@@ -225,10 +217,6 @@
     {
       "hora": "01:00:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Oppy-D2 entrou na partida."
-    },
-    {
-      "hora": "00:59:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -6553,14 +6541,8 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_nocturne",
-      "jogadores": {
-        "silkroadprincss": {
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 20
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "uk": {
       "ip": "warden.craftyservers.com",
