@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T07:19:34-03:00",
+  "atualizado_em": "2026-12-17T07:20:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,23 +14,11 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_rampart",
-      "modo": "Team Keep the Flag",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "niganiga",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 60,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -70,6 +58,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "07:20:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] niganiga saiu da partida."
+    },
     {
       "hora": "07:19:34",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] niganiga entrou na partida."
@@ -224,10 +216,6 @@
     },
     {
       "hora": "01:06:25",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:05:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
     }
   ],
@@ -6594,14 +6582,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_rampart",
-      "jogadores": {
-        "niganiga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
