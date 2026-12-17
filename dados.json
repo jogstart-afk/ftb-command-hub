@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:57:51-03:00",
+  "atualizado_em": "2026-12-17T16:58:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,9 +59,9 @@
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 7,
+          "kills": 9,
           "deaths": 1,
-          "bandeiras": 1,
+          "bandeiras": 2,
           "ping": 139,
           "role": 2,
           "state": 0
@@ -71,9 +71,20 @@
           "nick": "FTB|CAMILO",
           "time": "CLA",
           "kills": 1,
-          "deaths": 5,
+          "deaths": 6,
           "bandeiras": 0,
           "ping": 149,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Eyas",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 151,
           "role": 0,
           "state": 1
         }
@@ -81,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:58:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "16:58:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Eyas entrou na partida."
+    },
     {
       "hora": "16:57:51",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
@@ -232,23 +251,15 @@
     {
       "hora": "15:54:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] wassim entrou na partida."
-    },
-    {
-      "hora": "15:53:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] UN saiu da partida."
-    },
-    {
-      "hora": "15:52:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] UN entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
       "kills": 7102,
-      "deaths": 4872,
+      "deaths": 4873,
       "bandeiras": 603,
-      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -261,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3853,
+      "kills": 3855,
       "deaths": 1924,
-      "bandeiras": 85,
-      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
+      "bandeiras": 86,
+      "ultimo_visto_ts": "2026-12-17T16:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5476,6 +5487,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "Eyas",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:58:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -6175,10 +6194,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 995,
+      "kills": 997,
       "deaths": 550,
-      "bandeiras": 19,
-      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
+      "bandeiras": 20,
+      "ultimo_visto_ts": "2026-12-17T16:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6216,9 +6235,9 @@
     {
       "nick": "FTB|CAMILO",
       "kills": 310,
-      "deaths": 234,
+      "deaths": 235,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T16:57:51-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7070,6 +7089,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Eyas",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:58:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Fati_here2016",
       "kills": 0,
       "deaths": 0,
@@ -7365,13 +7392,18 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|buga": {
-          "kills": 7,
+          "kills": 9,
           "deaths": 1,
-          "bandeiras": 1
+          "bandeiras": 2
         },
         "FTB|CAMILO": {
           "kills": 1,
-          "deaths": 5,
+          "deaths": 6,
+          "bandeiras": 0
+        },
+        "Eyas": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
