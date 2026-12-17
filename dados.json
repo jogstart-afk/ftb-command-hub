@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:35:26-03:00",
+  "atualizado_em": "2026-12-17T01:36:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -28,9 +28,20 @@
       "status": "online",
       "mapa": "ac_wasteland",
       "modo": "DM",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "Oppy-D2",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 96,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "tanner",
@@ -38,7 +49,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 30,
+          "ping": 25,
           "role": 0,
           "state": 0
         }
@@ -70,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:36:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Oppy-D2 entrou na partida."
+    },
     {
       "hora": "01:33:25",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
@@ -225,10 +240,6 @@
     {
       "hora": "00:54:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil entrou na partida."
-    },
-    {
-      "hora": "00:53:24",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -4829,8 +4840,8 @@
       "kills": 1,
       "deaths": 28,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T01:10:27-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
+      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "JerryGarcia",
@@ -5381,7 +5392,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:35:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6303,8 +6314,8 @@
       "kills": 1,
       "deaths": 28,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T01:10:27-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
+      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "anderPENE2",
@@ -6463,7 +6474,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:35:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6523,6 +6534,11 @@
       "status": "online",
       "mapa": "ac_wasteland",
       "jogadores": {
+        "Oppy-D2": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "tanner": {
           "kills": 0,
           "deaths": 0,
