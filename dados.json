@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:35:26-03:00",
+  "atualizado_em": "2026-12-17T14:36:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,10 +59,21 @@
           "cn": 2,
           "nick": "Bahea96",
           "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 121,
+          "ping": 122,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "yokiu",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 217,
           "role": 0,
           "state": 0
         },
@@ -73,20 +84,9 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 132,
+          "ping": 131,
           "role": 2,
           "state": 1
-        },
-        {
-          "cn": 1,
-          "nick": "yokiu",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 243,
-          "role": 0,
-          "state": 0
         }
       ]
     }
@@ -275,7 +275,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:36:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -752,10 +752,10 @@
     },
     {
       "nick": "Bahea96",
-      "kills": 285,
-      "deaths": 356,
+      "kills": 287,
+      "deaths": 357,
       "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:36:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3055,6 +3055,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "yokiu",
+      "kills": 20,
+      "deaths": 16,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:36:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Ruan:/",
       "kills": 20,
       "deaths": 41,
@@ -3084,14 +3092,6 @@
       "deaths": 23,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "yokiu",
-      "kills": 19,
-      "deaths": 14,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6125,7 +6125,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:36:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6553,19 +6553,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "yokiu",
+      "kills": 20,
+      "deaths": 16,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:36:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 20,
       "deaths": 15,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:51:04-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "yokiu",
-      "kills": 19,
-      "deaths": 14,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6761,6 +6761,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "Bahea96",
+      "kills": 2,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:36:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "SAULOTORRES",
       "kills": 2,
       "deaths": 4,
@@ -6886,14 +6894,6 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Bahea96",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7192,16 +7192,16 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Bahea96": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         },
         "yokiu": {
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "FTB|buga": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
