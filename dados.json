@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:18:27-03:00",
+  "atualizado_em": "2026-12-17T17:19:49-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,15 +52,15 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 23,
-          "deaths": 10,
+          "kills": 32,
+          "deaths": 15,
           "bandeiras": 0,
           "ping": 141,
           "role": 2,
@@ -70,10 +70,21 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 10,
-          "deaths": 23,
+          "kills": 17,
+          "deaths": 30,
           "bandeiras": 0,
-          "ping": 149,
+          "ping": 150,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "Vanilla",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 5,
+          "bandeiras": 0,
+          "ping": 98,
           "role": 0,
           "state": 0
         }
@@ -81,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:19:49",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Vanilla entrou na partida."
+    },
     {
       "hora": "17:14:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
@@ -236,19 +251,15 @@
     {
       "hora": "16:30:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ultra_twintowers_1.2."
-    },
-    {
-      "hora": "16:27:38",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7126,
-      "deaths": 4929,
+      "kills": 7133,
+      "deaths": 4936,
       "bandeiras": 610,
-      "ultimo_visto_ts": "2026-12-17T17:18:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:19:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -261,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3920,
-      "deaths": 1946,
+      "kills": 3929,
+      "deaths": 1951,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:18:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:19:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5692,6 +5703,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "Vanilla",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:19:49-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "voixed",
       "kills": 0,
       "deaths": 0,
@@ -6183,10 +6202,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 1062,
-      "deaths": 572,
+      "kills": 1071,
+      "deaths": 577,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:18:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:19:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6215,10 +6234,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 334,
-      "deaths": 291,
+      "kills": 341,
+      "deaths": 298,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T17:18:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:19:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7294,6 +7313,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "Vanilla",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:19:49-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "yveltal",
       "kills": 0,
       "deaths": 0,
@@ -7381,13 +7408,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 23,
-          "deaths": 10,
+          "kills": 32,
+          "deaths": 15,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 10,
-          "deaths": 23,
+          "kills": 17,
+          "deaths": 30,
+          "bandeiras": 0
+        },
+        "Vanilla": {
+          "kills": 1,
+          "deaths": 5,
           "bandeiras": 0
         }
       }
