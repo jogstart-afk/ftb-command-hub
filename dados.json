@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:49:26-03:00",
+  "atualizado_em": "2026-12-17T13:50:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,48 +50,45 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores_online": 4,
+      "mapa": "ac_complex",
+      "modo": "TDM",
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 5,
-          "nick": "openGL",
-          "time": "CLA",
-          "kills": 93,
-          "deaths": 33,
-          "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "Wy6!Husk",
-          "time": "RVSF",
-          "kills": 31,
-          "deaths": 31,
-          "bandeiras": 0,
-          "ping": 86,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "SPECTATOR",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
-          "state": 5
+          "state": 1
+        },
+        {
+          "cn": 5,
+          "nick": "openGL",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 130,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:50:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_complex."
+    },
+    {
+      "hora": "13:50:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Husk saiu da partida."
+    },
     {
       "hora": "13:49:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] TheGibber saiu da partida."
@@ -243,14 +240,6 @@
     {
       "hora": "12:51:04",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|TATU entrou na partida."
-    },
-    {
-      "hora": "12:50:03",
-      "texto": "[FURIA TATICA BRASIL - [BR]] proplayers24536 saiu da partida."
-    },
-    {
-      "hora": "12:49:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Sloba_----- pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -275,7 +264,7 @@
       "kills": 3524,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:49:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:50:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1075,7 +1064,7 @@
       "kills": 171,
       "deaths": 81,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:49:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:50:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6045,7 +6034,7 @@
       "kills": 666,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:49:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:50:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6165,7 +6154,7 @@
       "kills": 139,
       "deaths": 60,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:49:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:50:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6989,21 +6978,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_complex",
       "jogadores": {
-        "openGL": {
-          "kills": 93,
-          "deaths": 33,
-          "bandeiras": 0
-        },
-        "Wy6!Husk": {
-          "kills": 31,
-          "deaths": 31,
-          "bandeiras": 0
-        },
         "FTB|buga": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "openGL": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
