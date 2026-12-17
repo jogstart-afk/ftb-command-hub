@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:24:28-03:00",
+  "atualizado_em": "2026-12-17T12:25:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -40,7 +40,7 @@
       "status": "online",
       "mapa": "ac_arid",
       "modo": "DM",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -50,9 +50,20 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 166,
+          "ping": 360,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "samrud",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 68,
+          "role": 0,
+          "state": 5
         }
       ]
     },
@@ -68,21 +79,10 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 2,
-          "nick": "zaidy",
-          "time": "CLA",
-          "kills": 46,
-          "deaths": 21,
-          "bandeiras": 0,
-          "ping": 140,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 46,
+          "kills": 50,
           "deaths": 34,
           "bandeiras": 0,
           "ping": 136,
@@ -90,20 +90,35 @@
           "state": 0
         },
         {
+          "cn": 2,
+          "nick": "zaidy",
+          "time": "CLA",
+          "kills": 46,
+          "deaths": 22,
+          "bandeiras": 0,
+          "ping": 139,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
           "kills": 34,
-          "deaths": 26,
+          "deaths": 27,
           "bandeiras": 0,
           "ping": 71,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "12:25:03",
+      "texto": "[FURIA TATICA BRASIL - [UK]] samrud entrou na partida."
+    },
     {
       "hora": "12:19:05",
       "texto": "[FURIA TATICA BRASIL - [BR]] Souma_xp saiu da partida."
@@ -259,10 +274,6 @@
     {
       "hora": "02:48:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] silkroad saiu da partida."
-    },
-    {
-      "hora": "02:47:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] silkroad entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -284,18 +295,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3246,
+      "kills": 3250,
       "deaths": 1581,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2079,
-      "deaths": 2438,
+      "deaths": 2439,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -845,9 +856,9 @@
     {
       "nick": "zaidy",
       "kills": 242,
-      "deaths": 188,
+      "deaths": 189,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5215,7 +5226,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -5465,6 +5476,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "samrud",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
+      "ultimo_visto_srv": "[UK]"
     },
     {
       "nick": "silkroad",
@@ -5974,10 +5993,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 388,
+      "kills": 392,
       "deaths": 207,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5999,9 +6018,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 320,
-      "deaths": 475,
+      "deaths": 476,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6087,9 +6106,9 @@
     {
       "nick": "zaidy",
       "kills": 87,
-      "deaths": 43,
+      "deaths": 44,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6457,7 +6476,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -6621,6 +6640,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "samrud",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:25:03-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "ShotGunWillie",
       "kills": 0,
       "deaths": 0,
@@ -6712,6 +6739,11 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
+        },
+        "samrud": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         }
       }
     },
@@ -6721,19 +6753,19 @@
       "status": "online",
       "mapa": "ac_blackwater",
       "jogadores": {
-        "zaidy": {
-          "kills": 46,
-          "deaths": 21,
+        "FTB|buga": {
+          "kills": 50,
+          "deaths": 34,
           "bandeiras": 0
         },
-        "FTB|buga": {
+        "zaidy": {
           "kills": 46,
-          "deaths": 34,
+          "deaths": 22,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 34,
-          "deaths": 26,
+          "deaths": 27,
           "bandeiras": 0
         }
       }
