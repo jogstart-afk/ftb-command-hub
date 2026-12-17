@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:19:28-03:00",
+  "atualizado_em": "2026-12-17T15:20:52-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,26 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_ingress",
+      "modo": "Team Keep the Flag",
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
-          "time": "SPECTATOR",
+          "time": "RVSF",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 134,
+          "ping": 132,
           "role": 2,
-          "state": 5
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "15:20:52",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_ingress."
+    },
     {
       "hora": "15:18:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
@@ -225,10 +229,6 @@
     {
       "hora": "14:25:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "14:25:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] yokiu pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -253,7 +253,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:19:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:20:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6111,7 +6111,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:19:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:20:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7191,7 +7191,7 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_ingress",
       "jogadores": {
         "FTB|buga": {
           "kills": 0,
