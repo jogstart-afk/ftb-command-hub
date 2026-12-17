@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:10:32-03:00",
+  "atualizado_em": "2026-12-17T17:11:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,9 +59,9 @@
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 49,
-          "deaths": 13,
-          "bandeiras": 11,
+          "kills": 52,
+          "deaths": 15,
+          "bandeiras": 12,
           "ping": 139,
           "role": 2,
           "state": 0
@@ -70,8 +70,8 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 13,
-          "deaths": 37,
+          "kills": 15,
+          "deaths": 39,
           "bandeiras": 5,
           "ping": 149,
           "role": 0,
@@ -81,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:11:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "17:10:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +2 bandeira(s)!"
@@ -236,19 +240,15 @@
     {
       "hora": "16:21:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] enermed saiu da partida."
-    },
-    {
-      "hora": "16:20:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_stellar."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7114,
-      "deaths": 4904,
+      "kills": 7116,
+      "deaths": 4906,
       "bandeiras": 608,
-      "ultimo_visto_ts": "2026-12-17T17:10:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:11:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -261,10 +261,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3895,
-      "deaths": 1936,
-      "bandeiras": 95,
-      "ultimo_visto_ts": "2026-12-17T17:10:32-03:00",
+      "kills": 3898,
+      "deaths": 1938,
+      "bandeiras": 96,
+      "ultimo_visto_ts": "2026-12-17T17:11:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6183,10 +6183,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 1037,
-      "deaths": 562,
-      "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-17T17:10:32-03:00",
+      "kills": 1040,
+      "deaths": 564,
+      "bandeiras": 30,
+      "ultimo_visto_ts": "2026-12-17T17:11:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6223,10 +6223,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 322,
-      "deaths": 266,
+      "kills": 324,
+      "deaths": 268,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-17T17:10:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:11:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7381,13 +7381,13 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|buga": {
-          "kills": 49,
-          "deaths": 13,
-          "bandeiras": 11
+          "kills": 52,
+          "deaths": 15,
+          "bandeiras": 12
         },
         "FTB|CAMILO": {
-          "kills": 13,
-          "deaths": 37,
+          "kills": 15,
+          "deaths": 39,
           "bandeiras": 5
         }
       }
