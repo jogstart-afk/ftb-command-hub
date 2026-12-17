@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:01:28-03:00",
+  "atualizado_em": "2026-12-17T12:02:42-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,35 +52,50 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 8,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 138,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "zaidy",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 140,
           "role": 0,
           "state": 0
         },
         {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 4,
           "bandeiras": 0,
           "ping": 70,
           "role": 0,
-          "state": 5
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "12:02:42",
+      "texto": "[FURIA TATICA BRASIL - [BR]] zaidy entrou na partida."
+    },
     {
       "hora": "12:01:02",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
@@ -236,10 +251,6 @@
     {
       "hora": "01:14:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] a saiu da partida."
-    },
-    {
-      "hora": "01:14:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -261,18 +272,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3131,
-      "deaths": 1524,
+      "kills": 3139,
+      "deaths": 1525,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:01:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:02:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2027,
-      "deaths": 2369,
+      "deaths": 2373,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:01:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:02:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1104,8 +1115,8 @@
       "kills": 155,
       "deaths": 145,
       "bandeiras": 6,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-17T12:02:42-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Terror",
@@ -5943,18 +5954,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 273,
-      "deaths": 150,
+      "kills": 281,
+      "deaths": 151,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:01:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:02:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 268,
-      "deaths": 406,
+      "deaths": 410,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:01:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:02:42-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6574,6 +6585,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "zaidy",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:02:42-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "anderPENE",
       "kills": 0,
       "deaths": 2,
@@ -6629,13 +6648,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 0,
+          "kills": 8,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "zaidy": {
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
