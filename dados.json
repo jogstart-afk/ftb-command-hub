@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T00:57:44-03:00",
+  "atualizado_em": "2026-12-17T00:58:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,8 +50,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_desert3",
-      "modo": "TDM",
+      "mapa": "ac_gothic",
+      "modo": "CTF",
       "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
@@ -59,21 +59,10 @@
           "cn": 4,
           "nick": "a",
           "time": "RVSF",
-          "kills": 3,
+          "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 136,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "ZZ|ShootMup",
-          "time": "CLA",
-          "kills": 3,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 39,
+          "ping": 135,
           "role": 0,
           "state": 0
         },
@@ -82,20 +71,31 @@
           "nick": "Camiloco_loco",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 171,
+          "ping": 172,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 2,
           "nick": "ShootMe",
           "time": "CLA",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 12,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "ZZ|ShootMup",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 39,
           "role": 0,
           "state": 0
         }
@@ -103,6 +103,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:58:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_gothic."
+    },
     {
       "hora": "00:57:44",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_desert3."
@@ -258,10 +262,6 @@
     {
       "hora": "00:38:25",
       "texto": "[FURIA TATICA BRASIL - [BR]] Camiloco_loco pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:38:25",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ShootMe entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -1310,7 +1310,7 @@
       "kills": 108,
       "deaths": 51,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1342,7 +1342,7 @@
       "kills": 106,
       "deaths": 86,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1726,7 +1726,7 @@
       "kills": 70,
       "deaths": 130,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3078,7 +3078,7 @@
       "kills": 18,
       "deaths": 44,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6032,7 +6032,7 @@
       "kills": 70,
       "deaths": 130,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6056,7 +6056,7 @@
       "kills": 44,
       "deaths": 18,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6112,7 +6112,7 @@
       "kills": 33,
       "deaths": 22,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6192,7 +6192,7 @@
       "kills": 18,
       "deaths": 44,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T00:57:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:58:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6552,26 +6552,26 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_desert3",
+      "mapa": "ac_gothic",
       "jogadores": {
         "a": {
-          "kills": 3,
+          "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        "ZZ|ShootMup": {
-          "kills": 3,
-          "deaths": 1,
           "bandeiras": 0
         },
         "Camiloco_loco": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         "ShootMe": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "ZZ|ShootMup": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
