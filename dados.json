@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:50:28-03:00",
+  "atualizado_em": "2026-12-17T16:51:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,37 +52,37 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 8,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 35,
-          "deaths": 23,
-          "bandeiras": 0,
-          "ping": 135,
-          "role": 2,
-          "state": 0
-        },
         {
           "cn": 3,
           "nick": ">gtrx<",
           "time": "RVSF",
-          "kills": 33,
-          "deaths": 18,
+          "kills": 40,
+          "deaths": 23,
           "bandeiras": 0,
           "ping": 111,
           "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "RVSF",
+          "kills": 39,
+          "deaths": 25,
+          "bandeiras": 0,
+          "ping": 134,
+          "role": 2,
           "state": 0
         },
         {
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 31,
-          "deaths": 19,
+          "kills": 36,
+          "deaths": 24,
           "bandeiras": 0,
           "ping": 150,
           "role": 0,
@@ -92,28 +92,21 @@
           "cn": 2,
           "nick": "winter",
           "time": "CLA",
-          "kills": 10,
-          "deaths": 28,
+          "kills": 12,
+          "deaths": 35,
           "bandeiras": 0,
-          "ping": 130,
+          "ping": 120,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "Evil",
-          "time": "CLA",
-          "kills": 8,
-          "deaths": 15,
-          "bandeiras": 0,
-          "ping": 161,
-          "role": 0,
-          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:51:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
+    },
     {
       "hora": "16:47:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] >gtrx< entrou na partida."
@@ -269,19 +262,15 @@
     {
       "hora": "15:44:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] grim saiu da partida."
-    },
-    {
-      "hora": "15:42:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DES|Mali entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7080,
-      "deaths": 4848,
+      "kills": 7085,
+      "deaths": 4853,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -294,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3826,
-      "deaths": 1910,
+      "kills": 3830,
+      "deaths": 1912,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -653,20 +642,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "winter",
+      "kills": 393,
+      "deaths": 565,
+      "bandeiras": 13,
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "nubaum{BR}",
       "kills": 392,
       "deaths": 400,
       "bandeiras": 10,
       "ultimo_visto_ts": "2026-12-14T23:54:50.720190-03:00",
       "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "winter",
-      "kills": 391,
-      "deaths": 558,
-      "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "lPinochol",
@@ -1317,6 +1306,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": ">gtrx<",
+      "kills": 120,
+      "deaths": 109,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Oslo",
       "kills": 118,
       "deaths": 119,
@@ -1347,14 +1344,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": ">gtrx<",
-      "kills": 113,
-      "deaths": 104,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "MASTER",
@@ -6208,10 +6197,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 968,
-      "deaths": 536,
+      "kills": 972,
+      "deaths": 538,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6248,10 +6237,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 288,
-      "deaths": 210,
+      "kills": 293,
+      "deaths": 215,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6575,19 +6564,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "winter",
+      "kills": 36,
+      "deaths": 89,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Naninha^^",
       "kills": 34,
       "deaths": 26,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "winter",
-      "kills": 34,
-      "deaths": 82,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6628,6 +6617,14 @@
       "deaths": 41,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:47:31-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": ">gtrx<",
+      "kills": 28,
+      "deaths": 20,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6693,14 +6690,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-15T23:57:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": ">gtrx<",
-      "kills": 21,
-      "deaths": 15,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "MoriVictima",
@@ -7397,29 +7386,24 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 35,
+        ">gtrx<": {
+          "kills": 40,
           "deaths": 23,
           "bandeiras": 0
         },
-        ">gtrx<": {
-          "kills": 33,
-          "deaths": 18,
+        "FTB|buga": {
+          "kills": 39,
+          "deaths": 25,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 31,
-          "deaths": 19,
+          "kills": 36,
+          "deaths": 24,
           "bandeiras": 0
         },
         "winter": {
-          "kills": 10,
-          "deaths": 28,
-          "bandeiras": 0
-        },
-        "Evil": {
-          "kills": 8,
-          "deaths": 15,
+          "kills": 12,
+          "deaths": 35,
           "bandeiras": 0
         }
       }
