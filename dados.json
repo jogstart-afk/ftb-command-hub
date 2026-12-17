@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T11:07:31-03:00",
+  "atualizado_em": "2026-12-17T11:08:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,9 +13,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -25,9 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -58,6 +58,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "11:08:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "11:08:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
     {
       "hora": "07:20:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] niganiga saiu da partida."
@@ -209,14 +217,6 @@
     {
       "hora": "01:07:34",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:07:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Camiloco_loco saiu da partida."
-    },
-    {
-      "hora": "01:06:25",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -6581,14 +6581,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
