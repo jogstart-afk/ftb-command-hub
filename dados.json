@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:05:30-03:00",
+  "atualizado_em": "2026-12-17T16:06:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,46 +52,47 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 27,
+          "kills": 33,
           "deaths": 11,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
-          "nick": "gav",
-          "time": "RVSF",
-          "kills": 13,
-          "deaths": 17,
-          "bandeiras": 0,
-          "ping": 48,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 7,
-          "nick": "shubmangill",
-          "time": "RVSF",
+          "nick": "FTB|CAMILO",
+          "time": "SPECTATOR",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 289,
+          "ping": 187,
           "role": 0,
-          "state": 1
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:06:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
+    {
+      "hora": "16:06:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] gav saiu da partida."
+    },
+    {
+      "hora": "16:06:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] shubmangill saiu da partida."
+    },
     {
       "hora": "16:00:36",
       "texto": "[FURIA TATICA BRASIL - [BR]] gav entrou na partida."
@@ -239,18 +240,6 @@
     {
       "hora": "15:18:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
-    },
-    {
-      "hora": "15:15:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
-    },
-    {
-      "hora": "15:11:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "15:10:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -259,7 +248,7 @@
       "kills": 6912,
       "deaths": 4741,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:06:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +261,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3575,
+      "kills": 3581,
       "deaths": 1775,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:05:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:06:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6170,10 +6159,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 717,
+      "kills": 723,
       "deaths": 401,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:05:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:06:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6325,7 +6314,7 @@
       "kills": 120,
       "deaths": 103,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:06:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7336,18 +7325,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 27,
+          "kills": 33,
           "deaths": 11,
           "bandeiras": 0
         },
-        "gav": {
-          "kills": 13,
-          "deaths": 17,
-          "bandeiras": 0
-        },
-        "shubmangill": {
+        "FTB|CAMILO": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
