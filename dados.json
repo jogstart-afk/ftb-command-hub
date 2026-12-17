@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:33:29-03:00",
+  "atualizado_em": "2026-12-17T14:34:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,26 +50,18 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_outpost",
-      "modo": "Team Keep the Flag",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "yokiu",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 210,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "14:34:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yokiu saiu da partida."
+    },
     {
       "hora": "14:33:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_outpost."
@@ -225,10 +217,6 @@
     {
       "hora": "14:18:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] mohammad saiu da partida."
-    },
-    {
-      "hora": "14:17:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -7159,14 +7147,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_outpost",
-      "jogadores": {
-        "yokiu": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
