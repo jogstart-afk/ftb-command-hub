@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T00:24:26-03:00",
+  "atualizado_em": "2026-12-17T00:25:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_favela",
       "modo": "CTF",
-      "jogadores_online": 8,
+      "jogadores_online": 9,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 5,
           "nick": "Wy6!Emoposer",
           "time": "RVSF",
-          "kills": 51,
-          "deaths": 35,
+          "kills": 56,
+          "deaths": 39,
           "bandeiras": 5,
-          "ping": 36,
+          "ping": 22,
           "role": 0,
           "state": 0
         },
@@ -70,21 +70,21 @@
           "cn": 4,
           "nick": "Republica",
           "time": "RVSF",
-          "kills": 40,
-          "deaths": 31,
+          "kills": 44,
+          "deaths": 33,
           "bandeiras": 1,
-          "ping": 161,
+          "ping": 162,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 2,
           "nick": "SirCowboyakozzz",
           "time": "CLA",
-          "kills": 35,
-          "deaths": 39,
+          "kills": 39,
+          "deaths": 42,
           "bandeiras": 1,
-          "ping": 89,
+          "ping": 88,
           "role": 0,
           "state": 1
         },
@@ -92,8 +92,8 @@
           "cn": 8,
           "nick": "RyansPrivates",
           "time": "CLA",
-          "kills": 33,
-          "deaths": 25,
+          "kills": 37,
+          "deaths": 27,
           "bandeiras": 5,
           "ping": 112,
           "role": 0,
@@ -104,49 +104,64 @@
           "nick": "Pantriste(ARG)",
           "time": "CLA",
           "kills": 18,
-          "deaths": 29,
+          "deaths": 33,
           "bandeiras": 1,
-          "ping": 196,
+          "ping": 195,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "Camiloco_loco",
           "time": "RVSF",
-          "kills": 15,
-          "deaths": 30,
+          "kills": 16,
+          "deaths": 31,
           "bandeiras": 0,
           "ping": 172,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 7,
           "nick": "NoobsHunter",
           "time": "CLA",
-          "kills": 14,
-          "deaths": 44,
+          "kills": 15,
+          "deaths": 49,
           "bandeiras": 3,
-          "ping": 128,
+          "ping": 126,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 6,
           "nick": "Lestat",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 2,
+          "kills": 10,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 89,
+          "ping": 91,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 9,
+          "nick": "Mr.Right",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 333,
+          "role": 0,
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "00:25:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mr.Right entrou na partida."
+    },
     {
       "hora": "00:24:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
@@ -302,10 +317,6 @@
     {
       "hora": "00:02:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Republica pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:02:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] NoobsHunter pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -423,18 +434,18 @@
     },
     {
       "nick": "Republica",
-      "kills": 859,
-      "deaths": 1076,
+      "kills": 863,
+      "deaths": 1078,
       "bandeiras": 92,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Lestat",
-      "kills": 858,
-      "deaths": 366,
+      "kills": 863,
+      "deaths": 368,
       "bandeiras": 29,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -496,9 +507,9 @@
     {
       "nick": "Pantriste(ARG)",
       "kills": 666,
-      "deaths": 831,
+      "deaths": 835,
       "bandeiras": 69,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -526,19 +537,19 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "SirCowboyakozzz",
+      "kills": 637,
+      "deaths": 513,
+      "bandeiras": 24,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": ".BRV3!0*",
       "kills": 634,
       "deaths": 196,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "SirCowboyakozzz",
-      "kills": 633,
-      "deaths": 510,
-      "bandeiras": 24,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -614,20 +625,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 506,
+      "deaths": 368,
+      "bandeiras": 38,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "[:|||:]",
       "kills": 502,
       "deaths": 557,
       "bandeiras": 62,
       "ultimo_visto_ts": "2026-12-16T11:39:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 501,
-      "deaths": 364,
-      "bandeiras": 38,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Fcz",
@@ -926,6 +937,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "RyansPrivates",
+      "kills": 218,
+      "deaths": 270,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "warJUNK",
       "kills": 217,
       "deaths": 199,
@@ -940,14 +959,6 @@
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "RyansPrivates",
-      "kills": 214,
-      "deaths": 268,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "vurdumlan",
@@ -1054,20 +1065,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "NoobsHunter",
+      "kills": 185,
+      "deaths": 392,
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "KimKardashian",
       "kills": 184,
       "deaths": 171,
       "bandeiras": 26,
       "ultimo_visto_ts": "2026-12-16T00:49:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "NoobsHunter",
-      "kills": 184,
-      "deaths": 387,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "iBeTony",
@@ -1538,7 +1549,7 @@
       "kills": 86,
       "deaths": 59,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T00:10:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2654,6 +2665,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Camiloco_loco",
+      "kills": 29,
+      "deaths": 60,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "forge",
       "kills": 28,
       "deaths": 11,
@@ -2724,14 +2743,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Camiloco_loco",
-      "kills": 28,
-      "deaths": 59,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Black.Lotus",
@@ -5930,9 +5941,9 @@
     {
       "nick": "Pantriste(ARG)",
       "kills": 311,
-      "deaths": 426,
+      "deaths": 430,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5961,10 +5972,10 @@
     },
     {
       "nick": "Wy6!Emoposer",
-      "kills": 257,
-      "deaths": 170,
+      "kills": 262,
+      "deaths": 174,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5993,18 +6004,18 @@
     },
     {
       "nick": "SirCowboyakozzz",
-      "kills": 153,
-      "deaths": 149,
+      "kills": 157,
+      "deaths": 152,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Republica",
-      "kills": 147,
-      "deaths": 165,
+      "kills": 151,
+      "deaths": 167,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6012,7 +6023,7 @@
       "kills": 86,
       "deaths": 59,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T00:10:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6072,6 +6083,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "NoobsHunter",
+      "kills": 40,
+      "deaths": 97,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "[:|||:]",
       "kills": 40,
       "deaths": 31,
@@ -6088,14 +6107,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "NoobsHunter",
-      "kills": 39,
-      "deaths": 92,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "moose_abuser",
       "kills": 39,
       "deaths": 32,
@@ -6105,10 +6116,18 @@
     },
     {
       "nick": "RyansPrivates",
-      "kills": 33,
-      "deaths": 25,
+      "kills": 37,
+      "deaths": 27,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Camiloco_loco",
+      "kills": 29,
+      "deaths": 60,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6126,14 +6145,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:31:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Camiloco_loco",
-      "kills": 28,
-      "deaths": 59,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "unarme",
@@ -6224,6 +6235,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Lestat",
+      "kills": 10,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "mega-mix",
       "kills": 8,
       "deaths": 13,
@@ -6277,14 +6296,6 @@
       "deaths": 23,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T17:40:12-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Lestat",
-      "kills": 5,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T00:24:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6559,43 +6570,48 @@
       "mapa": "ac_favela",
       "jogadores": {
         "Wy6!Emoposer": {
-          "kills": 51,
-          "deaths": 35,
+          "kills": 56,
+          "deaths": 39,
           "bandeiras": 5
         },
         "Republica": {
-          "kills": 40,
-          "deaths": 31,
+          "kills": 44,
+          "deaths": 33,
           "bandeiras": 1
         },
         "SirCowboyakozzz": {
-          "kills": 35,
-          "deaths": 39,
+          "kills": 39,
+          "deaths": 42,
           "bandeiras": 1
         },
         "RyansPrivates": {
-          "kills": 33,
-          "deaths": 25,
+          "kills": 37,
+          "deaths": 27,
           "bandeiras": 5
         },
         "Pantriste(ARG)": {
           "kills": 18,
-          "deaths": 29,
+          "deaths": 33,
           "bandeiras": 1
         },
         "Camiloco_loco": {
-          "kills": 15,
-          "deaths": 30,
+          "kills": 16,
+          "deaths": 31,
           "bandeiras": 0
         },
         "NoobsHunter": {
-          "kills": 14,
-          "deaths": 44,
+          "kills": 15,
+          "deaths": 49,
           "bandeiras": 3
         },
         "Lestat": {
-          "kills": 5,
-          "deaths": 2,
+          "kills": 10,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "Mr.Right": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
