@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:38:30-03:00",
+  "atualizado_em": "2026-12-17T14:39:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,28 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 2,
           "nick": "Bahea96",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 5,
+          "kills": 12,
+          "deaths": 6,
           "bandeiras": 0,
           "ping": 122,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "yokiu",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 7,
+          "kills": 7,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 279,
+          "ping": 246,
           "role": 0,
           "state": 1
         },
@@ -87,11 +87,26 @@
           "ping": 131,
           "role": 2,
           "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "John",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 286,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:39:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] John entrou na partida."
+    },
     {
       "hora": "14:35:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Bahea96 entrou na partida."
@@ -247,10 +262,6 @@
     {
       "hora": "14:20:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] miko saiu da partida."
-    },
-    {
-      "hora": "14:19:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] c++ entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -275,7 +286,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:38:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -743,19 +754,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Bahea96",
+      "kills": 297,
+      "deaths": 362,
+      "bandeiras": 23,
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "aaa",
       "kills": 294,
       "deaths": 457,
       "bandeiras": 29,
       "ultimo_visto_ts": "2026-12-15T01:05:41.408503-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Bahea96",
-      "kills": 292,
-      "deaths": 361,
-      "bandeiras": 23,
-      "ultimo_visto_ts": "2026-12-17T14:38:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2807,6 +2818,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "yokiu",
+      "kills": 26,
+      "deaths": 25,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ZZ|SeaTacMike",
       "kills": 26,
       "deaths": 30,
@@ -2885,14 +2904,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "yokiu",
-      "kills": 24,
-      "deaths": 21,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:38:30-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ace",
@@ -5519,6 +5530,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "John",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "kidchob",
       "kills": 0,
       "deaths": 0,
@@ -6125,7 +6144,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:38:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6521,6 +6540,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "yokiu",
+      "kills": 26,
+      "deaths": 25,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "hanzzy",
       "kills": 25,
       "deaths": 51,
@@ -6543,14 +6570,6 @@
       "bandeiras": 11,
       "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "yokiu",
-      "kills": 24,
-      "deaths": 21,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:38:30-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Mcjef",
@@ -6617,6 +6636,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Bahea96",
+      "kills": 12,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|Gil/Brasil",
       "kills": 12,
       "deaths": 19,
@@ -6655,14 +6682,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Bahea96",
-      "kills": 7,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:38:30-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "DYD|Mali",
@@ -6969,6 +6988,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "John",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Laggin'andHell",
       "kills": 0,
       "deaths": 0,
@@ -7192,18 +7219,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Bahea96": {
-          "kills": 7,
-          "deaths": 5,
+          "kills": 12,
+          "deaths": 6,
           "bandeiras": 0
         },
         "yokiu": {
-          "kills": 5,
-          "deaths": 7,
+          "kills": 7,
+          "deaths": 11,
           "bandeiras": 0
         },
         "FTB|buga": {
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "John": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
