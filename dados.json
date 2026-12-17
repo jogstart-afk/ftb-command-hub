@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:07:34-03:00",
+  "atualizado_em": "2026-12-17T01:08:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,15 +52,15 @@
       "status": "online",
       "mapa": "ac_gothic",
       "modo": "CTF",
-      "jogadores_online": 4,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "ZZ|ShootMup",
           "time": "CLA",
-          "kills": 52,
-          "deaths": 21,
+          "kills": 54,
+          "deaths": 23,
           "bandeiras": 3,
           "ping": 39,
           "role": 0,
@@ -70,8 +70,8 @@
           "cn": 4,
           "nick": "a",
           "time": "RVSF",
-          "kills": 36,
-          "deaths": 19,
+          "kills": 38,
+          "deaths": 21,
           "bandeiras": 4,
           "ping": 140,
           "role": 0,
@@ -81,8 +81,8 @@
           "cn": 0,
           "nick": "Evil",
           "time": "RVSF",
-          "kills": 17,
-          "deaths": 25,
+          "kills": 21,
+          "deaths": 27,
           "bandeiras": 6,
           "ping": 148,
           "role": 0,
@@ -92,10 +92,32 @@
           "cn": 2,
           "nick": "ShootMe",
           "time": "CLA",
-          "kills": 13,
-          "deaths": 32,
+          "kills": 15,
+          "deaths": 35,
           "bandeiras": 0,
-          "ping": 12,
+          "ping": 11,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "Oppy-D2",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 7,
+          "bandeiras": 0,
+          "ping": 81,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "Oppy-D2",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 8,
+          "bandeiras": 0,
+          "ping": 90,
           "role": 0,
           "state": 1
         }
@@ -103,6 +125,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:08:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Oppy-D2 entrou na partida."
+    },
+    {
+      "hora": "01:08:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Oppy-D2 entrou na partida."
+    },
     {
       "hora": "01:07:34",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
@@ -253,14 +283,6 @@
     },
     {
       "hora": "00:47:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:46:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:46:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
     }
   ],
@@ -627,10 +649,10 @@
     },
     {
       "nick": "Evil",
-      "kills": 419,
-      "deaths": 586,
+      "kills": 423,
+      "deaths": 588,
       "bandeiras": 59,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1066,6 +1088,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|ShootMup",
+      "kills": 162,
+      "deaths": 74,
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|Ze_Faquinha",
       "kills": 162,
       "deaths": 288,
@@ -1080,14 +1110,6 @@
       "bandeiras": 9,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ZZ|ShootMup",
-      "kills": 160,
-      "deaths": 72,
-      "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Marmota",
@@ -1147,10 +1169,10 @@
     },
     {
       "nick": "a",
-      "kills": 142,
-      "deaths": 105,
+      "kills": 144,
+      "deaths": 107,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2458,6 +2480,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ShootMe",
+      "kills": 33,
+      "deaths": 79,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ZZ|Ketar",
       "kills": 32,
       "deaths": 46,
@@ -2536,14 +2566,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ShootMe",
-      "kills": 31,
-      "deaths": 76,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "*A-",
@@ -4862,7 +4884,7 @@
       "kills": 1,
       "deaths": 22,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T01:03:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5989,10 +6011,10 @@
     },
     {
       "nick": "ZZ|ShootMup",
-      "kills": 96,
-      "deaths": 39,
+      "kills": 98,
+      "deaths": 41,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6045,10 +6067,10 @@
     },
     {
       "nick": "a",
-      "kills": 69,
-      "deaths": 41,
+      "kills": 71,
+      "deaths": 43,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6073,6 +6095,14 @@
       "deaths": 45,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-17T00:10:47-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Evil",
+      "kills": 41,
+      "deaths": 44,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6108,14 +6138,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Evil",
-      "kills": 37,
-      "deaths": 42,
-      "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "RyansPrivates",
       "kills": 37,
       "deaths": 27,
@@ -6125,10 +6147,10 @@
     },
     {
       "nick": "ShootMe",
-      "kills": 31,
-      "deaths": 76,
+      "kills": 33,
+      "deaths": 79,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:07:34-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6328,7 +6350,7 @@
       "kills": 1,
       "deaths": 22,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T01:03:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:08:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6555,23 +6577,28 @@
       "mapa": "ac_gothic",
       "jogadores": {
         "ZZ|ShootMup": {
-          "kills": 52,
-          "deaths": 21,
+          "kills": 54,
+          "deaths": 23,
           "bandeiras": 3
         },
         "a": {
-          "kills": 36,
-          "deaths": 19,
+          "kills": 38,
+          "deaths": 21,
           "bandeiras": 4
         },
         "Evil": {
-          "kills": 17,
-          "deaths": 25,
+          "kills": 21,
+          "deaths": 27,
           "bandeiras": 6
         },
         "ShootMe": {
-          "kills": 13,
-          "deaths": 32,
+          "kills": 15,
+          "deaths": 35,
+          "bandeiras": 0
+        },
+        "Oppy-D2": {
+          "kills": 0,
+          "deaths": 8,
           "bandeiras": 0
         }
       }
