@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T05:09:34-03:00",
+  "atualizado_em": "2026-12-17T05:10:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -28,7 +28,7 @@
       "status": "online",
       "mapa": "ac_dusk",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -37,21 +37,10 @@
           "time": "CLA",
           "kills": 1,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 417,
+          "bandeiras": 3,
+          "ping": 461,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "beet",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 212,
-          "role": 0,
-          "state": 5
         }
       ]
     },
@@ -81,6 +70,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "05:10:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] naitik pontuou +3 bandeira(s)!"
+    },
+    {
+      "hora": "05:10:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] beet saiu da partida."
+    },
     {
       "hora": "05:09:34",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] naitik entrou na partida."
@@ -231,14 +228,6 @@
     },
     {
       "hora": "01:03:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:03:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:02:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] a pontuou +1 bandeira(s)!"
     }
   ],
@@ -5228,6 +5217,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "naitik",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T05:10:28-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "Civan",
       "kills": 0,
       "deaths": 0,
@@ -5378,14 +5375,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-14T23:49:49.994979-03:00",
       "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "naitik",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T05:09:34-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "poopy",
@@ -6382,6 +6371,14 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "naitik",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T05:10:28-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "tanner",
       "kills": 0,
       "deaths": 1,
@@ -6484,14 +6481,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "naitik",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T05:09:34-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "openGL",
@@ -6601,12 +6590,7 @@
         "naitik": {
           "kills": 1,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        "beet": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 3
         }
       }
     },
