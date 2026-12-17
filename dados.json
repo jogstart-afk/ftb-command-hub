@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:36:26-03:00",
+  "atualizado_em": "2026-12-17T01:37:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,8 +26,8 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_wasteland",
-      "modo": "DM",
+      "mapa": "ac_nocturne",
+      "modo": "Team Keep the Flag",
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
@@ -38,7 +38,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 96,
+          "ping": 79,
           "role": 0,
           "state": 0
         },
@@ -81,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:37:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Mapa alterado para ac_nocturne."
+    },
     {
       "hora": "01:36:26",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Oppy-D2 entrou na partida."
@@ -236,10 +240,6 @@
     {
       "hora": "00:54:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:54:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -4840,7 +4840,7 @@
       "kills": 1,
       "deaths": 28,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:37:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -5392,7 +5392,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:37:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6314,7 +6314,7 @@
       "kills": 1,
       "deaths": 28,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:37:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6474,7 +6474,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:36:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:37:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6532,7 +6532,7 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_wasteland",
+      "mapa": "ac_nocturne",
       "jogadores": {
         "Oppy-D2": {
           "kills": 0,
