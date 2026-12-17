@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:35:30-03:00",
+  "atualizado_em": "2026-12-17T13:36:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,28 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 7,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 119,
-          "deaths": 60,
+          "kills": 124,
+          "deaths": 65,
           "bandeiras": 0,
           "ping": 134,
           "role": 2,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 3,
           "nick": "Old.Warrior.Hun",
           "time": "CLA",
-          "kills": 74,
-          "deaths": 62,
+          "kills": 83,
+          "deaths": 64,
           "bandeiras": 0,
-          "ping": 127,
+          "ping": 130,
           "role": 0,
           "state": 0
         },
@@ -81,10 +81,10 @@
           "cn": 2,
           "nick": "NERF",
           "time": "RVSF",
-          "kills": 64,
-          "deaths": 65,
+          "kills": 66,
+          "deaths": 70,
           "bandeiras": 0,
-          "ping": 104,
+          "ping": 169,
           "role": 0,
           "state": 0
         },
@@ -92,8 +92,8 @@
           "cn": 5,
           "nick": "openGL",
           "time": "CLA",
-          "kills": 53,
-          "deaths": 27,
+          "kills": 62,
+          "deaths": 30,
           "bandeiras": 0,
           "ping": 126,
           "role": 0,
@@ -103,39 +103,32 @@
           "cn": 4,
           "nick": "TheGibber",
           "time": "RVSF",
-          "kills": 48,
-          "deaths": 56,
+          "kills": 51,
+          "deaths": 60,
           "bandeiras": 0,
-          "ping": 112,
+          "ping": 111,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 6,
-          "nick": "SempreDios",
-          "time": "CLA",
-          "kills": 17,
-          "deaths": 20,
-          "bandeiras": 0,
-          "ping": 134,
-          "role": 0,
-          "state": 1
         },
         {
           "cn": 1,
           "nick": "DYD|Mali",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 1,
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 155,
+          "ping": 156,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:36:25",
+      "texto": "[FURIA TATICA BRASIL - [BR]] SempreDios saiu da partida."
+    },
     {
       "hora": "13:35:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] DYD|Mali entrou na partida."
@@ -291,10 +284,6 @@
     {
       "hora": "12:44:01",
       "texto": "[FURIA TATICA BRASIL - [BR]] NarizdeBatata pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "12:43:01",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -316,10 +305,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3519,
-      "deaths": 1753,
+      "kills": 3524,
+      "deaths": 1758,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1643,6 +1632,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "openGL",
+      "kills": 80,
+      "deaths": 48,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Old,Warrior",
       "kills": 79,
       "deaths": 73,
@@ -1787,14 +1784,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "openGL",
-      "kills": 71,
-      "deaths": 45,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "benhitt",
       "kills": 68,
       "deaths": 103,
@@ -1851,6 +1840,22 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "NERF",
+      "kills": 66,
+      "deaths": 72,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Old.Warrior.Hun",
+      "kills": 66,
+      "deaths": 55,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "hot_gril",
       "kills": 65,
       "deaths": 52,
@@ -1865,14 +1870,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "NERF",
-      "kills": 64,
-      "deaths": 67,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "punisher",
@@ -1947,6 +1944,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "TheGibber",
+      "kills": 59,
+      "deaths": 61,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "savudin_WOKE",
       "kills": 59,
       "deaths": 69,
@@ -2000,22 +2005,6 @@
       "deaths": 46,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-15T01:05:41.408503-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Old.Warrior.Hun",
-      "kills": 57,
-      "deaths": 53,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 56,
-      "deaths": 57,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5011,6 +5000,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "DYD|Mali",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Enzo",
       "kills": 1,
       "deaths": 1,
@@ -5448,14 +5445,6 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "DYD|Mali",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6086,10 +6075,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 661,
-      "deaths": 379,
+      "kills": 666,
+      "deaths": 384,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6293,6 +6282,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Old.Warrior.Hun",
+      "kills": 66,
+      "deaths": 55,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NarizdeBatata",
       "kills": 64,
       "deaths": 108,
@@ -6325,19 +6322,11 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "Old.Warrior.Hun",
-      "kills": 57,
-      "deaths": 53,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "NERF",
-      "kills": 55,
-      "deaths": 56,
+      "kills": 57,
+      "deaths": 61,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6354,6 +6343,14 @@
       "deaths": 58,
       "bandeiras": 10,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "openGL",
+      "kills": 48,
+      "deaths": 27,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6405,11 +6402,11 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "openGL",
+      "nick": "TheGibber",
       "kills": 39,
-      "deaths": 24,
+      "deaths": 48,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6426,14 +6423,6 @@
       "deaths": 27,
       "bandeiras": 5,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 36,
-      "deaths": 44,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6693,6 +6682,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "DYD|Mali",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "anderPENE2",
       "kills": 1,
       "deaths": 3,
@@ -6802,14 +6799,6 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "DYD|Mali",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7028,38 +7017,33 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 119,
-          "deaths": 60,
-          "bandeiras": 0
-        },
-        "Old.Warrior.Hun": {
-          "kills": 74,
-          "deaths": 62,
-          "bandeiras": 0
-        },
-        "NERF": {
-          "kills": 64,
+          "kills": 124,
           "deaths": 65,
           "bandeiras": 0
         },
+        "Old.Warrior.Hun": {
+          "kills": 83,
+          "deaths": 64,
+          "bandeiras": 0
+        },
+        "NERF": {
+          "kills": 66,
+          "deaths": 70,
+          "bandeiras": 0
+        },
         "openGL": {
-          "kills": 53,
-          "deaths": 27,
+          "kills": 62,
+          "deaths": 30,
           "bandeiras": 0
         },
         "TheGibber": {
-          "kills": 48,
-          "deaths": 56,
-          "bandeiras": 0
-        },
-        "SempreDios": {
-          "kills": 17,
-          "deaths": 20,
+          "kills": 51,
+          "deaths": 60,
           "bandeiras": 0
         },
         "DYD|Mali": {
-          "kills": 1,
-          "deaths": 1,
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
