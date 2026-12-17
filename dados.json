@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:00:27-03:00",
+  "atualizado_em": "2026-12-17T17:01:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,9 +59,9 @@
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 18,
-          "deaths": 2,
-          "bandeiras": 3,
+          "kills": 21,
+          "deaths": 4,
+          "bandeiras": 4,
           "ping": 139,
           "role": 2,
           "state": 0
@@ -70,8 +70,8 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 11,
+          "kills": 4,
+          "deaths": 13,
           "bandeiras": 1,
           "ping": 149,
           "role": 0,
@@ -82,9 +82,9 @@
           "nick": "Endrmen459",
           "time": "CLA",
           "kills": 0,
-          "deaths": 3,
-          "bandeiras": 0,
-          "ping": 132,
+          "deaths": 4,
+          "bandeiras": 1,
+          "ping": 125,
           "role": 0,
           "state": 0
         }
@@ -92,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:01:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "17:01:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "17:00:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Eyas saiu da partida."
@@ -243,23 +251,15 @@
     {
       "hora": "16:00:36",
       "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid saiu da partida."
-    },
-    {
-      "hora": "15:58:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] wassim saiu da partida."
-    },
-    {
-      "hora": "15:57:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] O*Zuk saiu da partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7103,
-      "deaths": 4878,
+      "kills": 7105,
+      "deaths": 4880,
       "bandeiras": 604,
-      "ultimo_visto_ts": "2026-12-17T17:00:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3864,
-      "deaths": 1925,
-      "bandeiras": 87,
-      "ultimo_visto_ts": "2026-12-17T17:00:27-03:00",
+      "kills": 3867,
+      "deaths": 1927,
+      "bandeiras": 88,
+      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3951,6 +3951,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Endrmen459",
+      "kills": 6,
+      "deaths": 23,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "beratkral31",
       "kills": 6,
       "deaths": 31,
@@ -3997,14 +4005,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Endrmen459",
-      "kills": 6,
-      "deaths": 22,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:00:27-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "kishor",
@@ -6194,10 +6194,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 1006,
-      "deaths": 551,
-      "bandeiras": 21,
-      "ultimo_visto_ts": "2026-12-17T17:00:27-03:00",
+      "kills": 1009,
+      "deaths": 553,
+      "bandeiras": 22,
+      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6234,10 +6234,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 311,
-      "deaths": 240,
+      "kills": 313,
+      "deaths": 242,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T17:00:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6833,6 +6833,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Endrmen459",
+      "kills": 6,
+      "deaths": 23,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "(.)",
       "kills": 6,
       "deaths": 10,
@@ -6846,14 +6854,6 @@
       "deaths": 12,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T17:39:13-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Endrmen459",
-      "kills": 6,
-      "deaths": 22,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:00:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7392,19 +7392,19 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|buga": {
-          "kills": 18,
-          "deaths": 2,
-          "bandeiras": 3
+          "kills": 21,
+          "deaths": 4,
+          "bandeiras": 4
         },
         "FTB|CAMILO": {
-          "kills": 2,
-          "deaths": 11,
+          "kills": 4,
+          "deaths": 13,
           "bandeiras": 1
         },
         "Endrmen459": {
           "kills": 0,
-          "deaths": 3,
-          "bandeiras": 0
+          "deaths": 4,
+          "bandeiras": 1
         }
       }
     }
