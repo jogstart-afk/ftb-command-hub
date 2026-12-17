@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:31:42-03:00",
+  "atualizado_em": "2026-12-17T17:32:05-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,26 +56,15 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 2,
-          "nick": "BRASIL[BR]",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 174,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 0,
           "nick": "FTB|buga",
-          "time": "CLA",
+          "time": "SPECTATOR",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
           "ping": 139,
           "role": 2,
-          "state": 0
+          "state": 5
         },
         {
           "cn": 3,
@@ -84,9 +73,20 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 272,
+          "ping": 419,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "BRASIL[BR]",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 180,
+          "role": 0,
+          "state": 1
         }
       ]
     }
@@ -275,7 +275,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:32:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5495,14 +5495,6 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "BRASIL[BR]",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "Eyas",
       "kills": 0,
       "deaths": 0,
@@ -5699,7 +5691,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:32:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5789,6 +5781,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "BRASIL[BR]",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:32:05-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "c++",
@@ -6221,7 +6221,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:32:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7121,14 +7121,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "BRASIL[BR]",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "Eyas",
       "kills": 0,
       "deaths": 0,
@@ -7317,7 +7309,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:31:42-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:32:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7358,6 +7350,14 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "BRASIL[BR]",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:32:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7439,11 +7439,6 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "BRASIL[BR]": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "FTB|buga": {
           "kills": 0,
           "deaths": 0,
@@ -7452,6 +7447,11 @@
         "TK": {
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "BRASIL[BR]": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
