@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:36:25-03:00",
+  "atualizado_em": "2026-12-17T13:37:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,63 +50,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
+      "mapa": "ac_mines",
+      "modo": "Hunt the Flag",
       "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 124,
-          "deaths": 65,
-          "bandeiras": 0,
-          "ping": 134,
-          "role": 2,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "Old.Warrior.Hun",
-          "time": "CLA",
-          "kills": 83,
-          "deaths": 64,
-          "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "NERF",
-          "time": "RVSF",
-          "kills": 66,
-          "deaths": 70,
-          "bandeiras": 0,
-          "ping": 169,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 5,
           "nick": "openGL",
           "time": "CLA",
-          "kills": 62,
-          "deaths": 30,
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 126,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "TheGibber",
-          "time": "RVSF",
-          "kills": 51,
-          "deaths": 60,
-          "bandeiras": 0,
-          "ping": 111,
           "role": 0,
           "state": 0
         },
@@ -114,10 +70,54 @@
           "cn": 1,
           "nick": "DYD|Mali",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 2,
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 156,
+          "ping": 141,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 134,
+          "role": 2,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "NERF",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 102,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "TheGibber",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 113,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Old.Warrior.Hun",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 128,
           "role": 0,
           "state": 0
         }
@@ -125,6 +125,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "13:37:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_mines."
+    },
     {
       "hora": "13:36:25",
       "texto": "[FURIA TATICA BRASIL - [BR]] SempreDios saiu da partida."
@@ -280,10 +284,6 @@
     {
       "hora": "12:44:01",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "12:44:01",
-      "texto": "[FURIA TATICA BRASIL - [BR]] NarizdeBatata pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -308,7 +308,7 @@
       "kills": 3524,
       "deaths": 1758,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1636,7 +1636,7 @@
       "kills": 80,
       "deaths": 48,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1844,7 +1844,7 @@
       "kills": 66,
       "deaths": 72,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1852,7 +1852,7 @@
       "kills": 66,
       "deaths": 55,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1948,7 +1948,7 @@
       "kills": 59,
       "deaths": 61,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5004,7 +5004,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6078,7 +6078,7 @@
       "kills": 666,
       "deaths": 384,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6286,7 +6286,7 @@
       "kills": 66,
       "deaths": 55,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6326,7 +6326,7 @@
       "kills": 57,
       "deaths": 61,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6350,7 +6350,7 @@
       "kills": 48,
       "deaths": 27,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6406,7 +6406,7 @@
       "kills": 39,
       "deaths": 48,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6686,7 +6686,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:36:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7014,36 +7014,36 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_mines",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 124,
-          "deaths": 65,
-          "bandeiras": 0
-        },
-        "Old.Warrior.Hun": {
-          "kills": 83,
-          "deaths": 64,
-          "bandeiras": 0
-        },
-        "NERF": {
-          "kills": 66,
-          "deaths": 70,
-          "bandeiras": 0
-        },
         "openGL": {
-          "kills": 62,
-          "deaths": 30,
-          "bandeiras": 0
-        },
-        "TheGibber": {
-          "kills": 51,
-          "deaths": 60,
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         "DYD|Mali": {
-          "kills": 2,
-          "deaths": 2,
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "NERF": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TheGibber": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "Old.Warrior.Hun": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
