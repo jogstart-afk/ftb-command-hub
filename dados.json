@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:41:05-03:00",
+  "atualizado_em": "2026-12-17T12:41:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,7 +52,7 @@
       "status": "online",
       "mapa": "ac_desert3",
       "modo": "CTF",
-      "jogadores_online": 12,
+      "jogadores_online": 13,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -60,31 +60,31 @@
           "nick": "FTB|buga",
           "time": "CLA",
           "kills": 24,
-          "deaths": 13,
+          "deaths": 15,
           "bandeiras": 0,
           "ping": 133,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 11,
           "nick": "Muai",
           "time": "RVSF",
-          "kills": 20,
-          "deaths": 8,
+          "kills": 21,
+          "deaths": 9,
           "bandeiras": 1,
           "ping": 62,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 6,
           "nick": "kiteless",
           "time": "CLA",
-          "kills": 19,
-          "deaths": 13,
+          "kills": 21,
+          "deaths": 14,
           "bandeiras": 1,
-          "ping": 143,
+          "ping": 149,
           "role": 0,
           "state": 0
         },
@@ -92,8 +92,8 @@
           "cn": 4,
           "nick": "TiAg0",
           "time": "RVSF",
-          "kills": 19,
-          "deaths": 10,
+          "kills": 21,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 156,
           "role": 0,
@@ -103,8 +103,8 @@
           "cn": 3,
           "nick": "Planlos",
           "time": "RVSF",
-          "kills": 16,
-          "deaths": 13,
+          "kills": 17,
+          "deaths": 14,
           "bandeiras": 0,
           "ping": 89,
           "role": 0,
@@ -115,17 +115,17 @@
           "nick": "FTB|CAMILO",
           "time": "CLA",
           "kills": 10,
-          "deaths": 11,
+          "deaths": 13,
           "bandeiras": 0,
           "ping": 151,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 9,
+          "kills": 10,
           "deaths": 14,
           "bandeiras": 0,
           "ping": 71,
@@ -137,7 +137,7 @@
           "nick": "Zorin_Joe",
           "time": "CLA",
           "kills": 8,
-          "deaths": 15,
+          "deaths": 16,
           "bandeiras": 0,
           "ping": 98,
           "role": 0,
@@ -150,27 +150,27 @@
           "kills": 7,
           "deaths": 11,
           "bandeiras": 0,
-          "ping": 216,
+          "ping": 215,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 5,
           "nick": "NarizdeBatata",
           "time": "RVSF",
-          "kills": 5,
+          "kills": 6,
           "deaths": 11,
           "bandeiras": 0,
           "ping": 130,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 13,
           "nick": "FTB|Gil/Brasil",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 14,
+          "kills": 6,
+          "deaths": 15,
           "bandeiras": 0,
           "ping": 125,
           "role": 0,
@@ -180,17 +180,32 @@
           "cn": 9,
           "nick": "Sloba_-----",
           "time": "RVSF",
-          "kills": 4,
+          "kills": 5,
           "deaths": 13,
           "bandeiras": 0,
-          "ping": 120,
+          "ping": 137,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "DES|Mali",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 108,
+          "role": 0,
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "12:41:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DES|Mali entrou na partida."
+    },
     {
       "hora": "12:40:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] Muai pontuou +1 bandeira(s)!"
@@ -346,19 +361,15 @@
     {
       "hora": "12:08:27",
       "texto": "[FURIA TATICA BRASIL - [UK]] MALEK pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "12:08:06",
-      "texto": "[FURIA TATICA BRASIL - [UK]] MALEK pontuou +3 bandeira(s)!"
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
       "kills": 6885,
-      "deaths": 4710,
+      "deaths": 4712,
       "bandeiras": 601,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -372,17 +383,17 @@
     {
       "nick": "FTB|buga",
       "kills": 3363,
-      "deaths": 1666,
+      "deaths": 1668,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2153,
+      "kills": 2154,
       "deaths": 2523,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -395,18 +406,18 @@
     },
     {
       "nick": "FTB|Gil/Brasil",
-      "kills": 1375,
-      "deaths": 1535,
+      "kills": 1376,
+      "deaths": 1536,
       "bandeiras": 127,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "TiAg0",
-      "kills": 1265,
-      "deaths": 599,
+      "kills": 1267,
+      "deaths": 600,
       "bandeiras": 72,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -507,10 +518,10 @@
     },
     {
       "nick": "kiteless",
-      "kills": 790,
-      "deaths": 371,
+      "kills": 792,
+      "deaths": 372,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -932,9 +943,9 @@
     {
       "nick": "Zorin_Joe",
       "kills": 245,
-      "deaths": 511,
+      "deaths": 512,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1706,19 +1717,19 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Planlos",
+      "kills": 78,
+      "deaths": 44,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Camiloco_loco",
       "kills": 77,
       "deaths": 149,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Planlos",
-      "kills": 77,
-      "deaths": 43,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1827,10 +1838,10 @@
     },
     {
       "nick": "NarizdeBatata",
-      "kills": 69,
+      "kills": 70,
       "deaths": 132,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2091,10 +2102,10 @@
     },
     {
       "nick": "Muai",
-      "kills": 52,
-      "deaths": 42,
+      "kills": 53,
+      "deaths": 43,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2178,6 +2189,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Sloba_-----",
+      "kills": 48,
+      "deaths": 57,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "unmamado",
       "kills": 47,
       "deaths": 25,
@@ -2192,14 +2211,6 @@
       "bandeiras": 9,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Sloba_-----",
-      "kills": 47,
-      "deaths": 57,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "L",
@@ -2446,7 +2457,7 @@
       "kills": 39,
       "deaths": 57,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5474,6 +5485,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "DES|Mali",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -6102,17 +6121,17 @@
     {
       "nick": "FTB|buga",
       "kills": 505,
-      "deaths": 292,
+      "deaths": 294,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 394,
+      "kills": 395,
       "deaths": 560,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6197,10 +6216,10 @@
     },
     {
       "nick": "TiAg0",
-      "kills": 135,
-      "deaths": 67,
+      "kills": 137,
+      "deaths": 68,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6213,18 +6232,18 @@
     },
     {
       "nick": "kiteless",
-      "kills": 107,
-      "deaths": 66,
+      "kills": 109,
+      "deaths": 67,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|CAMILO",
       "kills": 93,
-      "deaths": 72,
+      "deaths": 74,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6268,6 +6287,14 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "Planlos",
+      "kills": 78,
+      "deaths": 44,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "HeadBuster",
       "kills": 78,
       "deaths": 125,
@@ -6281,14 +6308,6 @@
       "deaths": 149,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Planlos",
-      "kills": 77,
-      "deaths": 43,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6309,10 +6328,10 @@
     },
     {
       "nick": "Muai",
-      "kills": 52,
-      "deaths": 42,
+      "kills": 53,
+      "deaths": 43,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6325,18 +6344,18 @@
     },
     {
       "nick": "Sloba_-----",
-      "kills": 47,
+      "kills": 48,
       "deaths": 57,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "NarizdeBatata",
-      "kills": 46,
+      "kills": 47,
       "deaths": 79,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6382,9 +6401,9 @@
     {
       "nick": "Zorin_Joe",
       "kills": 39,
-      "deaths": 75,
+      "deaths": 76,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6408,7 +6427,7 @@
       "kills": 32,
       "deaths": 39,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6540,6 +6559,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|Gil/Brasil",
+      "kills": 6,
+      "deaths": 15,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "kishor",
       "kills": 6,
       "deaths": 23,
@@ -6553,14 +6580,6 @@
       "deaths": 9,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T23:37:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "FTB|Gil/Brasil",
-      "kills": 5,
-      "deaths": 14,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:41:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6729,6 +6748,14 @@
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T23:27:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "DES|Mali",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:41:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6940,42 +6967,42 @@
       "jogadores": {
         "FTB|buga": {
           "kills": 24,
-          "deaths": 13,
+          "deaths": 15,
           "bandeiras": 0
         },
         "Muai": {
-          "kills": 20,
-          "deaths": 8,
+          "kills": 21,
+          "deaths": 9,
           "bandeiras": 1
         },
         "kiteless": {
-          "kills": 19,
-          "deaths": 13,
+          "kills": 21,
+          "deaths": 14,
           "bandeiras": 1
         },
         "TiAg0": {
-          "kills": 19,
-          "deaths": 10,
+          "kills": 21,
+          "deaths": 11,
           "bandeiras": 0
         },
         "Planlos": {
-          "kills": 16,
-          "deaths": 13,
+          "kills": 17,
+          "deaths": 14,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
           "kills": 10,
-          "deaths": 11,
+          "deaths": 13,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 9,
+          "kills": 10,
           "deaths": 14,
           "bandeiras": 0
         },
         "Zorin_Joe": {
           "kills": 8,
-          "deaths": 15,
+          "deaths": 16,
           "bandeiras": 0
         },
         "chiefCommander": {
@@ -6984,18 +7011,23 @@
           "bandeiras": 0
         },
         "NarizdeBatata": {
-          "kills": 5,
+          "kills": 6,
           "deaths": 11,
           "bandeiras": 0
         },
         "FTB|Gil/Brasil": {
-          "kills": 5,
-          "deaths": 14,
+          "kills": 6,
+          "deaths": 15,
           "bandeiras": 0
         },
         "Sloba_-----": {
-          "kills": 4,
+          "kills": 5,
           "deaths": 13,
+          "bandeiras": 0
+        },
+        "DES|Mali": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
