@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:28:32-03:00",
+  "atualizado_em": "2026-12-17T15:29:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 6,
+      "jogadores_online": 8,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Reptiloid",
           "time": "RVSF",
-          "kills": 11,
-          "deaths": 5,
+          "kills": 18,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 198,
+          "ping": 204,
           "role": 0,
           "state": 0
         },
@@ -70,21 +70,21 @@
           "cn": 1,
           "nick": "grim",
           "time": "RVSF",
-          "kills": 7,
-          "deaths": 11,
+          "kills": 10,
+          "deaths": 16,
           "bandeiras": 0,
-          "ping": 391,
+          "ping": 304,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 5,
           "nick": "s0cio",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 2,
+          "kills": 9,
+          "deaths": 5,
           "bandeiras": 0,
-          "ping": 85,
+          "ping": 88,
           "role": 0,
           "state": 0
         },
@@ -92,12 +92,23 @@
           "cn": 4,
           "nick": "Lady_Connie",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 12,
+          "kills": 5,
+          "deaths": 15,
           "bandeiras": 0,
-          "ping": 131,
+          "ping": 136,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 7,
+          "nick": "DES|Mali",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 149,
+          "role": 0,
+          "state": 5
         },
         {
           "cn": 0,
@@ -109,11 +120,30 @@
           "ping": 136,
           "role": 2,
           "state": 5
+        },
+        {
+          "cn": 6,
+          "nick": "diego",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 183,
+          "role": 0,
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "15:29:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DES|Mali entrou na partida."
+    },
+    {
+      "hora": "15:29:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] diego entrou na partida."
+    },
     {
       "hora": "15:28:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] s0cio entrou na partida."
@@ -265,14 +295,6 @@
     {
       "hora": "14:29:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] yokiu pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "14:29:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] miko entrou na partida."
-    },
-    {
-      "hora": "14:29:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] jOE=;;;;;;;;;> saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -297,7 +319,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1269,6 +1291,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 123,
+      "deaths": 79,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Ze_da_Manga",
       "kills": 123,
       "deaths": 143,
@@ -1331,14 +1361,6 @@
       "bandeiras": 8,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 116,
-      "deaths": 76,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Ctrl-Alt-Del",
@@ -2133,6 +2155,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "s0cio",
+      "kills": 49,
+      "deaths": 48,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "demon",
       "kills": 49,
       "deaths": 62,
@@ -2219,14 +2249,6 @@
       "bandeiras": 5,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "s0cio",
-      "kills": 44,
-      "deaths": 45,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "BALDWIN",
@@ -2469,20 +2491,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Lady_Connie",
+      "kills": 36,
+      "deaths": 104,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "wizered67",
       "kills": 36,
       "deaths": 51,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Lady_Connie",
-      "kills": 35,
-      "deaths": 101,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "MagmaKB",
@@ -3581,6 +3603,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "grim",
+      "kills": 10,
+      "deaths": 16,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "vkpzin",
       "kills": 10,
       "deaths": 22,
@@ -3843,14 +3873,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "grim",
-      "kills": 7,
-      "deaths": 11,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "G.S",
@@ -5481,7 +5503,15 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "diego",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6163,7 +6193,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6448,10 +6478,10 @@
     },
     {
       "nick": "s0cio",
-      "kills": 44,
-      "deaths": 45,
+      "kills": 49,
+      "deaths": 48,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6623,6 +6653,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 16,
+      "deaths": 7,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "REUS",
       "kills": 15,
       "deaths": 8,
@@ -6679,11 +6717,11 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Reptiloid",
-      "kills": 9,
-      "deaths": 4,
+      "nick": "grim",
+      "kills": 10,
+      "deaths": 16,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6709,14 +6747,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "grim",
-      "kills": 7,
-      "deaths": 11,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "DYD|Mali",
@@ -6815,6 +6845,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Lady_Connie",
+      "kills": 3,
+      "deaths": 13,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "wassim",
       "kills": 2,
       "deaths": 0,
@@ -6829,14 +6867,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Lady_Connie",
-      "kills": 2,
-      "deaths": 10,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:28:32-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Legendars1",
@@ -6979,7 +7009,15 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:42:03-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "diego",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:29:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7270,28 +7308,38 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Reptiloid": {
-          "kills": 11,
-          "deaths": 5,
+          "kills": 18,
+          "deaths": 8,
           "bandeiras": 0
         },
         "grim": {
-          "kills": 7,
-          "deaths": 11,
+          "kills": 10,
+          "deaths": 16,
           "bandeiras": 0
         },
         "s0cio": {
-          "kills": 4,
-          "deaths": 2,
+          "kills": 9,
+          "deaths": 5,
           "bandeiras": 0
         },
         "Lady_Connie": {
-          "kills": 4,
-          "deaths": 12,
+          "kills": 5,
+          "deaths": 15,
+          "bandeiras": 0
+        },
+        "DES|Mali": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|buga": {
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "diego": {
+          "kills": 0,
+          "deaths": 3,
           "bandeiras": 0
         }
       }
