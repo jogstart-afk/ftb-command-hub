@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:51:33-03:00",
+  "atualizado_em": "2026-12-17T15:52:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,10 +59,10 @@
           "cn": 3,
           "nick": "Reptiloid",
           "time": "RVSF",
-          "kills": 138,
-          "deaths": 60,
+          "kills": 139,
+          "deaths": 64,
           "bandeiras": 0,
-          "ping": 154,
+          "ping": 150,
           "role": 0,
           "state": 0
         },
@@ -70,10 +70,21 @@
           "cn": 5,
           "nick": "Naninha^^",
           "time": "RVSF",
-          "kills": 29,
-          "deaths": 21,
+          "kills": 30,
+          "deaths": 25,
           "bandeiras": 0,
           "ping": 143,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "DES|Mali",
+          "time": "CLA",
+          "kills": 21,
+          "deaths": 36,
+          "bandeiras": 0,
+          "ping": 151,
           "role": 0,
           "state": 0
         },
@@ -84,47 +95,44 @@
           "kills": 20,
           "deaths": 24,
           "bandeiras": 0,
-          "ping": 276,
+          "ping": 273,
           "role": 0,
           "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "DES|Mali",
-          "time": "CLA",
-          "kills": 20,
-          "deaths": 35,
-          "bandeiras": 0,
-          "ping": 167,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "DIDI",
-          "time": "CLA",
-          "kills": 12,
-          "deaths": 17,
-          "bandeiras": 0,
-          "ping": 136,
-          "role": 0,
-          "state": 0
         },
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 1,
-          "deaths": 1,
+          "kills": 9,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
-          "state": 0
+          "state": 1
+        },
+        {
+          "cn": 6,
+          "nick": "UN",
+          "time": "SPECTATOR",
+          "kills": 4,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 180,
+          "role": 0,
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "15:52:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] UN entrou na partida."
+    },
+    {
+      "hora": "15:52:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
+    },
     {
       "hora": "15:49:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
@@ -276,14 +284,6 @@
     {
       "hora": "14:43:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
-    },
-    {
-      "hora": "14:43:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] giovy entrou na partida."
-    },
-    {
-      "hora": "14:42:50",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Bahea96 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -305,10 +305,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3527,
-      "deaths": 1760,
+      "kills": 3535,
+      "deaths": 1762,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -393,10 +393,10 @@
     },
     {
       "nick": "Naninha^^",
-      "kills": 996,
-      "deaths": 1393,
+      "kills": 997,
+      "deaths": 1397,
       "bandeiras": 71,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -881,10 +881,10 @@
     },
     {
       "nick": "Reptiloid",
-      "kills": 243,
-      "deaths": 131,
+      "kills": 244,
+      "deaths": 135,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2236,7 +2236,7 @@
       "kills": 45,
       "deaths": 99,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3096,6 +3096,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "DES|Mali",
+      "kills": 21,
+      "deaths": 36,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "wiggitywiggs",
       "kills": 21,
       "deaths": 43,
@@ -3133,14 +3141,6 @@
       "deaths": 23,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "DES|Mali",
-      "kills": 20,
-      "deaths": 35,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5688,6 +5688,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "UN",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "unknown",
       "kills": 0,
       "deaths": 0,
@@ -6187,10 +6195,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 669,
-      "deaths": 386,
+      "kills": 677,
+      "deaths": 388,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6315,10 +6323,10 @@
     },
     {
       "nick": "Reptiloid",
-      "kills": 136,
-      "deaths": 59,
+      "kills": 137,
+      "deaths": 63,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6586,6 +6594,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Naninha^^",
+      "kills": 28,
+      "deaths": 23,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Peter",
       "kills": 28,
       "deaths": 50,
@@ -6600,14 +6616,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-15T23:51:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Naninha^^",
-      "kills": 27,
-      "deaths": 19,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "yokiu",
@@ -6650,6 +6658,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "DES|Mali",
+      "kills": 21,
+      "deaths": 36,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 20,
       "deaths": 15,
@@ -6662,15 +6678,7 @@
       "kills": 20,
       "deaths": 22,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "DES|Mali",
-      "kills": 20,
-      "deaths": 35,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7218,6 +7226,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "UN",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "unarmedd",
       "kills": 0,
       "deaths": 0,
@@ -7329,13 +7345,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Reptiloid": {
-          "kills": 138,
-          "deaths": 60,
+          "kills": 139,
+          "deaths": 64,
           "bandeiras": 0
         },
         "Naninha^^": {
-          "kills": 29,
-          "deaths": 21,
+          "kills": 30,
+          "deaths": 25,
+          "bandeiras": 0
+        },
+        "DES|Mali": {
+          "kills": 21,
+          "deaths": 36,
           "bandeiras": 0
         },
         "shubmangill": {
@@ -7343,18 +7364,13 @@
           "deaths": 24,
           "bandeiras": 0
         },
-        "DES|Mali": {
-          "kills": 20,
-          "deaths": 35,
-          "bandeiras": 0
-        },
-        "DIDI": {
-          "kills": 12,
-          "deaths": 17,
-          "bandeiras": 0
-        },
         "FTB|buga": {
-          "kills": 1,
+          "kills": 9,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "UN": {
+          "kills": 4,
           "deaths": 1,
           "bandeiras": 0
         }
