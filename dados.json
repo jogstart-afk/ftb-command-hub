@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:19:31-03:00",
+  "atualizado_em": "2026-12-17T14:20:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,30 +52,52 @@
       "status": "online",
       "mapa": "ac_shine",
       "modo": "CTF",
-      "jogadores_online": 5,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "Mel",
           "time": "RVSF",
-          "kills": 12,
+          "kills": 13,
           "deaths": 6,
-          "bandeiras": 8,
-          "ping": 307,
+          "bandeiras": 10,
+          "ping": 276,
           "role": 0,
           "state": 0
         },
         {
           "cn": 3,
-          "nick": "hassan",
+          "nick": "yokiu",
           "time": "CLA",
-          "kills": 5,
-          "deaths": 11,
+          "kills": 4,
+          "deaths": 13,
           "bandeiras": 0,
-          "ping": 254,
+          "ping": 245,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "jOE=;;;;;;;;;>",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 83,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 4,
+          "nick": "William",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 98,
+          "role": 0,
+          "state": 1
         },
         {
           "cn": 0,
@@ -89,31 +111,44 @@
           "state": 1
         },
         {
-          "cn": 4,
-          "nick": "miko",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 307,
-          "role": 0,
-          "state": 5
-        },
-        {
           "cn": 2,
           "nick": "c++",
           "time": "CLA",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 133,
+          "ping": 187,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:20:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "14:20:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yokiu entrou na partida."
+    },
+    {
+      "hora": "14:20:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] jOE=;;;;;;;;;> entrou na partida."
+    },
+    {
+      "hora": "14:20:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] William entrou na partida."
+    },
+    {
+      "hora": "14:20:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] hassan saiu da partida."
+    },
+    {
+      "hora": "14:20:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] miko saiu da partida."
+    },
     {
       "hora": "14:19:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] c++ entrou na partida."
@@ -249,30 +284,6 @@
     {
       "hora": "13:38:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Old.Warrior.Hun saiu da partida."
-    },
-    {
-      "hora": "13:37:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_mines."
-    },
-    {
-      "hora": "13:36:25",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SempreDios saiu da partida."
-    },
-    {
-      "hora": "13:35:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DYD|Mali entrou na partida."
-    },
-    {
-      "hora": "13:33:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SempreDios entrou na partida."
-    },
-    {
-      "hora": "13:33:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Plasto saiu da partida."
-    },
-    {
-      "hora": "13:30:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] openGL entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -297,7 +308,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3285,6 +3296,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Mel",
+      "kills": 15,
+      "deaths": 7,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Tigercub",
       "kills": 15,
       "deaths": 18,
@@ -3339,14 +3358,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Mel",
-      "kills": 14,
-      "deaths": 7,
-      "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "koydummu",
@@ -4233,8 +4244,8 @@
       "kills": 4,
       "deaths": 20,
       "bandeiras": 8,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "DIDI",
@@ -5445,14 +5456,6 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "c++",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "DES|Mali",
       "kills": 0,
       "deaths": 0,
@@ -5523,6 +5526,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
       "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "jOE=;;;;;;;;;>",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "kidchob",
@@ -5645,6 +5656,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "yokiu",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "yveltal",
       "kills": 0,
       "deaths": 0,
@@ -5699,6 +5718,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "c++",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Cronox887",
@@ -6123,7 +6150,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6567,19 +6594,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Mel",
+      "kills": 15,
+      "deaths": 7,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "REUS",
       "kills": 15,
       "deaths": 8,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Mel",
-      "kills": 14,
-      "deaths": 7,
-      "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6863,14 +6890,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "c++",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "DES|Mali",
       "kills": 0,
       "deaths": 0,
@@ -6925,6 +6944,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "jOE=;;;;;;;;;>",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Laggin'andHell",
@@ -7055,6 +7082,14 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "William",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "winter",
       "kills": 0,
       "deaths": 0,
@@ -7063,11 +7098,27 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "yokiu",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "yveltal",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "c++",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:20:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7142,13 +7193,23 @@
       "mapa": "ac_shine",
       "jogadores": {
         "Mel": {
-          "kills": 12,
+          "kills": 13,
           "deaths": 6,
-          "bandeiras": 8
+          "bandeiras": 10
         },
-        "hassan": {
-          "kills": 5,
-          "deaths": 11,
+        "yokiu": {
+          "kills": 4,
+          "deaths": 13,
+          "bandeiras": 0
+        },
+        "jOE=;;;;;;;;;>": {
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "William": {
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         "FTB|buga": {
@@ -7156,14 +7217,9 @@
           "deaths": 0,
           "bandeiras": 0
         },
-        "miko": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "c++": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
