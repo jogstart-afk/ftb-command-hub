@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:13:27-03:00",
+  "atualizado_em": "2026-12-17T01:14:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,59 +50,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_gothic",
-      "modo": "CTF",
-      "jogadores_online": 4,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 3,
-          "nick": "ZZ|ShootMup",
-          "time": "CLA",
-          "kills": 77,
-          "deaths": 32,
-          "bandeiras": 8,
-          "ping": 39,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "a",
-          "time": "RVSF",
-          "kills": 56,
-          "deaths": 32,
-          "bandeiras": 4,
-          "ping": 140,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 0,
-          "nick": "Evil",
-          "time": "RVSF",
-          "kills": 29,
-          "deaths": 41,
-          "bandeiras": 6,
-          "ping": 149,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "ShootMe",
-          "time": "CLA",
-          "kills": 21,
-          "deaths": 49,
-          "bandeiras": 0,
-          "ping": 11,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "01:14:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup saiu da partida."
+    },
+    {
+      "hora": "01:14:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] a saiu da partida."
+    },
+    {
+      "hora": "01:14:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
+    },
+    {
+      "hora": "01:14:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ShootMe saiu da partida."
+    },
     {
       "hora": "01:13:27",
       "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +2 bandeira(s)!"
@@ -246,22 +217,6 @@
     {
       "hora": "00:52:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] a pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:52:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Oppy-D2 pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:50:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:49:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:49:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Evil pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -6552,29 +6507,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_gothic",
-      "jogadores": {
-        "ZZ|ShootMup": {
-          "kills": 77,
-          "deaths": 32,
-          "bandeiras": 8
-        },
-        "a": {
-          "kills": 56,
-          "deaths": 32,
-          "bandeiras": 4
-        },
-        "Evil": {
-          "kills": 29,
-          "deaths": 41,
-          "bandeiras": 6
-        },
-        "ShootMe": {
-          "kills": 21,
-          "deaths": 49,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
