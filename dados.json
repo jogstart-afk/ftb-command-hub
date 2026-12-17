@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T15:38:29-03:00",
+  "atualizado_em": "2026-12-17T15:39:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,17 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 7,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Reptiloid",
           "time": "RVSF",
-          "kills": 74,
-          "deaths": 37,
+          "kills": 80,
+          "deaths": 38,
           "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 5,
-          "nick": "s0cio",
-          "time": "CLA",
-          "kills": 61,
-          "deaths": 36,
-          "bandeiras": 0,
-          "ping": 84,
+          "ping": 117,
           "role": 0,
           "state": 0
         },
@@ -81,10 +70,10 @@
           "cn": 1,
           "nick": "grim",
           "time": "RVSF",
-          "kills": 36,
-          "deaths": 70,
+          "kills": 37,
+          "deaths": 72,
           "bandeiras": 0,
-          "ping": 309,
+          "ping": 310,
           "role": 0,
           "state": 1
         },
@@ -92,10 +81,21 @@
           "cn": 7,
           "nick": "shubmangill",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 9,
+          "kills": 7,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 291,
+          "ping": 297,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "DIDI",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 8,
+          "bandeiras": 0,
+          "ping": 134,
           "role": 0,
           "state": 0
         },
@@ -114,6 +114,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "15:39:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI entrou na partida."
+    },
+    {
+      "hora": "15:39:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] s0cio saiu da partida."
+    },
     {
       "hora": "15:36:34",
       "texto": "[FURIA TATICA BRASIL - [BR]] shubmangill entrou na partida."
@@ -265,14 +273,6 @@
     {
       "hora": "14:34:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] yokiu saiu da partida."
-    },
-    {
-      "hora": "14:33:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_outpost."
-    },
-    {
-      "hora": "14:33:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Enemy saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -297,7 +297,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1045,6 +1045,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 185,
+      "deaths": 109,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NoobsHunter",
       "kills": 185,
       "deaths": 396,
@@ -1082,14 +1090,6 @@
       "deaths": 207,
       "bandeiras": 9,
       "ultimo_visto_ts": "2026-12-17T12:30:29-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 179,
-      "deaths": 108,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2477,20 +2477,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "grim",
+      "kills": 37,
+      "deaths": 72,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "wizered67",
       "kills": 36,
       "deaths": 51,
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "grim",
-      "kills": 36,
-      "deaths": 70,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "MagmaKB",
@@ -2605,6 +2605,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "shubmangill",
+      "kills": 32,
+      "deaths": 86,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "(.)",
       "kills": 31,
       "deaths": 26,
@@ -2675,14 +2683,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "shubmangill",
-      "kills": 30,
-      "deaths": 84,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Mel",
@@ -3937,7 +3937,7 @@
       "kills": 6,
       "deaths": 23,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T15:35:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6171,7 +6171,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6375,6 +6375,14 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "Reptiloid",
+      "kills": 78,
+      "deaths": 37,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "HeadBuster",
       "kills": 78,
       "deaths": 125,
@@ -6388,14 +6396,6 @@
       "deaths": 149,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Reptiloid",
-      "kills": 72,
-      "deaths": 36,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6528,10 +6528,10 @@
     },
     {
       "nick": "grim",
-      "kills": 36,
-      "deaths": 70,
+      "kills": 37,
+      "deaths": 72,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6735,6 +6735,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "shubmangill",
+      "kills": 7,
+      "deaths": 9,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "DYD|Mali",
       "kills": 7,
       "deaths": 16,
@@ -6764,14 +6772,6 @@
       "deaths": 23,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T17:40:12-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "shubmangill",
-      "kills": 5,
-      "deaths": 7,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6819,7 +6819,7 @@
       "kills": 3,
       "deaths": 16,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T15:35:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T15:39:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7294,23 +7294,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Reptiloid": {
-          "kills": 74,
-          "deaths": 37,
-          "bandeiras": 0
-        },
-        "s0cio": {
-          "kills": 61,
-          "deaths": 36,
+          "kills": 80,
+          "deaths": 38,
           "bandeiras": 0
         },
         "grim": {
-          "kills": 36,
-          "deaths": 70,
+          "kills": 37,
+          "deaths": 72,
           "bandeiras": 0
         },
         "shubmangill": {
-          "kills": 5,
-          "deaths": 9,
+          "kills": 7,
+          "deaths": 11,
+          "bandeiras": 0
+        },
+        "DIDI": {
+          "kills": 3,
+          "deaths": 8,
           "bandeiras": 0
         },
         "FTB|buga": {
