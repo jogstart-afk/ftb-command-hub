@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:27:31-03:00",
+  "atualizado_em": "2026-12-17T14:28:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,17 +52,39 @@
       "status": "online",
       "mapa": "ac_industrial",
       "modo": "CTF",
-      "jogadores_online": 5,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 2,
           "nick": "Enemy",
           "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 127,
+          "ping": 134,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "yokiu",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 1,
+          "ping": 210,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "jOE=;;;;;;;;;>",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 83,
           "role": 0,
           "state": 0
         },
@@ -73,47 +95,22 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 130,
+          "ping": 131,
           "role": 2,
           "state": 1
-        },
-        {
-          "cn": 5,
-          "nick": "jOE=;;;;;;;;;>",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 89,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "Mel",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 277,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "yokiu",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 223,
-          "role": 0,
-          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:28:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yokiu pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "14:28:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mel saiu da partida."
+    },
     {
       "hora": "14:27:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_industrial."
@@ -265,14 +262,6 @@
     {
       "hora": "14:07:24",
       "texto": "[FURIA TATICA BRASIL - [BR]] matageys saiu da partida."
-    },
-    {
-      "hora": "14:05:24",
-      "texto": "[FURIA TATICA BRASIL - [BR]] matageys entrou na partida."
-    },
-    {
-      "hora": "13:55:24",
-      "texto": "[FURIA TATICA BRASIL - [BR]] yveltal saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -297,7 +286,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2541,6 +2530,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Enemy",
+      "kills": 33,
+      "deaths": 56,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|Corvo",
       "kills": 33,
       "deaths": 17,
@@ -2634,14 +2631,6 @@
       "deaths": 12,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Enemy",
-      "kills": 30,
-      "deaths": 55,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3301,6 +3290,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "yokiu",
+      "kills": 15,
+      "deaths": 11,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "BALDWIN'",
       "kills": 15,
       "deaths": 14,
@@ -3387,14 +3384,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "yokiu",
-      "kills": 13,
-      "deaths": 10,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ultraZz",
@@ -4205,6 +4194,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "jOE=;;;;;;;;;>",
+      "kills": 5,
+      "deaths": 17,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "najeeb",
       "kills": 5,
       "deaths": 18,
@@ -4459,14 +4456,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "jOE=;;;;;;;;;>",
-      "kills": 4,
-      "deaths": 14,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SlyTheEmpaler",
@@ -6147,7 +6136,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6599,19 +6588,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "yokiu",
+      "kills": 15,
+      "deaths": 11,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "REUS",
       "kills": 15,
       "deaths": 8,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "yokiu",
-      "kills": 13,
-      "deaths": 10,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6663,6 +6652,14 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "Enemy",
+      "kills": 8,
+      "deaths": 10,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "jay",
       "kills": 7,
       "deaths": 15,
@@ -6703,14 +6700,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Enemy",
-      "kills": 5,
-      "deaths": 9,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "gander_abuser",
       "kills": 5,
       "deaths": 9,
@@ -6727,6 +6716,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "jOE=;;;;;;;;;>",
+      "kills": 5,
+      "deaths": 17,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -6740,14 +6737,6 @@
       "deaths": 8,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "jOE=;;;;;;;;;>",
-      "kills": 4,
-      "deaths": 14,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7206,26 +7195,21 @@
       "mapa": "ac_industrial",
       "jogadores": {
         "Enemy": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "jOE=;;;;;;;;;>": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "Mel": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 3,
+          "deaths": 1,
           "bandeiras": 0
         },
         "yokiu": {
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 1
+        },
+        "jOE=;;;;;;;;;>": {
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "FTB|buga": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
