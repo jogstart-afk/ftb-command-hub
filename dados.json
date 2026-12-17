@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:34:26-03:00",
+  "atualizado_em": "2026-12-17T14:35:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,14 +50,60 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores_online": 3,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 2,
+          "nick": "Bahea96",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 121,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 132,
+          "role": 2,
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "yokiu",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 243,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:35:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Bahea96 entrou na partida."
+    },
+    {
+      "hora": "14:35:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
+    },
+    {
+      "hora": "14:35:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] yokiu entrou na partida."
+    },
     {
       "hora": "14:34:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] yokiu saiu da partida."
@@ -205,18 +251,6 @@
     {
       "hora": "14:19:31",
       "texto": "[FURIA TATICA BRASIL - [BR]] c++ entrou na partida."
-    },
-    {
-      "hora": "14:18:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "14:18:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] miko entrou na partida."
-    },
-    {
-      "hora": "14:18:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] mohammad saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -241,7 +275,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -721,8 +755,8 @@
       "kills": 285,
       "deaths": 356,
       "bandeiras": 23,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "CHUCHODEFRIO",
@@ -3057,7 +3091,7 @@
       "kills": 19,
       "deaths": 14,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:33:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6091,7 +6125,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6531,7 +6565,7 @@
       "kills": 19,
       "deaths": 14,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:33:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6855,6 +6889,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Bahea96",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:35:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "beet",
       "kills": 0,
       "deaths": 0,
@@ -7147,8 +7189,24 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_douze",
+      "jogadores": {
+        "Bahea96": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "yokiu": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
