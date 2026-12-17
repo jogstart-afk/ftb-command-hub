@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:27:02-03:00",
+  "atualizado_em": "2026-12-17T12:27:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -38,34 +38,11 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_arid",
-      "modo": "DM",
-      "jogadores_online": 2,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 1,
-          "nick": "samrud",
-          "time": "CLA",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 323,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "Fati_here2016",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 157,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "br",
@@ -75,17 +52,17 @@
       "status": "online",
       "mapa": "ac_snow",
       "modo": "DM",
-      "jogadores_online": 5,
+      "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 2,
+          "kills": 8,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 146,
+          "ping": 136,
           "role": 0,
           "state": 0
         },
@@ -93,8 +70,8 @@
           "cn": 3,
           "nick": "[MARIN_JORDAN]",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 1,
+          "kills": 4,
+          "deaths": 2,
           "bandeiras": 0,
           "ping": 92,
           "role": 0,
@@ -104,30 +81,41 @@
           "cn": 2,
           "nick": "zaidy",
           "time": "RVSF",
-          "kills": 2,
-          "deaths": 2,
+          "kills": 3,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 136,
+          "ping": 138,
           "role": 2,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 4,
           "nick": "TiAg0",
-          "time": "SPECTATOR",
-          "kills": 0,
+          "time": "RVSF",
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 9999,
+          "ping": 156,
           "role": 0,
-          "state": 5
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "NarizdeBatata",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 129,
+          "role": 0,
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 4,
           "bandeiras": 0,
           "ping": 71,
           "role": 0,
@@ -137,6 +125,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:27:27",
+      "texto": "[FURIA TATICA BRASIL - [UK]] samrud saiu da partida."
+    },
+    {
+      "hora": "12:27:27",
+      "texto": "[FURIA TATICA BRASIL - [UK]] Fati_here2016 saiu da partida."
+    },
+    {
+      "hora": "12:27:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NarizdeBatata entrou na partida."
+    },
     {
       "hora": "12:27:02",
       "texto": "[FURIA TATICA BRASIL - [UK]] Fati_here2016 entrou na partida."
@@ -284,18 +284,6 @@
     {
       "hora": "11:08:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "11:08:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "07:20:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] niganiga saiu da partida."
-    },
-    {
-      "hora": "07:19:34",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] niganiga entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -317,18 +305,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3257,
-      "deaths": 1585,
+      "kills": 3260,
+      "deaths": 1586,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2080,
-      "deaths": 2441,
+      "deaths": 2443,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -365,10 +353,10 @@
     },
     {
       "nick": "TiAg0",
-      "kills": 1147,
+      "kills": 1148,
       "deaths": 539,
       "bandeiras": 72,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -861,10 +849,10 @@
     },
     {
       "nick": "zaidy",
-      "kills": 246,
-      "deaths": 193,
+      "kills": 247,
+      "deaths": 195,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1116,19 +1104,19 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "[MARIN_JORDAN]",
+      "kills": 164,
+      "deaths": 191,
+      "bandeiras": 9,
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "a",
       "kills": 162,
       "deaths": 118,
       "bandeiras": 15,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "[MARIN_JORDAN]",
-      "kills": 162,
-      "deaths": 190,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2912,8 +2900,8 @@
       "kills": 23,
       "deaths": 53,
       "bandeiras": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "SpAzZ",
@@ -6023,10 +6011,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 399,
-      "deaths": 211,
+      "kills": 402,
+      "deaths": 212,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6048,9 +6036,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 321,
-      "deaths": 478,
+      "deaths": 480,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6119,10 +6107,10 @@
     },
     {
       "nick": "zaidy",
-      "kills": 91,
-      "deaths": 48,
+      "kills": 92,
+      "deaths": 50,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6318,20 +6306,20 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "TiAg0",
+      "kills": 18,
+      "deaths": 7,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ezpz",
       "kills": 18,
       "deaths": 7,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:10:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "TiAg0",
-      "kills": 17,
-      "deaths": 7,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "REUS",
@@ -6430,6 +6418,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "[MARIN_JORDAN]",
+      "kills": 3,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "chatoul",
       "kills": 3,
       "deaths": 5,
@@ -6476,14 +6472,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-17T01:38:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
-    },
-    {
-      "nick": "[MARIN_JORDAN]",
-      "kills": 1,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "samrud",
@@ -6654,6 +6642,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "NarizdeBatata",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:27:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "niganiga",
       "kills": 0,
       "deaths": 0,
@@ -6779,19 +6775,8 @@
       "ip": "warden.craftyservers.com",
       "porta": 28607,
       "status": "online",
-      "mapa": "ac_arid",
-      "jogadores": {
-        "samrud": {
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "Fati_here2016": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "br": {
       "ip": "84.75.130.143",
@@ -6800,28 +6785,33 @@
       "mapa": "ac_snow",
       "jogadores": {
         "FTB|buga": {
-          "kills": 5,
-          "deaths": 2,
+          "kills": 8,
+          "deaths": 3,
           "bandeiras": 0
         },
         "[MARIN_JORDAN]": {
-          "kills": 2,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "zaidy": {
-          "kills": 2,
+          "kills": 4,
           "deaths": 2,
           "bandeiras": 0
         },
+        "zaidy": {
+          "kills": 3,
+          "deaths": 4,
+          "bandeiras": 0
+        },
         "TiAg0": {
-          "kills": 0,
+          "kills": 1,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "NarizdeBatata": {
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
