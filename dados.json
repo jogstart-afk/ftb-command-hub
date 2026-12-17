@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:10:26-03:00",
+  "atualizado_em": "2026-12-17T16:11:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,28 +52,39 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 0,
+          "kills": 6,
+          "deaths": 3,
           "bandeiras": 0,
-          "ping": 135,
+          "ping": 137,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 0,
-          "deaths": 2,
+          "kills": 3,
+          "deaths": 5,
           "bandeiras": 0,
           "ping": 149,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "enermed",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 91,
           "role": 0,
           "state": 0
         }
@@ -81,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "16:11:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] enermed entrou na partida."
+    },
     {
       "hora": "16:06:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
@@ -236,19 +251,15 @@
     {
       "hora": "15:20:52",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_ingress."
-    },
-    {
-      "hora": "15:18:28",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6917,
-      "deaths": 4748,
+      "kills": 6920,
+      "deaths": 4751,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:10:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:11:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -261,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3591,
-      "deaths": 1780,
+      "kills": 3594,
+      "deaths": 1783,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:10:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:11:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5460,6 +5471,14 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "enermed",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:11:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -6159,10 +6178,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 733,
-      "deaths": 406,
+      "kills": 736,
+      "deaths": 409,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:10:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:11:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6295,10 +6314,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 125,
-      "deaths": 110,
+      "kills": 128,
+      "deaths": 113,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:10:26-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:11:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7014,6 +7033,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "enermed",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:11:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Fati_here2016",
       "kills": 0,
       "deaths": 0,
@@ -7325,13 +7352,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 3,
-          "deaths": 0,
+          "kills": 6,
+          "deaths": 3,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
+          "kills": 3,
+          "deaths": 5,
+          "bandeiras": 0
+        },
+        "enermed": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
