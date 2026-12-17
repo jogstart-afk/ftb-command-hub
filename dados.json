@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:24:28-03:00",
+  "atualizado_em": "2026-12-17T16:25:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,46 +52,61 @@
       "status": "online",
       "mapa": "ac_desert",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 12,
-          "deaths": 6,
-          "bandeiras": 0,
-          "ping": 148,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 11,
-          "deaths": 12,
+          "kills": 18,
+          "deaths": 16,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
           "state": 0
         },
         {
+          "cn": 1,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 16,
+          "deaths": 10,
+          "bandeiras": 0,
+          "ping": 148,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "winter",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 128,
+          "role": 0,
+          "state": 1
+        },
+        {
           "cn": 4,
           "nick": "Endrmen459",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 151,
+          "ping": 126,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "16:25:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] winter entrou na partida."
+    },
     {
       "hora": "16:23:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] unarme saiu da partida."
@@ -247,19 +262,15 @@
     {
       "hora": "15:33:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] Lady_Connie saiu da partida."
-    },
-    {
-      "hora": "15:32:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] diego entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6975,
-      "deaths": 4786,
+      "kills": 6979,
+      "deaths": 4790,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +283,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3652,
-      "deaths": 1821,
+      "kills": 3659,
+      "deaths": 1825,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -683,7 +694,7 @@
       "kills": 357,
       "deaths": 476,
       "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T12:29:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5479,14 +5490,6 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "Endrmen459",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:24:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "F",
       "kills": 0,
       "deaths": 0,
@@ -5797,6 +5800,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Endrmen459",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ETA1",
@@ -6186,10 +6197,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 794,
-      "deaths": 447,
+      "kills": 801,
+      "deaths": 451,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:24:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6241,6 +6252,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|CAMILO",
+      "kills": 187,
+      "deaths": 152,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|Fcz",
       "kills": 186,
       "deaths": 95,
@@ -6255,14 +6274,6 @@
       "bandeiras": 26,
       "ultimo_visto_ts": "2026-12-16T00:49:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "FTB|CAMILO",
-      "kills": 183,
-      "deaths": 148,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:24:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "UltraKill",
@@ -7057,14 +7068,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Endrmen459",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:24:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "Fati_here2016",
       "kills": 0,
       "deaths": 0,
@@ -7277,7 +7280,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:29:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7294,6 +7297,14 @@
       "deaths": 1,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Endrmen459",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:25:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7367,19 +7378,24 @@
       "status": "online",
       "mapa": "ac_desert",
       "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 12,
-          "deaths": 6,
+        "FTB|buga": {
+          "kills": 18,
+          "deaths": 16,
           "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 11,
-          "deaths": 12,
+        "FTB|CAMILO": {
+          "kills": 16,
+          "deaths": 10,
+          "bandeiras": 0
+        },
+        "winter": {
+          "kills": 2,
+          "deaths": 2,
           "bandeiras": 0
         },
         "Endrmen459": {
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
