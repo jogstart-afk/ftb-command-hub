@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:39:27-03:00",
+  "atualizado_em": "2026-12-17T01:40:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -28,19 +28,30 @@
       "status": "online",
       "mapa": "ac_nocturne",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "silkroad",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 59,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "tanner",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 28,
+          "deaths": 1,
+          "bandeiras": 2,
+          "ping": 25,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -70,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:40:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroad entrou na partida."
+    },
+    {
+      "hora": "01:40:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] tanner pontuou +2 bandeira(s)!"
+    },
     {
       "hora": "01:39:27",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Oppy-D2 saiu da partida."
@@ -221,14 +240,6 @@
     {
       "hora": "00:56:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil saiu da partida."
-    },
-    {
-      "hora": "00:55:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:55:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] a pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -5225,6 +5236,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "tanner",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T01:40:25-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "elias",
       "kills": 0,
       "deaths": 0,
@@ -5369,20 +5388,20 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "silkroad",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T01:40:25-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "TADJOU005",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
       "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "tanner",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:39:27-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "UltraInstinct",
@@ -6331,6 +6350,14 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "tanner",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T01:40:25-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "BADS",
       "kills": 0,
       "deaths": 2,
@@ -6459,11 +6486,11 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "tanner",
+      "nick": "silkroad",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:39:27-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:40:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6523,10 +6550,15 @@
       "status": "online",
       "mapa": "ac_nocturne",
       "jogadores": {
-        "tanner": {
-          "kills": 0,
+        "silkroad": {
+          "kills": 1,
           "deaths": 0,
           "bandeiras": 0
+        },
+        "tanner": {
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 2
         }
       }
     },
