@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:01:29-03:00",
+  "atualizado_em": "2026-12-17T17:02:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,16 +52,16 @@
       "status": "online",
       "mapa": "ac_casa",
       "modo": "CTF",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "RVSF",
-          "kills": 21,
+          "kills": 26,
           "deaths": 4,
-          "bandeiras": 4,
+          "bandeiras": 5,
           "ping": 139,
           "role": 2,
           "state": 0
@@ -71,20 +71,9 @@
           "nick": "FTB|CAMILO",
           "time": "CLA",
           "kills": 4,
-          "deaths": 13,
-          "bandeiras": 1,
+          "deaths": 17,
+          "bandeiras": 2,
           "ping": 149,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "Endrmen459",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 4,
-          "bandeiras": 1,
-          "ping": 125,
           "role": 0,
           "state": 0
         }
@@ -92,6 +81,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:02:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "17:02:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "17:02:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 saiu da partida."
+    },
     {
       "hora": "17:01:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
@@ -239,27 +240,15 @@
     {
       "hora": "16:06:33",
       "texto": "[FURIA TATICA BRASIL - [BR]] gav saiu da partida."
-    },
-    {
-      "hora": "16:06:33",
-      "texto": "[FURIA TATICA BRASIL - [BR]] shubmangill saiu da partida."
-    },
-    {
-      "hora": "16:00:36",
-      "texto": "[FURIA TATICA BRASIL - [BR]] gav entrou na partida."
-    },
-    {
-      "hora": "16:00:36",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Reptiloid saiu da partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
       "kills": 7105,
-      "deaths": 4880,
-      "bandeiras": 604,
-      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
+      "deaths": 4884,
+      "bandeiras": 605,
+      "ultimo_visto_ts": "2026-12-17T17:02:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +261,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3867,
+      "kills": 3872,
       "deaths": 1927,
-      "bandeiras": 88,
-      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
+      "bandeiras": 89,
+      "ultimo_visto_ts": "2026-12-17T17:02:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6194,10 +6183,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 1009,
+      "kills": 1014,
       "deaths": 553,
-      "bandeiras": 22,
-      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
+      "bandeiras": 23,
+      "ultimo_visto_ts": "2026-12-17T17:02:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6235,9 +6224,9 @@
     {
       "nick": "FTB|CAMILO",
       "kills": 313,
-      "deaths": 242,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
+      "deaths": 246,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-17T17:02:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7392,19 +7381,14 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|buga": {
-          "kills": 21,
+          "kills": 26,
           "deaths": 4,
-          "bandeiras": 4
+          "bandeiras": 5
         },
         "FTB|CAMILO": {
           "kills": 4,
-          "deaths": 13,
-          "bandeiras": 1
-        },
-        "Endrmen459": {
-          "kills": 0,
-          "deaths": 4,
-          "bandeiras": 1
+          "deaths": 17,
+          "bandeiras": 2
         }
       }
     }
