@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:17:29-03:00",
+  "atualizado_em": "2026-12-17T16:18:52-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,15 +52,15 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 42,
-          "deaths": 22,
+          "kills": 48,
+          "deaths": 26,
           "bandeiras": 0,
           "ping": 135,
           "role": 2,
@@ -70,8 +70,8 @@
           "cn": 1,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 38,
-          "deaths": 25,
+          "kills": 43,
+          "deaths": 31,
           "bandeiras": 0,
           "ping": 149,
           "role": 0,
@@ -81,12 +81,12 @@
           "cn": 2,
           "nick": "enermed",
           "time": "RVSF",
-          "kills": 17,
-          "deaths": 24,
+          "kills": 24,
+          "deaths": 26,
           "bandeiras": 0,
           "ping": 95,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     }
@@ -256,10 +256,10 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 6955,
-      "deaths": 4771,
+      "kills": 6960,
+      "deaths": 4777,
       "bandeiras": 602,
-      "ultimo_visto_ts": "2026-12-17T16:17:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:18:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -272,10 +272,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3630,
-      "deaths": 1802,
+      "kills": 3636,
+      "deaths": 1806,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T16:17:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:18:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2927,6 +2927,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "enermed",
+      "kills": 24,
+      "deaths": 26,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:18:52-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ELCARNICERO",
       "kills": 23,
       "deaths": 79,
@@ -3237,14 +3245,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "enermed",
-      "kills": 17,
-      "deaths": 24,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:17:29-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "KINGnar",
@@ -6178,10 +6178,10 @@
   "ranking_semanal": [
     {
       "nick": "FTB|buga",
-      "kills": 772,
-      "deaths": 428,
+      "kills": 778,
+      "deaths": 432,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T16:17:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:18:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6266,10 +6266,10 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 163,
-      "deaths": 133,
+      "kills": 168,
+      "deaths": 139,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-17T16:17:29-03:00",
+      "ultimo_visto_ts": "2026-12-17T16:18:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6649,6 +6649,14 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "enermed",
+      "kills": 24,
+      "deaths": 26,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T16:18:52-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 20,
       "deaths": 15,
@@ -6679,14 +6687,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:10:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "enermed",
-      "kills": 17,
-      "deaths": 24,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:17:29-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "REUS",
@@ -7352,18 +7352,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
-          "kills": 42,
-          "deaths": 22,
+          "kills": 48,
+          "deaths": 26,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 38,
-          "deaths": 25,
+          "kills": 43,
+          "deaths": 31,
           "bandeiras": 0
         },
         "enermed": {
-          "kills": 17,
-          "deaths": 24,
+          "kills": 24,
+          "deaths": 26,
           "bandeiras": 0
         }
       }
