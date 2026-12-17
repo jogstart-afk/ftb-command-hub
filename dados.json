@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:24:08-03:00",
+  "atualizado_em": "2026-12-17T12:24:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,7 +50,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 157,
+          "ping": 166,
           "role": 0,
           "state": 0
         }
@@ -68,21 +68,10 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 44,
-          "deaths": 31,
-          "bandeiras": 0,
-          "ping": 136,
-          "role": 2,
-          "state": 0
-        },
-        {
           "cn": 2,
           "nick": "zaidy",
           "time": "CLA",
-          "kills": 43,
+          "kills": 46,
           "deaths": 21,
           "bandeiras": 0,
           "ping": 140,
@@ -90,15 +79,26 @@
           "state": 0
         },
         {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "RVSF",
+          "kills": 46,
+          "deaths": 34,
+          "bandeiras": 0,
+          "ping": 136,
+          "role": 2,
+          "state": 0
+        },
+        {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 32,
-          "deaths": 25,
+          "kills": 34,
+          "deaths": 26,
           "bandeiras": 0,
           "ping": 71,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
@@ -284,18 +284,18 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 3244,
-      "deaths": 1578,
+      "kills": 3246,
+      "deaths": 1581,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2077,
-      "deaths": 2437,
+      "kills": 2079,
+      "deaths": 2438,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -844,10 +844,10 @@
     },
     {
       "nick": "zaidy",
-      "kills": 239,
+      "kills": 242,
       "deaths": 188,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5215,7 +5215,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -5974,10 +5974,10 @@
     },
     {
       "nick": "FTB|buga",
-      "kills": 386,
-      "deaths": 204,
+      "kills": 388,
+      "deaths": 207,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5998,10 +5998,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 318,
-      "deaths": 474,
+      "kills": 320,
+      "deaths": 475,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6086,10 +6086,10 @@
     },
     {
       "nick": "zaidy",
-      "kills": 84,
+      "kills": 87,
       "deaths": 43,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6457,7 +6457,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:24:08-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:24:28-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -6721,19 +6721,19 @@
       "status": "online",
       "mapa": "ac_blackwater",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 44,
-          "deaths": 31,
-          "bandeiras": 0
-        },
         "zaidy": {
-          "kills": 43,
+          "kills": 46,
           "deaths": 21,
           "bandeiras": 0
         },
+        "FTB|buga": {
+          "kills": 46,
+          "deaths": 34,
+          "bandeiras": 0
+        },
         "FTB|M4Tr!X": {
-          "kills": 32,
-          "deaths": 25,
+          "kills": 34,
+          "deaths": 26,
           "bandeiras": 0
         }
       }
