@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:04:24-03:00",
+  "atualizado_em": "2026-12-17T01:05:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -59,9 +59,9 @@
           "cn": 3,
           "nick": "ZZ|ShootMup",
           "time": "CLA",
-          "kills": 32,
+          "kills": 40,
           "deaths": 15,
-          "bandeiras": 0,
+          "bandeiras": 1,
           "ping": 39,
           "role": 0,
           "state": 0
@@ -70,10 +70,10 @@
           "cn": 4,
           "nick": "a",
           "time": "RVSF",
-          "kills": 22,
-          "deaths": 12,
+          "kills": 26,
+          "deaths": 14,
           "bandeiras": 4,
-          "ping": 138,
+          "ping": 140,
           "role": 0,
           "state": 0
         },
@@ -82,31 +82,31 @@
           "nick": "Evil",
           "time": "RVSF",
           "kills": 15,
-          "deaths": 14,
+          "deaths": 19,
           "bandeiras": 5,
-          "ping": 148,
+          "ping": 149,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "ShootMe",
           "time": "CLA",
           "kills": 9,
-          "deaths": 20,
+          "deaths": 24,
           "bandeiras": 0,
           "ping": 11,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "Camiloco_loco",
           "time": "RVSF",
           "kills": 5,
-          "deaths": 15,
+          "deaths": 16,
           "bandeiras": 0,
-          "ping": 170,
+          "ping": 171,
           "role": 0,
           "state": 0
         }
@@ -114,6 +114,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:05:26",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "01:04:24",
       "texto": "[FURIA TATICA BRASIL - [BR]] Oppy-D2 saiu da partida."
@@ -269,10 +273,6 @@
     {
       "hora": "00:44:49",
       "texto": "[FURIA TATICA BRASIL - [BR]] Lestat saiu da partida."
-    },
-    {
-      "hora": "00:42:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_lainio."
     }
   ],
   "ranking_historico": [
@@ -639,9 +639,9 @@
     {
       "nick": "Evil",
       "kills": 417,
-      "deaths": 575,
+      "deaths": 580,
       "bandeiras": 58,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1141,6 +1141,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|ShootMup",
+      "kills": 148,
+      "deaths": 66,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Atrimos",
       "kills": 146,
       "deaths": 116,
@@ -1162,14 +1170,6 @@
       "deaths": 345,
       "bandeiras": 14,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ZZ|ShootMup",
-      "kills": 140,
-      "deaths": 66,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1205,6 +1205,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "a",
+      "kills": 132,
+      "deaths": 100,
+      "bandeiras": 15,
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "THIRSTY_KNIFE",
       "kills": 131,
       "deaths": 85,
@@ -1219,14 +1227,6 @@
       "bandeiras": 12,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "a",
-      "kills": 128,
-      "deaths": 98,
-      "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "greenmeteor",
@@ -1663,9 +1663,9 @@
     {
       "nick": "Camiloco_loco",
       "kills": 75,
-      "deaths": 145,
+      "deaths": 146,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2719,9 +2719,9 @@
     {
       "nick": "ShootMe",
       "kills": 27,
-      "deaths": 64,
+      "deaths": 68,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6007,6 +6007,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ZZ|ShootMup",
+      "kills": 84,
+      "deaths": 33,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Zorin_$uks",
       "kills": 82,
       "deaths": 53,
@@ -6039,19 +6047,19 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "ZZ|ShootMup",
-      "kills": 76,
-      "deaths": 33,
-      "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "nick": "Camiloco_loco",
+      "kills": 75,
+      "deaths": 146,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Camiloco_loco",
-      "kills": 75,
-      "deaths": 145,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "nick": "a",
+      "kills": 59,
+      "deaths": 36,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6061,14 +6069,6 @@
       "bandeiras": 5,
       "ultimo_visto_ts": "2026-12-16T00:04:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "a",
-      "kills": 55,
-      "deaths": 34,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Redwood",
@@ -6129,9 +6129,9 @@
     {
       "nick": "Evil",
       "kills": 35,
-      "deaths": 31,
+      "deaths": 36,
       "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6161,9 +6161,9 @@
     {
       "nick": "ShootMe",
       "kills": 27,
-      "deaths": 64,
+      "deaths": 68,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T01:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T01:05:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6566,28 +6566,28 @@
       "mapa": "ac_gothic",
       "jogadores": {
         "ZZ|ShootMup": {
-          "kills": 32,
+          "kills": 40,
           "deaths": 15,
-          "bandeiras": 0
+          "bandeiras": 1
         },
         "a": {
-          "kills": 22,
-          "deaths": 12,
+          "kills": 26,
+          "deaths": 14,
           "bandeiras": 4
         },
         "Evil": {
           "kills": 15,
-          "deaths": 14,
+          "deaths": 19,
           "bandeiras": 5
         },
         "ShootMe": {
           "kills": 9,
-          "deaths": 20,
+          "deaths": 24,
           "bandeiras": 0
         },
         "Camiloco_loco": {
           "kills": 5,
-          "deaths": 15,
+          "deaths": 16,
           "bandeiras": 0
         }
       }
