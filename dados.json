@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:39:25-03:00",
+  "atualizado_em": "2026-12-17T13:40:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,8 +50,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_mines",
-      "modo": "Hunt the Flag",
+      "mapa": "ac_douze",
+      "modo": "DM",
       "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
@@ -59,10 +59,10 @@
           "cn": 5,
           "nick": "openGL",
           "time": "CLA",
-          "kills": 3,
+          "kills": 5,
           "deaths": 2,
           "bandeiras": 0,
-          "ping": 126,
+          "ping": 130,
           "role": 0,
           "state": 0
         },
@@ -70,10 +70,10 @@
           "cn": 1,
           "nick": "DYD|Mali",
           "time": "RVSF",
-          "kills": 2,
+          "kills": 1,
           "deaths": 1,
           "bandeiras": 0,
-          "ping": 137,
+          "ping": 135,
           "role": 0,
           "state": 0
         },
@@ -82,27 +82,31 @@
           "nick": "TheGibber",
           "time": "CLA",
           "kills": 1,
-          "deaths": 0,
-          "bandeiras": 7,
-          "ping": 111,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 110,
           "role": 0,
           "state": 0
         },
         {
           "cn": 0,
           "nick": "FTB|buga",
-          "time": "RVSF",
+          "time": "SPECTATOR",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
-          "state": 0
+          "state": 5
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "13:40:28",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_douze."
+    },
     {
       "hora": "13:39:25",
       "texto": "[FURIA TATICA BRASIL - [BR]] TheGibber pontuou +4 bandeira(s)!"
@@ -258,10 +262,6 @@
     {
       "hora": "12:46:02",
       "texto": "[FURIA TATICA BRASIL - [BR]] chalie saiu da partida."
-    },
-    {
-      "hora": "12:45:06",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Sloba_----- pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -284,9 +284,9 @@
     {
       "nick": "FTB|buga",
       "kills": 3524,
-      "deaths": 1758,
+      "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1562,6 +1562,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "openGL",
+      "kills": 83,
+      "deaths": 50,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Dany_Russo",
       "kills": 82,
       "deaths": 64,
@@ -1607,14 +1615,6 @@
       "deaths": 65,
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "openGL",
-      "kills": 81,
-      "deaths": 50,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1916,9 +1916,9 @@
     {
       "nick": "TheGibber",
       "kills": 60,
-      "deaths": 61,
+      "deaths": 62,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4598,7 +4598,7 @@
       "kills": 2,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6054,9 +6054,9 @@
     {
       "nick": "FTB|buga",
       "kills": 666,
-      "deaths": 384,
+      "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6316,19 +6316,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "openGL",
+      "kills": 51,
+      "deaths": 29,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Evil",
       "kills": 49,
       "deaths": 58,
       "bandeiras": 10,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "openGL",
-      "kills": 49,
-      "deaths": 29,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6350,9 +6350,9 @@
     {
       "nick": "TheGibber",
       "kills": 40,
-      "deaths": 48,
+      "deaths": 49,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6624,7 +6624,7 @@
       "kills": 2,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T13:39:25-03:00",
+      "ultimo_visto_ts": "2026-12-17T13:40:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6992,26 +6992,26 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_mines",
+      "mapa": "ac_douze",
       "jogadores": {
         "openGL": {
-          "kills": 3,
+          "kills": 5,
           "deaths": 2,
           "bandeiras": 0
         },
         "DYD|Mali": {
-          "kills": 2,
+          "kills": 1,
           "deaths": 1,
           "bandeiras": 0
         },
         "TheGibber": {
           "kills": 1,
-          "deaths": 0,
-          "bandeiras": 7
+          "deaths": 1,
+          "bandeiras": 0
         },
         "FTB|buga": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
