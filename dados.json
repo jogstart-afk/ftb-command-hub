@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:23:33-03:00",
+  "atualizado_em": "2026-12-17T17:24:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,48 +50,45 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "jogadores_online": 4,
+      "mapa": "ac_power",
+      "modo": "CTF",
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "RVSF",
-          "kills": 46,
-          "deaths": 22,
-          "bandeiras": 0,
-          "ping": 141,
-          "role": 2,
-          "state": 1
-        },
-        {
           "cn": 1,
           "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 36,
-          "deaths": 42,
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 149,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 2,
-          "nick": "Vanilla",
+          "cn": 0,
+          "nick": "FTB|buga",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 21,
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 107,
-          "role": 0,
+          "ping": 141,
+          "role": 2,
           "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "17:24:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_power."
+    },
+    {
+      "hora": "17:24:31",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Vanilla saiu da partida."
+    },
     {
       "hora": "17:19:49",
       "texto": "[FURIA TATICA BRASIL - [BR]] Vanilla entrou na partida."
@@ -243,14 +240,6 @@
     {
       "hora": "16:44:53",
       "texto": "[FURIA TATICA BRASIL - [BR]] unarme saiu da partida."
-    },
-    {
-      "hora": "16:37:27",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 saiu da partida."
-    },
-    {
-      "hora": "16:30:31",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ultra_twintowers_1.2."
     }
   ],
   "ranking_historico": [
@@ -259,7 +248,7 @@
       "kills": 7152,
       "deaths": 4948,
       "bandeiras": 610,
-      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:24:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -275,7 +264,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:24:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6205,7 +6194,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:24:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6237,7 +6226,7 @@
       "kills": 360,
       "deaths": 310,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:24:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7405,21 +7394,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_power",
       "jogadores": {
-        "FTB|buga": {
-          "kills": 46,
-          "deaths": 22,
-          "bandeiras": 0
-        },
         "FTB|CAMILO": {
-          "kills": 36,
-          "deaths": 42,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
-        "Vanilla": {
-          "kills": 4,
-          "deaths": 21,
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
