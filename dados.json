@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:43:26-03:00",
+  "atualizado_em": "2026-12-17T01:44:26-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -37,7 +37,7 @@
           "time": "CLA",
           "kills": 1,
           "deaths": 0,
-          "bandeiras": 12,
+          "bandeiras": 16,
           "ping": 62,
           "role": 0,
           "state": 0
@@ -70,6 +70,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:44:26",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroadprincss pontuou +4 bandeira(s)!"
+    },
     {
       "hora": "01:43:26",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] silkroadprincss pontuou +4 bandeira(s)!"
@@ -225,10 +229,6 @@
     {
       "hora": "00:59:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Evil entrou na partida."
-    },
-    {
-      "hora": "00:58:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_gothic."
     }
   ],
   "ranking_historico": [
@@ -5137,6 +5137,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "silkroadprincss",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 13,
+      "ultimo_visto_ts": "2026-12-17T01:44:26-03:00",
+      "ultimo_visto_srv": "[USA] #2"
+    },
+    {
       "nick": "abilio",
       "kills": 0,
       "deaths": 0,
@@ -5159,14 +5167,6 @@
       "bandeiras": 10,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "silkroadprincss",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-17T01:43:26-03:00",
-      "ultimo_visto_srv": "[USA] #2"
     },
     {
       "nick": "GyroxJxz",
@@ -6342,8 +6342,8 @@
       "nick": "silkroadprincss",
       "kills": 0,
       "deaths": 0,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-17T01:43:26-03:00",
+      "bandeiras": 13,
+      "ultimo_visto_ts": "2026-12-17T01:44:26-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
     {
@@ -6558,7 +6558,7 @@
         "silkroadprincss": {
           "kills": 1,
           "deaths": 0,
-          "bandeiras": 12
+          "bandeiras": 16
         }
       }
     },
