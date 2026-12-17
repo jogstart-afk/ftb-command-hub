@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T12:12:28-03:00",
+  "atualizado_em": "2026-12-17T12:13:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -40,30 +40,30 @@
       "status": "online",
       "mapa": "ac_arid",
       "modo": "Survivor",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "wassim",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 1756,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "MALEK",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 423,
+          "ping": 374,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "wassim",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 230,
-          "role": 0,
-          "state": 5
+          "state": 1
         }
       ]
     },
@@ -83,7 +83,7 @@
           "nick": "FTB|buga",
           "time": "RVSF",
           "kills": 63,
-          "deaths": 20,
+          "deaths": 23,
           "bandeiras": 0,
           "ping": 137,
           "role": 2,
@@ -93,23 +93,23 @@
           "cn": 2,
           "nick": "zaidy",
           "time": "CLA",
-          "kills": 36,
+          "kills": 43,
           "deaths": 22,
           "bandeiras": 0,
           "ping": 139,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
           "kills": 18,
-          "deaths": 39,
+          "deaths": 40,
           "bandeiras": 0,
           "ping": 70,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
@@ -296,17 +296,17 @@
     {
       "nick": "FTB|buga",
       "kills": 3200,
-      "deaths": 1544,
+      "deaths": 1547,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2045,
-      "deaths": 2411,
+      "deaths": 2412,
       "bandeiras": 128,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -966,6 +966,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "zaidy",
+      "kills": 196,
+      "deaths": 167,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Zenyatta",
       "kills": 195,
       "deaths": 168,
@@ -1012,14 +1020,6 @@
       "bandeiras": 13,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "zaidy",
-      "kills": 189,
-      "deaths": 167,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ForzaHorizon",
@@ -4638,6 +4638,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "wassim",
+      "kills": 2,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "Xim_norris",
       "kills": 2,
       "deaths": 3,
@@ -5216,9 +5224,9 @@
     {
       "nick": "MALEK",
       "kills": 0,
-      "deaths": 0,
+      "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -5846,14 +5854,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "wassim",
-      "kills": 0,
-      "deaths": 3,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
-      "ultimo_visto_srv": "[UK]"
-    },
-    {
       "nick": "ashley",
       "kills": 0,
       "deaths": 4,
@@ -5986,9 +5986,9 @@
     {
       "nick": "FTB|buga",
       "kills": 342,
-      "deaths": 170,
+      "deaths": 173,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6002,9 +6002,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 286,
-      "deaths": 448,
+      "deaths": 449,
       "bandeiras": 15,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6160,6 +6160,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "zaidy",
+      "kills": 41,
+      "deaths": 22,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NoobsHunter",
       "kills": 40,
       "deaths": 101,
@@ -6205,14 +6213,6 @@
       "deaths": 27,
       "bandeiras": 5,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "zaidy",
-      "kills": 34,
-      "deaths": 22,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6392,6 +6392,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "wassim",
+      "kills": 2,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
+      "ultimo_visto_srv": "[UK]"
+    },
+    {
       "nick": "SAULOTORRES",
       "kills": 2,
       "deaths": 4,
@@ -6450,9 +6458,9 @@
     {
       "nick": "MALEK",
       "kills": 0,
-      "deaths": 0,
+      "deaths": 1,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T12:13:03-03:00",
       "ultimo_visto_srv": "[UK]"
     },
     {
@@ -6648,14 +6656,6 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
-      "nick": "wassim",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T12:12:28-03:00",
-      "ultimo_visto_srv": "[UK]"
-    },
-    {
       "nick": "anderPENE",
       "kills": 0,
       "deaths": 2,
@@ -6703,14 +6703,14 @@
       "status": "online",
       "mapa": "ac_arid",
       "jogadores": {
-        "MALEK": {
-          "kills": 0,
+        "wassim": {
+          "kills": 2,
           "deaths": 0,
           "bandeiras": 0
         },
-        "wassim": {
+        "MALEK": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
@@ -6723,17 +6723,17 @@
       "jogadores": {
         "FTB|buga": {
           "kills": 63,
-          "deaths": 20,
+          "deaths": 23,
           "bandeiras": 0
         },
         "zaidy": {
-          "kills": 36,
+          "kills": 43,
           "deaths": 22,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 18,
-          "deaths": 39,
+          "deaths": 40,
           "bandeiras": 0
         }
       }
