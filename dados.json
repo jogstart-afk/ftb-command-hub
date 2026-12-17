@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:32:28-03:00",
+  "atualizado_em": "2026-12-17T17:33:06-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,6 +56,17 @@
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 3,
+          "nick": "TK",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 290,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 0,
           "nick": "FTB|buga",
           "time": "SPECTATOR",
@@ -71,22 +82,11 @@
           "nick": "BRASIL[BR]",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 177,
+          "ping": 176,
           "role": 0,
           "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "TK",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 340,
-          "role": 0,
-          "state": 0
         }
       ]
     }
@@ -275,7 +275,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:32:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:33:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -5191,6 +5191,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TK",
+      "kills": 1,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:33:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "voonsapeka",
       "kills": 1,
       "deaths": 3,
@@ -5775,14 +5783,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "BRASIL[BR]",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:32:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "c++",
       "kills": 0,
       "deaths": 1,
@@ -5943,14 +5943,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "TK",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:32:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "wemmbu",
       "kills": 0,
       "deaths": 1,
@@ -6005,6 +5997,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "BRASIL[BR]",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:33:06-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "man",
@@ -6221,7 +6221,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:32:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:33:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7041,6 +7041,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TK",
+      "kills": 1,
+      "deaths": 3,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:33:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "silkroadprincss",
       "kills": 0,
       "deaths": 0,
@@ -7345,14 +7353,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "BRASIL[BR]",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:32:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "c++",
       "kills": 0,
       "deaths": 1,
@@ -7377,19 +7377,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "TK",
-      "kills": 0,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:32:28-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "anderPENE",
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T00:21:25-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "BRASIL[BR]",
+      "kills": 0,
+      "deaths": 2,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T17:33:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7439,6 +7439,11 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
+        "TK": {
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
         "FTB|buga": {
           "kills": 0,
           "deaths": 0,
@@ -7446,12 +7451,7 @@
         },
         "BRASIL[BR]": {
           "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0
-        },
-        "TK": {
-          "kills": 0,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
