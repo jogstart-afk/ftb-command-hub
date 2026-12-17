@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:42:02-03:00",
+  "atualizado_em": "2026-12-17T17:42:47-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -56,13 +56,24 @@
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 2,
-          "nick": "BRASIL[BR]",
-          "time": "RVSF",
+          "cn": 1,
+          "nick": "RoberPops",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 1,
+          "ping": 102,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 4,
+          "nick": "kiwipollaCL",
+          "time": "CLA",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 171,
+          "bandeiras": 2,
+          "ping": 153,
           "role": 0,
           "state": 0
         },
@@ -78,24 +89,13 @@
           "state": 1
         },
         {
-          "cn": 4,
-          "nick": "kiwipollaCL",
-          "time": "CLA",
+          "cn": 2,
+          "nick": "BRASIL[BR]",
+          "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 2,
           "bandeiras": 0,
-          "ping": 129,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "RoberPops",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 90,
+          "ping": 175,
           "role": 0,
           "state": 0
         }
@@ -103,6 +103,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "17:42:47",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RoberPops pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "17:42:47",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kiwipollaCL pontuou +2 bandeira(s)!"
+    },
     {
       "hora": "17:42:02",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_rampart."
@@ -254,14 +262,6 @@
     {
       "hora": "16:59:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] Endrmen459 entrou na partida."
-    },
-    {
-      "hora": "16:58:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "16:58:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Eyas entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -286,7 +286,7 @@
       "kills": 3943,
       "deaths": 1958,
       "bandeiras": 96,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3290,6 +3290,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "kiwipollaCL",
+      "kills": 16,
+      "deaths": 8,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Disarmed",
       "kills": 16,
       "deaths": 14,
@@ -3304,14 +3312,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "kiwipollaCL",
-      "kills": 16,
-      "deaths": 8,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "THE_LICH",
@@ -4516,9 +4516,9 @@
     {
       "nick": "BRASIL[BR]",
       "kills": 4,
-      "deaths": 15,
+      "deaths": 17,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4584,6 +4584,14 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "RoberPops",
+      "kills": 3,
+      "deaths": 3,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Cebeeus",
@@ -4752,14 +4760,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "RoberPops",
-      "kills": 2,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ShoutMe",
@@ -6248,7 +6248,7 @@
       "kills": 1085,
       "deaths": 584,
       "bandeiras": 30,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6783,8 +6783,8 @@
       "nick": "kiwipollaCL",
       "kills": 16,
       "deaths": 8,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6990,9 +6990,17 @@
     {
       "nick": "BRASIL[BR]",
       "kills": 4,
-      "deaths": 15,
+      "deaths": 17,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "RoberPops",
+      "kills": 3,
+      "deaths": 3,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T17:42:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7033,14 +7041,6 @@
       "deaths": 16,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T17:23:33-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "RoberPops",
-      "kills": 2,
-      "deaths": 2,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T17:42:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7482,24 +7482,24 @@
       "status": "online",
       "mapa": "ac_rampart",
       "jogadores": {
-        "BRASIL[BR]": {
+        "RoberPops": {
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 1
+        },
+        "kiwipollaCL": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 2
         },
         "FTB|buga": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "kiwipollaCL": {
+        "BRASIL[BR]": {
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "RoberPops": {
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
