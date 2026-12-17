@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:32:28-03:00",
+  "atualizado_em": "2026-12-17T14:33:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -50,59 +50,42 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_industrial",
-      "modo": "CTF",
-      "jogadores_online": 4,
+      "mapa": "ac_outpost",
+      "modo": "Team Keep the Flag",
+      "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 2,
-          "nick": "Enemy",
-          "time": "RVSF",
-          "kills": 9,
-          "deaths": 5,
-          "bandeiras": 3,
-          "ping": 129,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "yokiu",
-          "time": "CLA",
-          "kills": 5,
-          "deaths": 4,
-          "bandeiras": 3,
-          "ping": 251,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 0,
-          "nick": "FTB|buga",
-          "time": "SPECTATOR",
+          "nick": "yokiu",
+          "time": "RVSF",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 131,
-          "role": 2,
-          "state": 1
-        },
-        {
-          "cn": 1,
-          "nick": "DIDI",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 139,
+          "ping": 210,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:33:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_outpost."
+    },
+    {
+      "hora": "14:33:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Enemy saiu da partida."
+    },
+    {
+      "hora": "14:33:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
+    {
+      "hora": "14:33:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DIDI saiu da partida."
+    },
     {
       "hora": "14:32:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Enemy pontuou +2 bandeira(s)!"
@@ -245,22 +228,6 @@
     },
     {
       "hora": "14:17:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "14:17:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] mohammad entrou na partida."
-    },
-    {
-      "hora": "14:16:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "14:14:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "14:13:28",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mel pontuou +1 bandeira(s)!"
     }
   ],
@@ -3102,7 +3069,7 @@
       "kills": 19,
       "deaths": 14,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:33:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6576,7 +6543,7 @@
       "kills": 19,
       "deaths": 14,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:33:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7192,26 +7159,11 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_industrial",
+      "mapa": "ac_outpost",
       "jogadores": {
-        "Enemy": {
-          "kills": 9,
-          "deaths": 5,
-          "bandeiras": 3
-        },
         "yokiu": {
-          "kills": 5,
-          "deaths": 4,
-          "bandeiras": 3
-        },
-        "FTB|buga": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        "DIDI": {
-          "kills": 0,
-          "deaths": 5,
           "bandeiras": 0
         }
       }
