@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T14:04:24-03:00",
+  "atualizado_em": "2026-12-17T14:05:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,7 +52,7 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 1,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -65,11 +65,26 @@
           "ping": 130,
           "role": 2,
           "state": 5
+        },
+        {
+          "cn": 1,
+          "nick": "matageys",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 185,
+          "role": 0,
+          "state": 0
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "14:05:24",
+      "texto": "[FURIA TATICA BRASIL - [BR]] matageys entrou na partida."
+    },
     {
       "hora": "13:55:24",
       "texto": "[FURIA TATICA BRASIL - [BR]] yveltal saiu da partida."
@@ -225,10 +240,6 @@
     {
       "hora": "13:25:29",
       "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 saiu da partida."
-    },
-    {
-      "hora": "13:25:29",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|CR7 saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -253,7 +264,7 @@
       "kills": 3526,
       "deaths": 1759,
       "bandeiras": 84,
-      "ultimo_visto_ts": "2026-12-17T14:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:05:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1637,8 +1648,8 @@
       "kills": 76,
       "deaths": 143,
       "bandeiras": 13,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-17T14:05:24-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Sneeze",
@@ -6031,7 +6042,7 @@
       "kills": 668,
       "deaths": 385,
       "bandeiras": 18,
-      "ultimo_visto_ts": "2026-12-17T14:04:24-03:00",
+      "ultimo_visto_ts": "2026-12-17T14:05:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6827,6 +6838,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "matageys",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T14:05:24-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "niganiga",
       "kills": 0,
       "deaths": 0,
@@ -6986,6 +7005,11 @@
       "mapa": "ac_douze",
       "jogadores": {
         "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "matageys": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
