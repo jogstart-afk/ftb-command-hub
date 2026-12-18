@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T23:25:43-03:00",
+  "atualizado_em": "2026-12-17T23:26:44-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,13 +16,24 @@
       "status": "online",
       "mapa": "ac_aqueous",
       "modo": "TDM",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 2,
+          "nick": "erikkk",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 173,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 1,
           "nick": "FTB|M4Tr!X",
-          "time": "CLA",
+          "time": "RVSF",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
@@ -39,7 +50,7 @@
           "bandeiras": 0,
           "ping": 94,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -81,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:26:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] erikkk entrou na partida."
+    },
     {
       "hora": "23:25:43",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_aqueous."
@@ -236,10 +251,6 @@
     {
       "hora": "22:44:43",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:44:43",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BlackCatBones pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -272,7 +283,7 @@
       "kills": 2485,
       "deaths": 2850,
       "bandeiras": 147,
-      "ultimo_visto_ts": "2026-12-17T23:25:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:26:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -296,7 +307,7 @@
       "kills": 1499,
       "deaths": 899,
       "bandeiras": 272,
-      "ultimo_visto_ts": "2026-12-17T23:25:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:26:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -3616,8 +3627,8 @@
       "kills": 12,
       "deaths": 54,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T21:20:44-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T23:26:44-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "EnforcexH",
@@ -6410,7 +6421,7 @@
       "kills": 966,
       "deaths": 618,
       "bandeiras": 167,
-      "ultimo_visto_ts": "2026-12-17T23:25:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:26:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6426,7 +6437,7 @@
       "kills": 726,
       "deaths": 887,
       "bandeiras": 34,
-      "ultimo_visto_ts": "2026-12-17T23:25:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:26:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7226,8 +7237,8 @@
       "kills": 12,
       "deaths": 54,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T21:20:44-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T23:26:44-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Anon",
@@ -7983,6 +7994,11 @@
       "status": "online",
       "mapa": "ac_aqueous",
       "jogadores": {
+        "erikkk": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 0,
