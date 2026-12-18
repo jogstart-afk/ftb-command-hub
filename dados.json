@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:00:41-03:00",
+  "atualizado_em": "2026-12-18T04:01:40-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,42 +14,42 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_gothic",
-      "modo": "Team Keep the Flag",
-      "minutos_restantes": 1,
+      "mapa": "ac_desert",
+      "modo": "One Shot, One Kill",
+      "minutos_restantes": 15,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 80,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 2,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 39,
-          "deaths": 17,
-          "bandeiras": 9,
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
           "ping": 93,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "Rasputin",
           "time": "CLA",
-          "kills": 21,
-          "deaths": 25,
-          "bandeiras": 1,
-          "ping": 119,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "RVSF",
-          "kills": 15,
-          "deaths": 29,
-          "bandeiras": 2,
-          "ping": 80,
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 124,
           "role": 0,
           "state": 0
         }
@@ -96,6 +96,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "04:01:40",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert."
+    },
     {
       "hora": "04:00:41",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
@@ -251,10 +255,6 @@
     {
       "hora": "02:26:24",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Killerfrog pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "02:25:18",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -290,8 +290,8 @@
       "kills": 2564,
       "deaths": 2968,
       "bandeiras": 151,
-      "segundos": 968,
-      "ultimo_visto_ts": "2026-12-18T04:00:41-03:00",
+      "segundos": 1027,
+      "ultimo_visto_ts": "2026-12-18T04:01:40-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -308,8 +308,8 @@
       "kills": 1790,
       "deaths": 1054,
       "bandeiras": 293,
-      "segundos": 968,
-      "ultimo_visto_ts": "2026-12-18T04:00:41-03:00",
+      "segundos": 1027,
+      "ultimo_visto_ts": "2026-12-18T04:01:40-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1739,8 +1739,8 @@
       "kills": 88,
       "deaths": 133,
       "bandeiras": 1,
-      "segundos": 795,
-      "ultimo_visto_ts": "2026-12-18T04:00:41-03:00",
+      "segundos": 854,
+      "ultimo_visto_ts": "2026-12-18T04:01:40-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7294,8 +7294,8 @@
       "kills": 1257,
       "deaths": 773,
       "bandeiras": 188,
-      "segundos": 968,
-      "ultimo_visto_ts": "2026-12-18T04:00:41-03:00",
+      "segundos": 1027,
+      "ultimo_visto_ts": "2026-12-18T04:01:40-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7312,8 +7312,8 @@
       "kills": 805,
       "deaths": 1005,
       "bandeiras": 38,
-      "segundos": 968,
-      "ultimo_visto_ts": "2026-12-18T04:00:41-03:00",
+      "segundos": 1027,
+      "ultimo_visto_ts": "2026-12-18T04:01:40-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7618,8 +7618,8 @@
       "kills": 88,
       "deaths": 133,
       "bandeiras": 1,
-      "segundos": 795,
-      "ultimo_visto_ts": "2026-12-18T04:00:41-03:00",
+      "segundos": 854,
+      "ultimo_visto_ts": "2026-12-18T04:01:40-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9214,22 +9214,22 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_gothic",
+      "mapa": "ac_desert",
       "jogadores": {
+        "FTB|M4Tr!X": {
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0
+        },
         "TrueHeart": {
-          "kills": 39,
-          "deaths": 17,
-          "bandeiras": 9
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
         },
         "Rasputin": {
-          "kills": 21,
-          "deaths": 25,
-          "bandeiras": 1
-        },
-        "FTB|M4Tr!X": {
-          "kills": 15,
-          "deaths": 29,
-          "bandeiras": 2
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0
         }
       }
     },
