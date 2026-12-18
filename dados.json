@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:50:25-03:00",
+  "atualizado_em": "2026-12-18T03:51:28-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,21 +13,68 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
-      "mapa": "-",
-      "modo": "-",
-      "jogadores_online": 0,
+      "status": "online",
+      "mapa": "ac_gothic",
+      "modo": "Team Keep the Flag",
+      "minutos_restantes": 10,
+      "jogadores_online": 4,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 2,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 4,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 89,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 80,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "offensiveacount",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 273,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "Rasputin",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 127,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -60,6 +107,30 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:51:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
+    },
+    {
+      "hora": "03:51:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
+    {
+      "hora": "03:51:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "03:51:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] offensiveacount entrou na partida."
+    },
+    {
+      "hora": "03:51:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin entrou na partida."
+    },
+    {
+      "hora": "03:51:28",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
+    },
     {
       "hora": "03:50:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
@@ -195,30 +266,6 @@
     {
       "hora": "02:07:16",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba entrou na partida."
-    },
-    {
-      "hora": "02:06:03",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] MSPaintGD saiu da partida."
-    },
-    {
-      "hora": "02:05:19",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] MSPaintGD entrou na partida."
-    },
-    {
-      "hora": "02:05:19",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|Bloodsport saiu da partida."
-    },
-    {
-      "hora": "02:03:59",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz saiu da partida."
-    },
-    {
-      "hora": "02:01:57",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|Bloodsport entrou na partida."
-    },
-    {
-      "hora": "02:00:57",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
     }
   ],
   "ranking_historico": [
@@ -255,7 +302,7 @@
       "deaths": 2940,
       "bandeiras": 149,
       "segundos": 415,
-      "ultimo_visto_ts": "2026-12-18T03:49:27-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -273,7 +320,7 @@
       "deaths": 1037,
       "bandeiras": 284,
       "segundos": 415,
-      "ultimo_visto_ts": "2026-12-18T03:49:27-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2037,7 +2084,7 @@
       "deaths": 109,
       "bandeiras": 0,
       "segundos": 242,
-      "ultimo_visto_ts": "2026-12-18T03:49:27-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6568,6 +6615,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "offensiveacount",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Playing_on_PS3",
       "kills": 0,
       "deaths": 0,
@@ -7250,7 +7306,7 @@
       "deaths": 756,
       "bandeiras": 179,
       "segundos": 415,
-      "ultimo_visto_ts": "2026-12-18T03:49:27-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7268,7 +7324,7 @@
       "deaths": 977,
       "bandeiras": 36,
       "segundos": 415,
-      "ultimo_visto_ts": "2026-12-18T03:49:27-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7664,7 +7720,7 @@
       "deaths": 109,
       "bandeiras": 0,
       "segundos": 242,
-      "ultimo_visto_ts": "2026-12-18T03:49:27-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8955,6 +9011,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "offensiveacount",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-18T03:51:28-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Playing_on_PS3",
       "kills": 0,
       "deaths": 0,
@@ -9159,14 +9224,35 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
-      "mapa": "-",
-      "jogadores": {}
+      "status": "online",
+      "mapa": "ac_gothic",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 4,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "offensiveacount": {
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "Rasputin": {
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
