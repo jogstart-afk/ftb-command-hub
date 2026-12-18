@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T12:03:33-03:00",
+  "atualizado_em": "2026-12-18T12:04:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,10 +26,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -62,6 +61,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:04:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
     {
       "hora": "11:03:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
@@ -217,10 +220,6 @@
     {
       "hora": "03:59:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:58:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -9231,7 +9230,7 @@
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
