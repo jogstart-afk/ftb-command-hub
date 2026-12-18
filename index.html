@@ -330,8 +330,8 @@ let musicaPausadaPeloUsuario = false;
 const estadoOrdenacao = {
   ftb: { campo: "kills", dir: "desc" },
   geral: { campo: "kills", dir: "desc" },
-  semFtb: { campo: "kills", dir: "desc" },
-  semGeral: { campo: "kills", dir: "desc" },
+  semFtb: { campo: "pontos", dir: "desc" },
+  semGeral: { campo: "pontos", dir: "desc" },
 };
 const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
 const RENOMEAR_RANKING = {
@@ -464,6 +464,7 @@ function eventoDoServidor(ev, reg, tit) {
 
 function valorMetricas(j, campo) {
   const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+  if (campo === "pontos") return k + (f * 2) - d;
   if (campo === "deaths") return d;
   if (campo === "kd") return d > 0 ? k / d : k;
   if (campo === "bandeiras") return f;
@@ -475,7 +476,8 @@ function ordenarListaRanking(lista, campo, dir) {
   return [...lista].sort((a, b) => {
     const va = valorMetricas(a, campo), vb = valorMetricas(b, campo);
     if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
-    return (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
+    const pa = valorMetricas(a, "pontos"), pb = valorMetricas(b, "pontos");
+    return (pb - pa) || (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
   });
 }
 
@@ -492,12 +494,22 @@ function renderizarBotoesSort(tipo, containerId) {
   const el = document.getElementById(containerId);
   if (!el) return;
   const atual = estadoOrdenacao[tipo];
-  const opcoes = [
-    { campo: "kills", rotulo: "Kills" },
-    { campo: "deaths", rotulo: "Deaths" },
-    { campo: "kd", rotulo: "K/D" },
-    { campo: "bandeiras", rotulo: "Flags" },
-  ];
+  const isSemanal = tipo === "semFtb" || tipo === "semGeral";
+  const opcoes = isSemanal
+    ? [
+        { campo: "pontos", rotulo: "Pts" },
+        { campo: "kills", rotulo: "Kills" },
+        { campo: "deaths", rotulo: "Deaths" },
+        { campo: "kd", rotulo: "K/D" },
+        { campo: "bandeiras", rotulo: "Flags" },
+      ]
+    : [
+        { campo: "kills", rotulo: "Kills" },
+        { campo: "deaths", rotulo: "Deaths" },
+        { campo: "kd", rotulo: "K/D" },
+        { campo: "bandeiras", rotulo: "Flags" },
+        { campo: "pontos", rotulo: "Pts" },
+      ];
   el.innerHTML = opcoes.map(op => {
     const ativo = atual.campo === op.campo;
     const seta = ativo ? (atual.dir === "desc" ? " ▼" : " ▲") : "";
@@ -531,6 +543,7 @@ function medalhaPosicao(pos) {
 function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, destacarPodio = false) {
   if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
   const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
+  const isSemanal = tipoSort === "semFtb" || tipoSort === "semGeral";
   const thSort = (campo, label) => {
     if (!sort) return `<th>${label}</th>`;
     const ativo = sort.campo === campo;
@@ -538,18 +551,27 @@ function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, d
     return `<th class="sortable ${ativo ? "active-sort" : ""}" onclick="alternarOrdenacao('${tipoSort}', '${campo}')" title="Ordenar por ${label}">${label}${seta}</th>`;
   };
 
-  return `<table><thead><tr><th>#</th><th>Jogador</th>${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}</tr></thead><tbody>` +
+  const headCols = isSemanal
+    ? `${thSort("pontos","Pts")}${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}`
+    : `${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}${thSort("pontos","Pts")}`;
+
+  return `<table><thead><tr><th>#</th><th>Jogador</th>${headCols}</tr></thead><tbody>` +
     lista.map((j, i) => {
       const pos = j._pos ?? (i + 1);
       const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
       const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+      const pts = k + (f * 2) - d;
       const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+      const ptsHtml = `<td style="color:${pts >= 0 ? "var(--gold)" : "var(--red)"};font-weight:800;">${pts}</td>`;
       let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
       if (mostrarUltimoVisto) {
         const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
         jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
       }
-      return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+      const bodyCols = isSemanal
+        ? `${ptsHtml}<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>`
+        : `<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>${ptsHtml}`;
+      return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td>${bodyCols}</tr>`;
     }).join("") + `</tbody></table>`;
 }
 
@@ -613,9 +635,10 @@ function construirPlacaPalco(jogador, pos) {
     return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick">${esc(txt)}</div><div class="holo-stats">—</div></div>`;
   }
   const nick = aplicarRenomeioNick(jogador.nick);
-  const k = Number(jogador.kills || 0), d = Number(jogador.deaths || 0);
+  const k = Number(jogador.kills || 0), d = Number(jogador.deaths || 0), f = Number(jogador.bandeiras || 0);
+  const pts = k + (f * 2) - d;
   const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-  return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick" title="${esc(nick)}">${esc(nick)}</div><div class="holo-stats">${k} KILLS · ${kd} K/D</div></div>`;
+  return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick" title="${esc(nick)}">${esc(nick)}</div><div class="holo-stats">${pts} PTS · ${kd} K/D</div></div>`;
 }
 
 function renderizarVencedoresSemanais() {
@@ -639,7 +662,7 @@ function renderizarVencedoresSemanais() {
     p2 = podio.find(x => x.posicao === 2) || null;
     p3 = podio.find(x => x.posicao === 3) || null;
   } else {
-    const top3 = ordenarListaRanking(listaSemanalGeral, "kills", "desc").slice(0, 3);
+    const top3 = ordenarListaRanking(listaSemanalGeral, "pontos", "desc").slice(0, 3);
     const periodoAtual = (dadosSemanaAtual && (dadosSemanaAtual.periodo_curto || dadosSemanaAtual.periodo)) || "Semana Inaugural";
     tituloPalco = `🏆 PRIMEIRA SEMANA EM DISPUTA — ${periodoAtual}`;
     badgePalco = `<span class="badge online">AO VIVO</span>`;
