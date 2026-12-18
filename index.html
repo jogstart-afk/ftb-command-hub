@@ -499,7 +499,7 @@ function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, d
     ? `${thSort("pontos","Pts")}${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}`
     : `${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}${thSort("pontos","Pts")}`;
 
-  return `<table><thead><tr><th>#</th><th>Jogador</th>${headCols}</tr></thead><tbody>` +
+  return `<table><thead><tr><th>#</th><th>Jogador</th>${headCols}<th>Tempo</th></tr></thead><tbody>` +
     lista.map((j, i) => {
       const pos = j._pos ?? (i + 1);
       const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
@@ -515,7 +515,7 @@ function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, d
       const bodyCols = isSemanal
         ? `${ptsHtml}<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>`
         : `<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>${ptsHtml}`;
-      return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td>${bodyCols}</tr>`;
+      return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td>${bodyCols}<td>${formatarTempo(j.segundos)}</td></tr>`;
     }).join("") + `</tbody></table>`;
 }
 
@@ -721,16 +721,24 @@ function atualizarCronometroSemanal() {
   const b = document.getElementById("cronometro-podio-fixo"); if (b) b.textContent = texto;
 }
 
+function formatarTempo(seg) {
+  seg = Number(seg || 0);
+  if (seg < 60) return "-";
+  const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60);
+  return h > 0 ? `${h}h ${String(m).padStart(2, "0")}min` : `${m}min`;
+}
+
 function agregarListaJogadores(listaBruta) {
   const mapa = {};
   (listaBruta || []).forEach(j => {
     const nickBruto = String(j.nick || "").trim();
     if (!nickBruto) return;
     const nick = aplicarRenomeioNick(nickBruto);
-    if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0, ultimo_visto_ts: "", ultimo_visto_srv: "" };
+    if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0, segundos: 0, ultimo_visto_ts: "", ultimo_visto_srv: "" };
     mapa[nick].kills += Number(j.kills || 0);
     mapa[nick].deaths += Number(j.deaths || 0);
     mapa[nick].bandeiras += Number(j.bandeiras || 0);
+    mapa[nick].segundos += Number(j.segundos || 0);
     const ts = String(j.ultimo_visto_ts || "").trim();
     const srvTag = String(j.ultimo_visto_srv || "").trim();
     if (ts && ts >= mapa[nick].ultimo_visto_ts) {
