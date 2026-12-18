@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T01:47:25-03:00",
+  "atualizado_em": "2026-12-18T01:48:29-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,10 +23,21 @@
           "cn": 2,
           "nick": "FTB|Fcz",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0,
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 1,
           "ping": 139,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Thomaz",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 4,
+          "bandeiras": 1,
+          "ping": 149,
           "role": 0,
           "state": 0
         },
@@ -40,17 +51,6 @@
           "ping": 92,
           "role": 0,
           "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "Thomaz",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 149,
-          "role": 0,
-          "state": 0
         }
       ]
     },
@@ -92,6 +92,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:48:29",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "01:48:29",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "01:47:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_casa."
@@ -243,14 +251,6 @@
     {
       "hora": "00:11:48",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:11:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:11:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TukuloSakayama saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -299,7 +299,7 @@
       "kills": 1686,
       "deaths": 1002,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:48:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -552,10 +552,10 @@
     },
     {
       "nick": "FTB|Fcz",
-      "kills": 524,
-      "deaths": 395,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
+      "kills": 527,
+      "deaths": 397,
+      "bandeiras": 7,
+      "ultimo_visto_ts": "2026-12-18T01:48:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2943,6 +2943,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Thomaz",
+      "kills": 26,
+      "deaths": 23,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-18T01:48:29-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "DES|Mali",
       "kills": 26,
       "deaths": 45,
@@ -3013,14 +3021,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-14T14:09:37.890507-03:00",
       "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 24,
-      "deaths": 20,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "3geri",
@@ -6485,7 +6485,7 @@
       "kills": 1153,
       "deaths": 721,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:48:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6578,10 +6578,10 @@
     },
     {
       "nick": "FTB|Fcz",
-      "kills": 218,
-      "deaths": 134,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
+      "kills": 221,
+      "deaths": 136,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-18T01:48:29-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7145,6 +7145,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Thomaz",
+      "kills": 26,
+      "deaths": 23,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-18T01:48:29-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "DES|Mali",
       "kills": 26,
       "deaths": 45,
@@ -7182,14 +7190,6 @@
       "deaths": 42,
       "bandeiras": 11,
       "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 24,
-      "deaths": 20,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8147,18 +8147,18 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|Fcz": {
-          "kills": 1,
-          "deaths": 0,
-          "bandeiras": 0
+          "kills": 4,
+          "deaths": 2,
+          "bandeiras": 1
+        },
+        "Thomaz": {
+          "kills": 2,
+          "deaths": 4,
+          "bandeiras": 1
         },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
-        },
-        "Thomaz": {
-          "kills": 0,
-          "deaths": 1,
           "bandeiras": 0
         }
       }
