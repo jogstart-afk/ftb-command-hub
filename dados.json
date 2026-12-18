@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T23:28:43-03:00",
+  "atualizado_em": "2026-12-17T23:29:47-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,9 +23,9 @@
           "cn": 0,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 8,
+          "kills": 13,
           "deaths": 3,
-          "bandeiras": 1,
+          "bandeiras": 2,
           "ping": 94,
           "role": 0,
           "state": 0
@@ -35,22 +35,22 @@
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
           "kills": 3,
-          "deaths": 5,
+          "deaths": 8,
           "bandeiras": 0,
           "ping": 81,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "erikkk",
           "time": "RVSF",
           "kills": 1,
-          "deaths": 3,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 177,
+          "ping": 167,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -92,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:29:47",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "23:27:58",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_depot."
@@ -247,10 +251,6 @@
     {
       "hora": "22:46:03",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
-    },
-    {
-      "hora": "22:44:43",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ??WhyConfused?? pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -281,9 +281,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2488,
-      "deaths": 2855,
+      "deaths": 2858,
       "bandeiras": 147,
-      "ultimo_visto_ts": "2026-12-17T23:28:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:29:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -304,10 +304,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1507,
+      "kills": 1512,
       "deaths": 902,
-      "bandeiras": 273,
-      "ultimo_visto_ts": "2026-12-17T23:28:43-03:00",
+      "bandeiras": 274,
+      "ultimo_visto_ts": "2026-12-17T23:29:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -3561,9 +3561,9 @@
     {
       "nick": "erikkk",
       "kills": 13,
-      "deaths": 57,
+      "deaths": 58,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T23:28:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:29:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6418,10 +6418,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 974,
+      "kills": 979,
       "deaths": 621,
-      "bandeiras": 168,
-      "ultimo_visto_ts": "2026-12-17T23:28:43-03:00",
+      "bandeiras": 169,
+      "ultimo_visto_ts": "2026-12-17T23:29:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6435,9 +6435,9 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 729,
-      "deaths": 892,
+      "deaths": 895,
       "bandeiras": 34,
-      "ultimo_visto_ts": "2026-12-17T23:28:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:29:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7211,9 +7211,9 @@
     {
       "nick": "erikkk",
       "kills": 13,
-      "deaths": 57,
+      "deaths": 58,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T23:28:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:29:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7995,18 +7995,18 @@
       "mapa": "ac_depot",
       "jogadores": {
         "TrueHeart": {
-          "kills": 8,
+          "kills": 13,
           "deaths": 3,
-          "bandeiras": 1
+          "bandeiras": 2
         },
         "FTB|M4Tr!X": {
           "kills": 3,
-          "deaths": 5,
+          "deaths": 8,
           "bandeiras": 0
         },
         "erikkk": {
           "kills": 1,
-          "deaths": 3,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
