@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T23:53:44-03:00",
+  "atualizado_em": "2026-12-17T23:54:49-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,8 +23,8 @@
           "cn": 0,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 33,
-          "deaths": 13,
+          "kills": 37,
+          "deaths": 16,
           "bandeiras": 6,
           "ping": 94,
           "role": 0,
@@ -34,21 +34,32 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 22,
-          "deaths": 23,
+          "kills": 25,
+          "deaths": 25,
           "bandeiras": 1,
           "ping": 81,
           "role": 2,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 5,
           "nick": "Juan.Moreira",
           "time": "RVSF",
           "kills": 13,
-          "deaths": 26,
+          "deaths": 29,
           "bandeiras": 3,
-          "ping": 166,
+          "ping": 165,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "NOh@CK",
+          "time": "CLA",
+          "kills": 11,
+          "deaths": 9,
+          "bandeiras": 2,
+          "ping": 41,
           "role": 0,
           "state": 1
         },
@@ -57,31 +68,9 @@
           "nick": "erikkk",
           "time": "CLA",
           "kills": 11,
-          "deaths": 18,
+          "deaths": 20,
           "bandeiras": 0,
-          "ping": 162,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 3,
-          "nick": "NOh@CK",
-          "time": "CLA",
-          "kills": 8,
-          "deaths": 6,
-          "bandeiras": 2,
-          "ping": 41,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 4,
-          "nick": "iBeTony",
-          "time": "RVSF",
-          "kills": 6,
-          "deaths": 14,
-          "bandeiras": 1,
-          "ping": 82,
+          "ping": 159,
           "role": 0,
           "state": 0
         },
@@ -89,10 +78,21 @@
           "cn": 6,
           "nick": "FTB|Dark",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 139,
+          "kills": 10,
+          "deaths": 2,
+          "bandeiras": 1,
+          "ping": 140,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "iBeTony",
+          "time": "RVSF",
+          "kills": 7,
+          "deaths": 15,
+          "bandeiras": 2,
+          "ping": 81,
           "role": 0,
           "state": 0
         }
@@ -136,6 +136,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "23:54:49",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Dark pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "23:54:49",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "23:53:44",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
@@ -287,14 +295,6 @@
     {
       "hora": "23:21:57",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "23:20:50",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] kiteless saiu da partida."
-    },
-    {
-      "hora": "23:15:43",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] kiteless entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -324,10 +324,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2524,
-      "deaths": 2906,
+      "kills": 2527,
+      "deaths": 2908,
       "bandeiras": 149,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -340,10 +340,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1589,
-      "deaths": 931,
+      "kills": 1593,
+      "deaths": 934,
       "bandeiras": 282,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -579,20 +579,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "NOh@CK",
+      "kills": 531,
+      "deaths": 539,
+      "bandeiras": 50,
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "riepar",
       "kills": 529,
       "deaths": 222,
       "bandeiras": 38,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "NOh@CK",
-      "kills": 528,
-      "deaths": 536,
-      "bandeiras": 50,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Laggin'andHell",
@@ -1028,10 +1028,10 @@
     },
     {
       "nick": "iBeTony",
-      "kills": 196,
-      "deaths": 334,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "kills": 197,
+      "deaths": 335,
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1597,9 +1597,9 @@
     {
       "nick": "Juan.Moreira",
       "kills": 86,
-      "deaths": 138,
+      "deaths": 141,
       "bandeiras": 10,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2605,9 +2605,9 @@
     {
       "nick": "erikkk",
       "kills": 35,
-      "deaths": 92,
+      "deaths": 94,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -3739,6 +3739,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|Dark",
+      "kills": 10,
+      "deaths": 2,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Avacaiadota/t",
       "kills": 10,
       "deaths": 50,
@@ -4273,14 +4281,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "FTB|Dark",
-      "kills": 5,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "claudei",
@@ -6478,10 +6478,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1056,
-      "deaths": 650,
+      "kills": 1060,
+      "deaths": 653,
       "bandeiras": 177,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6494,10 +6494,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 765,
-      "deaths": 943,
+      "kills": 768,
+      "deaths": 945,
       "bandeiras": 36,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6789,6 +6789,14 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "NOh@CK",
+      "kills": 78,
+      "deaths": 82,
+      "bandeiras": 13,
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "HeadBuster",
       "kills": 78,
       "deaths": 125,
@@ -6803,14 +6811,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "NOh@CK",
-      "kills": 75,
-      "deaths": 79,
-      "bandeiras": 13,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "|LAG|jConnor",
@@ -7031,9 +7031,9 @@
     {
       "nick": "erikkk",
       "kills": 35,
-      "deaths": 92,
+      "deaths": 94,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7271,9 +7271,9 @@
     {
       "nick": "Juan.Moreira",
       "kills": 15,
-      "deaths": 27,
+      "deaths": 30,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7293,6 +7293,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "iBeTony",
+      "kills": 13,
+      "deaths": 23,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Vanilla",
       "kills": 13,
       "deaths": 83,
@@ -7307,14 +7315,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "iBeTony",
-      "kills": 12,
-      "deaths": 22,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Bahea96",
@@ -7354,6 +7354,14 @@
       "deaths": 32,
       "bandeiras": 4,
       "ultimo_visto_ts": "2026-12-17T22:04:47-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "FTB|Dark",
+      "kills": 10,
+      "deaths": 2,
+      "bandeiras": 1,
+      "ultimo_visto_ts": "2026-12-17T23:54:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7483,14 +7491,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "FTB|Dark",
-      "kills": 5,
-      "deaths": 1,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T23:53:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "gander_abuser",
@@ -8095,39 +8095,39 @@
       "mapa": "ac_desert3",
       "jogadores": {
         "TrueHeart": {
-          "kills": 33,
-          "deaths": 13,
+          "kills": 37,
+          "deaths": 16,
           "bandeiras": 6
         },
         "FTB|M4Tr!X": {
-          "kills": 22,
-          "deaths": 23,
+          "kills": 25,
+          "deaths": 25,
           "bandeiras": 1
         },
         "Juan.Moreira": {
           "kills": 13,
-          "deaths": 26,
+          "deaths": 29,
           "bandeiras": 3
+        },
+        "NOh@CK": {
+          "kills": 11,
+          "deaths": 9,
+          "bandeiras": 2
         },
         "erikkk": {
           "kills": 11,
-          "deaths": 18,
+          "deaths": 20,
           "bandeiras": 0
-        },
-        "NOh@CK": {
-          "kills": 8,
-          "deaths": 6,
-          "bandeiras": 2
-        },
-        "iBeTony": {
-          "kills": 6,
-          "deaths": 14,
-          "bandeiras": 1
         },
         "FTB|Dark": {
-          "kills": 5,
-          "deaths": 1,
-          "bandeiras": 0
+          "kills": 10,
+          "deaths": 2,
+          "bandeiras": 1
+        },
+        "iBeTony": {
+          "kills": 7,
+          "deaths": 15,
+          "bandeiras": 2
         }
       }
     },
