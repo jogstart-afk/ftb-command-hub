@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:10:40-03:00",
+  "atualizado_em": "2026-12-18T03:13:46-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,10 +13,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -26,10 +25,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -62,6 +60,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:13:46",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "03:13:46",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
     {
       "hora": "03:02:14",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -213,14 +219,6 @@
     {
       "hora": "01:48:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:48:29",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:47:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_casa."
     }
   ],
   "ranking_historico": [
@@ -229,6 +227,7 @@
       "kills": 7663,
       "deaths": 5272,
       "bandeiras": 640,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -237,6 +236,7 @@
       "kills": 4340,
       "deaths": 2165,
       "bandeiras": 99,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:45:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -245,6 +245,7 @@
       "kills": 4021,
       "deaths": 3451,
       "bandeiras": 182,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T23:57:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -253,6 +254,7 @@
       "kills": 2535,
       "deaths": 2917,
       "bandeiras": 149,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -261,6 +263,7 @@
       "kills": 1837,
       "deaths": 1634,
       "bandeiras": 81,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -269,6 +272,7 @@
       "kills": 1725,
       "deaths": 1028,
       "bandeiras": 284,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T03:01:17-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -277,6 +281,7 @@
       "kills": 1569,
       "deaths": 1737,
       "bandeiras": 142,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -285,6 +290,7 @@
       "kills": 1472,
       "deaths": 693,
       "bandeiras": 79,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -293,6 +299,7 @@
       "kills": 1446,
       "deaths": 1678,
       "bandeiras": 55,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:13:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -301,6 +308,7 @@
       "kills": 1306,
       "deaths": 1507,
       "bandeiras": 107,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:03:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -309,6 +317,7 @@
       "kills": 1058,
       "deaths": 1489,
       "bandeiras": 74,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:51:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -317,6 +326,7 @@
       "kills": 1057,
       "deaths": 488,
       "bandeiras": 63,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:24:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -325,6 +335,7 @@
       "kills": 1049,
       "deaths": 691,
       "bandeiras": 55,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:00:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -333,6 +344,7 @@
       "kills": 1048,
       "deaths": 726,
       "bandeiras": 99,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -341,6 +353,7 @@
       "kills": 993,
       "deaths": 409,
       "bandeiras": 47,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:15:50-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -349,6 +362,7 @@
       "kills": 863,
       "deaths": 1078,
       "bandeiras": 92,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -357,6 +371,7 @@
       "kills": 860,
       "deaths": 887,
       "bandeiras": 40,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -365,6 +380,7 @@
       "kills": 858,
       "deaths": 1431,
       "bandeiras": 49,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:56:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -373,6 +389,7 @@
       "kills": 840,
       "deaths": 406,
       "bandeiras": 17,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:20:08-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -381,6 +398,7 @@
       "kills": 835,
       "deaths": 732,
       "bandeiras": 63,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -389,6 +407,7 @@
       "kills": 817,
       "deaths": 1054,
       "bandeiras": 78,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -397,6 +416,7 @@
       "kills": 789,
       "deaths": 584,
       "bandeiras": 49,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:46:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -405,6 +425,7 @@
       "kills": 745,
       "deaths": 783,
       "bandeiras": 28,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -413,6 +434,7 @@
       "kills": 721,
       "deaths": 327,
       "bandeiras": 22,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -421,6 +443,7 @@
       "kills": 684,
       "deaths": 250,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -429,6 +452,7 @@
       "kills": 667,
       "deaths": 548,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:52:36-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -437,6 +461,7 @@
       "kills": 663,
       "deaths": 1150,
       "bandeiras": 96,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:07:06-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -445,6 +470,7 @@
       "kills": 654,
       "deaths": 242,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -453,6 +479,7 @@
       "kills": 653,
       "deaths": 418,
       "bandeiras": 33,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -461,6 +488,7 @@
       "kills": 637,
       "deaths": 1323,
       "bandeiras": 46,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:52:36-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -469,6 +497,7 @@
       "kills": 634,
       "deaths": 196,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -477,6 +506,7 @@
       "kills": 624,
       "deaths": 343,
       "bandeiras": 21,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -485,6 +515,7 @@
       "kills": 613,
       "deaths": 425,
       "bandeiras": 57,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:56:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -493,6 +524,7 @@
       "kills": 612,
       "deaths": 241,
       "bandeiras": 30,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -501,6 +533,7 @@
       "kills": 603,
       "deaths": 369,
       "bandeiras": 29,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -509,6 +542,7 @@
       "kills": 551,
       "deaths": 437,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:02:59-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -517,6 +551,7 @@
       "kills": 540,
       "deaths": 554,
       "bandeiras": 53,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -525,6 +560,7 @@
       "kills": 529,
       "deaths": 222,
       "bandeiras": 38,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -533,6 +569,7 @@
       "kills": 521,
       "deaths": 635,
       "bandeiras": 44,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -541,6 +578,7 @@
       "kills": 518,
       "deaths": 231,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T23:09:50.166255-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -549,6 +587,7 @@
       "kills": 508,
       "deaths": 192,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -557,6 +596,7 @@
       "kills": 502,
       "deaths": 557,
       "bandeiras": 62,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T11:39:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -565,6 +605,7 @@
       "kills": 490,
       "deaths": 568,
       "bandeiras": 42,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -573,6 +614,7 @@
       "kills": 465,
       "deaths": 193,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:31:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -581,6 +623,7 @@
       "kills": 463,
       "deaths": 466,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -589,6 +632,7 @@
       "kills": 453,
       "deaths": 489,
       "bandeiras": 39,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -597,6 +641,7 @@
       "kills": 439,
       "deaths": 585,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:31:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -605,6 +650,7 @@
       "kills": 437,
       "deaths": 614,
       "bandeiras": 59,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -613,6 +659,7 @@
       "kills": 425,
       "deaths": 447,
       "bandeiras": 27,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -621,6 +668,7 @@
       "kills": 411,
       "deaths": 310,
       "bandeiras": 19,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -629,6 +677,7 @@
       "kills": 400,
       "deaths": 584,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -637,6 +686,7 @@
       "kills": 385,
       "deaths": 376,
       "bandeiras": 41,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:42:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -645,6 +695,7 @@
       "kills": 374,
       "deaths": 313,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:30:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -653,6 +704,7 @@
       "kills": 372,
       "deaths": 266,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:24:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -661,6 +713,7 @@
       "kills": 372,
       "deaths": 233,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -669,6 +722,7 @@
       "kills": 369,
       "deaths": 325,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -677,6 +731,7 @@
       "kills": 367,
       "deaths": 459,
       "bandeiras": 29,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:15:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -685,6 +740,7 @@
       "kills": 364,
       "deaths": 295,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -693,6 +749,7 @@
       "kills": 362,
       "deaths": 388,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -701,6 +758,7 @@
       "kills": 357,
       "deaths": 283,
       "bandeiras": 47,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T14:34:07-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -709,6 +767,7 @@
       "kills": 352,
       "deaths": 317,
       "bandeiras": 35,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -717,6 +776,7 @@
       "kills": 336,
       "deaths": 314,
       "bandeiras": 30,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -725,6 +785,7 @@
       "kills": 333,
       "deaths": 362,
       "bandeiras": 28,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -733,6 +794,7 @@
       "kills": 304,
       "deaths": 145,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -741,6 +803,7 @@
       "kills": 303,
       "deaths": 254,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:37:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -749,6 +812,7 @@
       "kills": 297,
       "deaths": 362,
       "bandeiras": 23,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:43:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -757,6 +821,7 @@
       "kills": 294,
       "deaths": 430,
       "bandeiras": 32,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:04:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -765,6 +830,7 @@
       "kills": 294,
       "deaths": 457,
       "bandeiras": 29,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T01:05:41.408503-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -773,6 +839,7 @@
       "kills": 294,
       "deaths": 634,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -781,6 +848,7 @@
       "kills": 290,
       "deaths": 360,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:20:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -789,6 +857,7 @@
       "kills": 280,
       "deaths": 461,
       "bandeiras": 130,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -797,6 +866,7 @@
       "kills": 274,
       "deaths": 167,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -805,6 +875,7 @@
       "kills": 271,
       "deaths": 430,
       "bandeiras": 19,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -813,6 +884,7 @@
       "kills": 264,
       "deaths": 338,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:47:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -821,6 +893,7 @@
       "kills": 261,
       "deaths": 164,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -829,6 +902,7 @@
       "kills": 261,
       "deaths": 566,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -837,6 +911,7 @@
       "kills": 253,
       "deaths": 443,
       "bandeiras": 29,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T22:47:48.487357-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -845,6 +920,7 @@
       "kills": 251,
       "deaths": 1877,
       "bandeiras": 72,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -853,6 +929,7 @@
       "kills": 247,
       "deaths": 128,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -861,6 +938,7 @@
       "kills": 245,
       "deaths": 364,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -869,6 +947,7 @@
       "kills": 229,
       "deaths": 220,
       "bandeiras": 26,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:38:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -877,6 +956,7 @@
       "kills": 227,
       "deaths": 412,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -885,6 +965,7 @@
       "kills": 221,
       "deaths": 54,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -893,6 +974,7 @@
       "kills": 220,
       "deaths": 188,
       "bandeiras": 32,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -901,6 +983,7 @@
       "kills": 217,
       "deaths": 199,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -909,6 +992,7 @@
       "kills": 215,
       "deaths": 148,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -917,6 +1001,7 @@
       "kills": 212,
       "deaths": 238,
       "bandeiras": 30,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -925,6 +1010,7 @@
       "kills": 210,
       "deaths": 232,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -933,6 +1019,7 @@
       "kills": 208,
       "deaths": 159,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -941,6 +1028,7 @@
       "kills": 207,
       "deaths": 97,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -949,6 +1037,7 @@
       "kills": 201,
       "deaths": 247,
       "bandeiras": 33,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -957,6 +1046,7 @@
       "kills": 201,
       "deaths": 341,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:15:50-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -965,6 +1055,7 @@
       "kills": 201,
       "deaths": 163,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -973,6 +1064,7 @@
       "kills": 195,
       "deaths": 168,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -981,6 +1073,7 @@
       "kills": 194,
       "deaths": 84,
       "bandeiras": 19,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:52:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -989,6 +1082,7 @@
       "kills": 191,
       "deaths": 245,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -997,6 +1091,7 @@
       "kills": 190,
       "deaths": 199,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1005,6 +1100,7 @@
       "kills": 190,
       "deaths": 208,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1013,6 +1109,7 @@
       "kills": 189,
       "deaths": 156,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1021,6 +1118,7 @@
       "kills": 186,
       "deaths": 168,
       "bandeiras": 29,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T23:37:48.619856-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -1029,6 +1127,7 @@
       "kills": 186,
       "deaths": 65,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1037,6 +1136,7 @@
       "kills": 185,
       "deaths": 396,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:27:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1045,6 +1145,7 @@
       "kills": 181,
       "deaths": 178,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1053,6 +1154,7 @@
       "kills": 180,
       "deaths": 207,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1061,6 +1163,7 @@
       "kills": 176,
       "deaths": 125,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1069,6 +1172,7 @@
       "kills": 171,
       "deaths": 81,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1077,6 +1181,7 @@
       "kills": 165,
       "deaths": 175,
       "bandeiras": 18,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1085,6 +1190,7 @@
       "kills": 162,
       "deaths": 118,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1093,6 +1199,7 @@
       "kills": 162,
       "deaths": 288,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T18:52:05-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1101,6 +1208,7 @@
       "kills": 158,
       "deaths": 154,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1109,6 +1217,7 @@
       "kills": 158,
       "deaths": 182,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1117,6 +1226,7 @@
       "kills": 155,
       "deaths": 70,
       "bandeiras": 19,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1125,6 +1235,7 @@
       "kills": 154,
       "deaths": 125,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T17:39:13-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1133,6 +1244,7 @@
       "kills": 154,
       "deaths": 75,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1141,6 +1253,7 @@
       "kills": 146,
       "deaths": 116,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1149,6 +1262,7 @@
       "kills": 145,
       "deaths": 125,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1157,6 +1271,7 @@
       "kills": 145,
       "deaths": 358,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1165,6 +1280,7 @@
       "kills": 141,
       "deaths": 95,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1173,6 +1289,7 @@
       "kills": 140,
       "deaths": 122,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:52:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1181,6 +1298,7 @@
       "kills": 138,
       "deaths": 88,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1189,6 +1307,7 @@
       "kills": 136,
       "deaths": 102,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1197,6 +1316,7 @@
       "kills": 135,
       "deaths": 208,
       "bandeiras": 22,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1205,6 +1325,7 @@
       "kills": 133,
       "deaths": 170,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1213,6 +1334,7 @@
       "kills": 133,
       "deaths": 141,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:13:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1221,6 +1343,7 @@
       "kills": 132,
       "deaths": 75,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:49:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1229,6 +1352,7 @@
       "kills": 131,
       "deaths": 85,
       "bandeiras": 35,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1237,6 +1361,7 @@
       "kills": 130,
       "deaths": 123,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1245,6 +1370,7 @@
       "kills": 128,
       "deaths": 276,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1253,6 +1379,7 @@
       "kills": 127,
       "deaths": 158,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:10:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1261,6 +1388,7 @@
       "kills": 126,
       "deaths": 148,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1269,6 +1397,7 @@
       "kills": 124,
       "deaths": 256,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:31:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1277,6 +1406,7 @@
       "kills": 123,
       "deaths": 143,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1285,6 +1415,7 @@
       "kills": 123,
       "deaths": 75,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1293,6 +1424,7 @@
       "kills": 122,
       "deaths": 70,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1301,6 +1433,7 @@
       "kills": 119,
       "deaths": 139,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:30:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1309,6 +1442,7 @@
       "kills": 118,
       "deaths": 119,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1317,6 +1451,7 @@
       "kills": 118,
       "deaths": 91,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1325,6 +1460,7 @@
       "kills": 117,
       "deaths": 204,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1333,6 +1469,7 @@
       "kills": 115,
       "deaths": 215,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1341,6 +1478,7 @@
       "kills": 113,
       "deaths": 178,
       "bandeiras": 17,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:12:59-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1349,6 +1487,7 @@
       "kills": 113,
       "deaths": 72,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1357,6 +1496,7 @@
       "kills": 111,
       "deaths": 95,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1365,6 +1505,7 @@
       "kills": 109,
       "deaths": 54,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1373,6 +1514,7 @@
       "kills": 107,
       "deaths": 106,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1381,6 +1523,7 @@
       "kills": 106,
       "deaths": 85,
       "bandeiras": 30,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1389,6 +1532,7 @@
       "kills": 106,
       "deaths": 106,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1397,6 +1541,7 @@
       "kills": 105,
       "deaths": 105,
       "bandeiras": 18,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1405,6 +1550,7 @@
       "kills": 105,
       "deaths": 95,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1413,6 +1559,7 @@
       "kills": 102,
       "deaths": 55,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1421,6 +1568,7 @@
       "kills": 102,
       "deaths": 74,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1429,6 +1577,7 @@
       "kills": 101,
       "deaths": 274,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1437,6 +1586,7 @@
       "kills": 101,
       "deaths": 79,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1445,6 +1595,7 @@
       "kills": 100,
       "deaths": 43,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1453,6 +1604,7 @@
       "kills": 99,
       "deaths": 56,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1461,6 +1613,7 @@
       "kills": 97,
       "deaths": 65,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:03:59-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1469,6 +1622,7 @@
       "kills": 96,
       "deaths": 93,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1477,6 +1631,7 @@
       "kills": 94,
       "deaths": 108,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1485,6 +1640,7 @@
       "kills": 94,
       "deaths": 90,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1493,6 +1649,7 @@
       "kills": 93,
       "deaths": 60,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1501,6 +1658,7 @@
       "kills": 91,
       "deaths": 125,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1509,6 +1667,7 @@
       "kills": 91,
       "deaths": 72,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1517,6 +1676,7 @@
       "kills": 90,
       "deaths": 126,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1525,6 +1685,7 @@
       "kills": 89,
       "deaths": 183,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1533,6 +1694,7 @@
       "kills": 88,
       "deaths": 39,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1541,6 +1703,7 @@
       "kills": 87,
       "deaths": 161,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1549,6 +1712,7 @@
       "kills": 86,
       "deaths": 70,
       "bandeiras": 83,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1557,6 +1721,7 @@
       "kills": 86,
       "deaths": 55,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1565,6 +1730,7 @@
       "kills": 85,
       "deaths": 66,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1573,6 +1739,7 @@
       "kills": 85,
       "deaths": 66,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1581,6 +1748,7 @@
       "kills": 83,
       "deaths": 112,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1589,6 +1757,7 @@
       "kills": 82,
       "deaths": 64,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1597,6 +1766,7 @@
       "kills": 82,
       "deaths": 53,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1605,6 +1775,7 @@
       "kills": 82,
       "deaths": 52,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1613,6 +1784,7 @@
       "kills": 82,
       "deaths": 83,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1621,6 +1793,7 @@
       "kills": 81,
       "deaths": 88,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1629,6 +1802,7 @@
       "kills": 81,
       "deaths": 54,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1637,6 +1811,7 @@
       "kills": 81,
       "deaths": 65,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1645,6 +1820,7 @@
       "kills": 80,
       "deaths": 160,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:33:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1653,6 +1829,7 @@
       "kills": 79,
       "deaths": 73,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1661,6 +1838,7 @@
       "kills": 79,
       "deaths": 84,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:48:39-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1669,6 +1847,7 @@
       "kills": 79,
       "deaths": 50,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1677,6 +1856,7 @@
       "kills": 78,
       "deaths": 65,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:56:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -1685,6 +1865,7 @@
       "kills": 78,
       "deaths": 119,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1693,6 +1874,7 @@
       "kills": 77,
       "deaths": 152,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1701,6 +1883,7 @@
       "kills": 77,
       "deaths": 149,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1709,6 +1892,7 @@
       "kills": 76,
       "deaths": 143,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1717,6 +1901,7 @@
       "kills": 76,
       "deaths": 63,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1725,6 +1910,7 @@
       "kills": 76,
       "deaths": 54,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1733,6 +1919,7 @@
       "kills": 74,
       "deaths": 147,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1741,6 +1928,7 @@
       "kills": 73,
       "deaths": 45,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T21:27:35.926942-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
@@ -1749,6 +1937,7 @@
       "kills": 73,
       "deaths": 75,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1757,6 +1946,7 @@
       "kills": 73,
       "deaths": 88,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1765,6 +1955,7 @@
       "kills": 72,
       "deaths": 78,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1773,6 +1964,7 @@
       "kills": 72,
       "deaths": 51,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1781,6 +1973,7 @@
       "kills": 72,
       "deaths": 84,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1789,6 +1982,7 @@
       "kills": 71,
       "deaths": 214,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1797,6 +1991,7 @@
       "kills": 68,
       "deaths": 103,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:27:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1805,6 +2000,7 @@
       "kills": 68,
       "deaths": 62,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1813,6 +2009,7 @@
       "kills": 67,
       "deaths": 106,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1821,6 +2018,7 @@
       "kills": 67,
       "deaths": 35,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1829,6 +2027,7 @@
       "kills": 67,
       "deaths": 105,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1837,6 +2036,7 @@
       "kills": 66,
       "deaths": 103,
       "bandeiras": 19,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1845,6 +2045,7 @@
       "kills": 66,
       "deaths": 61,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1853,6 +2054,7 @@
       "kills": 66,
       "deaths": 72,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1861,6 +2063,7 @@
       "kills": 66,
       "deaths": 55,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1869,6 +2072,7 @@
       "kills": 65,
       "deaths": 52,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1877,6 +2081,7 @@
       "kills": 65,
       "deaths": 56,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1885,6 +2090,7 @@
       "kills": 64,
       "deaths": 73,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1893,6 +2099,7 @@
       "kills": 63,
       "deaths": 78,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1901,6 +2108,7 @@
       "kills": 63,
       "deaths": 105,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1909,6 +2117,7 @@
       "kills": 63,
       "deaths": 63,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1917,6 +2126,7 @@
       "kills": 63,
       "deaths": 100,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1925,6 +2135,7 @@
       "kills": 62,
       "deaths": 79,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -1933,6 +2144,7 @@
       "kills": 61,
       "deaths": 96,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1941,6 +2153,7 @@
       "kills": 61,
       "deaths": 68,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1949,6 +2162,7 @@
       "kills": 61,
       "deaths": 110,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1957,6 +2171,7 @@
       "kills": 60,
       "deaths": 27,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1965,6 +2180,7 @@
       "kills": 59,
       "deaths": 24,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:04:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -1973,6 +2189,7 @@
       "kills": 59,
       "deaths": 69,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1981,6 +2198,7 @@
       "kills": 58,
       "deaths": 69,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1989,6 +2207,7 @@
       "kills": 58,
       "deaths": 25,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -1997,6 +2216,7 @@
       "kills": 58,
       "deaths": 74,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2005,6 +2225,7 @@
       "kills": 57,
       "deaths": 95,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:59:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2013,6 +2234,7 @@
       "kills": 57,
       "deaths": 46,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2021,6 +2243,7 @@
       "kills": 57,
       "deaths": 91,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2029,6 +2252,7 @@
       "kills": 57,
       "deaths": 89,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:10:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2037,6 +2261,7 @@
       "kills": 57,
       "deaths": 46,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T01:05:41.408503-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2045,6 +2270,7 @@
       "kills": 56,
       "deaths": 44,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2053,6 +2279,7 @@
       "kills": 55,
       "deaths": 125,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2061,6 +2288,7 @@
       "kills": 55,
       "deaths": 58,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2069,6 +2297,7 @@
       "kills": 55,
       "deaths": 71,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2077,6 +2306,7 @@
       "kills": 55,
       "deaths": 79,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:28:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2085,6 +2315,7 @@
       "kills": 54,
       "deaths": 111,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:14:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2093,6 +2324,7 @@
       "kills": 54,
       "deaths": 22,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2101,6 +2333,7 @@
       "kills": 54,
       "deaths": 52,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2109,6 +2342,7 @@
       "kills": 53,
       "deaths": 61,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2117,6 +2351,7 @@
       "kills": 51,
       "deaths": 69,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2125,6 +2360,7 @@
       "kills": 51,
       "deaths": 33,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2133,6 +2369,7 @@
       "kills": 51,
       "deaths": 72,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2141,6 +2378,7 @@
       "kills": 51,
       "deaths": 49,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:33:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2149,6 +2387,7 @@
       "kills": 51,
       "deaths": 83,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2157,6 +2396,7 @@
       "kills": 50,
       "deaths": 52,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2165,6 +2405,7 @@
       "kills": 50,
       "deaths": 49,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2173,6 +2414,7 @@
       "kills": 49,
       "deaths": 87,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2181,6 +2423,7 @@
       "kills": 49,
       "deaths": 74,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2189,6 +2432,7 @@
       "kills": 49,
       "deaths": 62,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2197,6 +2441,7 @@
       "kills": 49,
       "deaths": 46,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2205,6 +2450,7 @@
       "kills": 47,
       "deaths": 25,
       "bandeiras": 22,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2213,6 +2459,7 @@
       "kills": 47,
       "deaths": 86,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2221,6 +2468,7 @@
       "kills": 47,
       "deaths": 179,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:56:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2229,6 +2477,7 @@
       "kills": 47,
       "deaths": 84,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:07:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2237,6 +2486,7 @@
       "kills": 46,
       "deaths": 35,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2245,6 +2495,7 @@
       "kills": 46,
       "deaths": 62,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2253,6 +2504,7 @@
       "kills": 45,
       "deaths": 33,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2261,6 +2513,7 @@
       "kills": 45,
       "deaths": 69,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2269,6 +2522,7 @@
       "kills": 45,
       "deaths": 44,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2277,6 +2531,7 @@
       "kills": 45,
       "deaths": 95,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:43:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2285,6 +2540,7 @@
       "kills": 45,
       "deaths": 100,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:05:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2293,6 +2549,7 @@
       "kills": 44,
       "deaths": 119,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2301,6 +2558,7 @@
       "kills": 44,
       "deaths": 35,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2309,6 +2567,7 @@
       "kills": 44,
       "deaths": 61,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2317,6 +2576,7 @@
       "kills": 44,
       "deaths": 90,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2325,6 +2585,7 @@
       "kills": 43,
       "deaths": 54,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2333,6 +2594,7 @@
       "kills": 43,
       "deaths": 29,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T03:39:02.552811-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -2341,6 +2603,7 @@
       "kills": 43,
       "deaths": 61,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2349,6 +2612,7 @@
       "kills": 43,
       "deaths": 31,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2357,6 +2621,7 @@
       "kills": 43,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2365,6 +2630,7 @@
       "kills": 43,
       "deaths": 40,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2373,6 +2639,7 @@
       "kills": 43,
       "deaths": 222,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2381,6 +2648,7 @@
       "kills": 41,
       "deaths": 30,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2389,6 +2657,7 @@
       "kills": 41,
       "deaths": 22,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2397,6 +2666,7 @@
       "kills": 41,
       "deaths": 106,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2405,6 +2675,7 @@
       "kills": 40,
       "deaths": 34,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:49:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2413,6 +2684,7 @@
       "kills": 40,
       "deaths": 44,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2421,6 +2693,7 @@
       "kills": 40,
       "deaths": 59,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2429,6 +2702,7 @@
       "kills": 39,
       "deaths": 41,
       "bandeiras": 21,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2437,6 +2711,7 @@
       "kills": 39,
       "deaths": 55,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T13:05:17.782110-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -2445,6 +2720,7 @@
       "kills": 39,
       "deaths": 60,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2453,6 +2729,7 @@
       "kills": 39,
       "deaths": 32,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:49:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2461,6 +2738,7 @@
       "kills": 39,
       "deaths": 45,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2469,6 +2747,7 @@
       "kills": 39,
       "deaths": 112,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:04:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2477,6 +2756,7 @@
       "kills": 39,
       "deaths": 30,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2485,6 +2765,7 @@
       "kills": 39,
       "deaths": 93,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2493,6 +2774,7 @@
       "kills": 38,
       "deaths": 76,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2501,6 +2783,7 @@
       "kills": 38,
       "deaths": 38,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2509,6 +2792,7 @@
       "kills": 37,
       "deaths": 47,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2517,6 +2801,7 @@
       "kills": 37,
       "deaths": 31,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2525,6 +2810,7 @@
       "kills": 37,
       "deaths": 25,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:58:56-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2533,6 +2819,7 @@
       "kills": 37,
       "deaths": 20,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2541,6 +2828,7 @@
       "kills": 36,
       "deaths": 42,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2549,6 +2837,7 @@
       "kills": 36,
       "deaths": 51,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2557,6 +2846,7 @@
       "kills": 35,
       "deaths": 90,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2565,6 +2855,7 @@
       "kills": 35,
       "deaths": 57,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2573,6 +2864,7 @@
       "kills": 34,
       "deaths": 42,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2581,6 +2873,7 @@
       "kills": 34,
       "deaths": 65,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2589,6 +2882,7 @@
       "kills": 34,
       "deaths": 118,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2597,6 +2891,7 @@
       "kills": 33,
       "deaths": 78,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2605,6 +2900,7 @@
       "kills": 33,
       "deaths": 53,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2613,6 +2909,7 @@
       "kills": 33,
       "deaths": 106,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2621,6 +2918,7 @@
       "kills": 33,
       "deaths": 17,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2629,6 +2927,7 @@
       "kills": 32,
       "deaths": 46,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2637,6 +2936,7 @@
       "kills": 32,
       "deaths": 27,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2645,6 +2945,7 @@
       "kills": 32,
       "deaths": 33,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2653,6 +2954,7 @@
       "kills": 32,
       "deaths": 165,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2661,6 +2963,7 @@
       "kills": 32,
       "deaths": 19,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2669,6 +2972,7 @@
       "kills": 31,
       "deaths": 26,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2677,6 +2981,7 @@
       "kills": 31,
       "deaths": 99,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2685,6 +2990,7 @@
       "kills": 31,
       "deaths": 51,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2693,6 +2999,7 @@
       "kills": 31,
       "deaths": 18,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T04:25:02.056264-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -2701,6 +3008,7 @@
       "kills": 31,
       "deaths": 63,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2709,6 +3017,7 @@
       "kills": 31,
       "deaths": 12,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2717,6 +3026,7 @@
       "kills": 30,
       "deaths": 38,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2725,6 +3035,7 @@
       "kills": 30,
       "deaths": 51,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2733,6 +3044,7 @@
       "kills": 30,
       "deaths": 42,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2741,6 +3053,7 @@
       "kills": 29,
       "deaths": 17,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2749,6 +3062,7 @@
       "kills": 29,
       "deaths": 37,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2757,6 +3071,7 @@
       "kills": 29,
       "deaths": 32,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2765,6 +3080,7 @@
       "kills": 29,
       "deaths": 44,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2773,6 +3089,7 @@
       "kills": 29,
       "deaths": 24,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2781,6 +3098,7 @@
       "kills": 29,
       "deaths": 37,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2789,6 +3107,7 @@
       "kills": 29,
       "deaths": 25,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2797,6 +3116,7 @@
       "kills": 28,
       "deaths": 11,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2805,6 +3125,7 @@
       "kills": 28,
       "deaths": 39,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2813,6 +3134,7 @@
       "kills": 28,
       "deaths": 18,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -2821,6 +3143,7 @@
       "kills": 28,
       "deaths": 17,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2829,6 +3152,7 @@
       "kills": 28,
       "deaths": 73,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2837,6 +3161,7 @@
       "kills": 28,
       "deaths": 41,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:47:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2845,6 +3170,7 @@
       "kills": 28,
       "deaths": 24,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2853,6 +3179,7 @@
       "kills": 28,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2861,6 +3188,7 @@
       "kills": 28,
       "deaths": 35,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:37:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -2869,6 +3197,7 @@
       "kills": 28,
       "deaths": 46,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2877,6 +3206,7 @@
       "kills": 28,
       "deaths": 55,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2885,6 +3215,7 @@
       "kills": 27,
       "deaths": 42,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2893,6 +3224,7 @@
       "kills": 27,
       "deaths": 55,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2901,6 +3233,7 @@
       "kills": 27,
       "deaths": 75,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2909,6 +3242,7 @@
       "kills": 26,
       "deaths": 25,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2917,6 +3251,7 @@
       "kills": 26,
       "deaths": 30,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2925,6 +3260,7 @@
       "kills": 26,
       "deaths": 45,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2933,6 +3269,7 @@
       "kills": 26,
       "deaths": 72,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2941,6 +3278,7 @@
       "kills": 25,
       "deaths": 7,
       "bandeiras": 18,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2949,6 +3287,7 @@
       "kills": 25,
       "deaths": 24,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:35:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -2957,6 +3296,7 @@
       "kills": 25,
       "deaths": 35,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2965,6 +3305,7 @@
       "kills": 25,
       "deaths": 51,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:50:34-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -2973,6 +3314,7 @@
       "kills": 25,
       "deaths": 37,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2981,6 +3323,7 @@
       "kills": 25,
       "deaths": 69,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -2989,6 +3332,7 @@
       "kills": 24,
       "deaths": 38,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T14:09:37.890507-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -2997,6 +3341,7 @@
       "kills": 24,
       "deaths": 70,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3005,6 +3350,7 @@
       "kills": 23,
       "deaths": 79,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3013,6 +3359,7 @@
       "kills": 23,
       "deaths": 23,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3021,6 +3368,7 @@
       "kills": 23,
       "deaths": 27,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:02:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3029,6 +3377,7 @@
       "kills": 23,
       "deaths": 30,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3037,6 +3386,7 @@
       "kills": 23,
       "deaths": 34,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T23:32:49.239159-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3045,6 +3395,7 @@
       "kills": 23,
       "deaths": 35,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3053,6 +3404,7 @@
       "kills": 22,
       "deaths": 28,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T03:40:01.966095-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3061,6 +3413,7 @@
       "kills": 22,
       "deaths": 53,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3069,6 +3422,7 @@
       "kills": 22,
       "deaths": 9,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:00:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -3077,6 +3431,7 @@
       "kills": 22,
       "deaths": 26,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3085,6 +3440,7 @@
       "kills": 22,
       "deaths": 8,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:45:57-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3093,6 +3449,7 @@
       "kills": 22,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:47:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -3101,6 +3458,7 @@
       "kills": 22,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3109,6 +3467,7 @@
       "kills": 22,
       "deaths": 52,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3117,6 +3476,7 @@
       "kills": 22,
       "deaths": 70,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3125,6 +3485,7 @@
       "kills": 21,
       "deaths": 44,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T13:00:18.012251-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3133,6 +3494,7 @@
       "kills": 21,
       "deaths": 37,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3141,6 +3503,7 @@
       "kills": 21,
       "deaths": 45,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3149,6 +3512,7 @@
       "kills": 21,
       "deaths": 18,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3157,6 +3521,7 @@
       "kills": 21,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3165,6 +3530,7 @@
       "kills": 21,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3173,6 +3539,7 @@
       "kills": 21,
       "deaths": 43,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3181,6 +3548,7 @@
       "kills": 20,
       "deaths": 41,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3189,6 +3557,7 @@
       "kills": 20,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3197,6 +3566,7 @@
       "kills": 20,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:51:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3205,6 +3575,7 @@
       "kills": 20,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3213,6 +3584,7 @@
       "kills": 19,
       "deaths": 18,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T21:50:50.064079-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3221,6 +3593,7 @@
       "kills": 19,
       "deaths": 36,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T01:04:47.511764-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3229,6 +3602,7 @@
       "kills": 19,
       "deaths": 48,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:49:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3237,6 +3611,7 @@
       "kills": 18,
       "deaths": 15,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3245,6 +3620,7 @@
       "kills": 18,
       "deaths": 30,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3253,6 +3629,7 @@
       "kills": 18,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3261,6 +3638,7 @@
       "kills": 18,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3269,6 +3647,7 @@
       "kills": 18,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3277,6 +3656,7 @@
       "kills": 18,
       "deaths": 38,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3285,6 +3665,7 @@
       "kills": 18,
       "deaths": 42,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:32:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3293,6 +3674,7 @@
       "kills": 18,
       "deaths": 45,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3301,6 +3683,7 @@
       "kills": 17,
       "deaths": 8,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:43:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3309,6 +3692,7 @@
       "kills": 17,
       "deaths": 57,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3317,6 +3701,7 @@
       "kills": 17,
       "deaths": 20,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3325,6 +3710,7 @@
       "kills": 17,
       "deaths": 26,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3333,6 +3719,7 @@
       "kills": 17,
       "deaths": 104,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:18:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3341,6 +3728,7 @@
       "kills": 17,
       "deaths": 15,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3349,6 +3737,7 @@
       "kills": 17,
       "deaths": 31,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3357,6 +3746,7 @@
       "kills": 17,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3365,6 +3755,7 @@
       "kills": 17,
       "deaths": 28,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3373,6 +3764,7 @@
       "kills": 17,
       "deaths": 38,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3381,6 +3773,7 @@
       "kills": 17,
       "deaths": 76,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3389,6 +3782,7 @@
       "kills": 16,
       "deaths": 14,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3397,6 +3791,7 @@
       "kills": 16,
       "deaths": 24,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3405,6 +3800,7 @@
       "kills": 16,
       "deaths": 41,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3413,6 +3809,7 @@
       "kills": 16,
       "deaths": 43,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3421,6 +3818,7 @@
       "kills": 15,
       "deaths": 18,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3429,6 +3827,7 @@
       "kills": 15,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3437,6 +3836,7 @@
       "kills": 15,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3445,6 +3845,7 @@
       "kills": 15,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3453,6 +3854,7 @@
       "kills": 15,
       "deaths": 30,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3461,6 +3863,7 @@
       "kills": 15,
       "deaths": 42,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3469,6 +3872,7 @@
       "kills": 15,
       "deaths": 62,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3477,6 +3881,7 @@
       "kills": 14,
       "deaths": 23,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3485,6 +3890,7 @@
       "kills": 14,
       "deaths": 9,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3493,6 +3899,7 @@
       "kills": 14,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3501,6 +3908,7 @@
       "kills": 14,
       "deaths": 50,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:25:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3509,6 +3917,7 @@
       "kills": 14,
       "deaths": 53,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3517,6 +3926,7 @@
       "kills": 13,
       "deaths": 9,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3525,6 +3935,7 @@
       "kills": 13,
       "deaths": 6,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3533,6 +3944,7 @@
       "kills": 13,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T03:26:01.769538-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3541,6 +3953,7 @@
       "kills": 13,
       "deaths": 19,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3549,6 +3962,7 @@
       "kills": 13,
       "deaths": 27,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3557,6 +3971,7 @@
       "kills": 13,
       "deaths": 28,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -3565,6 +3980,7 @@
       "kills": 13,
       "deaths": 40,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3573,6 +3989,7 @@
       "kills": 13,
       "deaths": 83,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:56:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3581,6 +3998,7 @@
       "kills": 12,
       "deaths": 14,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3589,6 +4007,7 @@
       "kills": 12,
       "deaths": 30,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3597,6 +4016,7 @@
       "kills": 12,
       "deaths": 30,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3605,6 +4025,7 @@
       "kills": 12,
       "deaths": 14,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3613,6 +4034,7 @@
       "kills": 12,
       "deaths": 16,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3621,6 +4043,7 @@
       "kills": 12,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3629,6 +4052,7 @@
       "kills": 12,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3637,6 +4061,7 @@
       "kills": 11,
       "deaths": 23,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3645,6 +4070,7 @@
       "kills": 11,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3653,6 +4079,7 @@
       "kills": 11,
       "deaths": 27,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3661,6 +4088,7 @@
       "kills": 11,
       "deaths": 28,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3669,6 +4097,7 @@
       "kills": 11,
       "deaths": 31,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3677,6 +4106,7 @@
       "kills": 11,
       "deaths": 31,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3685,6 +4115,7 @@
       "kills": 10,
       "deaths": 18,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T01:27:43.724338-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3693,6 +4124,7 @@
       "kills": 10,
       "deaths": 50,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3701,6 +4133,7 @@
       "kills": 10,
       "deaths": 12,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3709,6 +4142,7 @@
       "kills": 10,
       "deaths": 22,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T23:38:48.927444-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -3717,6 +4151,7 @@
       "kills": 10,
       "deaths": 24,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:15:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3725,6 +4160,7 @@
       "kills": 10,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3733,6 +4169,7 @@
       "kills": 10,
       "deaths": 33,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3741,6 +4178,7 @@
       "kills": 9,
       "deaths": 9,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3749,6 +4187,7 @@
       "kills": 9,
       "deaths": 27,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3757,6 +4196,7 @@
       "kills": 9,
       "deaths": 5,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3765,6 +4205,7 @@
       "kills": 9,
       "deaths": 9,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3773,6 +4214,7 @@
       "kills": 9,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3781,6 +4223,7 @@
       "kills": 9,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3789,6 +4232,7 @@
       "kills": 9,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3797,6 +4241,7 @@
       "kills": 9,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T22:08:48.516789-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3805,6 +4250,7 @@
       "kills": 9,
       "deaths": 22,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3813,6 +4259,7 @@
       "kills": 9,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3821,6 +4268,7 @@
       "kills": 9,
       "deaths": 26,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3829,6 +4277,7 @@
       "kills": 9,
       "deaths": 45,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3837,6 +4286,7 @@
       "kills": 8,
       "deaths": 13,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:56:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -3845,6 +4295,7 @@
       "kills": 8,
       "deaths": 4,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3853,6 +4304,7 @@
       "kills": 8,
       "deaths": 6,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3861,6 +4313,7 @@
       "kills": 8,
       "deaths": 18,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3869,6 +4322,7 @@
       "kills": 8,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3877,6 +4331,7 @@
       "kills": 8,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3885,6 +4340,7 @@
       "kills": 8,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3893,6 +4349,7 @@
       "kills": 8,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3901,6 +4358,7 @@
       "kills": 8,
       "deaths": 20,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3909,6 +4367,7 @@
       "kills": 8,
       "deaths": 25,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3917,6 +4376,7 @@
       "kills": 7,
       "deaths": 22,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -3925,6 +4385,7 @@
       "kills": 7,
       "deaths": 6,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3933,6 +4394,7 @@
       "kills": 7,
       "deaths": 9,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3941,6 +4403,7 @@
       "kills": 7,
       "deaths": 15,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -3949,6 +4412,7 @@
       "kills": 7,
       "deaths": 3,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3957,6 +4421,7 @@
       "kills": 7,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3965,6 +4430,7 @@
       "kills": 7,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3973,6 +4439,7 @@
       "kills": 7,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3981,6 +4448,7 @@
       "kills": 7,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3989,6 +4457,7 @@
       "kills": 7,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -3997,6 +4466,7 @@
       "kills": 7,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4005,6 +4475,7 @@
       "kills": 7,
       "deaths": 16,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:44:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4013,6 +4484,7 @@
       "kills": 7,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4021,6 +4493,7 @@
       "kills": 7,
       "deaths": 19,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4029,6 +4502,7 @@
       "kills": 7,
       "deaths": 27,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4037,6 +4511,7 @@
       "kills": 7,
       "deaths": 46,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4045,6 +4520,7 @@
       "kills": 6,
       "deaths": 2,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4053,6 +4529,7 @@
       "kills": 6,
       "deaths": 6,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4061,6 +4538,7 @@
       "kills": 6,
       "deaths": 39,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4069,6 +4547,7 @@
       "kills": 6,
       "deaths": 6,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4077,6 +4556,7 @@
       "kills": 6,
       "deaths": 23,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4085,6 +4565,7 @@
       "kills": 6,
       "deaths": 31,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4093,6 +4574,7 @@
       "kills": 6,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4101,6 +4583,7 @@
       "kills": 6,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4109,6 +4592,7 @@
       "kills": 6,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4117,6 +4601,7 @@
       "kills": 6,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4125,6 +4610,7 @@
       "kills": 6,
       "deaths": 20,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4133,6 +4619,7 @@
       "kills": 6,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T17:40:12-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4141,6 +4628,7 @@
       "kills": 6,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4149,6 +4637,7 @@
       "kills": 6,
       "deaths": 31,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4157,6 +4646,7 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4165,6 +4655,7 @@
       "kills": 5,
       "deaths": 7,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4173,6 +4664,7 @@
       "kills": 5,
       "deaths": 2,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4181,6 +4673,7 @@
       "kills": 5,
       "deaths": 3,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4189,6 +4682,7 @@
       "kills": 5,
       "deaths": 5,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4197,6 +4691,7 @@
       "kills": 5,
       "deaths": 8,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4205,6 +4700,7 @@
       "kills": 5,
       "deaths": 14,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4213,6 +4709,7 @@
       "kills": 5,
       "deaths": 17,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4221,6 +4718,7 @@
       "kills": 5,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T23:40:48.565826-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -4229,6 +4727,7 @@
       "kills": 5,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4237,6 +4736,7 @@
       "kills": 5,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4245,6 +4745,7 @@
       "kills": 5,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:37:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4253,6 +4754,7 @@
       "kills": 5,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4261,6 +4763,7 @@
       "kills": 5,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4269,6 +4772,7 @@
       "kills": 5,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4277,6 +4781,7 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4285,6 +4790,7 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4293,6 +4799,7 @@
       "kills": 5,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4301,6 +4808,7 @@
       "kills": 5,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4309,6 +4817,7 @@
       "kills": 5,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4317,6 +4826,7 @@
       "kills": 5,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4325,6 +4835,7 @@
       "kills": 5,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4333,6 +4844,7 @@
       "kills": 5,
       "deaths": 16,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:43:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4341,6 +4853,7 @@
       "kills": 5,
       "deaths": 16,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4349,6 +4862,7 @@
       "kills": 5,
       "deaths": 16,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4357,6 +4871,7 @@
       "kills": 5,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4365,6 +4880,7 @@
       "kills": 5,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4373,6 +4889,7 @@
       "kills": 5,
       "deaths": 19,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4381,6 +4898,7 @@
       "kills": 5,
       "deaths": 20,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:31:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4389,6 +4907,7 @@
       "kills": 5,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4397,6 +4916,7 @@
       "kills": 5,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4405,6 +4925,7 @@
       "kills": 5,
       "deaths": 59,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4413,6 +4934,7 @@
       "kills": 4,
       "deaths": 14,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4421,6 +4943,7 @@
       "kills": 4,
       "deaths": 2,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4429,6 +4952,7 @@
       "kills": 4,
       "deaths": 4,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4437,6 +4961,7 @@
       "kills": 4,
       "deaths": 3,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4445,6 +4970,7 @@
       "kills": 4,
       "deaths": 6,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4453,6 +4979,7 @@
       "kills": 4,
       "deaths": 7,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4461,6 +4988,7 @@
       "kills": 4,
       "deaths": 10,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4469,6 +4997,7 @@
       "kills": 4,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4477,6 +5006,7 @@
       "kills": 4,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4485,6 +5015,7 @@
       "kills": 4,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4493,6 +5024,7 @@
       "kills": 4,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4501,6 +5033,7 @@
       "kills": 4,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T21:29:45.562425-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
@@ -4509,6 +5042,7 @@
       "kills": 4,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4517,6 +5051,7 @@
       "kills": 4,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4525,6 +5060,7 @@
       "kills": 4,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4533,6 +5069,7 @@
       "kills": 4,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4541,6 +5078,7 @@
       "kills": 4,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4549,6 +5087,7 @@
       "kills": 4,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -4557,6 +5096,7 @@
       "kills": 4,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4565,6 +5105,7 @@
       "kills": 4,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4573,6 +5114,7 @@
       "kills": 4,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4581,6 +5123,7 @@
       "kills": 4,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4589,6 +5132,7 @@
       "kills": 4,
       "deaths": 12,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4597,6 +5141,7 @@
       "kills": 4,
       "deaths": 12,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4605,6 +5150,7 @@
       "kills": 4,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4613,6 +5159,7 @@
       "kills": 4,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4621,6 +5168,7 @@
       "kills": 4,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4629,6 +5177,7 @@
       "kills": 4,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4637,6 +5186,7 @@
       "kills": 4,
       "deaths": 27,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4645,6 +5195,7 @@
       "kills": 4,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4653,6 +5204,7 @@
       "kills": 3,
       "deaths": 0,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T12:58:53.702783-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4661,6 +5213,7 @@
       "kills": 3,
       "deaths": 20,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4669,6 +5222,7 @@
       "kills": 3,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4677,6 +5231,7 @@
       "kills": 3,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4685,6 +5240,7 @@
       "kills": 3,
       "deaths": 4,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:44:08-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4693,6 +5249,7 @@
       "kills": 3,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4701,6 +5258,7 @@
       "kills": 3,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4709,6 +5267,7 @@
       "kills": 3,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4717,6 +5276,7 @@
       "kills": 3,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:06:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4725,6 +5285,7 @@
       "kills": 3,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4733,6 +5294,7 @@
       "kills": 3,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -4741,6 +5303,7 @@
       "kills": 3,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4749,6 +5312,7 @@
       "kills": 3,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4757,6 +5321,7 @@
       "kills": 3,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:34:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4765,6 +5330,7 @@
       "kills": 3,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:25:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -4773,6 +5339,7 @@
       "kills": 3,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4781,6 +5348,7 @@
       "kills": 3,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4789,6 +5357,7 @@
       "kills": 2,
       "deaths": 0,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4797,6 +5366,7 @@
       "kills": 2,
       "deaths": 0,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4805,6 +5375,7 @@
       "kills": 2,
       "deaths": 7,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4813,6 +5384,7 @@
       "kills": 2,
       "deaths": 13,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4821,6 +5393,7 @@
       "kills": 2,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4829,6 +5402,7 @@
       "kills": 2,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4837,6 +5411,7 @@
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T01:40:49.635106-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -4845,6 +5420,7 @@
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4853,6 +5429,7 @@
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4861,6 +5438,7 @@
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4869,6 +5447,7 @@
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4877,6 +5456,7 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4885,6 +5465,7 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4893,6 +5474,7 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4901,6 +5483,7 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4909,6 +5492,7 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4917,6 +5501,7 @@
       "kills": 2,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4925,6 +5510,7 @@
       "kills": 2,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4933,6 +5519,7 @@
       "kills": 2,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4941,6 +5528,7 @@
       "kills": 2,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -4949,6 +5537,7 @@
       "kills": 2,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4957,6 +5546,7 @@
       "kills": 2,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4965,6 +5555,7 @@
       "kills": 2,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4973,6 +5564,7 @@
       "kills": 2,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4981,6 +5573,7 @@
       "kills": 2,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -4989,6 +5582,7 @@
       "kills": 2,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T12:44:06-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -4997,6 +5591,7 @@
       "kills": 2,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5005,6 +5600,7 @@
       "kills": 2,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:19:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5013,6 +5609,7 @@
       "kills": 2,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:29:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5021,6 +5618,7 @@
       "kills": 2,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5029,6 +5627,7 @@
       "kills": 2,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5037,6 +5636,7 @@
       "kills": 2,
       "deaths": 16,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5045,6 +5645,7 @@
       "kills": 2,
       "deaths": 21,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5053,6 +5654,7 @@
       "kills": 2,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5061,6 +5663,7 @@
       "kills": 2,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5069,6 +5672,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5077,6 +5681,7 @@
       "kills": 1,
       "deaths": 6,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5085,6 +5690,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5093,6 +5699,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5101,6 +5708,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T13:01:48.145039-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5109,6 +5717,7 @@
       "kills": 1,
       "deaths": 22,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5117,6 +5726,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T13:02:17.885931-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5125,6 +5735,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5133,6 +5744,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5141,6 +5753,7 @@
       "kills": 1,
       "deaths": 4,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5149,6 +5762,7 @@
       "kills": 1,
       "deaths": 13,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5157,6 +5771,7 @@
       "kills": 1,
       "deaths": 28,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:38:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -5165,6 +5780,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T23:11:50.223674-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5173,6 +5789,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5181,6 +5798,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5189,6 +5807,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5197,6 +5816,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5205,6 +5825,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5213,6 +5834,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5221,6 +5843,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5229,6 +5852,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5237,6 +5861,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5245,6 +5870,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5253,6 +5879,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5261,6 +5888,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5269,6 +5897,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5277,6 +5906,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5285,6 +5915,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5293,6 +5924,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5301,6 +5933,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:04:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5309,6 +5942,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5317,6 +5951,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5325,6 +5960,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:23:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5333,6 +5969,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5341,6 +5978,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5349,6 +5987,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:45:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5357,6 +5996,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5365,6 +6005,7 @@
       "kills": 1,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5373,6 +6014,7 @@
       "kills": 1,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5381,6 +6023,7 @@
       "kills": 1,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:37:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5389,6 +6032,7 @@
       "kills": 1,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5397,6 +6041,7 @@
       "kills": 1,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5405,6 +6050,7 @@
       "kills": 1,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5413,6 +6059,7 @@
       "kills": 1,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5421,6 +6068,7 @@
       "kills": 1,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5429,6 +6077,7 @@
       "kills": 1,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5437,6 +6086,7 @@
       "kills": 1,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5445,6 +6095,7 @@
       "kills": 1,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5453,6 +6104,7 @@
       "kills": 1,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5461,6 +6113,7 @@
       "kills": 1,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T00:54:50.195196-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5469,6 +6122,7 @@
       "kills": 1,
       "deaths": 19,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5477,6 +6131,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 35,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5485,6 +6140,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 17,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -5493,6 +6149,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T06:36:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5501,6 +6158,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5509,6 +6167,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5517,6 +6176,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5525,6 +6185,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5533,6 +6194,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:25:31-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5541,6 +6203,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5549,6 +6212,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5557,6 +6221,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5565,6 +6230,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5573,6 +6239,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5581,6 +6248,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5589,6 +6257,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T05:10:28-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -5597,6 +6266,7 @@
       "kills": 0,
       "deaths": 8,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:56:43-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5605,6 +6275,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5613,6 +6284,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5621,6 +6293,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:41:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -5629,6 +6302,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T09:10:04.768129-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5637,6 +6311,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5645,6 +6320,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5653,6 +6329,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5661,6 +6338,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:36:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5669,6 +6347,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:57:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5677,6 +6356,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T05:09:34-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -5685,6 +6365,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:45:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5693,6 +6374,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T01:11:50.319624-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5701,6 +6383,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:12:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5709,6 +6392,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:59:35-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5717,6 +6401,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T18:51:55.076665-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
@@ -5725,6 +6410,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5733,6 +6419,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5741,6 +6428,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T11:12:25.866010-03:00",
       "ultimo_visto_srv": "[USA] 2#"
     },
@@ -5749,6 +6437,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T04:24:01.973620-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5757,6 +6446,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5765,6 +6455,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:40:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5773,6 +6464,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T00:49:46.637598-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5781,6 +6473,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T03:17:08.478989-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5789,6 +6482,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5797,6 +6491,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5805,6 +6500,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5813,6 +6509,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5821,6 +6518,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5829,6 +6527,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:05:19-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5837,6 +6536,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T23:49:49.994979-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5845,6 +6545,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T07:19:34-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5853,6 +6554,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:24:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5861,6 +6563,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:56:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5869,6 +6572,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5877,6 +6581,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T04:11:02.077463-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -5885,6 +6590,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5893,6 +6599,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:47:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5901,6 +6608,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:51:05-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5909,6 +6617,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T02:47:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -5917,6 +6626,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T14:57:47.958497-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5925,6 +6635,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:30:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5933,6 +6644,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5941,6 +6653,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T08:05:02.521806-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -5949,6 +6662,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T21:59:48.853301-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5957,6 +6671,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5965,6 +6680,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5973,6 +6689,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T21:38:46.044701-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -5981,6 +6698,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5989,6 +6707,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -5997,6 +6716,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6005,6 +6725,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6013,6 +6734,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6021,6 +6743,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6029,6 +6752,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6037,6 +6761,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6045,6 +6770,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6053,6 +6779,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6061,6 +6788,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6069,6 +6797,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6077,6 +6806,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6085,6 +6815,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T13:16:50.741047-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -6093,6 +6824,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T23:47:52.845718-03:00",
       "ultimo_visto_srv": "[USA]"
     },
@@ -6101,6 +6833,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6109,6 +6842,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6117,6 +6851,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6125,6 +6860,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6133,6 +6869,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:49:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6141,6 +6878,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6149,6 +6887,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6157,6 +6896,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6165,6 +6905,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:18:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6173,6 +6914,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T22:20:49.976182-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6181,6 +6923,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6189,6 +6932,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6197,6 +6941,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:21:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6205,6 +6950,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6213,6 +6959,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6221,6 +6968,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6229,6 +6977,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6237,6 +6986,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6245,6 +6995,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:47:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6253,6 +7004,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6261,6 +7013,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:10:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6269,6 +7022,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6277,6 +7031,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6285,6 +7040,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6293,6 +7049,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6301,6 +7058,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6309,6 +7067,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6317,6 +7076,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6325,6 +7085,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6333,6 +7094,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6341,6 +7103,7 @@
       "kills": 0,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6349,6 +7112,7 @@
       "kills": 0,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6357,6 +7121,7 @@
       "kills": 0,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6365,6 +7130,7 @@
       "kills": 0,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6373,6 +7139,7 @@
       "kills": 0,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6381,6 +7148,7 @@
       "kills": 0,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6389,6 +7157,7 @@
       "kills": 0,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6397,6 +7166,7 @@
       "kills": 0,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6405,6 +7175,7 @@
       "kills": 0,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:33:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6413,6 +7184,7 @@
       "kills": 0,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6421,6 +7193,7 @@
       "kills": 0,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6429,6 +7202,7 @@
       "kills": 0,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6437,6 +7211,7 @@
       "kills": 0,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6445,6 +7220,7 @@
       "kills": 0,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     },
@@ -6453,6 +7229,7 @@
       "kills": 0,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
     }
@@ -6463,6 +7240,7 @@
       "kills": 1482,
       "deaths": 791,
       "bandeiras": 33,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:45:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6471,6 +7249,7 @@
       "kills": 1192,
       "deaths": 747,
       "bandeiras": 179,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T03:01:17-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6479,6 +7258,7 @@
       "kills": 871,
       "deaths": 634,
       "bandeiras": 40,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6487,6 +7267,7 @@
       "kills": 776,
       "deaths": 954,
       "bandeiras": 36,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6495,6 +7276,7 @@
       "kills": 462,
       "deaths": 649,
       "bandeiras": 22,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6503,6 +7285,7 @@
       "kills": 425,
       "deaths": 447,
       "bandeiras": 27,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6511,6 +7294,7 @@
       "kills": 369,
       "deaths": 231,
       "bandeiras": 34,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:56:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6519,6 +7303,7 @@
       "kills": 342,
       "deaths": 161,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6527,6 +7312,7 @@
       "kills": 316,
       "deaths": 186,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6535,6 +7321,7 @@
       "kills": 288,
       "deaths": 228,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6543,6 +7330,7 @@
       "kills": 274,
       "deaths": 339,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6551,6 +7339,7 @@
       "kills": 247,
       "deaths": 128,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6559,6 +7348,7 @@
       "kills": 245,
       "deaths": 176,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:02:59-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6567,6 +7357,7 @@
       "kills": 229,
       "deaths": 220,
       "bandeiras": 26,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:38:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6575,6 +7366,7 @@
       "kills": 210,
       "deaths": 232,
       "bandeiras": 8,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6583,6 +7375,7 @@
       "kills": 208,
       "deaths": 159,
       "bandeiras": 12,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6591,6 +7384,7 @@
       "kills": 199,
       "deaths": 216,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6599,6 +7393,7 @@
       "kills": 187,
       "deaths": 187,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:52:36-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6607,6 +7402,7 @@
       "kills": 183,
       "deaths": 207,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:13:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6615,6 +7411,7 @@
       "kills": 182,
       "deaths": 191,
       "bandeiras": 14,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:42:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6623,6 +7420,7 @@
       "kills": 157,
       "deaths": 101,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:20:08-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6631,6 +7429,7 @@
       "kills": 154,
       "deaths": 92,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:29:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6639,6 +7438,7 @@
       "kills": 151,
       "deaths": 167,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6647,6 +7447,7 @@
       "kills": 148,
       "deaths": 109,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:37:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6655,6 +7456,7 @@
       "kills": 140,
       "deaths": 44,
       "bandeiras": 18,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:15:50-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6663,6 +7465,7 @@
       "kills": 139,
       "deaths": 60,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6671,6 +7474,7 @@
       "kills": 130,
       "deaths": 51,
       "bandeiras": 13,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:52:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6679,6 +7483,7 @@
       "kills": 123,
       "deaths": 75,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6687,6 +7492,7 @@
       "kills": 119,
       "deaths": 139,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:30:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6695,6 +7501,7 @@
       "kills": 115,
       "deaths": 168,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:31:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6703,6 +7510,7 @@
       "kills": 111,
       "deaths": 95,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6711,6 +7519,7 @@
       "kills": 110,
       "deaths": 100,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6719,6 +7528,7 @@
       "kills": 109,
       "deaths": 117,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:20:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6727,6 +7537,7 @@
       "kills": 101,
       "deaths": 79,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6735,6 +7546,7 @@
       "kills": 93,
       "deaths": 60,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6743,6 +7555,7 @@
       "kills": 89,
       "deaths": 54,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6751,6 +7564,7 @@
       "kills": 89,
       "deaths": 115,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:51:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6759,6 +7573,7 @@
       "kills": 88,
       "deaths": 198,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6767,6 +7582,7 @@
       "kills": 87,
       "deaths": 97,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6775,6 +7591,7 @@
       "kills": 82,
       "deaths": 53,
       "bandeiras": 9,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6783,6 +7600,7 @@
       "kills": 82,
       "deaths": 52,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6791,6 +7609,7 @@
       "kills": 81,
       "deaths": 65,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6799,6 +7618,7 @@
       "kills": 78,
       "deaths": 65,
       "bandeiras": 24,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:56:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -6807,6 +7627,7 @@
       "kills": 78,
       "deaths": 125,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:05:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6815,6 +7636,7 @@
       "kills": 77,
       "deaths": 149,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6823,6 +7645,7 @@
       "kills": 75,
       "deaths": 83,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:03:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6831,6 +7654,7 @@
       "kills": 71,
       "deaths": 66,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6839,6 +7663,7 @@
       "kills": 66,
       "deaths": 55,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6847,6 +7672,7 @@
       "kills": 64,
       "deaths": 108,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6855,6 +7681,7 @@
       "kills": 63,
       "deaths": 56,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6863,6 +7690,7 @@
       "kills": 63,
       "deaths": 100,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6871,6 +7699,7 @@
       "kills": 62,
       "deaths": 79,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6879,6 +7708,7 @@
       "kills": 62,
       "deaths": 31,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:24:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6887,6 +7717,7 @@
       "kills": 59,
       "deaths": 71,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:48:39-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6895,6 +7726,7 @@
       "kills": 59,
       "deaths": 24,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:04:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -6903,6 +7735,7 @@
       "kills": 58,
       "deaths": 113,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:33:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6911,6 +7744,7 @@
       "kills": 58,
       "deaths": 51,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6919,6 +7753,7 @@
       "kills": 57,
       "deaths": 61,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6927,6 +7762,7 @@
       "kills": 56,
       "deaths": 71,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6935,6 +7771,7 @@
       "kills": 55,
       "deaths": 70,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:50:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6943,6 +7780,7 @@
       "kills": 53,
       "deaths": 36,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6951,6 +7789,7 @@
       "kills": 47,
       "deaths": 84,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:07:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6959,6 +7798,7 @@
       "kills": 45,
       "deaths": 95,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:43:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6967,6 +7807,7 @@
       "kills": 44,
       "deaths": 65,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6975,6 +7816,7 @@
       "kills": 43,
       "deaths": 87,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:56:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6983,6 +7825,7 @@
       "kills": 43,
       "deaths": 43,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:30:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6991,6 +7834,7 @@
       "kills": 43,
       "deaths": 108,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:56:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -6999,6 +7843,7 @@
       "kills": 42,
       "deaths": 67,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:12:59-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7007,6 +7852,7 @@
       "kills": 40,
       "deaths": 101,
       "bandeiras": 7,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:27:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7015,6 +7861,7 @@
       "kills": 40,
       "deaths": 31,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T11:39:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7023,6 +7870,7 @@
       "kills": 40,
       "deaths": 34,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:49:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7031,6 +7879,7 @@
       "kills": 39,
       "deaths": 32,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:49:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7039,6 +7888,7 @@
       "kills": 39,
       "deaths": 112,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:04:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7047,6 +7897,7 @@
       "kills": 39,
       "deaths": 93,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:13:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7055,6 +7906,7 @@
       "kills": 34,
       "deaths": 31,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:13:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7063,6 +7915,7 @@
       "kills": 34,
       "deaths": 44,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7071,6 +7924,7 @@
       "kills": 33,
       "deaths": 69,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:52:36-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7079,6 +7933,7 @@
       "kills": 32,
       "deaths": 84,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:44:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7087,6 +7942,7 @@
       "kills": 31,
       "deaths": 12,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7095,6 +7951,7 @@
       "kills": 30,
       "deaths": 31,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:49:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7103,6 +7960,7 @@
       "kills": 29,
       "deaths": 17,
       "bandeiras": 15,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7111,6 +7969,7 @@
       "kills": 29,
       "deaths": 81,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7119,6 +7978,7 @@
       "kills": 28,
       "deaths": 41,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:47:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7127,6 +7987,7 @@
       "kills": 28,
       "deaths": 29,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:20:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7135,6 +7996,7 @@
       "kills": 28,
       "deaths": 50,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:31:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7143,6 +8005,7 @@
       "kills": 26,
       "deaths": 25,
       "bandeiras": 5,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7151,6 +8014,7 @@
       "kills": 26,
       "deaths": 45,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7159,6 +8023,7 @@
       "kills": 25,
       "deaths": 24,
       "bandeiras": 6,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:35:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7167,6 +8032,7 @@
       "kills": 25,
       "deaths": 51,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:50:34-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7175,6 +8041,7 @@
       "kills": 24,
       "deaths": 42,
       "bandeiras": 11,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7183,6 +8050,7 @@
       "kills": 24,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-15T23:57:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7191,6 +8059,7 @@
       "kills": 23,
       "deaths": 27,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:02:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7199,6 +8068,7 @@
       "kills": 22,
       "deaths": 9,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:00:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7207,6 +8077,7 @@
       "kills": 22,
       "deaths": 97,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:56:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7215,6 +8086,7 @@
       "kills": 22,
       "deaths": 8,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:45:57-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7223,6 +8095,7 @@
       "kills": 22,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:47:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7231,6 +8104,7 @@
       "kills": 20,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:51:04-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7239,6 +8113,7 @@
       "kills": 20,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:05:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7247,6 +8122,7 @@
       "kills": 19,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:30:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7255,6 +8131,7 @@
       "kills": 19,
       "deaths": 18,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:52:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7263,6 +8140,7 @@
       "kills": 19,
       "deaths": 48,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:49:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7271,6 +8149,7 @@
       "kills": 18,
       "deaths": 48,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:47:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7279,6 +8158,7 @@
       "kills": 17,
       "deaths": 8,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:43:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7287,6 +8167,7 @@
       "kills": 17,
       "deaths": 29,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:15:50-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7295,6 +8176,7 @@
       "kills": 17,
       "deaths": 104,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:18:53-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7303,6 +8185,7 @@
       "kills": 16,
       "deaths": 10,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7311,6 +8194,7 @@
       "kills": 15,
       "deaths": 8,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:26:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7319,6 +8203,7 @@
       "kills": 14,
       "deaths": 14,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:32:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7327,6 +8212,7 @@
       "kills": 14,
       "deaths": 19,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:59:42-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7335,6 +8221,7 @@
       "kills": 14,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:03:59-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7343,6 +8230,7 @@
       "kills": 13,
       "deaths": 83,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:56:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7351,6 +8239,7 @@
       "kills": 12,
       "deaths": 16,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:35:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7359,6 +8248,7 @@
       "kills": 12,
       "deaths": 6,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:43:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7367,6 +8257,7 @@
       "kills": 11,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:33:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7375,6 +8266,7 @@
       "kills": 11,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:35:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7383,6 +8275,7 @@
       "kills": 11,
       "deaths": 28,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:32:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7391,6 +8284,7 @@
       "kills": 10,
       "deaths": 32,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:04:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7399,6 +8293,7 @@
       "kills": 10,
       "deaths": 24,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:15:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7407,6 +8302,7 @@
       "kills": 9,
       "deaths": 23,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:51:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7415,6 +8311,7 @@
       "kills": 9,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:10:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7423,6 +8320,7 @@
       "kills": 9,
       "deaths": 22,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:32:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7431,6 +8329,7 @@
       "kills": 8,
       "deaths": 13,
       "bandeiras": 4,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:56:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7439,6 +8338,7 @@
       "kills": 8,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:28:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7447,6 +8347,7 @@
       "kills": 7,
       "deaths": 15,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T03:50:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7455,6 +8356,7 @@
       "kills": 7,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7463,6 +8365,7 @@
       "kills": 7,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:15:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7471,6 +8374,7 @@
       "kills": 7,
       "deaths": 16,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:44:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7479,6 +8383,7 @@
       "kills": 7,
       "deaths": 19,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:10:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7487,6 +8392,7 @@
       "kills": 6,
       "deaths": 23,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:01:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7495,6 +8401,7 @@
       "kills": 6,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:46:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7503,6 +8410,7 @@
       "kills": 6,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7511,6 +8419,7 @@
       "kills": 6,
       "deaths": 12,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T17:39:13-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7519,6 +8428,7 @@
       "kills": 6,
       "deaths": 23,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T17:40:12-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7527,6 +8437,7 @@
       "kills": 5,
       "deaths": 19,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7535,6 +8446,7 @@
       "kills": 5,
       "deaths": 9,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:37:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7543,6 +8455,7 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:19:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7551,6 +8464,7 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:57:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7559,6 +8473,7 @@
       "kills": 5,
       "deaths": 17,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:28:28-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7567,6 +8482,7 @@
       "kills": 5,
       "deaths": 20,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:31:48-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7575,6 +8491,7 @@
       "kills": 4,
       "deaths": 7,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:19:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7583,6 +8500,7 @@
       "kills": 4,
       "deaths": 37,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:25:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7591,6 +8509,7 @@
       "kills": 3,
       "deaths": 4,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T17:44:08-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7599,6 +8518,7 @@
       "kills": 3,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7607,6 +8527,7 @@
       "kills": 3,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7615,6 +8536,7 @@
       "kills": 3,
       "deaths": 5,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:06:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7623,6 +8545,7 @@
       "kills": 3,
       "deaths": 14,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:34:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7631,6 +8554,7 @@
       "kills": 3,
       "deaths": 15,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:25:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7639,6 +8563,7 @@
       "kills": 2,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:07:06-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7647,6 +8572,7 @@
       "kills": 2,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:37:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7655,6 +8581,7 @@
       "kills": 2,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7663,6 +8590,7 @@
       "kills": 2,
       "deaths": 10,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T12:44:06-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -7671,6 +8599,7 @@
       "kills": 2,
       "deaths": 11,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:19:24-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7679,6 +8608,7 @@
       "kills": 2,
       "deaths": 13,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:29:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7687,6 +8617,7 @@
       "kills": 1,
       "deaths": 1,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7695,6 +8626,7 @@
       "kills": 1,
       "deaths": 28,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:38:30-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7703,6 +8635,7 @@
       "kills": 1,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -7711,6 +8644,7 @@
       "kills": 1,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:04:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7719,6 +8653,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:23:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7727,6 +8662,7 @@
       "kills": 1,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:45:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7735,6 +8671,7 @@
       "kills": 1,
       "deaths": 4,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:37:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7743,6 +8680,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 17,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7751,6 +8689,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 16,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T06:36:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7759,6 +8698,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 10,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:25:31-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -7767,6 +8707,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T05:10:28-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7775,6 +8716,7 @@
       "kills": 0,
       "deaths": 8,
       "bandeiras": 3,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:56:43-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -7783,6 +8725,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 2,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:41:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7791,6 +8734,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 1,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:14:30-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7799,6 +8743,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7807,6 +8752,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:36:47-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7815,6 +8761,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7823,6 +8770,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:57:47-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7831,6 +8779,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T05:09:34-03:00",
       "ultimo_visto_srv": "[USA] #2"
     },
@@ -7839,6 +8788,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T19:45:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7847,6 +8797,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:27:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7855,6 +8806,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:12:43-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7863,6 +8815,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:59:35-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7871,6 +8824,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:27:02-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -7879,6 +8833,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T03:02:28-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7887,6 +8842,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T18:52:05-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7895,6 +8851,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:43:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7903,6 +8860,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T10:52:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7911,6 +8869,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:40:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7919,6 +8878,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:39:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7927,6 +8887,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7935,6 +8896,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7943,6 +8905,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:31:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7951,6 +8914,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:22:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7959,6 +8923,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:05:19-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7967,6 +8932,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T07:19:34-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7975,6 +8941,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:24:45-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7983,6 +8950,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:56:26-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -7991,6 +8959,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7999,6 +8968,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T18:47:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8007,6 +8977,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:00:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -8015,6 +8986,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:47:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8023,6 +8995,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:51:05-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -8031,6 +9004,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8039,6 +9013,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T02:47:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -8047,6 +9022,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:58:56-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -8055,6 +9031,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:30:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8063,6 +9040,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:52:33-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8071,6 +9049,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:31:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8079,6 +9058,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T14:34:07-03:00",
       "ultimo_visto_srv": "[UK]"
     },
@@ -8087,6 +9067,7 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:54:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8095,6 +9076,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8103,6 +9085,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:49:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8111,6 +9094,7 @@
       "kills": 0,
       "deaths": 1,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:18:27-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8119,6 +9103,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:21:25-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8127,6 +9112,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:47:49-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8135,6 +9121,7 @@
       "kills": 0,
       "deaths": 2,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:10:03-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8143,6 +9130,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:24:31-03:00",
       "ultimo_visto_srv": "[BR]"
     },
@@ -8151,6 +9139,7 @@
       "kills": 0,
       "deaths": 3,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -8159,6 +9148,7 @@
       "kills": 0,
       "deaths": 8,
       "bandeiras": 0,
+      "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:33:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     }
@@ -8169,14 +9159,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
