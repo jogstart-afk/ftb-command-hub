@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:01:17-03:00",
+  "atualizado_em": "2026-12-18T03:02:14-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,24 +14,12 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_desert",
-      "modo": "DM",
-      "minutos_restantes": 38,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 94,
-          "role": 0,
-          "state": 5
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -74,6 +62,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:02:14",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "02:52:02",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SamCoreGamer saiu da partida."
@@ -229,10 +221,6 @@
     {
       "hora": "01:47:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_casa."
-    },
-    {
-      "hora": "01:46:45",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] tRyexulOv saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -8182,14 +8170,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_desert",
-      "jogadores": {
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
