@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:50:26-03:00",
+  "atualizado_em": "2026-12-18T04:51:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,24 +14,12 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "minutos_restantes": 4,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 2,
-          "nick": "TheGibber",
-          "time": "CLA",
-          "kills": 13,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 110,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -74,6 +62,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "04:51:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TheGibber saiu da partida."
+    },
     {
       "hora": "04:50:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -229,10 +221,6 @@
     {
       "hora": "03:16:38",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "03:15:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -9192,14 +9180,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "jogadores": {
-        "TheGibber": {
-          "kills": 13,
-          "deaths": 5,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
