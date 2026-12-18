@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T01:43:48-03:00",
+  "atualizado_em": "2026-12-18T01:44:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_desert",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "tRyexulOv",
           "time": "CLA",
-          "kills": 88,
-          "deaths": 55,
+          "kills": 91,
+          "deaths": 58,
           "bandeiras": 0,
-          "ping": 31,
+          "ping": 28,
           "role": 0,
           "state": 0
         },
@@ -35,20 +35,42 @@
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 56,
-          "deaths": 46,
+          "deaths": 48,
           "bandeiras": 0,
           "ping": 94,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "FTB|Fcz",
           "time": "RVSF",
-          "kills": 31,
-          "deaths": 30,
+          "kills": 33,
+          "deaths": 31,
           "bandeiras": 0,
-          "ping": 141,
+          "ping": 138,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Thomaz",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 152,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "AliBaba",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 28,
           "role": 0,
           "state": 0
         }
@@ -92,6 +114,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:44:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz entrou na partida."
+    },
+    {
+      "hora": "01:44:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] AliBaba entrou na partida."
+    },
     {
       "hora": "01:43:48",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz entrou na partida."
@@ -243,14 +273,6 @@
     {
       "hora": "00:08:44",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "00:08:44",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ICED entrou na partida."
-    },
-    {
-      "hora": "00:07:44",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -297,9 +319,9 @@
     {
       "nick": "TrueHeart",
       "kills": 1678,
-      "deaths": 994,
+      "deaths": 996,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T01:43:48-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -559,20 +581,20 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|Fcz",
+      "kills": 520,
+      "deaths": 383,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "WhyMad",
       "kills": 518,
       "deaths": 231,
       "bandeiras": 12,
       "ultimo_visto_ts": "2026-12-14T23:09:50.166255-03:00",
       "ultimo_visto_srv": "[USA]"
-    },
-    {
-      "nick": "FTB|Fcz",
-      "kills": 518,
-      "deaths": 382,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T01:43:48-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "joy",
@@ -1543,6 +1565,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "tRyexulOv",
+      "kills": 88,
+      "deaths": 55,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "NarizdeBatata",
       "kills": 87,
       "deaths": 161,
@@ -1581,14 +1611,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "tRyexulOv",
-      "kills": 85,
-      "deaths": 52,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T01:43:48-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ZZ|Bloodsport",
@@ -2627,8 +2649,8 @@
       "kills": 33,
       "deaths": 38,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T22:15:04-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "emperawr",
@@ -4227,8 +4249,8 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T19:46:28-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Cleitin",
@@ -6475,9 +6497,9 @@
     {
       "nick": "TrueHeart",
       "kills": 1145,
-      "deaths": 713,
+      "deaths": 715,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T01:43:48-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6570,10 +6592,10 @@
     },
     {
       "nick": "FTB|Fcz",
-      "kills": 212,
-      "deaths": 121,
+      "kills": 214,
+      "deaths": 122,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-18T01:43:48-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6745,6 +6767,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "tRyexulOv",
+      "kills": 88,
+      "deaths": 55,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Zorin_Joe",
       "kills": 88,
       "deaths": 198,
@@ -6758,14 +6788,6 @@
       "deaths": 97,
       "bandeiras": 16,
       "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "tRyexulOv",
-      "kills": 85,
-      "deaths": 52,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T01:43:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7493,8 +7515,8 @@
       "kills": 5,
       "deaths": 11,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T19:46:28-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Sneeze",
@@ -7549,8 +7571,8 @@
       "kills": 4,
       "deaths": 1,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T22:15:04-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T01:44:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Princ",
@@ -8131,18 +8153,28 @@
       "mapa": "ac_desert",
       "jogadores": {
         "tRyexulOv": {
-          "kills": 88,
-          "deaths": 55,
+          "kills": 91,
+          "deaths": 58,
           "bandeiras": 0
         },
         "TrueHeart": {
           "kills": 56,
-          "deaths": 46,
+          "deaths": 48,
           "bandeiras": 0
         },
         "FTB|Fcz": {
-          "kills": 31,
-          "deaths": 30,
+          "kills": 33,
+          "deaths": 31,
+          "bandeiras": 0
+        },
+        "Thomaz": {
+          "kills": 2,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "AliBaba": {
+          "kills": 1,
+          "deaths": 2,
           "bandeiras": 0
         }
       }
