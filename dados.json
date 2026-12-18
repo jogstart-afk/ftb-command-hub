@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T01:40:49-03:00",
+  "atualizado_em": "2026-12-18T01:41:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,17 +16,17 @@
       "status": "online",
       "mapa": "ac_desert",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "tRyexulOv",
           "time": "CLA",
-          "kills": 75,
-          "deaths": 48,
+          "kills": 78,
+          "deaths": 50,
           "bandeiras": 0,
-          "ping": 21,
+          "ping": 25,
           "role": 0,
           "state": 0
         },
@@ -34,21 +34,10 @@
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 49,
-          "deaths": 37,
+          "kills": 51,
+          "deaths": 38,
           "bandeiras": 0,
           "ping": 94,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "FTB|Fcz",
-          "time": "RVSF",
-          "kills": 30,
-          "deaths": 27,
-          "bandeiras": 0,
-          "ping": 137,
           "role": 0,
           "state": 0
         }
@@ -92,6 +81,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:41:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz saiu da partida."
+    },
     {
       "hora": "01:34:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Irina saiu da partida."
@@ -247,10 +240,6 @@
     {
       "hora": "00:05:47",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] erikkk saiu da partida."
-    },
-    {
-      "hora": "00:04:49",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -296,10 +285,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1671,
-      "deaths": 985,
+      "kills": 1673,
+      "deaths": 986,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T01:40:49-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:41:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1743,6 +1732,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "tRyexulOv",
+      "kills": 75,
+      "deaths": 47,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T01:41:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Dinamite",
       "kills": 74,
       "deaths": 147,
@@ -1789,14 +1786,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "tRyexulOv",
-      "kills": 72,
-      "deaths": 45,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T01:40:49-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "CMPTHA-KA3HA",
@@ -6474,10 +6463,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1138,
-      "deaths": 704,
+      "kills": 1140,
+      "deaths": 705,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T01:40:49-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:41:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6818,10 +6807,10 @@
     },
     {
       "nick": "tRyexulOv",
-      "kills": 72,
-      "deaths": 45,
+      "kills": 75,
+      "deaths": 47,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T01:40:49-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:41:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8131,18 +8120,13 @@
       "mapa": "ac_desert",
       "jogadores": {
         "tRyexulOv": {
-          "kills": 75,
-          "deaths": 48,
+          "kills": 78,
+          "deaths": 50,
           "bandeiras": 0
         },
         "TrueHeart": {
-          "kills": 49,
-          "deaths": 37,
-          "bandeiras": 0
-        },
-        "FTB|Fcz": {
-          "kills": 30,
-          "deaths": 27,
+          "kills": 51,
+          "deaths": 38,
           "bandeiras": 0
         }
       }
