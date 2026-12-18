@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T23:09:48-03:00",
+  "atualizado_em": "2026-12-17T23:10:46-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -73,14 +73,30 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_edifice",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "kiteless",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 159,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "23:10:46",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kiteless entrou na partida."
+    },
     {
       "hora": "22:57:43",
       "texto": "[FURIA TATICA BRASIL - [BR]] mahariba saiu da partida."
@@ -236,10 +252,6 @@
     {
       "hora": "22:41:48",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:41:48",
-      "texto": "[FURIA TATICA BRASIL - [BR]] mahariba saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -272,7 +284,7 @@
       "kills": 2485,
       "deaths": 2850,
       "bandeiras": 147,
-      "ultimo_visto_ts": "2026-12-17T23:09:48-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:10:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -296,7 +308,7 @@
       "kills": 1499,
       "deaths": 899,
       "bandeiras": 272,
-      "ultimo_visto_ts": "2026-12-17T23:09:48-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:10:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -392,7 +404,7 @@
       "kills": 840,
       "deaths": 406,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:10:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6410,7 +6422,7 @@
       "kills": 966,
       "deaths": 618,
       "bandeiras": 167,
-      "ultimo_visto_ts": "2026-12-17T23:09:48-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:10:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6426,7 +6438,7 @@
       "kills": 726,
       "deaths": 887,
       "bandeiras": 34,
-      "ultimo_visto_ts": "2026-12-17T23:09:48-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:10:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6562,7 +6574,7 @@
       "kills": 157,
       "deaths": 101,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:10:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8013,8 +8025,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_edifice",
+      "jogadores": {
+        "kiteless": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
