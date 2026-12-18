@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:00:57-03:00",
+  "atualizado_em": "2026-12-18T02:01:57-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,15 +16,15 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Thomaz",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 1,
+          "kills": 8,
+          "deaths": 3,
           "bandeiras": 0,
           "ping": 143,
           "role": 0,
@@ -34,12 +34,23 @@
           "cn": 2,
           "nick": "FTB|Fcz",
           "time": "RVSF",
-          "kills": 1,
-          "deaths": 3,
+          "kills": 2,
+          "deaths": 7,
           "bandeiras": 0,
           "ping": 138,
           "role": 0,
           "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "ZZ|Bloodsport",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 209,
+          "role": 0,
+          "state": 0
         },
         {
           "cn": 0,
@@ -92,6 +103,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:01:57",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|Bloodsport entrou na partida."
+    },
     {
       "hora": "02:00:57",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
@@ -247,10 +262,6 @@
     {
       "hora": "00:17:09",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat saiu da partida."
-    },
-    {
-      "hora": "00:17:09",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -299,7 +310,7 @@
       "kills": 1686,
       "deaths": 1002,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:00:57-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -536,10 +547,10 @@
     },
     {
       "nick": "FTB|Fcz",
-      "kills": 547,
-      "deaths": 427,
+      "kills": 548,
+      "deaths": 431,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-18T02:00:57-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1595,8 +1606,8 @@
       "kills": 83,
       "deaths": 54,
       "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-14T02:59:01.085919-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Epoch``",
@@ -1951,6 +1962,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Thomaz",
+      "kills": 61,
+      "deaths": 44,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "LagOrHell",
       "kills": 61,
       "deaths": 96,
@@ -2053,14 +2072,6 @@
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-15T01:05:41.408503-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 56,
-      "deaths": 42,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:00:57-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "OOStrayOO",
@@ -6485,7 +6496,7 @@
       "kills": 1153,
       "deaths": 721,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:00:57-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6570,10 +6581,10 @@
     },
     {
       "nick": "FTB|Fcz",
-      "kills": 241,
-      "deaths": 166,
+      "kills": 242,
+      "deaths": 170,
       "bandeiras": 5,
-      "ultimo_visto_ts": "2026-12-18T02:00:57-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6889,6 +6900,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Thomaz",
+      "kills": 61,
+      "deaths": 44,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "TheGibber",
       "kills": 59,
       "deaths": 71,
@@ -6927,14 +6946,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 56,
-      "deaths": 42,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:00:57-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "eveready",
@@ -8073,6 +8084,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ZZ|Bloodsport",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T02:01:57-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "c++",
       "kills": 0,
       "deaths": 1,
@@ -8155,13 +8174,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Thomaz": {
-          "kills": 3,
-          "deaths": 1,
+          "kills": 8,
+          "deaths": 3,
           "bandeiras": 0
         },
         "FTB|Fcz": {
+          "kills": 2,
+          "deaths": 7,
+          "bandeiras": 0
+        },
+        "ZZ|Bloodsport": {
           "kills": 1,
-          "deaths": 3,
+          "deaths": 1,
           "bandeiras": 0
         },
         "TrueHeart": {
