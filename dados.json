@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T07:56:30-03:00",
+  "atualizado_em": "2026-12-18T07:57:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,20 +14,20 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_africa",
-      "modo": "DM",
-      "minutos_restantes": 1,
-      "jogadores_online": 3,
+      "mapa": "ac_lainio",
+      "modo": "Team Keep the Flag",
+      "minutos_restantes": 10,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "WeenieWarrior",
-          "time": "CLA",
-          "kills": 16,
-          "deaths": 4,
+          "cn": 0,
+          "nick": "lk",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 73,
+          "ping": 147,
           "role": 0,
           "state": 0
         },
@@ -35,21 +35,10 @@
           "cn": 2,
           "nick": "SteveRoger=zZz=",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 4,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 164,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "lk",
-          "time": "RVSF",
-          "kills": 1,
-          "deaths": 16,
-          "bandeiras": 0,
-          "ping": 147,
+          "ping": 167,
           "role": 0,
           "state": 0
         }
@@ -96,6 +85,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "07:57:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_lainio."
+    },
+    {
+      "hora": "07:57:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] WeenieWarrior saiu da partida."
+    },
     {
       "hora": "07:55:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SteveRoger=zZz= entrou na partida."
@@ -247,14 +244,6 @@
     {
       "hora": "03:42:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "03:42:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin entrou na partida."
-    },
-    {
-      "hora": "03:42:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -2720,8 +2709,8 @@
       "kills": 40,
       "deaths": 29,
       "bandeiras": 3,
-      "segundos": 58,
-      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "segundos": 119,
+      "ultimo_visto_ts": "2026-12-18T07:57:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6167,8 +6156,8 @@
       "kills": 1,
       "deaths": 16,
       "bandeiras": 0,
-      "segundos": 538,
-      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "segundos": 599,
+      "ultimo_visto_ts": "2026-12-18T07:57:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8599,8 +8588,8 @@
       "kills": 3,
       "deaths": 4,
       "bandeiras": 0,
-      "segundos": 58,
-      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "segundos": 119,
+      "ultimo_visto_ts": "2026-12-18T07:57:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8761,8 +8750,8 @@
       "kills": 1,
       "deaths": 16,
       "bandeiras": 0,
-      "segundos": 538,
-      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "segundos": 599,
+      "ultimo_visto_ts": "2026-12-18T07:57:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9241,21 +9230,16 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_africa",
+      "mapa": "ac_lainio",
       "jogadores": {
-        "WeenieWarrior": {
-          "kills": 16,
-          "deaths": 4,
+        "lk": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "SteveRoger=zZz=": {
-          "kills": 3,
-          "deaths": 4,
-          "bandeiras": 0
-        },
-        "lk": {
-          "kills": 1,
-          "deaths": 16,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
