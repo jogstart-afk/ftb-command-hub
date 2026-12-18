@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T00:13:48-03:00",
+  "atualizado_em": "2026-12-18T00:14:44-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,54 +14,32 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_village",
-      "modo": "CTF",
-      "jogadores_online": 5,
+      "mapa": "ac_kazemat",
+      "modo": "Hunt the Flag",
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 81,
-          "role": 0,
-          "state": 1
-        },
         {
           "cn": 1,
           "nick": "Lestat",
           "time": "RVSF",
-          "kills": 0,
+          "kills": 2,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 77,
+          "bandeiras": 2,
+          "ping": 76,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
-          "cn": 3,
-          "nick": "openGL",
+          "cn": 4,
+          "nick": "iBeTony",
           "time": "SPECTATOR",
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 127,
+          "ping": 83,
           "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 8,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 88,
-          "role": 0,
-          "state": 1
+          "state": 5
         }
       ]
     },
@@ -103,6 +81,30 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:14:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_kazemat."
+    },
+    {
+      "hora": "00:14:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "00:14:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony entrou na partida."
+    },
+    {
+      "hora": "00:14:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "00:14:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] openGL saiu da partida."
+    },
+    {
+      "hora": "00:14:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "00:13:48",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira saiu da partida."
@@ -238,30 +240,6 @@
     {
       "hora": "23:56:56",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:56:56",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:55:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] gav entrou na partida."
-    },
-    {
-      "hora": "23:54:49",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Dark pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:54:49",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:53:44",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:53:05",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -379,10 +357,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 990,
+      "kills": 992,
       "deaths": 409,
-      "bandeiras": 41,
-      "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
+      "bandeiras": 43,
+      "ultimo_visto_ts": "2026-12-18T00:14:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -990,7 +968,7 @@
       "kills": 201,
       "deaths": 341,
       "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-17T23:58:46-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:14:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6644,18 +6622,18 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Lestat",
+      "kills": 139,
+      "deaths": 44,
+      "bandeiras": 14,
+      "ultimo_visto_ts": "2026-12-18T00:14:44-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "openGL",
       "kills": 139,
       "deaths": 60,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Lestat",
-      "kills": 137,
-      "deaths": 44,
-      "bandeiras": 12,
       "ultimo_visto_ts": "2026-12-18T00:13:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
@@ -7264,7 +7242,7 @@
       "kills": 17,
       "deaths": 29,
       "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-17T23:58:46-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:14:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8091,24 +8069,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_village",
+      "mapa": "ac_kazemat",
       "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
         "Lestat": {
-          "kills": 0,
+          "kills": 2,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 2
         },
-        "openGL": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
+        "iBeTony": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
