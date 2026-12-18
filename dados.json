@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T07:53:33-03:00",
+  "atualizado_em": "2026-12-18T07:54:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,18 +16,29 @@
       "status": "online",
       "mapa": "ac_africa",
       "modo": "DM",
-      "minutos_restantes": 4,
-      "jogadores_online": 1,
+      "minutos_restantes": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "WeenieWarrior",
+          "time": "CLA",
+          "kills": 5,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 72,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "lk",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 7,
           "bandeiras": 0,
-          "ping": 148,
+          "ping": 147,
           "role": 0,
           "state": 0
         }
@@ -74,6 +85,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "07:54:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] WeenieWarrior entrou na partida."
+    },
     {
       "hora": "07:47:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] lk entrou na partida."
@@ -229,10 +244,6 @@
     {
       "hora": "03:17:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
-    },
-    {
-      "hora": "03:17:31",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -2978,8 +2989,8 @@
       "deaths": 19,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-18T07:54:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "(.)",
@@ -6996,15 +7007,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "lk",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 361,
-      "ultimo_visto_ts": "2026-12-18T07:53:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "man",
       "kills": 0,
       "deaths": 2,
@@ -7192,6 +7194,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "lk",
+      "kills": 0,
+      "deaths": 7,
+      "bandeiras": 0,
+      "segundos": 419,
+      "ultimo_visto_ts": "2026-12-18T07:54:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "asasas",
@@ -9104,6 +9115,15 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "WeenieWarrior",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-18T07:54:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "yveltal",
       "kills": 0,
       "deaths": 0,
@@ -9149,15 +9169,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "lk",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 361,
-      "ultimo_visto_ts": "2026-12-18T07:53:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "Ned_Fl",
       "kills": 0,
       "deaths": 2,
@@ -9194,6 +9205,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "lk",
+      "kills": 0,
+      "deaths": 7,
+      "bandeiras": 0,
+      "segundos": 419,
+      "ultimo_visto_ts": "2026-12-18T07:54:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Irina",
       "kills": 0,
       "deaths": 8,
@@ -9212,9 +9232,14 @@
       "status": "online",
       "mapa": "ac_africa",
       "jogadores": {
+        "WeenieWarrior": {
+          "kills": 5,
+          "deaths": 2,
+          "bandeiras": 0
+        },
         "lk": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 7,
           "bandeiras": 0
         }
       }
