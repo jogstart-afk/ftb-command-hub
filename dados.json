@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T22:56:43-03:00",
+  "atualizado_em": "2026-12-17T22:57:43-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -33,13 +33,13 @@
         {
           "cn": 0,
           "nick": "TrueHeart",
-          "time": "RVSF",
+          "time": "SPECTATOR",
           "kills": 0,
           "deaths": 1,
           "bandeiras": 0,
           "ping": 92,
           "role": 0,
-          "state": 1
+          "state": 5
         }
       ]
     },
@@ -73,26 +73,18 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
+      "mapa": "-",
       "modo": "TDM",
-      "jogadores_online": 1,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 6,
-          "nick": "mahariba",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 113,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "22:57:43",
+      "texto": "[FURIA TATICA BRASIL - [BR]] mahariba saiu da partida."
+    },
     {
       "hora": "22:56:43",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_rampart."
@@ -248,10 +240,6 @@
     {
       "hora": "22:41:48",
       "texto": "[FURIA TATICA BRASIL - [BR]] mahariba saiu da partida."
-    },
-    {
-      "hora": "22:41:07",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_elevation."
     }
   ],
   "ranking_historico": [
@@ -284,7 +272,7 @@
       "kills": 2485,
       "deaths": 2850,
       "bandeiras": 147,
-      "ultimo_visto_ts": "2026-12-17T22:56:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T22:57:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -308,7 +296,7 @@
       "kills": 1499,
       "deaths": 899,
       "bandeiras": 272,
-      "ultimo_visto_ts": "2026-12-17T22:56:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T22:57:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6422,7 +6410,7 @@
       "kills": 966,
       "deaths": 618,
       "bandeiras": 167,
-      "ultimo_visto_ts": "2026-12-17T22:56:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T22:57:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6438,7 +6426,7 @@
       "kills": 726,
       "deaths": 887,
       "bandeiras": 34,
-      "ultimo_visto_ts": "2026-12-17T22:56:43-03:00",
+      "ultimo_visto_ts": "2026-12-17T22:57:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8025,14 +8013,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
-      "jogadores": {
-        "mahariba": {
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
