@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:46:26-03:00",
+  "atualizado_em": "2026-12-18T04:47:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,10 +16,21 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "minutos_restantes": 8,
+      "minutos_restantes": 7,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 2,
+          "nick": "TheGibber",
+          "time": "CLA",
+          "kills": 8,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 110,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "TrueHeart",
@@ -27,20 +38,9 @@
           "kills": 7,
           "deaths": 4,
           "bandeiras": 0,
-          "ping": 89,
+          "ping": 93,
           "role": 0,
           "state": 5
-        },
-        {
-          "cn": 2,
-          "nick": "TheGibber",
-          "time": "CLA",
-          "kills": 5,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 109,
-          "role": 0,
-          "state": 0
         }
       ]
     },
@@ -288,8 +288,8 @@
       "kills": 1854,
       "deaths": 1084,
       "bandeiras": 293,
-      "segundos": 2931,
-      "ultimo_visto_ts": "2026-12-18T04:46:26-03:00",
+      "segundos": 2997,
+      "ultimo_visto_ts": "2026-12-18T04:47:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1760,6 +1760,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TheGibber",
+      "kills": 85,
+      "deaths": 87,
+      "bandeiras": 12,
+      "segundos": 121,
+      "ultimo_visto_ts": "2026-12-18T04:47:32-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "aquious",
       "kills": 85,
       "deaths": 66,
@@ -1794,15 +1803,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 82,
-      "deaths": 85,
-      "bandeiras": 12,
-      "segundos": 55,
-      "ultimo_visto_ts": "2026-12-18T04:46:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Zorin_$uks",
@@ -7283,8 +7283,8 @@
       "kills": 1321,
       "deaths": 803,
       "bandeiras": 188,
-      "segundos": 2931,
-      "ultimo_visto_ts": "2026-12-18T04:46:26-03:00",
+      "segundos": 2997,
+      "ultimo_visto_ts": "2026-12-18T04:47:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7711,6 +7711,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TheGibber",
+      "kills": 65,
+      "deaths": 74,
+      "bandeiras": 7,
+      "segundos": 121,
+      "ultimo_visto_ts": "2026-12-18T04:47:32-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "NarizdeBatata",
       "kills": 64,
       "deaths": 108,
@@ -7727,15 +7736,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TheGibber",
-      "kills": 62,
-      "deaths": 72,
-      "bandeiras": 7,
-      "segundos": 55,
-      "ultimo_visto_ts": "2026-12-18T04:46:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Sloba_-----",
@@ -9205,14 +9205,14 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 7,
+        "TheGibber": {
+          "kills": 8,
           "deaths": 4,
           "bandeiras": 0
         },
-        "TheGibber": {
-          "kills": 5,
-          "deaths": 2,
+        "TrueHeart": {
+          "kills": 7,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
