@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T11:00:32-03:00",
+  "atualizado_em": "2026-12-18T11:01:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -52,16 +52,19 @@
       "nome": "FURIA TATICA BRASIL - [BR]",
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "11:01:33",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
     {
       "hora": "08:10:35",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Player saiu da partida."
@@ -217,10 +220,6 @@
     {
       "hora": "03:57:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:56:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -9245,7 +9244,7 @@
     "br": {
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     }
