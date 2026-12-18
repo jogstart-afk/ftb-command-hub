@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T23:34:07-03:00",
+  "atualizado_em": "2026-12-17T23:34:49-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,15 +16,15 @@
       "status": "online",
       "mapa": "ac_depot",
       "modo": "CTF",
-      "jogadores_online": 3,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 27,
-          "deaths": 7,
+          "kills": 31,
+          "deaths": 8,
           "bandeiras": 4,
           "ping": 94,
           "role": 0,
@@ -34,21 +34,32 @@
           "cn": 1,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 7,
-          "deaths": 14,
+          "kills": 9,
+          "deaths": 17,
           "bandeiras": 0,
           "ping": 81,
           "role": 2,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 2,
           "nick": "erikkk",
           "time": "RVSF",
           "kills": 3,
-          "deaths": 9,
+          "deaths": 10,
           "bandeiras": 0,
-          "ping": 164,
+          "ping": 172,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "iBeTony",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 80,
           "role": 0,
           "state": 0
         }
@@ -84,14 +95,34 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "jogadores_online": 0,
+      "mapa": "ac_douze",
+      "modo": "DM",
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "unarmeDDDD",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 126,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "23:34:49",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony entrou na partida."
+    },
+    {
+      "hora": "23:34:49",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarmeDDDD entrou na partida."
+    },
     {
       "hora": "23:34:07",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
@@ -243,14 +274,6 @@
     {
       "hora": "22:47:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Gil/Brasil pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:47:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "22:46:03",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ??WhyConfused?? pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -280,10 +303,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2492,
-      "deaths": 2864,
+      "kills": 2494,
+      "deaths": 2867,
       "bandeiras": 147,
-      "ultimo_visto_ts": "2026-12-17T23:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -304,10 +327,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1526,
-      "deaths": 906,
+      "kills": 1530,
+      "deaths": 907,
       "bandeiras": 276,
-      "ultimo_visto_ts": "2026-12-17T23:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1067,8 +1090,8 @@
       "kills": 184,
       "deaths": 312,
       "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-13T21:44:48.481908-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Enguerrand",
@@ -3465,9 +3488,9 @@
     {
       "nick": "erikkk",
       "kills": 15,
-      "deaths": 63,
+      "deaths": 64,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T23:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5895,6 +5918,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "unarmeDDDD",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "unknown",
       "kills": 0,
       "deaths": 0,
@@ -6418,10 +6449,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 993,
-      "deaths": 625,
+      "kills": 997,
+      "deaths": 626,
       "bandeiras": 171,
-      "ultimo_visto_ts": "2026-12-17T23:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6434,10 +6465,10 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 733,
-      "deaths": 901,
+      "kills": 735,
+      "deaths": 904,
       "bandeiras": 34,
-      "ultimo_visto_ts": "2026-12-17T23:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7203,9 +7234,9 @@
     {
       "nick": "erikkk",
       "kills": 15,
-      "deaths": 63,
+      "deaths": 64,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T23:34:07-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7777,6 +7808,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "iBeTony",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "John",
       "kills": 0,
       "deaths": 0,
@@ -7905,6 +7944,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "unarmeDDDD",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-17T23:34:49-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "USB",
       "kills": 0,
       "deaths": 0,
@@ -7995,18 +8042,23 @@
       "mapa": "ac_depot",
       "jogadores": {
         "TrueHeart": {
-          "kills": 27,
-          "deaths": 7,
+          "kills": 31,
+          "deaths": 8,
           "bandeiras": 4
         },
         "FTB|M4Tr!X": {
-          "kills": 7,
-          "deaths": 14,
+          "kills": 9,
+          "deaths": 17,
           "bandeiras": 0
         },
         "erikkk": {
           "kills": 3,
-          "deaths": 9,
+          "deaths": 10,
+          "bandeiras": 0
+        },
+        "iBeTony": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
@@ -8029,8 +8081,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_douze",
+      "jogadores": {
+        "unarmeDDDD": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
