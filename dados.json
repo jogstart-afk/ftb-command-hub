@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:24:31-03:00",
+  "atualizado_em": "2026-12-18T04:25:27-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,34 +14,12 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "Bot Survivor",
-      "minutos_restantes": 1,
-      "jogadores_online": 3,
+      "mapa": "ac_toxic",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 2,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 18,
-          "deaths": 7,
-          "bandeiras": 0,
-          "ping": 94,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "Rasputin",
-          "time": "CLA",
-          "kills": 7,
-          "deaths": 16,
-          "bandeiras": 0,
-          "ping": 116,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
@@ -50,6 +28,17 @@
           "deaths": 0,
           "bandeiras": 0,
           "ping": 80,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "TrueHeart",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 94,
           "role": 0,
           "state": 1
         }
@@ -96,6 +85,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "04:25:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_toxic."
+    },
+    {
+      "hora": "04:25:27",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin saiu da partida."
+    },
     {
       "hora": "04:04:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
@@ -247,14 +244,6 @@
     {
       "hora": "02:29:22",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:27:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "02:26:24",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -290,8 +279,8 @@
       "kills": 2592,
       "deaths": 2986,
       "bandeiras": 151,
-      "segundos": 2398,
-      "ultimo_visto_ts": "2026-12-18T04:24:31-03:00",
+      "segundos": 2454,
+      "ultimo_visto_ts": "2026-12-18T04:25:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -299,8 +288,8 @@
       "kills": 1847,
       "deaths": 1080,
       "bandeiras": 293,
-      "segundos": 2398,
-      "ultimo_visto_ts": "2026-12-18T04:24:31-03:00",
+      "segundos": 2454,
+      "ultimo_visto_ts": "2026-12-18T04:25:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7294,8 +7283,8 @@
       "kills": 1314,
       "deaths": 799,
       "bandeiras": 188,
-      "segundos": 2398,
-      "ultimo_visto_ts": "2026-12-18T04:24:31-03:00",
+      "segundos": 2454,
+      "ultimo_visto_ts": "2026-12-18T04:25:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7312,8 +7301,8 @@
       "kills": 833,
       "deaths": 1023,
       "bandeiras": 38,
-      "segundos": 2398,
-      "ultimo_visto_ts": "2026-12-18T04:24:31-03:00",
+      "segundos": 2454,
+      "ultimo_visto_ts": "2026-12-18T04:25:27-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9214,19 +9203,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_toxic",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 18,
-          "deaths": 7,
-          "bandeiras": 0
-        },
-        "Rasputin": {
-          "kills": 7,
-          "deaths": 16,
-          "bandeiras": 0
-        },
         "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
