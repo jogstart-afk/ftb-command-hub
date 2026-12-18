@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T00:08:44-03:00",
+  "atualizado_em": "2026-12-18T00:09:46-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,8 +23,8 @@
           "cn": 1,
           "nick": "Lestat",
           "time": "RVSF",
-          "kills": 36,
-          "deaths": 7,
+          "kills": 43,
+          "deaths": 9,
           "bandeiras": 4,
           "ping": 77,
           "role": 0,
@@ -33,13 +33,13 @@
         {
           "cn": 5,
           "nick": "Juan.Moreira",
-          "time": "CLA",
-          "kills": 15,
-          "deaths": 26,
-          "bandeiras": 1,
-          "ping": 166,
+          "time": "RVSF",
+          "kills": 16,
+          "deaths": 27,
+          "bandeiras": 2,
+          "ping": 165,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 8,
@@ -56,10 +56,21 @@
           "cn": 3,
           "nick": "TukuloSakayama",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 14,
+          "kills": 5,
+          "deaths": 18,
           "bandeiras": 0,
-          "ping": 147,
+          "ping": 134,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "ICED",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 2,
+          "ping": 132,
           "role": 0,
           "state": 0
         },
@@ -70,20 +81,9 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 80,
+          "ping": 82,
           "role": 0,
           "state": 5
-        },
-        {
-          "cn": 4,
-          "nick": "ICED",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 131,
-          "role": 0,
-          "state": 0
         }
       ]
     },
@@ -125,6 +125,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:09:46",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:09:46",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ICED pontuou +2 bandeira(s)!"
+    },
     {
       "hora": "00:08:44",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
@@ -276,14 +284,6 @@
     {
       "hora": "23:49:43",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:48:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:48:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] procorat20 saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -316,7 +316,7 @@
       "kills": 2535,
       "deaths": 2917,
       "bandeiras": 149,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -332,7 +332,7 @@
       "kills": 1622,
       "deaths": 948,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -401,10 +401,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 977,
-      "deaths": 407,
+      "kills": 984,
+      "deaths": 409,
       "bandeiras": 40,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1408,20 +1408,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 109,
+      "deaths": 175,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "khamzatchi",
       "kills": 109,
       "deaths": 54,
       "bandeiras": 7,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 108,
-      "deaths": 174,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "A",
@@ -2088,6 +2088,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TukuloSakayama",
+      "kills": 55,
+      "deaths": 87,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "x2verdud",
       "kills": 55,
       "deaths": 58,
@@ -2126,14 +2134,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TukuloSakayama",
-      "kills": 54,
-      "deaths": 83,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Rain",
@@ -5136,6 +5136,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ICED",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Bikmatochka",
       "kills": 1,
       "deaths": 2,
@@ -5816,14 +5824,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "ICED",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "itz_koroshAC",
       "kills": 0,
       "deaths": 0,
@@ -6486,7 +6486,7 @@
       "kills": 1089,
       "deaths": 667,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6502,7 +6502,7 @@
       "kills": 776,
       "deaths": 954,
       "bandeiras": 36,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6674,20 +6674,20 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Lestat",
+      "kills": 131,
+      "deaths": 44,
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "ZZ|ShootMup",
       "kills": 130,
       "deaths": 51,
       "bandeiras": 13,
       "ultimo_visto_ts": "2026-12-17T20:52:44-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Lestat",
-      "kills": 124,
-      "deaths": 42,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Planlos",
@@ -7043,10 +7043,10 @@
     },
     {
       "nick": "Juan.Moreira",
-      "kills": 37,
-      "deaths": 63,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
+      "kills": 38,
+      "deaths": 64,
+      "bandeiras": 5,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7530,6 +7530,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TukuloSakayama",
+      "kills": 5,
+      "deaths": 17,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Lauren",
       "kills": 5,
       "deaths": 20,
@@ -7560,14 +7568,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T16:15:37-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TukuloSakayama",
-      "kills": 4,
-      "deaths": 13,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Cranium",
@@ -7664,6 +7664,14 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T00:19:24-03:00",
       "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "ICED",
+      "kills": 1,
+      "deaths": 1,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-18T00:09:46-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Oppy-D2",
@@ -7898,14 +7906,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "ICED",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T00:08:44-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "John",
       "kills": 0,
       "deaths": 0,
@@ -8116,14 +8116,14 @@
       "mapa": "ac_village",
       "jogadores": {
         "Lestat": {
-          "kills": 36,
-          "deaths": 7,
+          "kills": 43,
+          "deaths": 9,
           "bandeiras": 4
         },
         "Juan.Moreira": {
-          "kills": 15,
-          "deaths": 26,
-          "bandeiras": 1
+          "kills": 16,
+          "deaths": 27,
+          "bandeiras": 2
         },
         "TrueHeart": {
           "kills": 13,
@@ -8131,16 +8131,16 @@
           "bandeiras": 0
         },
         "TukuloSakayama": {
-          "kills": 4,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 5,
+          "deaths": 18,
           "bandeiras": 0
         },
         "ICED": {
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 2
+        },
+        "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
