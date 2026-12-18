@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:24:17-03:00",
+  "atualizado_em": "2026-12-18T02:25:18-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,10 +16,21 @@
       "status": "online",
       "mapa": "ac_mines",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 7,
-      "jogadores_online": 1,
+      "minutos_restantes": 6,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "ZZ|jiba",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 202,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "TrueHeart",
@@ -27,7 +38,18 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 94,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "Killerfrog",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 180,
           "role": 0,
           "state": 1
         }
@@ -74,6 +96,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:25:18",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba entrou na partida."
+    },
+    {
+      "hora": "02:25:18",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Killerfrog entrou na partida."
+    },
     {
       "hora": "02:21:19",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mr.Right saiu da partida."
@@ -225,14 +255,6 @@
     {
       "hora": "01:30:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] anao55 saiu da partida."
-    },
-    {
-      "hora": "01:28:42",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Irina entrou na partida."
-    },
-    {
-      "hora": "01:26:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] anao55 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -281,7 +303,7 @@
       "kills": 1725,
       "deaths": 1028,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:24:17-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:25:18-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1177,8 +1199,8 @@
       "kills": 141,
       "deaths": 345,
       "bandeiras": 14,
-      "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T02:25:18-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Noobicus",
@@ -2225,7 +2247,7 @@
       "kills": 47,
       "deaths": 23,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T02:10:03-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:25:18-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6475,7 +6497,7 @@
       "kills": 1192,
       "deaths": 747,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:24:17-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:25:18-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7171,8 +7193,8 @@
       "kills": 25,
       "deaths": 68,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T02:25:18-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "TIBSMAN",
@@ -7619,7 +7641,7 @@
       "kills": 3,
       "deaths": 6,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T02:10:03-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:25:18-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8168,9 +8190,19 @@
       "status": "online",
       "mapa": "ac_mines",
       "jogadores": {
+        "ZZ|jiba": {
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "Killerfrog": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
