@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:19:11-03:00",
+  "atualizado_em": "2026-12-18T02:20:35-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,33 +14,33 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "minutos_restantes": 2,
+      "mapa": "ac_mines",
+      "modo": "Team Keep the Flag",
+      "minutos_restantes": 10,
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "TrueHeart",
+          "cn": 2,
+          "nick": "Mr.Right",
           "time": "SPECTATOR",
-          "kills": 32,
-          "deaths": 17,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 482,
           "role": 0,
           "state": 5
         },
         {
-          "cn": 2,
-          "nick": "Mr.Right",
-          "time": "RVSF",
-          "kills": 16,
-          "deaths": 17,
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 481,
+          "ping": 91,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -85,6 +85,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:20:35",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_mines."
+    },
     {
       "hora": "02:16:14",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz saiu da partida."
@@ -240,10 +244,6 @@
     {
       "hora": "01:25:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] anao55 saiu da partida."
-    },
-    {
-      "hora": "01:25:31",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Noleas saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -292,7 +292,7 @@
       "kills": 1725,
       "deaths": 1028,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:19:11-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -956,7 +956,7 @@
       "kills": 208,
       "deaths": 159,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-18T02:19:11-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6486,7 +6486,7 @@
       "kills": 1192,
       "deaths": 747,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:19:11-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6598,7 +6598,7 @@
       "kills": 208,
       "deaths": 159,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-18T02:19:11-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8177,16 +8177,16 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_mines",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 32,
-          "deaths": 17,
+        "Mr.Right": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
-        "Mr.Right": {
-          "kills": 16,
-          "deaths": 17,
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
