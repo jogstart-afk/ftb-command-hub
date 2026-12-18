@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T12:04:31-03:00",
+  "atualizado_em": "2026-12-18T12:05:50-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,10 +13,9 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -26,9 +25,10 @@
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -61,6 +61,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "12:05:50",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "12:05:50",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
+    },
     {
       "hora": "12:04:31",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
@@ -212,14 +220,6 @@
     {
       "hora": "04:00:41",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "03:59:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "03:59:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -9223,14 +9223,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
