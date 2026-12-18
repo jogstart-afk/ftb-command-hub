@@ -23,6 +23,10 @@ MAX_DELTA_KILLS = 50
 MAX_DELTA_DEATHS = 50
 MAX_DELTA_FLAGS = 20
 
+# Tempo jogado: intervalo máximo (segundos) entre duas coletas que ainda é somado.
+# O workflow roda a cada 15 min; acima de 45 min considera falha e ignora o intervalo.
+LIMITE_INTERVALO_TEMPO = 45 * 60
+
 SERVIDORES = [
     {
         "id": "usa",
@@ -410,10 +414,12 @@ def normalizar_lista_ranking(lista_raw: list) -> dict[str, dict]:
                 "kills": 0,
                 "deaths": 0,
                 "bandeiras": 0,
+                "segundos": 0,
                 "ultimo_visto_ts": "",
                 "ultimo_visto_srv": "",
             },
         )
+        reg["segundos"] = int(reg.get("segundos", 0) or 0) + int(item.get("segundos", 0) or 0)
         reg["kills"] += int(item.get("kills", 0) or 0)
         reg["deaths"] += int(item.get("deaths", 0) or 0)
         reg["bandeiras"] += int(item.get("bandeiras", 0) or 0)
@@ -490,6 +496,15 @@ def main():
     semana_corrente = calcular_semana_br(agora_br)
 
     dados_ant = carregar_dados_anteriores()
+
+    # Tempo (em segundos) desde a coleta anterior, usado para somar tempo jogado.
+    try:
+        delta_seg = int((agora_br - datetime.fromisoformat(str(dados_ant.get("atualizado_em", "")))).total_seconds())
+    except (ValueError, TypeError):
+        delta_seg = 0
+    if delta_seg <= 0 or delta_seg > LIMITE_INTERVALO_TEMPO:
+        delta_seg = 0
+
     mapa_hist = normalizar_lista_ranking(dados_ant.get("ranking_historico", []))
     imports_feitos = list(dados_ant.get("imports_processados", []) or [])
     imports_feitos = processar_retroativo(mapa_hist, imports_feitos)
@@ -597,7 +612,10 @@ def main():
                 novos_eventos.append({"hora": hora_fmt, "texto": f"[{nome_feed}] {nick} entrou na partida."})
                 # Registra o snapshot inicial na entrada e conta deltas a partir da próxima coleta
                 dk, dd, df = 0, 0, 0
+                ds = 0
             else:
+                # Estava na coleta anterior e continua: soma o intervalo ao tempo jogado
+                ds = delta_seg
                 prev = ant_jogs[nick]
                 pk = int(prev.get("kills", 0) or 0)
                 pd = int(prev.get("deaths", 0) or 0)
@@ -622,10 +640,12 @@ def main():
                         "kills": 0,
                         "deaths": 0,
                         "bandeiras": 0,
+                        "segundos": 0,
                         "ultimo_visto_ts": "",
                         "ultimo_visto_srv": "",
                     },
                 )
+                reg["segundos"] = int(reg.get("segundos", 0) or 0) + ds
                 reg["ultimo_visto_ts"] = agora_iso
                 reg["ultimo_visto_srv"] = tag_curta
                 reg["kills"] += dk
