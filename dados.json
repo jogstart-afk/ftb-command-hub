@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:14:15-03:00",
+  "atualizado_em": "2026-12-18T02:15:24-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "minutos_restantes": 7,
+      "minutos_restantes": 5,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,8 +24,8 @@
           "cn": 0,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 24,
-          "deaths": 13,
+          "kills": 31,
+          "deaths": 16,
           "bandeiras": 0,
           "ping": 92,
           "role": 0,
@@ -35,8 +35,8 @@
           "cn": 3,
           "nick": "Thomaz",
           "time": "CLA",
-          "kills": 19,
-          "deaths": 22,
+          "kills": 23,
+          "deaths": 29,
           "bandeiras": 0,
           "ping": 143,
           "role": 0,
@@ -46,12 +46,12 @@
           "cn": 2,
           "nick": "Mr.Right",
           "time": "RVSF",
-          "kills": 11,
-          "deaths": 10,
+          "kills": 14,
+          "deaths": 16,
           "bandeiras": 0,
-          "ping": 484,
+          "ping": 483,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -300,10 +300,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1717,
-      "deaths": 1024,
+      "kills": 1724,
+      "deaths": 1027,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:14:15-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -972,10 +972,10 @@
     },
     {
       "nick": "Mr.Right",
-      "kills": 203,
-      "deaths": 152,
+      "kills": 206,
+      "deaths": 158,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-18T02:14:15-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1387,20 +1387,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Thomaz",
+      "kills": 111,
+      "deaths": 95,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "khamzatchi",
       "kills": 109,
       "deaths": 54,
       "bandeiras": 7,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 107,
-      "deaths": 88,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:14:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "A",
@@ -6494,10 +6494,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1184,
-      "deaths": 743,
+      "kills": 1191,
+      "deaths": 746,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:14:15-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6606,10 +6606,10 @@
     },
     {
       "nick": "Mr.Right",
-      "kills": 203,
-      "deaths": 152,
+      "kills": 206,
+      "deaths": 158,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-18T02:14:15-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6725,6 +6725,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Thomaz",
+      "kills": 111,
+      "deaths": 95,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "IsraelGenocida",
       "kills": 110,
       "deaths": 100,
@@ -6739,14 +6747,6 @@
       "bandeiras": 7,
       "ultimo_visto_ts": "2026-12-17T20:20:59-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 107,
-      "deaths": 88,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:14:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "s0cio",
@@ -8191,18 +8191,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 24,
-          "deaths": 13,
+          "kills": 31,
+          "deaths": 16,
           "bandeiras": 0
         },
         "Thomaz": {
-          "kills": 19,
-          "deaths": 22,
+          "kills": 23,
+          "deaths": 29,
           "bandeiras": 0
         },
         "Mr.Right": {
-          "kills": 11,
-          "deaths": 10,
+          "kills": 14,
+          "deaths": 16,
           "bandeiras": 0
         }
       }
