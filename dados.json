@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:30:26-03:00",
+  "atualizado_em": "2026-12-18T02:31:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,34 +14,12 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_mines",
-      "modo": "Team Keep the Flag",
-      "minutos_restantes": 1,
-      "jogadores_online": 3,
+      "mapa": "ac_power",
+      "modo": "CTF",
+      "minutos_restantes": 15,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 1,
-          "nick": "ZZ|jiba",
-          "time": "RVSF",
-          "kills": 14,
-          "deaths": 4,
-          "bandeiras": 3,
-          "ping": 205,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "Killerfrog",
-          "time": "CLA",
-          "kills": 4,
-          "deaths": 14,
-          "bandeiras": 2,
-          "ping": 186,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 0,
           "nick": "TrueHeart",
@@ -96,6 +74,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:31:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_power."
+    },
+    {
+      "hora": "02:31:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba saiu da partida."
+    },
+    {
+      "hora": "02:31:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Killerfrog saiu da partida."
+    },
     {
       "hora": "02:29:22",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba pontuou +1 bandeira(s)!"
@@ -243,18 +233,6 @@
     {
       "hora": "01:45:27",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Playing_on_PS3 entrou na partida."
-    },
-    {
-      "hora": "01:44:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz entrou na partida."
-    },
-    {
-      "hora": "01:44:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] AliBaba entrou na partida."
-    },
-    {
-      "hora": "01:43:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Fcz entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -303,7 +281,7 @@
       "kills": 1725,
       "deaths": 1028,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:31:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6497,7 +6475,7 @@
       "kills": 1192,
       "deaths": 747,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:31:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8188,18 +8166,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_mines",
+      "mapa": "ac_power",
       "jogadores": {
-        "ZZ|jiba": {
-          "kills": 14,
-          "deaths": 4,
-          "bandeiras": 3
-        },
-        "Killerfrog": {
-          "kills": 4,
-          "deaths": 14,
-          "bandeiras": 2
-        },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
