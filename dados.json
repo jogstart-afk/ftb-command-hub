@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:38:50-03:00",
+  "atualizado_em": "2026-12-18T02:39:55-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,9 +14,9 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_power",
-      "modo": "CTF",
-      "minutos_restantes": 7,
+      "mapa": "ac_desert",
+      "modo": "DM",
+      "minutos_restantes": 59,
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
@@ -29,7 +29,7 @@
           "bandeiras": 0,
           "ping": 94,
           "role": 0,
-          "state": 1
+          "state": 5
         }
       ]
     },
@@ -74,6 +74,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:39:55",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert."
+    },
     {
       "hora": "02:31:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_power."
@@ -229,10 +233,6 @@
     {
       "hora": "01:46:45",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Playing_on_PS3 saiu da partida."
-    },
-    {
-      "hora": "01:45:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Playing_on_PS3 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -281,7 +281,7 @@
       "kills": 1725,
       "deaths": 1028,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:38:50-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:39:55-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6475,7 +6475,7 @@
       "kills": 1192,
       "deaths": 747,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:38:50-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:39:55-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8166,7 +8166,7 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_power",
+      "mapa": "ac_desert",
       "jogadores": {
         "TrueHeart": {
           "kills": 0,
