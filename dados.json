@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:15:24-03:00",
+  "atualizado_em": "2026-12-18T02:16:14-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -17,37 +17,26 @@
       "mapa": "ac_douze",
       "modo": "DM",
       "minutos_restantes": 5,
-      "jogadores_online": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 31,
-          "deaths": 16,
+          "time": "SPECTATOR",
+          "kills": 32,
+          "deaths": 17,
           "bandeiras": 0,
           "ping": 92,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "Thomaz",
-          "time": "CLA",
-          "kills": 23,
-          "deaths": 29,
-          "bandeiras": 0,
-          "ping": 143,
-          "role": 0,
-          "state": 1
+          "state": 5
         },
         {
           "cn": 2,
           "nick": "Mr.Right",
           "time": "RVSF",
-          "kills": 14,
-          "deaths": 16,
+          "kills": 16,
+          "deaths": 17,
           "bandeiras": 0,
           "ping": 483,
           "role": 0,
@@ -96,6 +85,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:16:14",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz saiu da partida."
+    },
     {
       "hora": "02:12:10",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mr.Right entrou na partida."
@@ -251,10 +244,6 @@
     {
       "hora": "01:25:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Noleas saiu da partida."
-    },
-    {
-      "hora": "01:24:45",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] anao55 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -300,10 +289,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1724,
-      "deaths": 1027,
+      "kills": 1725,
+      "deaths": 1028,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:16:14-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -963,20 +952,20 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Mr.Right",
+      "kills": 208,
+      "deaths": 159,
+      "bandeiras": 12,
+      "ultimo_visto_ts": "2026-12-18T02:16:14-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "bob",
       "kills": 207,
       "deaths": 97,
       "bandeiras": 11,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Mr.Right",
-      "kills": 206,
-      "deaths": 158,
-      "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "H2O",
@@ -6494,10 +6483,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1191,
-      "deaths": 746,
+      "kills": 1192,
+      "deaths": 747,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:16:14-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6606,10 +6595,10 @@
     },
     {
       "nick": "Mr.Right",
-      "kills": 206,
-      "deaths": 158,
+      "kills": 208,
+      "deaths": 159,
       "bandeiras": 12,
-      "ultimo_visto_ts": "2026-12-18T02:15:24-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:16:14-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8191,18 +8180,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 31,
-          "deaths": 16,
-          "bandeiras": 0
-        },
-        "Thomaz": {
-          "kills": 23,
-          "deaths": 29,
+          "kills": 32,
+          "deaths": 17,
           "bandeiras": 0
         },
         "Mr.Right": {
-          "kills": 14,
-          "deaths": 16,
+          "kills": 16,
+          "deaths": 17,
           "bandeiras": 0
         }
       }
