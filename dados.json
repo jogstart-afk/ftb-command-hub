@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T00:20:43-03:00",
+  "atualizado_em": "2026-12-18T00:21:48-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -49,15 +49,19 @@
       "nome": "FURIA TATICA BRASIL - [BR]",
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "00:21:48",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou OFFLINE."
+    },
     {
       "hora": "00:17:09",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat saiu da partida."
@@ -213,10 +217,6 @@
     {
       "hora": "23:58:46",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_village."
-    },
-    {
-      "hora": "23:58:46",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] adem saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -8066,7 +8066,7 @@
     "br": {
       "ip": "84.75.130.143",
       "porta": 2312,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     }
