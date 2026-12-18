@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:08:01-03:00",
+  "atualizado_em": "2026-12-18T02:09:15-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,40 +16,51 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "minutos_restantes": 3,
-      "jogadores_online": 3,
+      "minutos_restantes": 1,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 3,
           "nick": "Thomaz",
           "time": "CLA",
-          "kills": 37,
-          "deaths": 25,
+          "kills": 42,
+          "deaths": 30,
           "bandeiras": 0,
-          "ping": 144,
+          "ping": 142,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 12,
-          "deaths": 9,
+          "time": "CLA",
+          "kills": 15,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 92,
           "role": 0,
-          "state": 5
+          "state": 0
         },
         {
           "cn": 1,
           "nick": "ZZ|jiba",
-          "time": "RVSF",
-          "kills": 6,
-          "deaths": 6,
+          "time": "SPECTATOR",
+          "kills": 7,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 207,
+          "ping": 208,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 2,
+          "nick": "sniper_br",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 131,
           "role": 0,
           "state": 1
         }
@@ -96,6 +107,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:09:15",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] sniper_br entrou na partida."
+    },
     {
       "hora": "02:07:16",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba entrou na partida."
@@ -251,10 +266,6 @@
     {
       "hora": "01:19:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert."
-    },
-    {
-      "hora": "01:18:33",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -300,10 +311,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1698,
-      "deaths": 1011,
+      "kills": 1701,
+      "deaths": 1013,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:08:01-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1327,8 +1338,8 @@
       "kills": 122,
       "deaths": 155,
       "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-17T16:15:37-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "JihadJoe",
@@ -1499,6 +1510,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Thomaz",
+      "kills": 95,
+      "deaths": 71,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "femboy",
       "kills": 94,
       "deaths": 108,
@@ -1537,14 +1556,6 @@
       "bandeiras": 4,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 90,
-      "deaths": 66,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:08:01-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Mocium_Pan",
@@ -2243,6 +2254,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|jiba",
+      "kills": 47,
+      "deaths": 23,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "mahariba",
       "kills": 47,
       "deaths": 179,
@@ -2257,14 +2276,6 @@
       "bandeiras": 2,
       "ultimo_visto_ts": "2026-12-17T20:07:52-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ZZ|jiba",
-      "kills": 46,
-      "deaths": 21,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T02:08:01-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "gunshot",
@@ -6494,10 +6505,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1165,
-      "deaths": 730,
+      "kills": 1168,
+      "deaths": 732,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:08:01-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6749,19 +6760,19 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Thomaz",
+      "kills": 95,
+      "deaths": 71,
+      "bandeiras": 16,
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "tRyexulOv",
       "kills": 93,
       "deaths": 60,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Thomaz",
-      "kills": 90,
-      "deaths": 66,
-      "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:08:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7593,8 +7604,8 @@
       "kills": 4,
       "deaths": 10,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T16:15:37-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Cranium",
@@ -7637,6 +7648,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ZZ|jiba",
+      "kills": 3,
+      "deaths": 6,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T02:09:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "diego",
       "kills": 3,
       "deaths": 14,
@@ -7674,14 +7693,6 @@
       "deaths": 4,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "ZZ|jiba",
-      "kills": 2,
-      "deaths": 4,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T02:08:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8191,18 +8202,23 @@
       "mapa": "ac_douze",
       "jogadores": {
         "Thomaz": {
-          "kills": 37,
-          "deaths": 25,
+          "kills": 42,
+          "deaths": 30,
           "bandeiras": 0
         },
         "TrueHeart": {
-          "kills": 12,
-          "deaths": 9,
+          "kills": 15,
+          "deaths": 11,
           "bandeiras": 0
         },
         "ZZ|jiba": {
-          "kills": 6,
-          "deaths": 6,
+          "kills": 7,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        "sniper_br": {
+          "kills": 1,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
