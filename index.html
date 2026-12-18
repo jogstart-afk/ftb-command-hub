@@ -99,13 +99,13 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
 .hero-stage-card{background:var(--panel);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:20px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
 .hero-stage-topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 18px;background:#10182b;border-bottom:1px solid var(--border)}
 .hero-stage-scene{
-  /* Centro de cada placa, em % da imagem. Ajuste aqui para calibrar. */
-  --p1-x:50%;   --p1-y:45%;
-  --p2-x:37.5%; --p2-y:59%;
-  --p3-x:63.5%; --p3-y:60%;
-  position:relative;width:100%;aspect-ratio:16/9;min-height:360px;background-color:#09101f;
-  background-image:linear-gradient(180deg,rgba(8,13,26,.15) 0%,rgba(8,13,26,.10) 60%,rgba(8,13,26,.55) 100%),url("fundo-vencedores.jpg");
-  background-size:cover;background-position:center;overflow:hidden}
+/* Centro de cada placa, em % da imagem. Ajuste aqui para calibrar. */
+--p1-x:50%; --p1-y:45%;
+--p2-x:37.5%; --p2-y:59%;
+--p3-x:63.5%; --p3-y:60%;
+position:relative;width:100%;aspect-ratio:16/9;min-height:360px;background-color:#09101f;
+background-image:linear-gradient(180deg,rgba(8,13,26,.15) 0%,rgba(8,13,26,.10) 60%,rgba(8,13,26,.55) 100%),url("fundo-vencedores.jpg");
+background-size:cover;background-position:center;overflow:hidden}
 .holo-plate{position:absolute;transform:translate(-50%,-50%);text-align:center;padding:8px 14px;border-radius:8px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);min-width:155px;max-width:31%;transition:transform .2s ease}
 .holo-plate:hover{transform:translate(-50%,-52%) scale(1.03)}
 .holo-plate.pos-1{left:var(--p1-x);top:var(--p1-y);background:linear-gradient(180deg,rgba(250,204,21,.26),rgba(30,24,6,.84));border:1.5px solid rgba(250,204,21,.88);box-shadow:0 0 24px rgba(250,204,21,.42),inset 0 0 12px rgba(250,204,21,.24);min-width:185px;z-index:3}
@@ -119,9 +119,9 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
 .holo-stats{font-size:clamp(.62rem,1.05vw,.76rem);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-top:3px;color:#e2e8f0}
 .hero-stage-footer{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(9,15,29,.82);border:1px solid rgba(255,255,255,.14);padding:4px 14px;border-radius:999px;font-size:.74rem;color:#cbd5e1;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:680px){
-  .hero-stage-scene{aspect-ratio:auto;min-height:330px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:18px 12px 42px}
-  .holo-plate,.holo-plate.pos-1,.holo-plate.pos-2,.holo-plate.pos-3{position:static;transform:none;width:92%;max-width:340px}
-  .holo-plate.pos-1{order:1}.holo-plate.pos-2{order:2}.holo-plate.pos-3{order:3}
+.hero-stage-scene{aspect-ratio:auto;min-height:330px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:18px 12px 42px}
+.holo-plate,.holo-plate.pos-1,.holo-plate.pos-2,.holo-plate.pos-3{position:static;transform:none;width:92%;max-width:340px}
+.holo-plate.pos-1{order:1}.holo-plate.pos-2{order:2}.holo-plate.pos-3{order:3}
 }
 .past-weeks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:12px}
 .past-week-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px}
@@ -134,149 +134,170 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
 .an-stat span{display:block;color:var(--muted);font-size:.72rem}.an-stat strong{font-size:1.02rem}
 .an-titulo{font-size:1.25rem;font-weight:900;color:var(--gold);margin:4px 0}
 .an-texto p{line-height:1.55;font-size:.9rem;margin:0 0 10px}.an-aviso{color:var(--muted);font-size:.8rem}
+
+/* ===== Membros do Clã ===== */
+.mb-wrap{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:20px;align-items:center}
+.mb-skin{position:relative;aspect-ratio:4/3;border-radius:12px;background:radial-gradient(circle at 50% 40%,#1e2d52 0%,#0b1120 75%);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.mb-skin img{width:100%;height:100%;object-fit:contain;padding:12px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.mb-ph{display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:4rem;font-weight:900;color:var(--accent);opacity:.8}
+.mb-cargo{display:inline-block;font-size:.74rem;font-weight:800;padding:3px 10px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);margin-bottom:6px}
+.mb-cargo.fundador{border-color:var(--gold);color:var(--gold);background:rgba(250,204,21,.12)}
+.mb-nick{font-size:1.5rem;font-weight:900;margin:2px 0 8px}
+.mb-bio{font-size:.92rem;line-height:1.55;color:var(--text);margin:0 0 12px;font-style:italic}
+.mb-nav{display:flex;justify-content:center;align-items:center;gap:14px;margin:16px 0 12px}
+.mb-count{font-size:.85rem;color:var(--muted);min-width:70px;text-align:center}
+.mb-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.mb-chip{background:var(--panel-2);color:var(--muted);border:1px solid var(--border);padding:5px 10px;border-radius:6px;font-size:.76rem;font-weight:700}
+.mb-chip.active{background:rgba(56,189,248,.16);color:var(--accent);border-color:var(--accent)}
+@media (max-width:680px){.mb-wrap{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <audio id="bg-music" src="musica-ftb.mp3" loop preload="auto"></audio>
 
 <div class="container">
-  <header>
-    <div class="brand-wrap">
-      <img src="logo-ftb.jpeg" alt="Logo Fúria Tática Brasil" class="clan-logo" />
-      <div class="brand">
-        <h1>
-          <span class="c-green">FÚRIA</span>
-          <span class="c-yellow">TÁTICA</span>
-          <span class="c-blue">BRASIL</span>
-          — <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
-        </h1>
-        <div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
-      </div>
-    </div>
+<header>
+<div class="brand-wrap">
+<img src="logo-ftb.jpeg" alt="Logo Fúria Tática Brasil" class="clan-logo" />
+<div class="brand">
+<h1>
+<span class="c-green">FÚRIA</span>
+<span class="c-yellow">TÁTICA</span>
+<span class="c-blue">BRASIL</span>
+— <span class="c-green">F</span><span class="c-yellow">T</span><span class="c-blue">B</span>
+</h1>
+<div class="sub">Central de Monitoramento & Estatísticas — AssaultCube</div>
+</div>
+</div>
 
-    <div class="clan-flags" aria-label="Nações representadas no clã: Brasil, Argentina e México">
-      <span class="flag-item" title="Brasil">
-        <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do Brasil">
-          <rect width="36" height="24" fill="#009c3b" />
-          <polygon points="18,3 33,12 18,21 3,12" fill="#ffdf00" />
-          <circle cx="18" cy="12" r="5.2" fill="#002776" />
-          <path d="M13.1,11.2 Q18,9.2 22.9,12.8" fill="none" stroke="#ffffff" stroke-width="1.25" />
-        </svg>
-      </span>
-      <span class="flag-item" title="Argentina">
-        <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira da Argentina">
-          <rect width="36" height="8" y="0" fill="#74acdf" />
-          <rect width="36" height="8" y="8" fill="#ffffff" />
-          <rect width="36" height="8" y="16" fill="#74acdf" />
-          <circle cx="18" cy="12" r="2.7" fill="#f6b40e" stroke="#854d0e" stroke-width="0.45" />
-        </svg>
-      </span>
-      <span class="flag-item" title="México">
-        <svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do México">
-          <rect width="12" height="24" x="0" fill="#006847" />
-          <rect width="12" height="24" x="12" fill="#ffffff" />
-          <rect width="12" height="24" x="24" fill="#ce1126" />
-          <circle cx="18" cy="12" r="2.5" fill="#8b5e34" />
-          <circle cx="18" cy="12" r="1.2" fill="#22c55e" />
-        </svg>
-      </span>
-    </div>
+<div class="clan-flags" aria-label="Nações representadas no clã: Brasil, Argentina e México">
+<span class="flag-item" title="Brasil">
+<svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do Brasil">
+<rect width="36" height="24" fill="#009c3b" />
+<polygon points="18,3 33,12 18,21 3,12" fill="#ffdf00" />
+<circle cx="18" cy="12" r="5.2" fill="#002776" />
+<path d="M13.1,11.2 Q18,9.2 22.9,12.8" fill="none" stroke="#ffffff" stroke-width="1.25" />
+</svg>
+</span>
+<span class="flag-item" title="Argentina">
+<svg viewBox="0 0 36 24" role="img" aria-label="Bandeira da Argentina">
+<rect width="36" height="8" y="0" fill="#74acdf" />
+<rect width="36" height="8" y="8" fill="#ffffff" />
+<rect width="36" height="8" y="16" fill="#74acdf" />
+<circle cx="18" cy="12" r="2.7" fill="#f6b40e" stroke="#854d0e" stroke-width="0.45" />
+</svg>
+</span>
+<span class="flag-item" title="México">
+<svg viewBox="0 0 36 24" role="img" aria-label="Bandeira do México">
+<rect width="12" height="24" x="0" fill="#006847" />
+<rect width="12" height="24" x="12" fill="#ffffff" />
+<rect width="12" height="24" x="24" fill="#ce1126" />
+<circle cx="18" cy="12" r="2.5" fill="#8b5e34" />
+<circle cx="18" cy="12" r="1.2" fill="#22c55e" />
+</svg>
+</span>
+</div>
 
-    <div class="header-actions">
-      <div class="audio-box" title="Música da plataforma">
-        <button type="button" id="btn-musica" class="btn-audio" onclick="alternarMusica()">♪ Tocar música</button>
-        <input type="range" id="vol-musica" min="0" max="1" step="0.05" value="0.35" oninput="ajustarVolumeMusica(this.value)" title="Volume" />
-      </div>
-      <button type="button" onclick="carregarDados(true)">Atualizar agora</button>
-    </div>
-  </header>
+<div class="header-actions">
+<div class="audio-box" title="Música da plataforma">
+<button type="button" id="btn-musica" class="btn-audio" onclick="alternarMusica()">♪ Tocar música</button>
+<input type="range" id="vol-musica" min="0" max="1" step="0.05" value="0.35" oninput="ajustarVolumeMusica(this.value)" title="Volume" />
+</div>
+<button type="button" onclick="carregarDados(true)">Atualizar agora</button>
+</div>
+</header>
 
-  <div class="status-bar">
-    <div id="info-sync">A carregar dados.json...</div>
-    <div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
-  </div>
+<div class="status-bar">
+<div id="info-sync">A carregar dados.json...</div>
+<div class="countdown-pill" id="contador-proxima">Próxima atualização: <strong>60s</strong></div>
+</div>
 
-  <div class="tabs">
-    <button class="tab-btn active" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
-    <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
-    <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
-    <button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
-    <button class="tab-btn" type="button" onclick="abrirAba('aba-analise', this)">Análise de Jogador</button>
-  </div>
+<div class="tabs">
+<button class="tab-btn active" type="button" onclick="abrirAba('aba-membros', this)">Membros do Clã</button>
+<button class="tab-btn" type="button" onclick="abrirAba('aba-servidores', this)">Servidores</button>
+<button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
+<button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
+<button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
+<button class="tab-btn" type="button" onclick="abrirAba('aba-analise', this)">Análise de Jogador</button>
+</div>
 
-  <div id="aba-servidores" class="tab-content active">
-    <div class="grid-2" id="cards-servidores"></div>
-  </div>
+<div id="aba-membros" class="tab-content active">
+<div id="membros-box"><div class="empty">Carregando membros...</div></div>
+</div>
 
-  <div id="aba-ranking" class="tab-content">
-    <div class="rank-search-bar">
-      <div class="rank-search-input-wrap">
-        <input type="text" id="input-busca-ranking" placeholder="Buscar no histórico pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
-        <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-ranking')">Limpar</button>
-      </div>
-      <div class="rank-search-info" id="info-filtro-ranking">Mostrando todos os jogadores</div>
-    </div>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-header"><div class="srv-title">Histórico — Membros FTB</div><div class="sort-bar" id="sort-bar-ftb"></div></div>
-        <div id="tabela-ranking-ftb"></div>
-      </div>
-      <div class="card">
-        <div class="card-header"><div class="srv-title">Histórico — Geral</div><div class="sort-bar" id="sort-bar-geral"></div></div>
-        <div class="rank-scroll-geral" id="tabela-ranking-geral"></div>
-      </div>
-    </div>
-  </div>
+<div id="aba-servidores" class="tab-content">
+<div class="grid-2" id="cards-servidores"></div>
+</div>
 
-  <div id="aba-ranking-semanal" class="tab-content">
-    <div class="weekly-banner">
-      <div>
-        <div class="weekly-banner-title">Competição Semanal — Disputa pelo Pódio</div>
-        <div class="weekly-banner-sub" id="texto-periodo-semanal">Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!</div>
-      </div>
-      <div class="weekly-timer-pill">
-        <div style="font-size:.74rem;color:var(--muted);">Reset e premiação em</div>
-        <strong id="cronometro-semanal">--d --h --m --s</strong>
-      </div>
-    </div>
-    <div class="rank-search-bar">
-      <div class="rank-search-input-wrap">
-        <input type="text" id="input-busca-semanal" placeholder="Buscar na semana pelo nick ou servidor..." oninput="renderizarRankingsSemanais()" />
-        <button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-semanal')">Limpar</button>
-      </div>
-      <div class="rank-search-info" id="info-filtro-semanal">Mostrando participantes da semana</div>
-    </div>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-header"><div class="srv-title">Semanal — Membros FTB</div><div class="sort-bar" id="sort-bar-sem-ftb"></div></div>
-        <div id="tabela-semanal-ftb"></div>
-      </div>
-      <div class="card">
-        <div class="card-header"><div class="srv-title">Semanal — Geral (Vale Troféu)</div><div class="sort-bar" id="sort-bar-sem-geral"></div></div>
-        <div class="rank-scroll-geral" id="tabela-semanal-geral"></div>
-      </div>
-    </div>
-  </div>
+<div id="aba-ranking" class="tab-content">
+<div class="rank-search-bar">
+<div class="rank-search-input-wrap">
+<input type="text" id="input-busca-ranking" placeholder="Buscar no histórico pelo nick ou servidor (ex.: CAMILO, Mcjef, [BR], [UK])..." oninput="renderizarRankings()" />
+<button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-ranking')">Limpar</button>
+</div>
+<div class="rank-search-info" id="info-filtro-ranking">Mostrando todos os jogadores</div>
+</div>
+<div class="grid-2">
+<div class="card">
+<div class="card-header"><div class="srv-title">Histórico — Membros FTB</div><div class="sort-bar" id="sort-bar-ftb"></div></div>
+<div id="tabela-ranking-ftb"></div>
+</div>
+<div class="card">
+<div class="card-header"><div class="srv-title">Histórico — Geral</div><div class="sort-bar" id="sort-bar-geral"></div></div>
+<div class="rank-scroll-geral" id="tabela-ranking-geral"></div>
+</div>
+</div>
+</div>
 
-  <div id="aba-vencedores" class="tab-content">
-    <div class="lock-banner">
-      <span>★ FIXADO ATÉ SÁBADO 23:59:59 — Próxima atualização do pódio em:</span>
-      <span class="lock-timer-badge" id="cronometro-podio-fixo">--d --h --m --s</span>
-    </div>
-    <div id="palco-ultimo-podio"></div>
-    <div id="quadro-medalhas-box"></div>
-    <div id="lista-vencedores-semanais"></div>
-  </div>
+<div id="aba-ranking-semanal" class="tab-content">
+<div class="weekly-banner">
+<div>
+<div class="weekly-banner-title">Competição Semanal — Disputa pelo Pódio</div>
+<div class="weekly-banner-sub" id="texto-periodo-semanal">Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!</div>
+</div>
+<div class="weekly-timer-pill">
+<div style="font-size:.74rem;color:var(--muted);">Reset e premiação em</div>
+<strong id="cronometro-semanal">--d --h --m --s</strong>
+</div>
+</div>
+<div class="rank-search-bar">
+<div class="rank-search-input-wrap">
+<input type="text" id="input-busca-semanal" placeholder="Buscar na semana pelo nick ou servidor..." oninput="renderizarRankingsSemanais()" />
+<button type="button" class="btn-secondary" onclick="limparBuscaRanking('input-busca-semanal')">Limpar</button>
+</div>
+<div class="rank-search-info" id="info-filtro-semanal">Mostrando participantes da semana</div>
+</div>
+<div class="grid-2">
+<div class="card">
+<div class="card-header"><div class="srv-title">Semanal — Membros FTB</div><div class="sort-bar" id="sort-bar-sem-ftb"></div></div>
+<div id="tabela-semanal-ftb"></div>
+</div>
+<div class="card">
+<div class="card-header"><div class="srv-title">Semanal — Geral (Vale Troféu)</div><div class="sort-bar" id="sort-bar-sem-geral"></div></div>
+<div class="rank-scroll-geral" id="tabela-semanal-geral"></div>
+</div>
+</div>
+</div>
 
-  <div id="aba-analise" class="tab-content">
-    <div class="card" style="margin-bottom:18px;">
-      <div class="srv-title">Análise de Jogador</div>
-      <p class="helper" style="margin-top:6px;">Escolha um jogador do ranking. A leitura compara os números dele com o equilíbrio (50% kills / 50% mortes) e com os jogadores ativos do clã (a partir de 100 ações).</p>
-      <input type="text" id="input-analise" list="lista-nicks-analise" placeholder="Digite ou escolha um nick..." oninput="renderizarAnalise()" autocomplete="off" />
-      <datalist id="lista-nicks-analise"></datalist>
-    </div>
-    <div id="resultado-analise"></div>
-  </div>
+<div id="aba-vencedores" class="tab-content">
+<div class="lock-banner">
+<span>★ FIXADO ATÉ SÁBADO 23:59:59 — Próxima atualização do pódio em:</span>
+<span class="lock-timer-badge" id="cronometro-podio-fixo">--d --h --m --s</span>
+</div>
+<div id="palco-ultimo-podio"></div>
+<div id="quadro-medalhas-box"></div>
+<div id="lista-vencedores-semanais"></div>
+</div>
+
+<div id="aba-analise" class="tab-content">
+<div class="card" style="margin-bottom:18px;">
+<div class="srv-title">Análise de Jogador</div>
+<p class="helper" style="margin-top:6px;">Escolha um jogador do ranking. A leitura compara os números dele com o equilíbrio (50% kills / 50% mortes) e com os jogadores ativos do clã (a partir de 100 ações).</p>
+<input type="text" id="input-analise" list="lista-nicks-analise" placeholder="Digite ou escolha um nick..." oninput="renderizarAnalise()" autocomplete="off" />
+<datalist id="lista-nicks-analise"></datalist>
+</div>
+<div id="resultado-analise"></div>
+</div>
 </div>
 
 <script>
@@ -288,789 +309,570 @@ let listaVencedoresSemanais = [];
 let musicaPausadaPeloUsuario = false;
 
 const estadoOrdenacao = {
-  ftb: { campo: "kills", dir: "desc" },
-  geral: { campo: "kills", dir: "desc" },
-  semFtb: { campo: "pontos", dir: "desc" },
-  semGeral: { campo: "pontos", dir: "desc" },
+ftb: { campo: "kills", dir: "desc" },
+geral: { campo: "kills", dir: "desc" },
+semFtb: { campo: "pontos", dir: "desc" },
+semGeral: { campo: "pontos", dir: "desc" },
 };
 const CORES = { "0":"#22c55e","1":"#38bdf8","2":"#facc15","3":"#ef4444","4":"#94a3b8","5":"#f8fafc","6":"#b45309","7":"#991b1b","8":"#d946ef","9":"#f97316" };
 const RENOMEAR_RANKING = {
-  "ftb|gil-2sgt'": "FTB|Gil/Brasil",
-  "ftb|1cap": "1Cap",
-  "ftb|noobinho": "Noobinho",
+"ftb|gil-2sgt'": "FTB|Gil/Brasil",
 };
 
 function esc(v) {
-  return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+return String(v ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 }
 
 function atualizarBotaoMusica() {
-  const audio = document.getElementById("bg-music");
-  const btn = document.getElementById("btn-musica");
-  if (!audio || !btn) return;
-  const tocando = !audio.paused;
-  btn.classList.toggle("playing", tocando);
-  btn.textContent = tocando ? "♪ Pausar música" : "♪ Tocar música";
+const audio = document.getElementById("bg-music");
+const btn = document.getElementById("btn-musica");
+if (!audio || !btn) return;
+const tocando = !audio.paused;
+btn.classList.toggle("playing", tocando);
+btn.textContent = tocando ? "♪ Pausar música" : "♪ Tocar música";
 }
 
 async function alternarMusica() {
-  const audio = document.getElementById("bg-music");
-  if (!audio) return;
-  if (audio.paused) {
-    musicaPausadaPeloUsuario = false;
-    audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
-    try { await audio.play(); } catch (e) { console.warn("Não foi possível reproduzir o áudio:", e); }
-  } else {
-    musicaPausadaPeloUsuario = true;
-    audio.pause();
-  }
-  atualizarBotaoMusica();
+const audio = document.getElementById("bg-music");
+if (!audio) return;
+if (audio.paused) {
+musicaPausadaPeloUsuario = false;
+audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
+try { await audio.play(); } catch (e) { console.warn("Não foi possível reproduzir o áudio:", e); }
+} else {
+musicaPausadaPeloUsuario = true;
+audio.pause();
+}
+atualizarBotaoMusica();
 }
 
 function ajustarVolumeMusica(val) {
-  const audio = document.getElementById("bg-music");
-  if (audio) audio.volume = Number(val);
+const audio = document.getElementById("bg-music");
+if (audio) audio.volume = Number(val);
 }
 
 function configurarInicioNaPrimeiraInteracao() {
-  const audio = document.getElementById("bg-music");
-  if (!audio) return;
-  const tentarIniciar = async (ev) => {
-    if (ev && ev.target && ev.target.closest && ev.target.closest("#btn-musica")) return;
-    if (!musicaPausadaPeloUsuario && audio.paused) {
-      audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
-      try { await audio.play(); atualizarBotaoMusica(); } catch (e) {}
-    }
-    removerOuvintes();
-  };
-  const removerOuvintes = () => {
-    document.removeEventListener("pointerdown", tentarIniciar);
-    document.removeEventListener("keydown", tentarIniciar);
-  };
-  document.addEventListener("pointerdown", tentarIniciar, { passive: true });
-  document.addEventListener("keydown", tentarIniciar, { passive: true });
+const audio = document.getElementById("bg-music");
+if (!audio) return;
+const tentarIniciar = async (ev) => {
+if (ev && ev.target && ev.target.closest && ev.target.closest("#btn-musica")) return;
+if (!musicaPausadaPeloUsuario && audio.paused) {
+audio.volume = Number(document.getElementById("vol-musica")?.value ?? 0.35);
+try { await audio.play(); atualizarBotaoMusica(); } catch (e) {}
+}
+removerOuvintes();
+};
+const removerOuvintes = () => {
+document.removeEventListener("pointerdown", tentarIniciar);
+document.removeEventListener("keydown", tentarIniciar);
+};
+document.addEventListener("pointerdown", tentarIniciar, { passive: true });
+document.addEventListener("keydown", tentarIniciar, { passive: true });
 }
 
 function aplicarRenomeioNick(nick) {
-  const limpo = String(nick || "").trim();
-  if (!limpo) return "";
-  return RENOMEAR_RANKING[limpo.toLowerCase()] || limpo;
+const limpo = String(nick || "").trim();
+if (!limpo) return "";
+return RENOMEAR_RANKING[limpo.toLowerCase()] || limpo;
 }
 
 function formatarUltimoVisto(tsIso, srvTag) {
-  if (!tsIso) return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
-  const dt = new Date(tsIso);
-  if (Number.isNaN(dt.getTime())) return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
+if (!tsIso) return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
+const dt = new Date(tsIso);
+if (Number.isNaN(dt.getTime())) return { texto: "Visto por último: sem registro ao vivo recente", recente: false };
 
-  const agora = new Date();
-  const diffMin = Math.floor(Math.max(0, agora.getTime() - dt.getTime()) / 60000);
-  const horaFmt = dt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
-  const dataFmt = dt.toLocaleDateString("pt-BR");
-  const hojeStr = agora.toLocaleDateString("pt-BR");
-  const ontemStr = new Date(agora.getTime() - 86400000).toLocaleDateString("pt-BR");
+const agora = new Date();
+const diffMin = Math.floor(Math.max(0, agora.getTime() - dt.getTime()) / 60000);
+const horaFmt = dt.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+const dataFmt = dt.toLocaleDateString("pt-BR");
+const hojeStr = agora.toLocaleDateString("pt-BR");
+const ontemStr = new Date(agora.getTime() - 86400000).toLocaleDateString("pt-BR");
 
-  let quando;
-  if (diffMin <= 12) quando = `agora há pouco (${horaFmt})`;
-  else if (dataFmt === hojeStr) quando = `hoje às ${horaFmt}`;
-  else if (dataFmt === ontemStr) quando = `ontem às ${horaFmt}`;
-  else quando = `em ${dataFmt} às ${horaFmt}`;
+let quando;
+if (diffMin <= 12) quando = `agora há pouco (${horaFmt})`;
+else if (dataFmt === hojeStr) quando = `hoje às ${horaFmt}`;
+else if (dataFmt === ontemStr) quando = `ontem às ${horaFmt}`;
+else quando = `em ${dataFmt} às ${horaFmt}`;
 
-  const onde = srvTag ? ` no ${srvTag}` : "";
-  return { texto: `Visto por último: ${quando}${onde}`, recente: diffMin <= 15 };
+const onde = srvTag ? ` no ${srvTag}` : "";
+return { texto: `Visto por último: ${quando}${onde}`, recente: diffMin <= 15 };
 }
 
 function abrirAba(id, btn) {
-  document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
-  document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
-  document.getElementById(id).classList.add("active");
-  btn.classList.add("active");
+document.querySelectorAll(".tab-content").forEach(e => e.classList.remove("active"));
+document.querySelectorAll(".tab-btn").forEach(e => e.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+btn.classList.add("active");
 }
 
 function tituloSrv(nome, ip, porta) {
-  const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-  if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) return "FURIA TATICA BRASIL - [USA] #2";
-  if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA] 1#";
-  if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
-  if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
-  return nome || "Servidor";
+const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) return "FURIA TATICA BRASIL - [USA] #2";
+if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "FURIA TATICA BRASIL - [USA] 1#";
+if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "FURIA TATICA BRASIL - [UK]";
+if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "FURIA TATICA BRASIL - [BR]";
+return nome || "Servidor";
 }
 
 function regiaoSrv(nome, ip, porta) {
-  const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
-  if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) return "usa2";
-  if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
-  if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
-  if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
-  return "outro";
+const s = `${nome || ""} ${ip || ""} ${porta || ""}`.toLowerCase();
+if (s.includes("51.81.49.151") || String(porta) === "30081" || s.includes("[usa] #2") || s.includes("[usa] 2#") || s.includes("#2") || s.includes("2#")) return "usa2";
+if (s.includes("usa") || s.includes("diamond") || String(porta) === "30557") return "usa";
+if (s.includes("uk") || s.includes("warden") || String(porta) === "28607") return "uk";
+if (s.includes("br") || s.includes("84.75.130.143") || s.includes("151.242.142.75") || String(porta) === "2312") return "br";
+return "outro";
 }
 
 function limparTexto(t) {
-  return String(t ?? "")
-    .replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
-    .replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
-    .replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA] 1#")
-    .replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
-    .replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
+return String(t ?? "")
+.replace(/\bserv(?:idor)?\s*2\b/gi, "FURIA TATICA BRASIL - [UK]")
+.replace(/\bserv(?:idor)?\s*3\b/gi, "FURIA TATICA BRASIL - [BR]")
+.replace(/\|FURIA TATICA BRASIL \|FTB\| - \[USA\]/gi, "FURIA TATICA BRASIL - [USA] 1#")
+.replace(/\|FURIA TATICA BRASIL\|FTB\|-\[UK\]/gi, "FURIA TATICA BRASIL - [UK]")
+.replace(/FURIA TATICA BRASIL - BR(?!\s*-\s*\[BR\])/gi, "FURIA TATICA BRASIL - [BR]");
 }
 
 function eventoDoServidor(ev, reg, tit) {
-  const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
-  if (reg === "usa2") return txt.includes("[usa] #2") || txt.includes("[usa] 2#") || txt.includes("51.81.49.151") || txt.includes("30081");
-  if (reg === "usa") return !txt.includes("[usa] #2") && !txt.includes("[usa] 2#") && !txt.includes("30081") && (txt.includes("[usa] 1#") || txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557"));
-  if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
-  if (reg === "br") return txt.includes("[br]") || txt.includes("84.75.130.143") || txt.includes("151.242.142.75") || txt.includes("2312");
-  return txt.includes(tit.toLowerCase());
+const txt = limparTexto(ev && ev.texto ? ev.texto : "").toLowerCase();
+if (reg === "usa2") return txt.includes("[usa] #2") || txt.includes("[usa] 2#") || txt.includes("51.81.49.151") || txt.includes("30081");
+if (reg === "usa") return !txt.includes("[usa] #2") && !txt.includes("[usa] 2#") && !txt.includes("30081") && (txt.includes("[usa] 1#") || txt.includes("[usa]") || txt.includes("diamond.craftyservers.com") || txt.includes("30557"));
+if (reg === "uk") return txt.includes("[uk]") || txt.includes("warden.craftyservers.com") || txt.includes("28607");
+if (reg === "br") return txt.includes("[br]") || txt.includes("84.75.130.143") || txt.includes("151.242.142.75") || txt.includes("2312");
+return txt.includes(tit.toLowerCase());
 }
 
 function valorMetricas(j, campo) {
-  const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
-  if (campo === "pontos") return k + (f * 2) - d;
-  if (campo === "deaths") return d;
-  if (campo === "kd") return d > 0 ? k / d : k;
-  if (campo === "bandeiras") return f;
-  return k;
+const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+if (campo === "pontos") return k + (f * 2) - d;
+if (campo === "deaths") return d;
+if (campo === "kd") return d > 0 ? k / d : k;
+if (campo === "bandeiras") return f;
+return k;
 }
 
 function ordenarListaRanking(lista, campo, dir) {
-  const mult = dir === "asc" ? 1 : -1;
-  return [...lista].sort((a, b) => {
-    const va = valorMetricas(a, campo), vb = valorMetricas(b, campo);
-    if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
-    const pa = valorMetricas(a, "pontos"), pb = valorMetricas(b, "pontos");
-    return (pb - pa) || (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
-  });
+const mult = dir === "asc" ? 1 : -1;
+return [...lista].sort((a, b) => {
+const va = valorMetricas(a, campo), vb = valorMetricas(b, campo);
+if (Math.abs(va - vb) > 1e-9) return (va - vb) * mult;
+const pa = valorMetricas(a, "pontos"), pb = valorMetricas(b, "pontos");
+return (pb - pa) || (b.kills - a.kills) || (b.bandeiras - a.bandeiras) || (a.deaths - b.deaths);
+});
 }
 
 function alternarOrdenacao(tipo, campo) {
-  const atual = estadoOrdenacao[tipo];
-  if (!atual) return;
-  if (atual.campo === campo) atual.dir = atual.dir === "desc" ? "asc" : "desc";
-  else { atual.campo = campo; atual.dir = "desc"; }
-  if (tipo === "semFtb" || tipo === "semGeral") renderizarRankingsSemanais();
-  else renderizarRankings();
+const atual = estadoOrdenacao[tipo];
+if (!atual) return;
+if (atual.campo === campo) atual.dir = atual.dir === "desc" ? "asc" : "desc";
+else { atual.campo = campo; atual.dir = "desc"; }
+if (tipo === "semFtb" || tipo === "semGeral") renderizarRankingsSemanais();
+else renderizarRankings();
 }
 
 function renderizarBotoesSort(tipo, containerId) {
-  const el = document.getElementById(containerId);
-  if (!el) return;
-  const atual = estadoOrdenacao[tipo];
-  const isSemanal = tipo === "semFtb" || tipo === "semGeral";
-  const opcoes = isSemanal
-    ? [
-        { campo: "pontos", rotulo: "Pts" },
-        { campo: "kills", rotulo: "Kills" },
-        { campo: "deaths", rotulo: "Deaths" },
-        { campo: "kd", rotulo: "K/D" },
-        { campo: "bandeiras", rotulo: "Flags" },
-      ]
-    : [
-        { campo: "kills", rotulo: "Kills" },
-        { campo: "deaths", rotulo: "Deaths" },
-        { campo: "kd", rotulo: "K/D" },
-        { campo: "bandeiras", rotulo: "Flags" },
-        { campo: "pontos", rotulo: "Pts" },
-      ];
-  el.innerHTML = opcoes.map(op => {
-    const ativo = atual.campo === op.campo;
-    const seta = ativo ? (atual.dir === "desc" ? " ▼" : " ▲") : "";
-    return `<button type="button" class="sort-chip ${ativo ? "active" : ""}" onclick="alternarOrdenacao('${tipo}', '${op.campo}')">${op.rotulo}${seta}</button>`;
-  }).join("");
+const el = document.getElementById(containerId);
+if (!el) return;
+const atual = estadoOrdenacao[tipo];
+const isSemanal = tipo === "semFtb" || tipo === "semGeral";
+const opcoes = isSemanal
+? [
+{ campo: "pontos", rotulo: "Pts" },
+{ campo: "kills", rotulo: "Kills" },
+{ campo: "deaths", rotulo: "Deaths" },
+{ campo: "kd", rotulo: "K/D" },
+{ campo: "bandeiras", rotulo: "Flags" },
+]
+: [
+{ campo: "kills", rotulo: "Kills" },
+{ campo: "deaths", rotulo: "Deaths" },
+{ campo: "kd", rotulo: "K/D" },
+{ campo: "bandeiras", rotulo: "Flags" },
+{ campo: "pontos", rotulo: "Pts" },
+];
+el.innerHTML = opcoes.map(op => {
+const ativo = atual.campo === op.campo;
+const seta = ativo ? (atual.dir === "desc" ? " ▼" : " ▲") : "";
+return `<button type="button" class="sort-chip ${ativo ? "active" : ""}" onclick="alternarOrdenacao('${tipo}', '${op.campo}')">${op.rotulo}${seta}</button>`;
+}).join("");
 }
 
 function limparBuscaRanking(inputId = "input-busca-ranking") {
-  const inp = document.getElementById(inputId);
-  if (inp) inp.value = "";
-  if (inputId === "input-busca-semanal") renderizarRankingsSemanais();
-  else renderizarRankings();
+const inp = document.getElementById(inputId);
+if (inp) inp.value = "";
+if (inputId === "input-busca-semanal") renderizarRankingsSemanais();
+else renderizarRankings();
 }
 
 function filtrarRankingPorBusca(lista, termo) {
-  if (!termo) return lista;
-  return lista.filter(item => {
-    const nickLow = item.nick.toLowerCase();
-    const srvLow = String(item.ultimo_visto_srv || "").toLowerCase();
-    return nickLow.includes(termo) || srvLow.includes(termo);
-  });
+if (!termo) return lista;
+return lista.filter(item => {
+const nickLow = item.nick.toLowerCase();
+const srvLow = String(item.ultimo_visto_srv || "").toLowerCase();
+return nickLow.includes(termo) || srvLow.includes(termo);
+});
 }
 
 function medalhaPosicao(pos) {
-  if (pos === 1) return "🥇 1º";
-  if (pos === 2) return "🥈 2º";
-  if (pos === 3) return "🥉 3º";
-  return `${pos}º`;
+if (pos === 1) return "🥇 1º";
+if (pos === 2) return "🥈 2º";
+if (pos === 3) return "🥉 3º";
+return `${pos}º`;
 }
 
 function tabelaRank(lista, vazio, tipoSort = null, mostrarUltimoVisto = false, destacarPodio = false) {
-  if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
-  const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
-  const isSemanal = tipoSort === "semFtb" || tipoSort === "semGeral";
-  const thSort = (campo, label) => {
-    if (!sort) return `<th>${label}</th>`;
-    const ativo = sort.campo === campo;
-    const seta = ativo ? (sort.dir === "desc" ? " ▼" : " ▲") : "";
-    return `<th class="sortable ${ativo ? "active-sort" : ""}" onclick="alternarOrdenacao('${tipoSort}', '${campo}')" title="Ordenar por ${label}">${label}${seta}</th>`;
-  };
+if (!lista.length) return `<div class="empty">${esc(vazio)}</div>`;
+const sort = tipoSort ? estadoOrdenacao[tipoSort] : null;
+const isSemanal = tipoSort === "semFtb" || tipoSort === "semGeral";
+const thSort = (campo, label) => {
+if (!sort) return `<th>${label}</th>`;
+const ativo = sort.campo === campo;
+const seta = ativo ? (sort.dir === "desc" ? " ▼" : " ▲") : "";
+return `<th class="sortable ${ativo ? "active-sort" : ""}" onclick="alternarOrdenacao('${tipoSort}', '${campo}')" title="Ordenar por ${label}">${label}${seta}</th>`;
+};
 
-  const headCols = isSemanal
-    ? `${thSort("pontos","Pts")}${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}`
-    : `${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}${thSort("pontos","Pts")}`;
+const headCols = isSemanal
+? `${thSort("pontos","Pts")}${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}`
+: `${thSort("kills","Kills")}${thSort("deaths","Deaths")}${thSort("kd","K/D")}${thSort("bandeiras","Flags")}${thSort("pontos","Pts")}`;
 
-  return `<table><thead><tr><th>#</th><th>Jogador</th>${headCols}<th>Tempo</th></tr></thead><tbody>` +
-    lista.map((j, i) => {
-      const pos = j._pos ?? (i + 1);
-      const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
-      const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
-      const pts = k + (f * 2) - d;
-      const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-      const ptsHtml = `<td style="color:${pts >= 0 ? "var(--gold)" : "var(--red)"};font-weight:800;">${pts}</td>`;
-      let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
-      if (mostrarUltimoVisto) {
-        const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
-        jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
-      }
-      const bodyCols = isSemanal
-        ? `${ptsHtml}<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>`
-        : `<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>${ptsHtml}`;
-      return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td>${bodyCols}<td>${formatarTempo(j.segundos)}</td></tr>`;
-    }).join("") + `</tbody></table>`;
+return `<table><thead><tr><th>#</th><th>Jogador</th>${headCols}<th>Tempo</th></tr></thead><tbody>` +
+lista.map((j, i) => {
+const pos = j._pos ?? (i + 1);
+const posLabel = destacarPodio ? medalhaPosicao(pos) : `${pos}º`;
+const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+const pts = k + (f * 2) - d;
+const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+const ptsHtml = `<td style="color:${pts >= 0 ? "var(--gold)" : "var(--red)"};font-weight:800;">${pts}</td>`;
+let jogadorHtml = `<strong>${esc(j.nick)}</strong>`;
+if (mostrarUltimoVisto) {
+const visto = formatarUltimoVisto(j.ultimo_visto_ts, j.ultimo_visto_srv);
+jogadorHtml = `<div class="player-cell"><strong>${esc(j.nick)}</strong><span class="last-seen ${visto.recente ? "live-recent" : ""}">${esc(visto.texto)}</span></div>`;
+}
+const bodyCols = isSemanal
+? `${ptsHtml}<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>`
+: `<td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td>${ptsHtml}`;
+return `<tr><td>${posLabel}</td><td>${jogadorHtml}</td>${bodyCols}<td>${formatarTempo(j.segundos)}</td></tr>`;
+}).join("") + `</tbody></table>`;
 }
 
 function renderizarRankings() {
-  renderizarBotoesSort("ftb", "sort-bar-ftb");
-  renderizarBotoesSort("geral", "sort-bar-geral");
-  const termo = (document.getElementById("input-busca-ranking")?.value || "").trim().toLowerCase();
+renderizarBotoesSort("ftb", "sort-bar-ftb");
+renderizarBotoesSort("geral", "sort-bar-geral");
+const termo = (document.getElementById("input-busca-ranking")?.value || "").trim().toLowerCase();
 
-  const ftbOrd = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
-  const geralOrd = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
-  const ftbFil = filtrarRankingPorBusca(ftbOrd, termo);
-  const geralFil = filtrarRankingPorBusca(geralOrd, termo);
+const ftbOrd = ordenarListaRanking(listaRankFtb, estadoOrdenacao.ftb.campo, estadoOrdenacao.ftb.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+const geralOrd = ordenarListaRanking(listaRankGeral, estadoOrdenacao.geral.campo, estadoOrdenacao.geral.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+const ftbFil = filtrarRankingPorBusca(ftbOrd, termo);
+const geralFil = filtrarRankingPorBusca(geralOrd, termo);
 
-  const info = document.getElementById("info-filtro-ranking");
-  if (info) {
-    info.textContent = termo
-      ? `Filtro "${termo}": ${ftbFil.length} no FTB · ${geralFil.length} no Geral`
-      : `Mostrando todos (${ftbOrd.length} no FTB · ${geralOrd.length} no Geral)`;
-  }
+const info = document.getElementById("info-filtro-ranking");
+if (info) {
+info.textContent = termo
+? `Filtro "${termo}": ${ftbFil.length} no FTB · ${geralFil.length} no Geral`
+: `Mostrando todos (${ftbOrd.length} no FTB · ${geralOrd.length} no Geral)`;
+}
 
-  document.getElementById("tabela-ranking-ftb").innerHTML = tabelaRank(ftbFil,
-    termo ? "Nenhum membro FTB encontrado para essa busca." : "Nenhum membro com tag FTB registado ainda.", "ftb", true, false);
-  document.getElementById("tabela-ranking-geral").innerHTML = tabelaRank(geralFil,
-    termo ? "Nenhum jogador encontrado para essa busca." : "Sem estatísticas acumuladas ainda.", "geral", true, false);
+document.getElementById("tabela-ranking-ftb").innerHTML = tabelaRank(ftbFil,
+termo ? "Nenhum membro FTB encontrado para essa busca." : "Nenhum membro com tag FTB registado ainda.", "ftb", true, false);
+document.getElementById("tabela-ranking-geral").innerHTML = tabelaRank(geralFil,
+termo ? "Nenhum jogador encontrado para essa busca." : "Sem estatísticas acumuladas ainda.", "geral", true, false);
 }
 
 function renderizarRankingsSemanais() {
-  renderizarBotoesSort("semFtb", "sort-bar-sem-ftb");
-  renderizarBotoesSort("semGeral", "sort-bar-sem-geral");
+renderizarBotoesSort("semFtb", "sort-bar-sem-ftb");
+renderizarBotoesSort("semGeral", "sort-bar-sem-geral");
 
-  const elPeriodo = document.getElementById("texto-periodo-semanal");
-  if (elPeriodo) {
-    elPeriodo.textContent = (dadosSemanaAtual && dadosSemanaAtual.periodo)
-      ? `Período ativo: ${dadosSemanaAtual.periodo} (BRT). Os 3 primeiros do Ranking Semanal Geral entram para Vencedores Semanais!`
-      : "Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!";
-  }
+const elPeriodo = document.getElementById("texto-periodo-semanal");
+if (elPeriodo) {
+elPeriodo.textContent = (dadosSemanaAtual && dadosSemanaAtual.periodo)
+? `Período ativo: ${dadosSemanaAtual.periodo} (BRT). Os 3 primeiros do Ranking Semanal Geral entram para Vencedores Semanais!`
+: "Ciclo: Domingo 00:00 até Sábado 23:59 (BRT). Os 3 primeiros entram para Vencedores Semanais!";
+}
 
-  const termo = (document.getElementById("input-busca-semanal")?.value || "").trim().toLowerCase();
-  const ftbOrd = ordenarListaRanking(listaSemanalFtb, estadoOrdenacao.semFtb.campo, estadoOrdenacao.semFtb.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
-  const geralOrd = ordenarListaRanking(listaSemanalGeral, estadoOrdenacao.semGeral.campo, estadoOrdenacao.semGeral.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
-  const ftbFil = filtrarRankingPorBusca(ftbOrd, termo);
-  const geralFil = filtrarRankingPorBusca(geralOrd, termo);
+const termo = (document.getElementById("input-busca-semanal")?.value || "").trim().toLowerCase();
+const ftbOrd = ordenarListaRanking(listaSemanalFtb, estadoOrdenacao.semFtb.campo, estadoOrdenacao.semFtb.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+const geralOrd = ordenarListaRanking(listaSemanalGeral, estadoOrdenacao.semGeral.campo, estadoOrdenacao.semGeral.dir).map((j, i) => ({ ...j, _pos: i + 1 }));
+const ftbFil = filtrarRankingPorBusca(ftbOrd, termo);
+const geralFil = filtrarRankingPorBusca(geralOrd, termo);
 
-  const info = document.getElementById("info-filtro-semanal");
-  if (info) {
-    info.textContent = termo
-      ? `Filtro "${termo}": ${ftbFil.length} no FTB · ${geralFil.length} no Geral`
-      : `Semana atual: ${ftbOrd.length} no FTB · ${geralOrd.length} no Geral`;
-  }
+const info = document.getElementById("info-filtro-semanal");
+if (info) {
+info.textContent = termo
+? `Filtro "${termo}": ${ftbFil.length} no FTB · ${geralFil.length} no Geral`
+: `Semana atual: ${ftbOrd.length} no FTB · ${geralOrd.length} no Geral`;
+}
 
-  document.getElementById("tabela-semanal-ftb").innerHTML = tabelaRank(ftbFil,
-    termo ? "Nenhum membro FTB encontrado nesta semana." : "Nenhum membro FTB pontuou nesta semana ainda.", "semFtb", true, true);
-  document.getElementById("tabela-semanal-geral").innerHTML = tabelaRank(geralFil,
-    termo ? "Nenhum jogador encontrado nesta semana." : "Nenhum jogador pontuou nesta semana ainda.", "semGeral", true, true);
+document.getElementById("tabela-semanal-ftb").innerHTML = tabelaRank(ftbFil,
+termo ? "Nenhum membro FTB encontrado nesta semana." : "Nenhum membro FTB pontuou nesta semana ainda.", "semFtb", true, true);
+document.getElementById("tabela-semanal-geral").innerHTML = tabelaRank(geralFil,
+termo ? "Nenhum jogador encontrado nesta semana." : "Nenhum jogador pontuou nesta semana ainda.", "semGeral", true, true);
 }
 
 function construirPlacaPalco(jogador, pos) {
-  const coroa = pos === 1 ? '<div class="holo-crown">👑</div>' : "";
-  if (!jogador) {
-    const txt = pos === 1 ? "Aguardando 1º" : pos === 2 ? "Aguardando 2º" : "Aguardando 3º";
-    return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick">${esc(txt)}</div><div class="holo-stats">—</div></div>`;
-  }
-  const nick = aplicarRenomeioNick(jogador.nick);
-  const k = Number(jogador.kills || 0), d = Number(jogador.deaths || 0), f = Number(jogador.bandeiras || 0);
-  const pts = k + (f * 2) - d;
-  const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-  return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick" title="${esc(nick)}">${esc(nick)}</div><div class="holo-stats">${pts} PTS · ${kd} K/D</div></div>`;
+const coroa = pos === 1 ? '<div class="holo-crown">👑</div>' : "";
+if (!jogador) {
+const txt = pos === 1 ? "Aguardando 1º" : pos === 2 ? "Aguardando 2º" : "Aguardando 3º";
+return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick">${esc(txt)}</div><div class="holo-stats">—</div></div>`;
+}
+const nick = aplicarRenomeioNick(jogador.nick);
+const k = Number(jogador.kills || 0), d = Number(jogador.deaths || 0), f = Number(jogador.bandeiras || 0);
+const pts = k + (f * 2) - d;
+const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+return `<div class="holo-plate pos-${pos}">${coroa}<div class="holo-nick" title="${esc(nick)}">${esc(nick)}</div><div class="holo-stats">${pts} PTS · ${kd} K/D</div></div>`;
 }
 
 function renderizarVencedoresSemanais() {
-  const boxPalco = document.getElementById("palco-ultimo-podio");
-  const boxMedalhas = document.getElementById("quadro-medalhas-box");
-  const boxLista = document.getElementById("lista-vencedores-semanais");
-  if (!boxPalco || !boxLista || !boxMedalhas) return;
+const boxPalco = document.getElementById("palco-ultimo-podio");
+const boxMedalhas = document.getElementById("quadro-medalhas-box");
+const boxLista = document.getElementById("lista-vencedores-semanais");
+if (!boxPalco || !boxLista || !boxMedalhas) return;
 
-  const temEncerrada = listaVencedoresSemanais.length > 0;
-  let tituloPalco, badgePalco, rodapePalco, p1 = null, p2 = null, p3 = null;
+const temEncerrada = listaVencedoresSemanais.length > 0;
+let tituloPalco, badgePalco, rodapePalco, p1 = null, p2 = null, p3 = null;
 
-  if (temEncerrada) {
-    const ultima = listaVencedoresSemanais[0];
-    const edicao = ultima.edicao ? `SEMANA ${String(ultima.edicao).padStart(2, "0")}` : "ÚLTIMA SEMANA";
-    const periodo = ultima.periodo_curto || ultima.periodo || ultima.semana_id || "";
-    tituloPalco = `🏆 ÚLTIMO PÓDIO CONCLUÍDO — ${edicao} (${periodo})`;
-    badgePalco = `<span class="badge online">OFICIAL</span>`;
-    rodapePalco = `Pódio oficial da ${edicao} · Atualização automática na virada de domingo`;
-    const podio = Array.isArray(ultima.podio) ? ultima.podio : [];
-    p1 = podio.find(x => x.posicao === 1) || null;
-    p2 = podio.find(x => x.posicao === 2) || null;
-    p3 = podio.find(x => x.posicao === 3) || null;
-  } else {
-    const top3 = ordenarListaRanking(listaSemanalGeral, "pontos", "desc").slice(0, 3);
-    const periodoAtual = (dadosSemanaAtual && (dadosSemanaAtual.periodo_curto || dadosSemanaAtual.periodo)) || "Semana Inaugural";
-    tituloPalco = `🏆 PRIMEIRA SEMANA EM DISPUTA — ${periodoAtual}`;
-    badgePalco = `<span class="badge online">AO VIVO</span>`;
-    rodapePalco = "Líderes parciais · O primeiro pódio oficial será fixado no sábado às 23:59";
-    p1 = top3[0] || null; p2 = top3[1] || null; p3 = top3[2] || null;
-  }
+if (temEncerrada) {
+const ultima = listaVencedoresSemanais[0];
+const edicao = ultima.edicao ? `SEMANA ${String(ultima.edicao).padStart(2, "0")}` : "ÚLTIMA SEMANA";
+const periodo = ultima.periodo_curto || ultima.periodo || ultima.semana_id || "";
+tituloPalco = `🏆 ÚLTIMO PÓDIO CONCLUÍDO — ${edicao} (${periodo})`;
+badgePalco = `<span class="badge online">OFICIAL</span>`;
+rodapePalco = `Pódio oficial da ${edicao} · Atualização automática na virada de domingo`;
+const podio = Array.isArray(ultima.podio) ? ultima.podio : [];
+p1 = podio.find(x => x.posicao === 1) || null;
+p2 = podio.find(x => x.posicao === 2) || null;
+p3 = podio.find(x => x.posicao === 3) || null;
+} else {
+const top3 = ordenarListaRanking(listaSemanalGeral, "pontos", "desc").slice(0, 3);
+const periodoAtual = (dadosSemanaAtual && (dadosSemanaAtual.periodo_curto || dadosSemanaAtual.periodo)) || "Semana Inaugural";
+tituloPalco = `🏆 PRIMEIRA SEMANA EM DISPUTA — ${periodoAtual}`;
+badgePalco = `<span class="badge online">AO VIVO</span>`;
+rodapePalco = "Líderes parciais · O primeiro pódio oficial será fixado no sábado às 23:59";
+p1 = top3[0] || null; p2 = top3[1] || null; p3 = top3[2] || null;
+}
 
-  boxPalco.innerHTML = `
-    <div class="hero-stage-card">
-      <div class="hero-stage-topbar"><div class="srv-title">${esc(tituloPalco)}</div>${badgePalco}</div>
-      <div class="hero-stage-scene">
-        ${construirPlacaPalco(p2, 2)}
-        ${construirPlacaPalco(p1, 1)}
-        ${construirPlacaPalco(p3, 3)}
-        <div class="hero-stage-footer">${esc(rodapePalco)}</div>
-      </div>
-    </div>`;
+boxPalco.innerHTML = `
+<div class="hero-stage-card">
+<div class="hero-stage-topbar"><div class="srv-title">${esc(tituloPalco)}</div>${badgePalco}</div>
+<div class="hero-stage-scene">
+${construirPlacaPalco(p2, 2)}
+${construirPlacaPalco(p1, 1)}
+${construirPlacaPalco(p3, 3)}
+<div class="hero-stage-footer">${esc(rodapePalco)}</div>
+</div>
+</div>`;
 
-  if (!temEncerrada) {
-    boxMedalhas.innerHTML = "";
-    boxLista.innerHTML = `
-      <div class="card">
-        <div class="srv-title" style="margin-bottom:6px;">Quadro de Troféus & Histórico de Semanas</div>
-        <div class="empty">Assim que esta primeira semana encerrar no <strong>sábado às 23:59 (BRT)</strong>, o pódio acima ficará fixado oficialmente durante toda a semana seguinte e o quadro de medalhas será inaugurado aqui.</div>
-      </div>`;
-    return;
-  }
+if (!temEncerrada) {
+boxMedalhas.innerHTML = "";
+boxLista.innerHTML = `
+<div class="card">
+<div class="srv-title" style="margin-bottom:6px;">Quadro de Troféus & Histórico de Semanas</div>
+<div class="empty">Assim que esta primeira semana encerrar no <strong>sábado às 23:59 (BRT)</strong>, o pódio acima ficará fixado oficialmente durante toda a semana seguinte e o quadro de medalhas será inaugurado aqui.</div>
+</div>`;
+return;
+}
 
-  const quadro = {};
-  listaVencedoresSemanais.forEach(sem => {
-    (sem.podio || []).forEach(p => {
-      const nick = aplicarRenomeioNick(p.nick);
-      if (!nick) return;
-      if (!quadro[nick]) quadro[nick] = { nick, ouro: 0, prata: 0, bronze: 0 };
-      if (p.posicao === 1) quadro[nick].ouro++;
-      else if (p.posicao === 2) quadro[nick].prata++;
-      else if (p.posicao === 3) quadro[nick].bronze++;
-    });
-  });
-  const rankingMedalhas = Object.values(quadro).sort(
-    (a, b) => (b.ouro - a.ouro) || (b.prata - a.prata) || (b.bronze - a.bronze) || a.nick.localeCompare(b.nick)
-  );
+const quadro = {};
+listaVencedoresSemanais.forEach(sem => {
+(sem.podio || []).forEach(p => {
+const nick = aplicarRenomeioNick(p.nick);
+if (!nick) return;
+if (!quadro[nick]) quadro[nick] = { nick, ouro: 0, prata: 0, bronze: 0 };
+if (p.posicao === 1) quadro[nick].ouro++;
+else if (p.posicao === 2) quadro[nick].prata++;
+else if (p.posicao === 3) quadro[nick].bronze++;
+});
+});
+const rankingMedalhas = Object.values(quadro).sort(
+(a, b) => (b.ouro - a.ouro) || (b.prata - a.prata) || (b.bronze - a.bronze) || a.nick.localeCompare(b.nick)
+);
 
-  boxMedalhas.innerHTML = `
-    <div class="card" style="margin-bottom:20px;">
-      <div class="card-header">
-        <div class="srv-title">Quadro Geral de Troféus Semanais</div>
-        <span style="font-size:.78rem;color:var(--muted);">${listaVencedoresSemanais.length} semana(s) concluída(s)</span>
-      </div>
-      <table>
-        <thead><tr><th>#</th><th>Jogador</th><th>🥇 Ouro (1º)</th><th>🥈 Prata (2º)</th><th>🥉 Bronze (3º)</th><th>Total Pódios</th></tr></thead>
-        <tbody>
-          ${rankingMedalhas.map((m, i) => `
-            <tr>
-              <td>${i + 1}º</td>
-              <td><strong>${esc(m.nick)}</strong></td>
-              <td style="color:var(--gold);font-weight:700;">${m.ouro}</td>
-              <td style="color:var(--silver);font-weight:700;">${m.prata}</td>
-              <td style="color:var(--bronze);font-weight:700;">${m.bronze}</td>
-              <td><strong>${m.ouro + m.prata + m.bronze}</strong></td>
-            </tr>`).join("")}
-        </tbody>
-      </table>
-    </div>`;
+boxMedalhas.innerHTML = `
+<div class="card" style="margin-bottom:20px;">
+<div class="card-header">
+<div class="srv-title">Quadro Geral de Troféus Semanais</div>
+<span style="font-size:.78rem;color:var(--muted);">${listaVencedoresSemanais.length} semana(s) concluída(s)</span>
+</div>
+<table>
+<thead><tr><th>#</th><th>Jogador</th><th>🥇 Ouro (1º)</th><th>🥈 Prata (2º)</th><th>🥉 Bronze (3º)</th><th>Total Pódios</th></tr></thead>
+<tbody>
+${rankingMedalhas.map((m, i) => `
+<tr>
+<td>${i + 1}º</td>
+<td><strong>${esc(m.nick)}</strong></td>
+<td style="color:var(--gold);font-weight:700;">${m.ouro}</td>
+<td style="color:var(--silver);font-weight:700;">${m.prata}</td>
+<td style="color:var(--bronze);font-weight:700;">${m.bronze}</td>
+<td><strong>${m.ouro + m.prata + m.bronze}</strong></td>
+</tr>`).join("")}
+</tbody>
+</table>
+</div>`;
 
-  const anteriores = listaVencedoresSemanais.slice(1);
-  if (!anteriores.length) { boxLista.innerHTML = ""; return; }
+const anteriores = listaVencedoresSemanais.slice(1);
+if (!anteriores.length) { boxLista.innerHTML = ""; return; }
 
-  boxLista.innerHTML = `
-    <div class="srv-title" style="margin-bottom:6px;font-size:.9rem;color:var(--muted);text-transform:uppercase;">Histórico de Semanas Anteriores</div>
-    <div class="past-weeks-grid">
-      ${anteriores.map(sem => {
-        const podio = Array.isArray(sem.podio) ? sem.podio : [];
-        const s1 = podio.find(x => x.posicao === 1), s2 = podio.find(x => x.posicao === 2), s3 = podio.find(x => x.posicao === 3);
-        const titulo = sem.edicao
-          ? `Semana ${String(sem.edicao).padStart(2, "0")} (${sem.periodo_curto || sem.semana_id || ""})`
-          : (sem.periodo || sem.semana_id || "");
-        const nome = s => esc(s ? aplicarRenomeioNick(s.nick) : "-");
-        return `
-          <div class="past-week-card">
-            <div class="past-week-title"><span>${esc(titulo)}</span><span style="color:var(--green);">ENCERRADA</span></div>
-            <div class="past-podium-row">
-              <div class="past-pill"><span style="color:var(--gold);font-weight:800;">🥇 1º</span><strong>${nome(s1)}</strong></div>
-              <div class="past-pill"><span style="color:var(--silver);font-weight:800;">🥈 2º</span><strong>${nome(s2)}</strong></div>
-              <div class="past-pill"><span style="color:var(--bronze);font-weight:800;">🥉 3º</span><strong>${nome(s3)}</strong></div>
-            </div>
-          </div>`;
-      }).join("")}
-    </div>`;
+boxLista.innerHTML = `
+<div class="srv-title" style="margin-bottom:6px;font-size:.9rem;color:var(--muted);text-transform:uppercase;">Histórico de Semanas Anteriores</div>
+<div class="past-weeks-grid">
+${anteriores.map(sem => {
+const podio = Array.isArray(sem.podio) ? sem.podio : [];
+const s1 = podio.find(x => x.posicao === 1), s2 = podio.find(x => x.posicao === 2), s3 = podio.find(x => x.posicao === 3);
+const titulo = sem.edicao
+? `Semana ${String(sem.edicao).padStart(2, "0")} (${sem.periodo_curto || sem.semana_id || ""})`
+: (sem.periodo || sem.semana_id || "");
+const nome = s => esc(s ? aplicarRenomeioNick(s.nick) : "-");
+return `
+<div class="past-week-card">
+<div class="past-week-title"><span>${esc(titulo)}</span><span style="color:var(--green);">ENCERRADA</span></div>
+<div class="past-podium-row">
+<div class="past-pill"><span style="color:var(--gold);font-weight:800;">🥇 1º</span><strong>${nome(s1)}</strong></div>
+<div class="past-pill"><span style="color:var(--silver);font-weight:800;">🥈 2º</span><strong>${nome(s2)}</strong></div>
+<div class="past-pill"><span style="color:var(--bronze);font-weight:800;">🥉 3º</span><strong>${nome(s3)}</strong></div>
+</div>
+</div>`;
+}).join("")}
+</div>`;
 }
 
 function atualizarCronometroSemanal() {
-  let fimMs = null;
-  if (dadosSemanaAtual && dadosSemanaAtual.fim_iso) {
-    const dtFim = new Date(dadosSemanaAtual.fim_iso);
-    if (!Number.isNaN(dtFim.getTime())) fimMs = dtFim.getTime();
-  }
-  if (!fimMs) {
-    const brt = new Date(Date.now() - 3 * 3600 * 1000);
-    const diasAteSabado = (6 - brt.getUTCDay() + 7) % 7;
-    const sabado = new Date(Date.UTC(brt.getUTCFullYear(), brt.getUTCMonth(), brt.getUTCDate() + diasAteSabado, 23, 59, 59));
-    fimMs = sabado.getTime() + 3 * 3600 * 1000;
-  }
-  const diff = Math.max(0, fimMs - Date.now());
-  const dias = Math.floor(diff / 86400000);
-  const horas = Math.floor((diff % 86400000) / 3600000);
-  const mins = Math.floor((diff % 3600000) / 60000);
-  const segs = Math.floor((diff % 60000) / 1000);
-  const pad = n => String(n).padStart(2, "0");
-  const texto = `${dias}d ${pad(horas)}h ${pad(mins)}m ${pad(segs)}s`;
-  const a = document.getElementById("cronometro-semanal"); if (a) a.textContent = texto;
-  const b = document.getElementById("cronometro-podio-fixo"); if (b) b.textContent = texto;
+let fimMs = null;
+if (dadosSemanaAtual && dadosSemanaAtual.fim_iso) {
+const dtFim = new Date(dadosSemanaAtual.fim_iso);
+if (!Number.isNaN(dtFim.getTime())) fimMs = dtFim.getTime();
+}
+if (!fimMs) {
+const brt = new Date(Date.now() - 3 * 3600 * 1000);
+const diasAteSabado = (6 - brt.getUTCDay() + 7) % 7;
+const sabado = new Date(Date.UTC(brt.getUTCFullYear(), brt.getUTCMonth(), brt.getUTCDate() + diasAteSabado, 23, 59, 59));
+fimMs = sabado.getTime() + 3 * 3600 * 1000;
+}
+const diff = Math.max(0, fimMs - Date.now());
+const dias = Math.floor(diff / 86400000);
+const horas = Math.floor((diff % 86400000) / 3600000);
+const mins = Math.floor((diff % 3600000) / 60000);
+const segs = Math.floor((diff % 60000) / 1000);
+const pad = n => String(n).padStart(2, "0");
+const texto = `${dias}d ${pad(horas)}h ${pad(mins)}m ${pad(segs)}s`;
+const a = document.getElementById("cronometro-semanal"); if (a) a.textContent = texto;
+const b = document.getElementById("cronometro-podio-fixo"); if (b) b.textContent = texto;
 }
 
 function formatarTempo(seg) {
-  seg = Number(seg || 0);
-  if (seg < 60) return "-";
-  const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60);
-  return h > 0 ? `${h}h ${String(m).padStart(2, "0")}min` : `${m}min`;
+seg = Number(seg || 0);
+if (seg < 60) return "-";
+const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60);
+return h > 0 ? `${h}h ${String(m).padStart(2, "0")}min` : `${m}min`;
 }
 
 function agregarListaJogadores(listaBruta) {
-  const mapa = {};
-  (listaBruta || []).forEach(j => {
-    const nickBruto = String(j.nick || "").trim();
-    if (!nickBruto) return;
-    const nick = aplicarRenomeioNick(nickBruto);
-    if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0, segundos: 0, ultimo_visto_ts: "", ultimo_visto_srv: "" };
-    mapa[nick].kills += Number(j.kills || 0);
-    mapa[nick].deaths += Number(j.deaths || 0);
-    mapa[nick].bandeiras += Number(j.bandeiras || 0);
-    mapa[nick].segundos += Number(j.segundos || 0);
-    const ts = String(j.ultimo_visto_ts || "").trim();
-    const srvTag = String(j.ultimo_visto_srv || "").trim();
-    if (ts && ts >= mapa[nick].ultimo_visto_ts) {
-      mapa[nick].ultimo_visto_ts = ts;
-      if (srvTag) mapa[nick].ultimo_visto_srv = srvTag;
-    }
-  });
-  return Object.values(mapa);
+const mapa = {};
+(listaBruta || []).forEach(j => {
+const nickBruto = String(j.nick || "").trim();
+if (!nickBruto) return;
+const nick = aplicarRenomeioNick(nickBruto);
+if (!mapa[nick]) mapa[nick] = { nick, kills: 0, deaths: 0, bandeiras: 0, segundos: 0, ultimo_visto_ts: "", ultimo_visto_srv: "" };
+mapa[nick].kills += Number(j.kills || 0);
+mapa[nick].deaths += Number(j.deaths || 0);
+mapa[nick].bandeiras += Number(j.bandeiras || 0);
+mapa[nick].segundos += Number(j.segundos || 0);
+const ts = String(j.ultimo_visto_ts || "").trim();
+const srvTag = String(j.ultimo_visto_srv || "").trim();
+if (ts && ts >= mapa[nick].ultimo_visto_ts) {
+mapa[nick].ultimo_visto_ts = ts;
+if (srvTag) mapa[nick].ultimo_visto_srv = srvTag;
+}
+});
+return Object.values(mapa);
 }
 
 function renderizar(dados) {
-  const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
-  const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
-  const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
-  const semanal = Array.isArray(dados.ranking_semanal) ? dados.ranking_semanal : [];
+const servidores = Array.isArray(dados.servidores) ? dados.servidores : [];
+const eventos = Array.isArray(dados.eventos) ? dados.eventos : [];
+const historico = Array.isArray(dados.ranking_historico) ? dados.ranking_historico : [];
+const semanal = Array.isArray(dados.ranking_semanal) ? dados.ranking_semanal : [];
 
-  dadosSemanaAtual = dados.semana_atual || null;
-  listaVencedoresSemanais = Array.isArray(dados.vencedores_semanais) ? dados.vencedores_semanais : [];
+dadosSemanaAtual = dados.semana_atual || null;
+listaVencedoresSemanais = Array.isArray(dados.vencedores_semanais) ? dados.vencedores_semanais : [];
 
-  document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
-    const online = String(srv.status || "").toLowerCase() === "online";
-    const tit = tituloSrv(srv.nome, srv.ip, srv.porta);
-    const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
-    const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
-    const qOnline = Number(srv.jogadores_online ?? 0);
-    const rawMin = srv.minutos_restantes ?? srv.minutes_left ?? srv.tempo_restante ?? srv.time_left;
-    const tempoTxt = (online && rawMin !== undefined && rawMin !== null && rawMin !== "")
-      ? (Number.isFinite(Number(rawMin)) ? `~${Math.max(0, Math.trunc(Number(rawMin)))} min` : esc(rawMin))
-      : "-";
-    const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
+document.getElementById("cards-servidores").innerHTML = servidores.map(srv => {
+const online = String(srv.status || "").toLowerCase() === "online";
+const tit = tituloSrv(srv.nome, srv.ip, srv.porta);
+const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
+const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
+const qOnline = Number(srv.jogadores_online ?? 0);
+const rawMin = srv.minutos_restantes ?? srv.minutes_left ?? srv.tempo_restante ?? srv.time_left;
+const tempoTxt = (online && rawMin !== undefined && rawMin !== null && rawMin !== "")
+? (Number.isFinite(Number(rawMin)) ? `~${Math.max(0, Math.trunc(Number(rawMin)))} min` : esc(rawMin))
+: "-";
+const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
 
-    const tabJogs = jogs.length
-      ? `<table><thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
-        jogs.map(j => {
-          const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
-          const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
-          return `<tr><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
-        }).join("") + `</tbody></table>`
-      : `<div class="empty">${online && qOnline > 0 ? `Há ${qOnline} jogador(es) online (extinfo sem lista nominal nesta coleta).` : "Sem registros de jogadores nesta rodada."}</div>`;
+const tabJogs = jogs.length
+? `<table><thead><tr><th>Jogador</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Flags</th></tr></thead><tbody>` +
+jogs.map(j => {
+const k = Number(j.kills || 0), d = Number(j.deaths || 0), f = Number(j.bandeiras || 0);
+const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+return `<tr><td><strong>${esc(j.nick)}</strong></td><td>${k}</td><td>${d}</td><td>${kd}</td><td>${f}</td></tr>`;
+}).join("") + `</tbody></table>`
+: `<div class="empty">${online && qOnline > 0 ? `Há ${qOnline} jogador(es) online (extinfo sem lista nominal nesta coleta).` : "Sem registros de jogadores nesta rodada."}</div>`;
 
-    const feedHtml = evs.length
-      ? `<div class="feed-lista">` + evs.map(e => `<div class="feed-item"><span class="feed-hora">${esc(e.hora || "")}</span><span>${esc(limparTexto(e.texto || ""))}</span></div>`).join("") + `</div>`
-      : `<div class="empty">Nenhum evento recente neste servidor.</div>`;
+const feedHtml = evs.length
+? `<div class="feed-lista">` + evs.map(e => `<div class="feed-item"><span class="feed-hora">${esc(e.hora || "")}</span><span>${esc(limparTexto(e.texto || ""))}</span></div>`).join("") + `</div>`
+: `<div class="empty">Nenhum evento recente neste servidor.</div>`;
 
-    return `<div class="card">
-      <div class="card-header"><div class="srv-title">${esc(tit)}</div><span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span></div>
-      <div class="meta-grid">
-        <div class="meta-item"><span>Endereço IP</span><strong>${esc(srv.ip)}:${esc(srv.porta)}</strong></div>
-        <div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
-        <div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
-        <div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
-        <div class="meta-item"><span>Tempo Restante</span><strong>${tempoTxt}</strong></div>
-      </div>
-      ${tabJogs}
-      <div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
-    </div>`;
-  }).join("");
+return `<div class="card">
+<div class="card-header"><div class="srv-title">${esc(tit)}</div><span class="badge ${online ? "online" : "offline"}">${online ? "ONLINE" : "OFFLINE"}</span></div>
+<div class="meta-grid">
+<div class="meta-item"><span>Endereço IP</span><strong>${esc(srv.ip)}:${esc(srv.porta)}</strong></div>
+<div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
+<div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
+<div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
+<div class="meta-item"><span>Tempo Restante</span><strong>${tempoTxt}</strong></div>
+</div>
+${tabJogs}
+<div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
+</div>`;
+}).join("");
 
-  listaRankGeral = agregarListaJogadores(historico);
-  listaRankFtb = listaRankGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
-  renderizarRankings();
+listaRankGeral = agregarListaJogadores(historico);
+listaRankFtb = listaRankGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
+renderizarRankings();
 
-  listaSemanalGeral = agregarListaJogadores(semanal);
-  listaSemanalFtb = listaSemanalGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
-  renderizarRankingsSemanais();
+listaSemanalGeral = agregarListaJogadores(semanal);
+listaSemanalFtb = listaSemanalGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
+renderizarRankingsSemanais();
 
-  renderizarVencedoresSemanais();
-  renderizarAnalise();
-  atualizarCronometroSemanal();
+renderizarVencedoresSemanais();
+renderizarAnalise();
+renderizarMembros();
+atualizarCronometroSemanal();
 }
 
 async function carregarDados(manual = false) {
-  const info = document.getElementById("info-sync");
-  if (manual) info.textContent = "A atualizar...";
-  try {
-    const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    renderizar(await r.json());
-    const agoraBr = new Date().toLocaleString("pt-BR", {
-      timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric",
-      hour: "2-digit", minute: "2-digit", second: "2-digit",
-    }).replace(",", "");
-    info.textContent = `Última verificação: ${agoraBr} (BRT)`;
-  } catch (err) {
-    info.textContent = `Erro ao ler dados.json: ${err.message}`;
-  } finally {
-    restantes = 60;
-    document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
-  }
+const info = document.getElementById("info-sync");
+if (manual) info.textContent = "A atualizar...";
+try {
+const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
+if (!r.ok) throw new Error(`HTTP ${r.status}`);
+renderizar(await r.json());
+const agoraBr = new Date().toLocaleString("pt-BR", {
+timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric",
+hour: "2-digit", minute: "2-digit", second: "2-digit",
+}).replace(",", "");
+info.textContent = `Última verificação: ${agoraBr} (BRT)`;
+} catch (err) {
+info.textContent = `Erro ao ler dados.json: ${err.message}`;
+} finally {
+restantes = 60;
+document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
 }
-
-function limparCorAC(str) {
-  return String(str || "")
-    .replace(/[\x0c\u000c].?/g, "")
-    .replace(/\\f[0-9r]/gi, "")
-    .replace(/[\x00-\x1f\x7f]/g, "")
-    .trim();
 }
-
-function obterNicksIgnorados() {
-  const raw = document.getElementById("input-ignorar").value || "";
-  return new Set(raw.split(/[\s,;]+/).map(s => limparCorAC(s).toLowerCase()).filter(Boolean));
-}
-
-function detectarCabecalhoTabela(tokens) {
-  const lower = tokens.map(t => t.toLowerCase());
-  const idxCn = lower.indexOf("cn");
-  const idxName = lower.indexOf("name") !== -1 ? lower.indexOf("name") : lower.indexOf("nick");
-  const idxFrag = lower.indexOf("frag") !== -1 ? lower.indexOf("frag") : lower.indexOf("frags");
-  const idxDeath = lower.indexOf("death") !== -1 ? lower.indexOf("death") : lower.indexOf("deaths");
-  if (idxCn === -1 || idxName === -1 || idxFrag === -1 || idxDeath === -1) return null;
-  const idxTeam = lower.indexOf("team");
-  const idxFlag = lower.indexOf("flag") !== -1 ? lower.indexOf("flag") : lower.indexOf("flags");
-  const colsAposName = tokens.length - (idxName + 1);
-  if (colsAposName < 2) return null;
-  return { idxCn, idxName, idxTeam, idxFlag, idxFrag, idxDeath, colsAposName };
-}
-
-function parsearLinhaTabela(tokens, cab) {
-  if (tokens.length < cab.idxName + 1 + cab.colsAposName) return null;
-  const cn = Number(tokens[cab.idxCn]);
-  if (!Number.isInteger(cn) || cn < 0 || cn > 64) return null;
-  const nameStart = cab.idxName;
-  const nameEnd = tokens.length - cab.colsAposName;
-  if (nameEnd <= nameStart) return null;
-  const nick = limparCorAC(tokens.slice(nameStart, nameEnd).join(" "));
-  if (!nick || nick.length > 24) return null;
-  const posBase = nameEnd - (cab.idxName + 1);
-  const getCol = idx => idx === -1 ? 0 : Number(tokens[idx + posBase]);
-  const frag = getCol(cab.idxFrag), death = getCol(cab.idxDeath);
-  const flag = cab.idxFlag === -1 ? 0 : getCol(cab.idxFlag);
-  if (!Number.isFinite(frag) || !Number.isFinite(death) || !Number.isFinite(flag)) return null;
-  if (frag < -200 || frag > 2000 || death < 0 || death > 2000 || flag < 0 || flag > 200) return null;
-  return { cn, nick, kills: Math.max(0, Math.trunc(frag)), deaths: Math.max(0, Math.trunc(death)), bandeiras: Math.max(0, Math.trunc(flag)) };
-}
-
-function extrairEstatisticasLog(textoLog, ignoradosSet) {
-  const linhas = String(textoLog || "").split(/\r?\n/);
-  let cabAtual = null;
-  let quadroAtual = new Map();
-  const quadros = [];
-  let totalQuadros = 0;
-
-  function fecharQuadro() {
-    if (quadroAtual.size > 0) { quadros.push(Array.from(quadroAtual.values())); totalQuadros++; }
-    cabAtual = null;
-    quadroAtual = new Map();
-  }
-
-  for (const linhaBruta of linhas) {
-    const linha = linhaBruta.trim();
-    if (!linha) { if (cabAtual) fecharQuadro(); continue; }
-    if (/^team\s+[a-z0-9_-]+\s*:/i.test(linha)) continue;
-
-    const semPrefixo = linha.replace(/^\[[^\]]+\]\s*|\b(info|status|game status)\s*:\s*/gi, "").trim();
-    const tokens = semPrefixo.split(/\s+/).filter(Boolean);
-
-    const cabDetectado = detectarCabecalhoTabela(tokens);
-    if (cabDetectado) {
-      if (cabAtual && quadroAtual.size > 0) fecharQuadro();
-      cabAtual = cabDetectado;
-      quadroAtual = new Map();
-      continue;
-    }
-
-    if (cabAtual) {
-      const parsed = parsearLinhaTabela(tokens, cabAtual);
-      if (parsed) {
-        if (ignoradosSet.has(parsed.nick.toLowerCase())) continue;
-        quadroAtual.set(parsed.nick, { nick: parsed.nick, kills: parsed.kills, deaths: parsed.deaths, bandeiras: parsed.bandeiras });
-        continue;
-      }
-    }
-  }
-  if (quadroAtual.size > 0) fecharQuadro();
-
-  const acumulado = new Map();
-  for (const listaQuadro of quadros) {
-    for (const jog of listaQuadro) {
-      const prev = acumulado.get(jog.nick) || { nick: jog.nick, kills: 0, deaths: 0, bandeiras: 0 };
-      prev.kills += jog.kills; prev.deaths += jog.deaths; prev.bandeiras += jog.bandeiras;
-      acumulado.set(jog.nick, prev);
-    }
-  }
-  const lista = Array.from(acumulado.values()).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths);
-  return { lista, totalQuadros };
-}
-
-function processarLogManual() {
-  const texto = document.getElementById("input-log").value;
-  const { lista, totalQuadros } = extrairEstatisticasLog(texto, obterNicksIgnorados());
-  ultimoLogProcessado = lista;
-  document.getElementById("feedback-migracao").innerHTML = "";
-  const boxMigrar = document.getElementById("box-migrar-rank");
-  if (!lista.length) {
-    ultimoLogProcessado = [];
-    boxMigrar.style.display = "none";
-    document.getElementById("resultado-log-manual").innerHTML = `<div class="empty">Nenhum quadro ou estatística reconhecida no log informado.</div>`;
-    return;
-  }
-  boxMigrar.style.display = "block";
-  document.getElementById("resultado-log-manual").innerHTML =
-    `<div class="resumo-box">Quadros/blocos lidos: <strong>${totalQuadros}</strong> · Jogadores encontrados: <strong>${lista.length}</strong></div>` +
-    tabelaRank(lista, "Nada encontrado.");
-}
-
-function limparLogManual() {
-  document.getElementById("input-log").value = "";
-  document.getElementById("resultado-log-manual").innerHTML = "";
-  document.getElementById("feedback-migracao").innerHTML = "";
-  document.getElementById("box-migrar-rank").style.display = "none";
-  ultimoLogProcessado = [];
-}
-
-function gerarPayloadRetroativo() {
-  const agora = new Date();
-  const stamp = agora.toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
-  const rand = Math.random().toString(36).slice(2, 7);
-  return {
-    import_id: `manual-${stamp}-${rand}`,
-    gerado_em: agora.toISOString(),
-    jogadores: ultimoLogProcessado.map(j => ({
-      nick: j.nick, kills: Number(j.kills || 0), deaths: Number(j.deaths || 0), bandeiras: Number(j.bandeiras || 0),
-    })),
-  };
-}
-
-function migrarParaRanking() {
-  const fb = document.getElementById("feedback-migracao");
-  if (!ultimoLogProcessado.length) {
-    fb.innerHTML = `<span class="msg-err">Processe um log válido antes de migrar.</span>`;
-    return;
-  }
-  const payload = gerarPayloadRetroativo();
-  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url; a.download = "retroativo.json";
-  document.body.appendChild(a); a.click(); a.remove();
-  URL.revokeObjectURL(url);
-  fb.innerHTML = `<span class="msg-ok">Arquivo <strong>retroativo.json</strong> gerado (${ultimoLogProcessado.length} jogadores, ID <code>${esc(payload.import_id)}</code>). Envie-o na raiz do repositório no GitHub e rode o workflow para somar ao Ranking Histórico.</span>`;
-}
-
-function alternarConfigGitHub() {
-  const box = document.getElementById("gh-config-box");
-  box.classList.toggle("open");
-  if (box.classList.contains("open")) {
-    document.getElementById("gh-repo").value = localStorage.getItem("ftb_gh_repo") || "jogstart-afk/ftb-command-hub";
-    document.getElementById("gh-workflow").value = localStorage.getItem("ftb_gh_wf") || "atualizar.yml";
-    document.getElementById("gh-token").value = localStorage.getItem("ftb_gh_token") || "";
-  }
-}
-
-function esquecerTokenGitHub() {
-  localStorage.removeItem("ftb_gh_token");
-  document.getElementById("gh-token").value = "";
-  document.getElementById("feedback-migracao").innerHTML = `<span class="msg-ok">Token removido deste navegador.</span>`;
-}
-
-async function dispararWorkflowGitHub() {
-  const fb = document.getElementById("feedback-migracao");
-  const repo = (document.getElementById("gh-repo").value || "").trim();
-  const wf = (document.getElementById("gh-workflow").value || "atualizar.yml").trim();
-  const token = (document.getElementById("gh-token").value || "").trim();
-
-  if (!repo || !repo.includes("/") || !token) {
-    fb.innerHTML = `<span class="msg-err">Preencha o repositório (ex.: usuario/repo) e o Fine-Grained Token.</span>`;
-    return;
-  }
-  localStorage.setItem("ftb_gh_repo", repo);
-  localStorage.setItem("ftb_gh_wf", wf);
-  localStorage.setItem("ftb_gh_token", token);
-  fb.innerHTML = `<span>Enviando disparo para o GitHub Actions...</span>`;
-
-  try {
-    const resp = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${encodeURIComponent(wf)}/dispatches`, {
-      method: "POST",
-      headers: {
-        "Authorization": `Bearer ${token}`,
-        "Accept": "application/vnd.github+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ ref: "main" }),
-    });
-    if (resp.status === 204) {
-      fb.innerHTML = `<span class="msg-ok">Workflow <strong>${esc(wf)}</strong> disparado com sucesso (HTTP 204). Aguarde alguns segundos e clique em <strong>Atualizar agora</strong>.</span>`;
-    } else {
-      const errTxt = await resp.text();
-      fb.innerHTML = `<span class="msg-err">Falha ao disparar (HTTP ${resp.status}): ${esc(errTxt || "verifique token e permissões")}</span>`;
-    }
-  } catch (e) {
-    fb.innerHTML = `<span class="msg-err">Erro de rede ao chamar a API do GitHub: ${esc(e.message)}</span>`;
-  }
-}
-
-function atualizarPreviewCor() {
-  const raw = document.getElementById("input-cor").value;
-  document.getElementById("cmd-cor").textContent = `-n"${raw}"`;
-  let cor = "#f8fafc", html = "";
-  raw.split(/(\\f[0-9r])/g).forEach(p => {
-    if (/^\\f[0-9]$/.test(p)) cor = CORES[p[2]] || "#f8fafc";
-    else if (p === "\\fr") cor = "#f8fafc";
-    else html += `<span style="color:${cor}">${esc(p)}</span>`;
-  });
-  document.getElementById("preview-cor").innerHTML = html;
-}
-
 
 /* ===== Análise de Jogador ===== */
 const PISO_ACOES = 100, MIN_GRUPO = 10;
 
 function percentil(vals, p) {
-  if (!vals.length) return 0;
-  const o = [...vals].sort((a, b) => a - b);
-  return o[Math.floor((o.length - 1) * p)];
+if (!vals.length) return 0;
+const o = [...vals].sort((a, b) => a - b);
+return o[Math.floor((o.length - 1) * p)];
 }
 function hashNick(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
 function escolher(arr, nick, salt) { return arr[(hashNick(nick) + salt) % arr.length]; }
@@ -1078,19 +880,19 @@ function fmtTexto(t, v) { return t.replace(/\{(\w+)\}/g, (_, k) => v[k]); }
 function kdDe(j) { return j.deaths > 0 ? j.kills / j.deaths : j.kills; }
 
 function calcularReguas(lista) {
-  const pool = lista.filter(j => j.kills + j.deaths >= PISO_ACOES);
-  const pr = a => ({ p25: percentil(a, .25), p50: percentil(a, .5), p75: percentil(a, .75), p90: percentil(a, .9) });
-  const fl = pool.filter(j => j.bandeiras >= 1);
-  const tp = pool.filter(j => (j.segundos || 0) >= 3600);
-  return {
-    n: pool.length,
-    vol: pr(pool.map(j => j.kills + j.deaths)),
-    kills: pr(pool.map(j => j.kills)),
-    deaths: pr(pool.map(j => j.deaths)),
-    kd: pr(pool.map(kdDe)),
-    flags: fl.length >= MIN_GRUPO ? { n: fl.length, ...pr(fl.map(j => j.bandeiras * 100 / Math.max(1, j.kills))) } : null,
-    tempo: tp.length >= MIN_GRUPO ? { n: tp.length, ...pr(tp.map(j => j.segundos)) } : null,
-  };
+const pool = lista.filter(j => j.kills + j.deaths >= PISO_ACOES);
+const pr = a => ({ p25: percentil(a, .25), p50: percentil(a, .5), p75: percentil(a, .75), p90: percentil(a, .9) });
+const fl = pool.filter(j => j.bandeiras >= 1);
+const tp = pool.filter(j => (j.segundos || 0) >= 3600);
+return {
+n: pool.length,
+vol: pr(pool.map(j => j.kills + j.deaths)),
+kills: pr(pool.map(j => j.kills)),
+deaths: pr(pool.map(j => j.deaths)),
+kd: pr(pool.map(kdDe)),
+flags: fl.length >= MIN_GRUPO ? { n: fl.length, ...pr(fl.map(j => j.bandeiras * 100 / Math.max(1, j.kills))) } : null,
+tempo: tp.length >= MIN_GRUPO ? { n: tp.length, ...pr(tp.map(j => j.segundos)) } : null,
+};
 }
 
 const NV = ["muito baixo", "baixo", "médio", "alto", "elite"];
@@ -1098,194 +900,259 @@ function nivel(v, r) { return v >= r.p90 ? 4 : v >= r.p75 ? 3 : v >= r.p50 ? 2 :
 function fmtTempo(seg) { seg = Number(seg || 0); if (seg < 60) return "-"; const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60); return h > 0 ? `${h}h ${String(m).padStart(2, "0")}min` : `${m}min`; }
 
 /* Perfis em ordem de prioridade: vale o primeiro que combinar.
-   c: ef 0-5 (equilíbrio kills/mortes), kl/dl/kd/vl 0-4 (régua do clã), fl 0-3 (flags), tl -1..4 (tempo), sm 0-2 (semana) */
+c: ef 0-5 (equilíbrio kills/mortes), kl/dl/kd/vl 0-4 (régua do clã), fl 0-3 (flags), tl -1..4 (tempo), sm 0-2 (semana) */
 const AN_PERFIS = [
-  { n: "Lenda Completa", w: c => c.kd >= 3 && c.fl >= 2 && c.vl >= 3 && c.ef >= 4,
-    t: ["{nick} reúne tudo: K/D {kd}, {f} flags e {ac} ações de estrada. É o jogador que o clã quer ter no time.", "Mira, objetivo e experiência no mesmo pacote: {k} kills, {d} mortes e {f} flags fazem de {nick} uma referência."],
-    d: "Mantenha o ritmo e use a experiência para puxar o time. O próximo desafio é ser a régua dos outros." },
-  { n: "Mestre das Bandeiras", w: c => c.fl === 3 && c.ef >= 3,
-    t: ["{nick} vive do objetivo: {f} flags ({tx} por 100 kills) e saldo positivo de combate. Joga pelo placar do time.", "Partida se decide em bandeira, e {nick} sabe disso: {f} flags com {pct}% das ações a favor."],
-    d: "Falta liderar: puxe o time para o objetivo e a taxa dele sobe junto." },
-  { n: "Ceifador Solitário", w: c => c.ef >= 4 && c.fl === 0,
-    t: ["{nick} é puro frag: K/D {kd}, mas nenhuma bandeira. Mata muito e ignora o objetivo.", "Mira de primeira linha ({k} kills x {d} mortes) e zero flags. Um predador que caça sozinho."],
-    d: "Com essa mira, uma bandeira por partida mudaria o placar do time inteiro." },
-  { n: "Predador Consistente", w: c => c.ef >= 4,
-    t: ["{nick} manda no confronto: K/D {kd}, {pct}% das ações a favor e {f} flags.", "Entre os mais eficientes do clã: {k} kills para {d} mortes."],
-    d: "O combate está resolvido. Suba o objetivo e o volume para chegar ao topo." },
-  { n: "Atirador Frio", w: c => c.kd >= 3 && c.kl <= 1,
-    t: ["{nick} mata pouco e morre menos ainda: K/D {kd} com só {k} kills. Escolhe bem as brigas.", "Poucas kills e K/D acima do padrão: um jogador seguro e econômico."],
-    d: "Arrisque um pouco mais. Com esse controle, mais confrontos viram mais kills sem derrubar o K/D." },
-  { n: "Pistoleiro Sólido", w: c => c.ef === 3 && c.fl < 2,
-    t: ["{nick} tem saldo positivo ({k} x {d}, K/D {kd}) e contribui pouco no objetivo.", "Mata mais do que morre e confia na mira. As bandeiras ficam para os outros."],
-    d: "Já tem a mira. Converta esse saldo em pontos de objetivo." },
-  { n: "Kamikaze da Bandeira", w: c => c.fl >= 2 && c.ef <= 2,
-    t: ["{nick} corre pela bandeira apesar do prejuízo: {f} flags, mas K/D {kd}. Morre no caminho e ainda entrega.", "Objetivo acima de tudo: {f} flags e {d} mortes. O time agradece, o K/D nem tanto."],
-    d: "Aprenda a chegar vivo à bandeira: espere o aliado limpar o caminho." },
-  { n: "Capturador Oportunista", w: c => c.fl >= 2,
-    t: ["{nick} pega bandeira com regularidade ({f} flags, {tx} por 100 kills) e equilibra com o combate.", "Sabe a hora de buscar o objetivo: {f} flags, acima da mediana dos capturadores."],
-    d: "Aumente a taxa de bandeira e ele entra no grupo de elite do objetivo." },
-  { n: "Bucha de Canhão", w: c => c.dl >= 3 && c.ef <= 1,
-    t: ["{nick} é presença constante na lista de mortes: {d} contra {k} kills. Aparece muito e cai muito.", "Morre acima da maioria dos ativos ({d} mortes) com saldo negativo (K/D {kd})."],
-    d: "Fique mais atrás: sobreviver rende mais do que insistir no confronto perdido." },
-  { n: "Veterano Desgastado", w: c => c.vl >= 3 && c.ef <= 1,
-    t: ["{nick} joga muito ({ac} ações) e ainda paga mais mortes do que cobra kills.", "Muita estrada e saldo no vermelho: {k} x {d}."],
-    d: "Com tanta experiência, pequenas mudanças de posicionamento mudam o K/D." },
-  { n: "Alérgico ao Objetivo", w: c => c.fl === 0 && c.vl >= 2,
-    t: ["{nick} tem {ac} ações e nenhuma bandeira. O objetivo não faz parte do jogo dele.", "Zero flags com volume acima da mediana do clã."],
-    d: "Tente capturar uma bandeira por partida e o perfil muda." },
-  { n: "Maratonista", w: c => c.tl >= 3,
-    t: ["{nick} é presença fixa no servidor: tempo conectado entre os maiores do clã.", "Poucos ficam tanto tempo online quanto {nick}."],
-    d: "Dedicação não falta. Agora é transformar as horas em saldo." },
-  { n: "Veterano de Guerra", w: c => c.vl === 4,
-    t: ["{nick} é dos mais rodados do clã, com {ac} ações. Já viu de tudo nesses mapas.", "{ac} ações colocam {nick} entre os 10% mais ativos."],
-    d: "Experiência é o ativo. Use-a para ensinar quem está chegando." },
-  { n: "Alvo Favorito", w: c => c.ef === 0,
-    t: ["{nick} morre bem mais do que mata: {k} kills contra {d} mortes, só {pct}% das ações a favor.", "Com {k} kills e {d} mortes, {nick} vive no prejuízo."],
-    d: "Antes das kills, jogue para sobreviver: cobertura, não entrar sozinho, deixar o inimigo vir." },
-  { n: "Aprendiz Teimoso", w: c => c.ef === 1,
-    t: ["{nick} está um pouco abaixo do equilíbrio: {k} x {d} ({pct}% a favor), perto de virar o jogo.", "O saldo ({k} x {d}) é de quem está aprendendo e perde por pouco."],
-    d: "Escolha melhor as brigas. Cada morte evitada pesa mais no K/D do que uma kill a mais." },
-  { n: "Operário do Lobby", w: c => true,
-    t: ["{nick} está em equilíbrio quase perfeito: {k} x {d} ({pct}% a favor). Cumpre o papel sem fazer barulho.", "Mata na mesma medida em que morre. É quem segura o meio do mapa."],
-    d: "Para sair do meio do pelotão, o caminho é o objetivo e o jogo em equipe." },
+{ n: "Lenda Completa", w: c => c.kd >= 3 && c.fl >= 2 && c.vl >= 3 && c.ef >= 4,
+t: ["{nick} reúne tudo: K/D {kd}, {f} flags e {ac} ações de estrada. É o jogador que o clã quer ter no time.", "Mira, objetivo e experiência no mesmo pacote: {k} kills, {d} mortes e {f} flags fazem de {nick} uma referência."],
+d: "Mantenha o ritmo e use a experiência para puxar o time. O próximo desafio é ser a régua dos outros." },
+{ n: "Mestre das Bandeiras", w: c => c.fl === 3 && c.ef >= 3,
+t: ["{nick} vive do objetivo: {f} flags ({tx} por 100 kills) e saldo positivo de combate. Joga pelo placar do time.", "Partida se decide em bandeira, e {nick} sabe disso: {f} flags com {pct}% das ações a favor."],
+d: "Falta liderar: puxe o time para o objetivo e a taxa dele sobe junto." },
+{ n: "Ceifador Solitário", w: c => c.ef >= 4 && c.fl === 0,
+t: ["{nick} é puro frag: K/D {kd}, mas nenhuma bandeira. Mata muito e ignora o objetivo.", "Mira de primeira linha ({k} kills x {d} mortes) e zero flags. Um predador que caça sozinho."],
+d: "Com essa mira, uma bandeira por partida mudaria o placar do time inteiro." },
+{ n: "Predador Consistente", w: c => c.ef >= 4,
+t: ["{nick} manda no confronto: K/D {kd}, {pct}% das ações a favor e {f} flags.", "Entre os mais eficientes do clã: {k} kills para {d} mortes."],
+d: "O combate está resolvido. Suba o objetivo e o volume para chegar ao topo." },
+{ n: "Atirador Frio", w: c => c.kd >= 3 && c.kl <= 1,
+t: ["{nick} mata pouco e morre menos ainda: K/D {kd} com só {k} kills. Escolhe bem as brigas.", "Poucas kills e K/D acima do padrão: um jogador seguro e econômico."],
+d: "Arrisque um pouco mais. Com esse controle, mais confrontos viram mais kills sem derrubar o K/D." },
+{ n: "Pistoleiro Sólido", w: c => c.ef === 3 && c.fl < 2,
+t: ["{nick} tem saldo positivo ({k} x {d}, K/D {kd}) e contribui pouco no objetivo.", "Mata mais do que morre e confia na mira. As bandeiras ficam para os outros."],
+d: "Já tem a mira. Converta esse saldo em pontos de objetivo." },
+{ n: "Kamikaze da Bandeira", w: c => c.fl >= 2 && c.ef <= 2,
+t: ["{nick} corre pela bandeira apesar do prejuízo: {f} flags, mas K/D {kd}. Morre no caminho e ainda entrega.", "Objetivo acima de tudo: {f} flags e {d} mortes. O time agradece, o K/D nem tanto."],
+d: "Aprenda a chegar vivo à bandeira: espere o aliado limpar o caminho." },
+{ n: "Capturador Oportunista", w: c => c.fl >= 2,
+t: ["{nick} pega bandeira com regularidade ({f} flags, {tx} por 100 kills) e equilibra com o combate.", "Sabe a hora de buscar o objetivo: {f} flags, acima da mediana dos capturadores."],
+d: "Aumente a taxa de bandeira e ele entra no grupo de elite do objetivo." },
+{ n: "Bucha de Canhão", w: c => c.dl >= 3 && c.ef <= 1,
+t: ["{nick} é presença constante na lista de mortes: {d} contra {k} kills. Aparece muito e cai muito.", "Morre acima da maioria dos ativos ({d} mortes) com saldo negativo (K/D {kd})."],
+d: "Fique mais atrás: sobreviver rende mais do que insistir no confronto perdido." },
+{ n: "Veterano Desgastado", w: c => c.vl >= 3 && c.ef <= 1,
+t: ["{nick} joga muito ({ac} ações) e ainda paga mais mortes do que cobra kills.", "Muita estrada e saldo no vermelho: {k} x {d}."],
+d: "Com tanta experiência, pequenas mudanças de posicionamento mudam o K/D." },
+{ n: "Alérgico ao Objetivo", w: c => c.fl === 0 && c.vl >= 2,
+t: ["{nick} tem {ac} ações e nenhuma bandeira. O objetivo não faz parte do jogo dele.", "Zero flags com volume acima da mediana do clã."],
+d: "Tente capturar uma bandeira por partida e o perfil muda." },
+{ n: "Maratonista", w: c => c.tl >= 3,
+t: ["{nick} é presença fixa no servidor: tempo conectado entre os maiores do clã.", "Poucos ficam tanto tempo online quanto {nick}."],
+d: "Dedicação não falta. Agora é transformar as horas em saldo." },
+{ n: "Veterano de Guerra", w: c => c.vl === 4,
+t: ["{nick} é dos mais rodados do clã, com {ac} ações. Já viu de tudo nesses mapas.", "{ac} ações colocam {nick} entre os 10% mais ativos."],
+d: "Experiência é o ativo. Use-a para ensinar quem está chegando." },
+{ n: "Alvo Favorito", w: c => c.ef === 0,
+t: ["{nick} morre bem mais do que mata: {k} kills contra {d} mortes, só {pct}% das ações a favor.", "Com {k} kills e {d} mortes, {nick} vive no prejuízo."],
+d: "Antes das kills, jogue para sobreviver: cobertura, não entrar sozinho, deixar o inimigo vir." },
+{ n: "Aprendiz Teimoso", w: c => c.ef === 1,
+t: ["{nick} está um pouco abaixo do equilíbrio: {k} x {d} ({pct}% a favor), perto de virar o jogo.", "O saldo ({k} x {d}) é de quem está aprendendo e perde por pouco."],
+d: "Escolha melhor as brigas. Cada morte evitada pesa mais no K/D do que uma kill a mais." },
+{ n: "Operário do Lobby", w: c => true,
+t: ["{nick} está em equilíbrio quase perfeito: {k} x {d} ({pct}% a favor). Cumpre o papel sem fazer barulho.", "Mata na mesma medida em que morre. É quem segura o meio do mapa."],
+d: "Para sair do meio do pelotão, o caminho é o objetivo e o jogo em equipe." },
 ];
 
 const AN_BANDA_K = ["muito abaixo do equilíbrio", "abaixo do equilíbrio", "equilibrado", "positivo", "forte", "dominante"];
 const AN_BANDA_M = ["muitas", "acima do equilíbrio", "equilibradas", "abaixo do equilíbrio", "poucas", "muito poucas"];
 const AN_COMB = [
-  ["Só {pct}% das ações de {nick} terminam a favor: são {d} mortes ({pm}% do total) contra {k} kills. Morre bem mais do que mata, e isso pesa no placar.", "Com {pm}% das ações terminando em morte, {nick} entrega mais pontos ao adversário do que recebe. O saldo de {k} x {d} é o principal ponto a corrigir."],
-  ["{nick} está um degrau abaixo do equilíbrio: {pm}% das ações são mortes ({d}) e {pct}% são kills ({k}). Perde mais confrontos do que ganha, mas a diferença é curta.", "As {d} mortes são {pm}% das ações, acima do ponto de equilíbrio. Com um pouco mais de cuidado nos confrontos, {nick} vira esse jogo."],
-  ["Kills e mortes estão praticamente empatadas ({k} x {d}, {pct}% a favor). {nick} troca tiro de igual para igual.", "As {d} mortes representam {pm}% das ações, bem no ponto de equilíbrio. {nick} entrega o que recebe."],
-  ["{nick} morre menos do que mata: as {d} mortes são {pm}% das ações, contra {pct}% de kills ({k}). O saldo é positivo e consistente.", "Com {pm}% das ações terminando em morte, {nick} controla bem o risco e fecha mais confrontos do que perde."],
-  ["As mortes de {nick} são poucas perto do que ele mata: {d} mortes ({pm}% das ações) para {k} kills ({pct}%). Joga com segurança e pune quem erra.", "Só {pm}% das ações viram morte. Para cada morte, {nick} faz cerca de {kd} kills, resultado de quem domina o confronto."],
-  ["Morrer é raro para {nick}: {d} mortes são só {pm}% das ações, contra {k} kills. Enfrentá-lo custa caro ao adversário.", "Com K/D {kd} e só {pm}% das ações em morte, {nick} joga num nível em que o adversário pouco reage."],
+["Só {pct}% das ações de {nick} terminam a favor: são {d} mortes ({pm}% do total) contra {k} kills. Morre bem mais do que mata, e isso pesa no placar.", "Com {pm}% das ações terminando em morte, {nick} entrega mais pontos ao adversário do que recebe. O saldo de {k} x {d} é o principal ponto a corrigir."],
+["{nick} está um degrau abaixo do equilíbrio: {pm}% das ações são mortes ({d}) e {pct}% são kills ({k}). Perde mais confrontos do que ganha, mas a diferença é curta.", "As {d} mortes são {pm}% das ações, acima do ponto de equilíbrio. Com um pouco mais de cuidado nos confrontos, {nick} vira esse jogo."],
+["Kills e mortes estão praticamente empatadas ({k} x {d}, {pct}% a favor). {nick} troca tiro de igual para igual.", "As {d} mortes representam {pm}% das ações, bem no ponto de equilíbrio. {nick} entrega o que recebe."],
+["{nick} morre menos do que mata: as {d} mortes são {pm}% das ações, contra {pct}% de kills ({k}). O saldo é positivo e consistente.", "Com {pm}% das ações terminando em morte, {nick} controla bem o risco e fecha mais confrontos do que perde."],
+["As mortes de {nick} são poucas perto do que ele mata: {d} mortes ({pm}% das ações) para {k} kills ({pct}%). Joga com segurança e pune quem erra.", "Só {pm}% das ações viram morte. Para cada morte, {nick} faz cerca de {kd} kills, resultado de quem domina o confronto."],
+["Morrer é raro para {nick}: {d} mortes são só {pm}% das ações, contra {k} kills. Enfrentá-lo custa caro ao adversário.", "Com K/D {kd} e só {pm}% das ações em morte, {nick} joga num nível em que o adversário pouco reage."],
 ];
 const AN_KDCLA = [
-  "O K/D de {kd} está entre os 25% menores do clã (mediana {med} entre {n} jogadores ativos). Dentro do clã, ainda é um ponto fraco.",
-  "O K/D de {kd} está abaixo da mediana dos jogadores ativos ({med}), mas não entre os piores.",
-  "O K/D de {kd} está dentro do padrão do clã (mediana {med}). Nem sobra, nem falta.",
-  "O K/D de {kd} está acima da maioria dos jogadores ativos (mediana {med}). Um resultado de destaque.",
-  "O K/D de {kd} está entre os 10% melhores do clã (mediana {med}). É nível de elite.",
+"O K/D de {kd} está entre os 25% menores do clã (mediana {med} entre {n} jogadores ativos). Dentro do clã, ainda é um ponto fraco.",
+"O K/D de {kd} está abaixo da mediana dos jogadores ativos ({med}), mas não entre os piores.",
+"O K/D de {kd} está dentro do padrão do clã (mediana {med}). Nem sobra, nem falta.",
+"O K/D de {kd} está acima da maioria dos jogadores ativos (mediana {med}). Um resultado de destaque.",
+"O K/D de {kd} está entre os 10% melhores do clã (mediana {med}). É nível de elite.",
 ];
 const AN_FLAG = [
-  ["Não tem nenhuma bandeira. Em {ac} ações, o objetivo nunca entrou no jogo de {nick}, e isso deixa pontos na mesa: cada flag vale 2 pontos no ranking.", "Zero flags: {nick} joga só pelo frag. No ranking, cada bandeira vale 2 pontos, o equivalente a duas kills."],
-  ["Tem {f} flags, mas a taxa de {tx} por 100 kills fica abaixo da maioria de quem captura no clã: o objetivo ainda é secundário perto do combate.", "{f} flags em {k} kills ({tx} por 100) é uma contribuição no objetivo abaixo da mediana dos capturadores."],
-  ["Captura com regularidade: {f} flags, {tx} por 100 kills, acima da mediana dos capturadores do clã.", "O objetivo faz parte do jogo dele: {f} flags ({tx} por 100 kills) o colocam acima da média de quem captura."],
-  ["É referência em bandeiras: {f} flags, {tx} por 100 kills, entre os 10% que mais capturam no clã.", "{f} flags ({tx} por 100 kills): poucos no clã correm tanto atrás do objetivo quanto {nick}."],
+["Não tem nenhuma bandeira. Em {ac} ações, o objetivo nunca entrou no jogo de {nick}, e isso deixa pontos na mesa: cada flag vale 2 pontos no ranking.", "Zero flags: {nick} joga só pelo frag. No ranking, cada bandeira vale 2 pontos, o equivalente a duas kills."],
+["Tem {f} flags, mas a taxa de {tx} por 100 kills fica abaixo da maioria de quem captura no clã: o objetivo ainda é secundário perto do combate.", "{f} flags em {k} kills ({tx} por 100) é uma contribuição no objetivo abaixo da mediana dos capturadores."],
+["Captura com regularidade: {f} flags, {tx} por 100 kills, acima da mediana dos capturadores do clã.", "O objetivo faz parte do jogo dele: {f} flags ({tx} por 100 kills) o colocam acima da média de quem captura."],
+["É referência em bandeiras: {f} flags, {tx} por 100 kills, entre os 10% que mais capturam no clã.", "{f} flags ({tx} por 100 kills): poucos no clã correm tanto atrás do objetivo quanto {nick}."],
 ];
 const AN_VOLTXT = [
-  "Em experiência, {nick} está entre os que menos jogaram dos ativos ({ac} ações).",
-  "O volume ({ac} ações) está abaixo da mediana do clã: ainda há pouca estrada para afirmar um padrão.",
-  "O volume ({ac} ações) está na média do clã, o que dá uma amostra confiável.",
-  "Com {ac} ações, {nick} tem mais estrada do que a maioria dos ativos.",
-  "Com {ac} ações, {nick} está entre os 10% mais ativos: os números dele são um retrato bem fiel do jogo.",
+"Em experiência, {nick} está entre os que menos jogaram dos ativos ({ac} ações).",
+"O volume ({ac} ações) está abaixo da mediana do clã: ainda há pouca estrada para afirmar um padrão.",
+"O volume ({ac} ações) está na média do clã, o que dá uma amostra confiável.",
+"Com {ac} ações, {nick} tem mais estrada do que a maioria dos ativos.",
+"Com {ac} ações, {nick} está entre os 10% mais ativos: os números dele são um retrato bem fiel do jogo.",
 ];
 
 function gerarAnalise(j, reg, semJ, posPts) {
-  const k = j.kills, d = j.deaths, f = j.bandeiras, ac = k + d, seg = Number(j.segundos || 0);
-  const pct = ac ? k * 100 / ac : 0, kdv = kdDe(j), tx = f * 100 / Math.max(1, k);
-  const v = { nick: j.nick, k, d, f, ac, kd: kdv.toFixed(2), pct: pct.toFixed(0), pm: (100 - pct).toFixed(0), tx: tx.toFixed(1), med: reg.kd.p50.toFixed(2), n: reg.n };
-  const ptsSem = semJ ? semJ.kills + semJ.bandeiras * 2 - semJ.deaths : 0;
-  const sem = semJ && semJ.kills + semJ.deaths > 0 ? semJ : null;
-  const out = { stats: { k, d, kd: v.kd, f, pts: k + f * 2 - d, pct: v.pct, pos: posPts, tempo: fmtTempo(seg) }, paras: [], aviso: "", linhas: [] };
-  const semTxt = !sem ? "Nesta semana: em hibernação, ainda não pontuou."
-    : `Nesta semana: ${sem.kills} kills, ${sem.deaths} mortes e ${sem.bandeiras} ${sem.bandeiras === 1 ? "flag" : "flags"} (${ptsSem} pts). ${ptsSem >= 0 ? "Semana no azul." : "Semana no vermelho, dá para reagir até sábado."}`;
+const k = j.kills, d = j.deaths, f = j.bandeiras, ac = k + d, seg = Number(j.segundos || 0);
+const pct = ac ? k * 100 / ac : 0, kdv = kdDe(j), tx = f * 100 / Math.max(1, k);
+const v = { nick: j.nick, k, d, f, ac, kd: kdv.toFixed(2), pct: pct.toFixed(0), pm: (100 - pct).toFixed(0), tx: tx.toFixed(1), med: reg.kd.p50.toFixed(2), n: reg.n };
+const ptsSem = semJ ? semJ.kills + semJ.bandeiras * 2 - semJ.deaths : 0;
+const sem = semJ && semJ.kills + semJ.deaths > 0 ? semJ : null;
+const out = { stats: { k, d, kd: v.kd, f, pts: k + f * 2 - d, pct: v.pct, pos: posPts, tempo: fmtTempo(seg) }, paras: [], aviso: "", linhas: [] };
+const semTxt = !sem ? "Nesta semana: em hibernação, ainda não pontuou."
+: `Nesta semana: ${sem.kills} kills, ${sem.deaths} mortes e ${sem.bandeiras} ${sem.bandeiras === 1 ? "flag" : "flags"} (${ptsSem} pts). ${ptsSem >= 0 ? "Semana no azul." : "Semana no vermelho, dá para reagir até sábado."}`;
 
-  if (ac < PISO_ACOES) {
-    out.titulo = "Recruta em Aquecimento";
-    out.paras.push(`${j.nick} soma ${k} kills e ${d} mortes até agora. Com ${ac} ações, a amostra ainda é pequena para um perfil confiável: ao passar de ${PISO_ACOES}, ${j.nick} entra na régua do clã e recebe a análise completa.`, semTxt);
-    out.aviso = `Amostra pequena (${ac} de ${PISO_ACOES} ações).`;
-    return out;
-  }
-  const ef = pct < 40 ? 0 : pct < 47 ? 1 : pct < 53 ? 2 : pct < 60 ? 3 : pct < 67 ? 4 : 5;
-  const c = { ef, kl: nivel(k, reg.kills), dl: nivel(d, reg.deaths), kd: nivel(kdv, reg.kd), vl: nivel(ac, reg.vol), fl: 0, tl: -1, sm: !sem ? 0 : ptsSem >= 0 ? 2 : 1 };
-  if (f > 0) c.fl = reg.flags ? (tx >= reg.flags.p90 ? 3 : tx >= reg.flags.p50 ? 2 : 1) : 1;
-  if (reg.tempo && seg >= 3600) c.tl = nivel(seg, reg.tempo);
+if (ac < PISO_ACOES) {
+out.titulo = "Recruta em Aquecimento";
+out.paras.push(`${j.nick} soma ${k} kills e ${d} mortes até agora. Com ${ac} ações, a amostra ainda é pequena para um perfil confiável: ao passar de ${PISO_ACOES}, ${j.nick} entra na régua do clã e recebe a análise completa.`, semTxt);
+out.aviso = `Amostra pequena (${ac} de ${PISO_ACOES} ações).`;
+return out;
+}
+const ef = pct < 40 ? 0 : pct < 47 ? 1 : pct < 53 ? 2 : pct < 60 ? 3 : pct < 67 ? 4 : 5;
+const c = { ef, kl: nivel(k, reg.kills), dl: nivel(d, reg.deaths), kd: nivel(kdv, reg.kd), vl: nivel(ac, reg.vol), fl: 0, tl: -1, sm: !sem ? 0 : ptsSem >= 0 ? 2 : 1 };
+if (f > 0) c.fl = reg.flags ? (tx >= reg.flags.p90 ? 3 : tx >= reg.flags.p50 ? 2 : 1) : 1;
+if (reg.tempo && seg >= 3600) c.tl = nivel(seg, reg.tempo);
 
-  const perfil = AN_PERFIS.find(p => p.w(c));
-  out.titulo = perfil.n;
-  out.paras.push(fmtTexto(escolher(perfil.t, j.nick, 1), v));
-  out.paras.push(fmtTexto(escolher(AN_COMB[ef], j.nick, 2), v));
-  out.paras.push(fmtTexto(AN_KDCLA[c.kd], v));
-  out.paras.push(fmtTexto(escolher(AN_FLAG[c.fl], j.nick, 3), v) + (f > 0 && !reg.flags ? " (O grupo de capturadores ainda é pequeno para classificar.)" : ""));
-  out.paras.push(fmtTexto(AN_VOLTXT[c.vl], v));
+const perfil = AN_PERFIS.find(p => p.w(c));
+out.titulo = perfil.n;
+out.paras.push(fmtTexto(escolher(perfil.t, j.nick, 1), v));
+out.paras.push(fmtTexto(escolher(AN_COMB[ef], j.nick, 2), v));
+out.paras.push(fmtTexto(AN_KDCLA[c.kd], v));
+out.paras.push(fmtTexto(escolher(AN_FLAG[c.fl], j.nick, 3), v) + (f > 0 && !reg.flags ? " (O grupo de capturadores ainda é pequeno para classificar.)" : ""));
+out.paras.push(fmtTexto(AN_VOLTXT[c.vl], v));
 
-  // leitura cruzada: volume (número bruto no clã) x saldo (proporção do próprio jogador)
-  const x = [];
-  if (c.kl >= 3 && c.dl >= 3) x.push(ef >= 3 ? "Joga muito: o volume de kills e de mortes está entre os maiores do clã, mas o saldo é favorável. O desgaste vem de jogar bastante, não de jogar mal." : "Joga muito, mas o saldo desfavorável mostra que boa parte desse volume está virando morte.");
-  else if (c.kl >= 3 && c.dl <= 1) x.push("Mata muito sem acumular mortes, combinação rara no clã.");
-  else if (c.kl <= 1 && c.dl <= 1) x.push("Poucas kills e poucas mortes em número absoluto: joga de forma discreta e aparece pouco no placar.");
-  else if (c.kl <= 1 && c.dl >= 3) x.push("Poucas kills e muitas mortes em número absoluto: entra em confrontos que não consegue fechar.");
-  if (c.vl >= 3 && c.kd <= 1) x.push("Muita experiência com K/D abaixo do padrão: o volume ainda não virou resultado.");
-  if (c.vl <= 1 && c.kd >= 3) x.push("Pouco volume e K/D acima do padrão: promissor, mas a amostra ainda é curta.");
-  if (c.fl >= 2 && c.kd >= 3) x.push("Une mira e objetivo, o que o torna útil em qualquer modo de jogo.");
-  if (c.fl === 0 && c.kd >= 3) x.push("O K/D é de ponta, mas o time perde pontos por falta de bandeiras.");
-  if (c.tl >= 3 && c.kd <= 1) x.push("Passa muito tempo conectado, mas os números ainda não acompanham.");
-  if (c.tl >= 0 && c.tl <= 1 && c.kd >= 3) x.push("Rende bem no pouco tempo que fica online.");
-  if (x.length) out.paras.push(x.slice(0, 3).join(" "));
+// leitura cruzada: volume (número bruto no clã) x saldo (proporção do próprio jogador)
+const x = [];
+if (c.kl >= 3 && c.dl >= 3) x.push(ef >= 3 ? "Joga muito: o volume de kills e de mortes está entre os maiores do clã, mas o saldo é favorável. O desgaste vem de jogar bastante, não de jogar mal." : "Joga muito, mas o saldo desfavorável mostra que boa parte desse volume está virando morte.");
+else if (c.kl >= 3 && c.dl <= 1) x.push("Mata muito sem acumular mortes, combinação rara no clã.");
+else if (c.kl <= 1 && c.dl <= 1) x.push("Poucas kills e poucas mortes em número absoluto: joga de forma discreta e aparece pouco no placar.");
+else if (c.kl <= 1 && c.dl >= 3) x.push("Poucas kills e muitas mortes em número absoluto: entra em confrontos que não consegue fechar.");
+if (c.vl >= 3 && c.kd <= 1) x.push("Muita experiência com K/D abaixo do padrão: o volume ainda não virou resultado.");
+if (c.vl <= 1 && c.kd >= 3) x.push("Pouco volume e K/D acima do padrão: promissor, mas a amostra ainda é curta.");
+if (c.fl >= 2 && c.kd >= 3) x.push("Une mira e objetivo, o que o torna útil em qualquer modo de jogo.");
+if (c.fl === 0 && c.kd >= 3) x.push("O K/D é de ponta, mas o time perde pontos por falta de bandeiras.");
+if (c.tl >= 3 && c.kd <= 1) x.push("Passa muito tempo conectado, mas os números ainda não acompanham.");
+if (c.tl >= 0 && c.tl <= 1 && c.kd >= 3) x.push("Rende bem no pouco tempo que fica online.");
+if (x.length) out.paras.push(x.slice(0, 3).join(" "));
 
-  if (c.tl >= 0) out.paras.push(`Tempo registrado: ${fmtTempo(seg)} (${(k / (seg / 3600)).toFixed(0)} kills por hora conectado), nível ${NV[c.tl]} em relação ao clã.`);
-  else if (seg >= 60) out.paras.push(`Tempo registrado desde que a contagem começou: ${fmtTempo(seg)}. A comparação com o clã aparece quando houver dados suficientes.`);
+if (c.tl >= 0) out.paras.push(`Tempo registrado: ${fmtTempo(seg)} (${(k / (seg / 3600)).toFixed(0)} kills por hora conectado), nível ${NV[c.tl]} em relação ao clã.`);
+else if (seg >= 60) out.paras.push(`Tempo registrado desde que a contagem começou: ${fmtTempo(seg)}. A comparação com o clã aparece quando houver dados suficientes.`);
 
-  const fortes = [], fracos = [];
-  if (ef >= 3) fortes.push("saldo de combate"); if (ef <= 1) fracos.push("saldo de combate");
-  if (c.kd >= 3) fortes.push("K/D acima do clã"); if (c.kd <= 1) fracos.push("K/D");
-  if (c.fl >= 2) fortes.push("objetivo (bandeiras)"); if (c.fl === 0) fracos.push("bandeiras"); if (c.fl === 1) fracos.push("taxa de bandeiras");
-  if (c.vl >= 3) fortes.push("experiência"); if (c.vl <= 1) fracos.push("volume de jogo");
-  if (c.tl >= 3) fortes.push("presença no servidor");
-  out.paras.push(`Pontos fortes: ${fortes.length ? fortes.join(", ") : "nenhum se destaca ainda"}. A melhorar: ${fracos.length ? fracos.join(", ") : "nada crítico, é manter o nível"}.`);
+const fortes = [], fracos = [];
+if (ef >= 3) fortes.push("saldo de combate"); if (ef <= 1) fracos.push("saldo de combate");
+if (c.kd >= 3) fortes.push("K/D acima do clã"); if (c.kd <= 1) fracos.push("K/D");
+if (c.fl >= 2) fortes.push("objetivo (bandeiras)"); if (c.fl === 0) fracos.push("bandeiras"); if (c.fl === 1) fracos.push("taxa de bandeiras");
+if (c.vl >= 3) fortes.push("experiência"); if (c.vl <= 1) fracos.push("volume de jogo");
+if (c.tl >= 3) fortes.push("presença no servidor");
+out.paras.push(`Pontos fortes: ${fortes.length ? fortes.join(", ") : "nenhum se destaca ainda"}. A melhorar: ${fracos.length ? fracos.join(", ") : "nada crítico, é manter o nível"}.`);
 
-  let meta;
-  if (ef <= 2) meta = `Meta concreta: levar as ações a favor de ${pct.toFixed(0)}% para 50%, o que equivale a K/D 1,00.`;
-  else if (c.fl <= 1 && reg.flags) meta = `Meta concreta: subir a taxa de ${tx.toFixed(1)} para ${reg.flags.p50.toFixed(1)} flags por 100 kills, a mediana dos capturadores.`;
-  else if (c.fl === 0) meta = "Meta concreta: pegar a primeira bandeira. Cada flag vale 2 pontos no ranking.";
-  else meta = "Meta concreta: manter o saldo e aumentar o volume, que é o que leva ao topo do ranking.";
-  out.paras.push(perfil.d + " " + meta, semTxt);
+let meta;
+if (ef <= 2) meta = `Meta concreta: levar as ações a favor de ${pct.toFixed(0)}% para 50%, o que equivale a K/D 1,00.`;
+else if (c.fl <= 1 && reg.flags) meta = `Meta concreta: subir a taxa de ${tx.toFixed(1)} para ${reg.flags.p50.toFixed(1)} flags por 100 kills, a mediana dos capturadores.`;
+else if (c.fl === 0) meta = "Meta concreta: pegar a primeira bandeira. Cada flag vale 2 pontos no ranking.";
+else meta = "Meta concreta: manter o saldo e aumentar o volume, que é o que leva ao topo do ranking.";
+out.paras.push(perfil.d + " " + meta, semTxt);
 
-  const bom = (l, inv) => (inv ? -1 : 1) * (l >= 3 ? 1 : l <= 1 ? -1 : 0);
-  const lin = (nome, val, nivelTxt, b) => ({ nome, val, nivel: nivelTxt, bom: b });
-  out.linhas = [
-    lin(`Kills (${v.pct}% das ações)`, k, AN_BANDA_K[ef], ef >= 3 ? 1 : ef <= 1 ? -1 : 0),
-    lin(`Mortes (${v.pm}% das ações)`, d, AN_BANDA_M[ef], ef >= 3 ? 1 : ef <= 1 ? -1 : 0),
-    lin("K/D (vs clã)", v.kd, NV[c.kd], bom(c.kd)),
-    lin("Volume (ações, vs clã)", ac, NV[c.vl], bom(c.vl)),
-    f === 0 ? lin("Flags", 0, "sem flags", -1)
-      : reg.flags ? lin(`Flags (${v.tx} por 100 kills)`, f, ["-", "baixo", "médio", "-", "elite"][c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1], bom(c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1))
-      : lin("Flags", f, "sem régua ainda", 0),
-    lin("Tempo conectado", fmtTempo(seg), c.tl < 0 ? "-" : NV[c.tl], c.tl < 0 ? 0 : bom(c.tl)),
-  ];
-  return out;
+const bom = (l, inv) => (inv ? -1 : 1) * (l >= 3 ? 1 : l <= 1 ? -1 : 0);
+const lin = (nome, val, nivelTxt, b) => ({ nome, val, nivel: nivelTxt, bom: b });
+out.linhas = [
+lin(`Kills (${v.pct}% das ações)`, k, AN_BANDA_K[ef], ef >= 3 ? 1 : ef <= 1 ? -1 : 0),
+lin(`Mortes (${v.pm}% das ações)`, d, AN_BANDA_M[ef], ef >= 3 ? 1 : ef <= 1 ? -1 : 0),
+lin("K/D (vs clã)", v.kd, NV[c.kd], bom(c.kd)),
+lin("Volume (ações, vs clã)", ac, NV[c.vl], bom(c.vl)),
+f === 0 ? lin("Flags", 0, "sem flags", -1)
+: reg.flags ? lin(`Flags (${v.tx} por 100 kills)`, f, ["-", "baixo", "médio", "-", "elite"][c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1], bom(c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1))
+: lin("Flags", f, "sem régua ainda", 0),
+lin("Tempo conectado", fmtTempo(seg), c.tl < 0 ? "-" : NV[c.tl], c.tl < 0 ? 0 : bom(c.tl)),
+];
+return out;
 }
 
 function renderizarAnalise() {
-  const box = document.getElementById("resultado-analise");
-  const inp = document.getElementById("input-analise");
-  const dl = document.getElementById("lista-nicks-analise");
-  if (!box || !inp || !dl) return;
-  if (dl.options.length !== listaRankGeral.length) dl.innerHTML = listaRankGeral.map(j => `<option value="${esc(j.nick)}"></option>`).join("");
-  const nome = inp.value.trim().toLowerCase();
-  const j = nome ? listaRankGeral.find(x => x.nick.toLowerCase() === nome) : null;
-  if (!j) { box.innerHTML = `<div class="empty">${nome ? "Jogador não encontrado no ranking. Escolha um nick da lista." : "Escolha um jogador para ver a análise."}</div>`; return; }
-  const reg = calcularReguas(listaRankGeral);
-  const posPts = ordenarListaRanking(listaRankGeral, "pontos", "desc").findIndex(x => x.nick === j.nick) + 1;
-  const semJ = listaSemanalGeral.find(x => x.nick === j.nick) || null;
-  const a = gerarAnalise(j, reg, semJ, posPts), S = a.stats;
-  const cor = b => b > 0 ? "var(--green)" : b < 0 ? "var(--red)" : "var(--muted)";
-  const tabela = a.linhas.length ? `<table style="margin:12px 0"><thead><tr><th>Indicador</th><th>Valor</th><th>Nível no clã</th></tr></thead><tbody>${a.linhas.map(l => `<tr><td>${esc(l.nome)}</td><td>${esc(l.val)}</td><td style="color:${cor(l.bom)};font-weight:700;">${esc(l.nivel)}</td></tr>`).join("")}</tbody></table>` : "";
-  box.innerHTML = `<div class="card">
-    <div class="srv-title">${esc(j.nick)}</div>
-    <div class="an-titulo">${esc(a.titulo)}</div>
-    ${a.aviso ? `<div class="an-aviso">${esc(a.aviso)}</div>` : ""}
-    <div class="an-stats">
-      <div class="an-stat"><span>Kills</span><strong>${S.k}</strong></div><div class="an-stat"><span>Deaths</span><strong>${S.d}</strong></div>
-      <div class="an-stat"><span>K/D</span><strong>${S.kd}</strong></div><div class="an-stat"><span>% a favor</span><strong>${S.pct}%</strong></div>
-      <div class="an-stat"><span>Flags</span><strong>${S.f}</strong></div><div class="an-stat"><span>Pontos</span><strong>${S.pts}</strong></div>
-      <div class="an-stat"><span>Posição (Pts)</span><strong>${S.pos}º</strong></div><div class="an-stat"><span>Tempo</span><strong>${esc(S.tempo)}</strong></div>
-    </div>
-    ${tabela}
-    <div class="an-texto">${a.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
-  </div>`;
+const box = document.getElementById("resultado-analise");
+const inp = document.getElementById("input-analise");
+const dl = document.getElementById("lista-nicks-analise");
+if (!box || !inp || !dl) return;
+if (dl.options.length !== listaRankGeral.length) dl.innerHTML = listaRankGeral.map(j => `<option value="${esc(j.nick)}"></option>`).join("");
+const nome = inp.value.trim().toLowerCase();
+const j = nome ? listaRankGeral.find(x => x.nick.toLowerCase() === nome) : null;
+if (!j) { box.innerHTML = `<div class="empty">${nome ? "Jogador não encontrado no ranking. Escolha um nick da lista." : "Escolha um jogador para ver a análise."}</div>`; return; }
+const reg = calcularReguas(listaRankGeral);
+const posPts = ordenarListaRanking(listaRankGeral, "pontos", "desc").findIndex(x => x.nick === j.nick) + 1;
+const semJ = listaSemanalGeral.find(x => x.nick === j.nick) || null;
+const a = gerarAnalise(j, reg, semJ, posPts), S = a.stats;
+const cor = b => b > 0 ? "var(--green)" : b < 0 ? "var(--red)" : "var(--muted)";
+const tabela = a.linhas.length ? `<table style="margin:12px 0"><thead><tr><th>Indicador</th><th>Valor</th><th>Nível no clã</th></tr></thead><tbody>${a.linhas.map(l => `<tr><td>${esc(l.nome)}</td><td>${esc(l.val)}</td><td style="color:${cor(l.bom)};font-weight:700;">${esc(l.nivel)}</td></tr>`).join("")}</tbody></table>` : "";
+box.innerHTML = `<div class="card">
+<div class="srv-title">${esc(j.nick)}</div>
+<div class="an-titulo">${esc(a.titulo)}</div>
+${a.aviso ? `<div class="an-aviso">${esc(a.aviso)}</div>` : ""}
+<div class="an-stats">
+<div class="an-stat"><span>Kills</span><strong>${S.k}</strong></div><div class="an-stat"><span>Deaths</span><strong>${S.d}</strong></div>
+<div class="an-stat"><span>K/D</span><strong>${S.kd}</strong></div><div class="an-stat"><span>% a favor</span><strong>${S.pct}%</strong></div>
+<div class="an-stat"><span>Flags</span><strong>${S.f}</strong></div><div class="an-stat"><span>Pontos</span><strong>${S.pts}</strong></div>
+<div class="an-stat"><span>Posição (Pts)</span><strong>${S.pos}º</strong></div><div class="an-stat"><span>Tempo</span><strong>${esc(S.tempo)}</strong></div>
+</div>
+${tabela}
+<div class="an-texto">${a.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+</div>`;
 }
+
+/* ===== Membros do Clã ===== */
+// Preencha por nick em minúsculas. imagem = arquivo na raiz do repositório; descricao = autodescrição.
+const PERFIS_MEMBROS = {
+// "ftb|buga": { imagem: "skin-buga.png", descricao: "Texto de autodescrição do Buga." },
+};
+const DESCRICAO_PADRAO = "Autodescrição será preenchida em breve.";
+let membrosLista = [], idxMembro = 0;
+
+function ehFundador(nick) { return String(nick).toLowerCase().includes("buga"); }
+
+function renderizarMembros() {
+const box = document.getElementById("membros-box");
+if (!box) return;
+const nickAtual = membrosLista[idxMembro]?.nick;
+membrosLista = [...listaRankFtb].sort((a, b) =>
+(ehFundador(b.nick) - ehFundador(a.nick)) || (valorMetricas(b, "pontos") - valorMetricas(a, "pontos")));
+if (!membrosLista.length) { box.innerHTML = `<div class="card"><div class="empty">Nenhum membro com tag FTB no ranking ainda.</div></div>`; return; }
+const i = membrosLista.findIndex(m => m.nick === nickAtual);
+idxMembro = i >= 0 ? i : Math.min(idxMembro, membrosLista.length - 1);
+
+const m = membrosLista[idxMembro], n = membrosLista.length;
+const perfil = PERFIS_MEMBROS[m.nick.toLowerCase()] || {};
+const fund = ehFundador(m.nick);
+const k = m.kills, d = m.deaths, f = m.bandeiras, pts = k + f * 2 - d;
+const kd = d > 0 ? (k / d).toFixed(2) : k.toFixed(2);
+const inicial = esc(m.nick.replace(/^ftb[|\s]*/i, "").charAt(0).toUpperCase() || "?");
+const img = perfil.imagem
+? `<img src="${esc(perfil.imagem)}" alt="Skin de ${esc(m.nick)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" /><div class="mb-ph">${inicial}</div>`
+: `<div class="mb-ph" style="display:flex">${inicial}</div>`;
+
+box.innerHTML = `<div class="card">
+<div class="mb-wrap">
+<div class="mb-skin">${img}</div>
+<div>
+<span class="mb-cargo ${fund ? "fundador" : ""}">${fund ? "★ MEMBRO FUNDADOR" : "MEMBRO FTB"}</span>
+<div class="mb-nick">${esc(m.nick)}</div>
+<p class="mb-bio">“${esc(perfil.descricao || DESCRICAO_PADRAO)}”</p>
+<div class="an-stats">
+<div class="an-stat"><span>Kills</span><strong>${k}</strong></div>
+<div class="an-stat"><span>Deaths</span><strong>${d}</strong></div>
+<div class="an-stat"><span>K/D</span><strong>${kd}</strong></div>
+<div class="an-stat"><span>Flags</span><strong>${f}</strong></div>
+<div class="an-stat"><span>Pontos</span><strong>${pts}</strong></div>
+<div class="an-stat"><span>Tempo</span><strong>${esc(formatarTempo(m.segundos))}</strong></div>
+</div>
+</div>
+</div>
+<div class="mb-nav">
+<button type="button" class="btn-secondary" onclick="navegarMembro(-1)">◀ Anterior</button>
+<span class="mb-count">${idxMembro + 1} / ${n}</span>
+<button type="button" class="btn-secondary" onclick="navegarMembro(1)">Próximo ▶</button>
+</div>
+<div class="mb-chips">${membrosLista.map((x, ix) =>
+`<button type="button" class="mb-chip ${ix === idxMembro ? "active" : ""}" onclick="irMembro(${ix})">${esc(x.nick)}</button>`).join("")}</div>
+</div>`;
+}
+function navegarMembro(dir) { if (!membrosLista.length) return; idxMembro = (idxMembro + dir + membrosLista.length) % membrosLista.length; renderizarMembros(); }
+function irMembro(ix) { idxMembro = ix; renderizarMembros(); }
+document.addEventListener("keydown", e => {
+if (!document.getElementById("aba-membros")?.classList.contains("active")) return;
+if (/^(input|textarea)$/i.test(e.target.tagName)) return;
+if (e.key === "ArrowLeft") navegarMembro(-1);
+else if (e.key === "ArrowRight") navegarMembro(1);
+});
 
 document.getElementById("bg-music").addEventListener("play", atualizarBotaoMusica);
 document.getElementById("bg-music").addEventListener("pause", atualizarBotaoMusica);
@@ -1294,11 +1161,11 @@ configurarInicioNaPrimeiraInteracao();
 atualizarCronometroSemanal();
 carregarDados();
 setInterval(() => {
-  restantes--;
-  if (restantes <= 0) carregarDados(false);
-  else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
-  atualizarCronometroSemanal();
+restantes--;
+if (restantes <= 0) carregarDados(false);
+else document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
+atualizarCronometroSemanal();
 }, 1000);
 </script>
 </body>
-</html>essa e a versao que estava antes de eu lhe pedir a ama ''membros do cla''
+</html>
