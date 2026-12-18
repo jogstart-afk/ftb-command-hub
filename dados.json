@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:21:31-03:00",
+  "atualizado_em": "2026-12-18T04:22:51-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "Bot Survivor",
-      "minutos_restantes": 4,
+      "minutos_restantes": 3,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,7 +24,7 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 7,
+          "kills": 10,
           "deaths": 7,
           "bandeiras": 0,
           "ping": 94,
@@ -36,11 +36,11 @@
           "nick": "Rasputin",
           "time": "CLA",
           "kills": 7,
-          "deaths": 8,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 120,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
@@ -290,8 +290,17 @@
       "kills": 2592,
       "deaths": 2986,
       "bandeiras": 151,
-      "segundos": 2218,
-      "ultimo_visto_ts": "2026-12-18T04:21:31-03:00",
+      "segundos": 2298,
+      "ultimo_visto_ts": "2026-12-18T04:22:51-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "TrueHeart",
+      "kills": 1839,
+      "deaths": 1080,
+      "bandeiras": 293,
+      "segundos": 2298,
+      "ultimo_visto_ts": "2026-12-18T04:22:51-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -302,15 +311,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:53:04-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "TrueHeart",
-      "kills": 1836,
-      "deaths": 1080,
-      "bandeiras": 293,
-      "segundos": 2218,
-      "ultimo_visto_ts": "2026-12-18T04:21:31-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|Gil/Brasil",
@@ -1530,10 +1530,10 @@
     {
       "nick": "Rasputin",
       "kills": 112,
-      "deaths": 170,
+      "deaths": 173,
       "bandeiras": 1,
-      "segundos": 2045,
-      "ultimo_visto_ts": "2026-12-18T04:21:31-03:00",
+      "segundos": 2125,
+      "ultimo_visto_ts": "2026-12-18T04:22:51-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7291,11 +7291,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1303,
+      "kills": 1306,
       "deaths": 799,
       "bandeiras": 188,
-      "segundos": 2218,
-      "ultimo_visto_ts": "2026-12-18T04:21:31-03:00",
+      "segundos": 2298,
+      "ultimo_visto_ts": "2026-12-18T04:22:51-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7312,8 +7312,8 @@
       "kills": 833,
       "deaths": 1023,
       "bandeiras": 38,
-      "segundos": 2218,
-      "ultimo_visto_ts": "2026-12-18T04:21:31-03:00",
+      "segundos": 2298,
+      "ultimo_visto_ts": "2026-12-18T04:22:51-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7553,10 +7553,10 @@
     {
       "nick": "Rasputin",
       "kills": 112,
-      "deaths": 170,
+      "deaths": 173,
       "bandeiras": 1,
-      "segundos": 2045,
-      "ultimo_visto_ts": "2026-12-18T04:21:31-03:00",
+      "segundos": 2125,
+      "ultimo_visto_ts": "2026-12-18T04:22:51-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9217,13 +9217,13 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 7,
+          "kills": 10,
           "deaths": 7,
           "bandeiras": 0
         },
         "Rasputin": {
           "kills": 7,
-          "deaths": 8,
+          "deaths": 11,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
