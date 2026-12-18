@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T23:14:47-03:00",
+  "atualizado_em": "2026-12-17T23:15:43-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_lotus",
       "modo": "Team Keep the Flag",
-      "jogadores_online": 2,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -28,6 +28,17 @@
           "bandeiras": 0,
           "ping": 82,
           "role": 2,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "kiteless",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 138,
+          "role": 0,
           "state": 0
         },
         {
@@ -73,26 +84,22 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_edifice",
-      "modo": "DM",
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "kiteless",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 158,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "23:15:43",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] kiteless entrou na partida."
+    },
+    {
+      "hora": "23:15:43",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kiteless saiu da partida."
+    },
     {
       "hora": "23:11:45",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_lotus."
@@ -244,14 +251,6 @@
     {
       "hora": "22:43:06",
       "texto": "[FURIA TATICA BRASIL - [BR]] TiAg0 pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:43:06",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BlackCatBones pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:43:06",
-      "texto": "[FURIA TATICA BRASIL - [BR]] =rANGO= entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -284,7 +283,7 @@
       "kills": 2485,
       "deaths": 2850,
       "bandeiras": 147,
-      "ultimo_visto_ts": "2026-12-17T23:14:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:15:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -308,7 +307,7 @@
       "kills": 1499,
       "deaths": 899,
       "bandeiras": 272,
-      "ultimo_visto_ts": "2026-12-17T23:14:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:15:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -404,8 +403,8 @@
       "kills": 840,
       "deaths": 406,
       "bandeiras": 17,
-      "ultimo_visto_ts": "2026-12-17T23:14:47-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T23:15:43-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Redwood",
@@ -6422,7 +6421,7 @@
       "kills": 966,
       "deaths": 618,
       "bandeiras": 167,
-      "ultimo_visto_ts": "2026-12-17T23:14:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:15:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6438,7 +6437,7 @@
       "kills": 726,
       "deaths": 887,
       "bandeiras": 34,
-      "ultimo_visto_ts": "2026-12-17T23:14:47-03:00",
+      "ultimo_visto_ts": "2026-12-17T23:15:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6574,8 +6573,8 @@
       "kills": 157,
       "deaths": 101,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-17T23:14:47-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-17T23:15:43-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Reptiloid",
@@ -8000,6 +7999,11 @@
           "deaths": 0,
           "bandeiras": 0
         },
+        "kiteless": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
@@ -8025,14 +8029,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_edifice",
-      "jogadores": {
-        "kiteless": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
