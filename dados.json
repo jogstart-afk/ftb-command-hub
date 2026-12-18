@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T00:06:43-03:00",
+  "atualizado_em": "2026-12-18T00:07:44-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -23,10 +23,21 @@
           "cn": 1,
           "nick": "Lestat",
           "time": "RVSF",
-          "kills": 27,
+          "kills": 29,
           "deaths": 5,
-          "bandeiras": 2,
-          "ping": 82,
+          "bandeiras": 3,
+          "ping": 78,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "Juan.Moreira",
+          "time": "CLA",
+          "kills": 13,
+          "deaths": 22,
+          "bandeiras": 1,
+          "ping": 165,
           "role": 0,
           "state": 0
         },
@@ -42,24 +53,13 @@
           "state": 5
         },
         {
-          "cn": 5,
-          "nick": "Juan.Moreira",
-          "time": "CLA",
-          "kills": 12,
-          "deaths": 21,
-          "bandeiras": 1,
-          "ping": 165,
-          "role": 0,
-          "state": 0
-        },
-        {
           "cn": 3,
           "nick": "TukuloSakayama",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 10,
+          "kills": 4,
+          "deaths": 11,
           "bandeiras": 0,
-          "ping": 133,
+          "ping": 137,
           "role": 0,
           "state": 0
         },
@@ -114,6 +114,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:07:44",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "00:05:47",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] erikkk saiu da partida."
@@ -269,10 +273,6 @@
     {
       "hora": "23:46:50",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:46:50",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -305,7 +305,7 @@
       "kills": 2535,
       "deaths": 2917,
       "bandeiras": 149,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -321,7 +321,7 @@
       "kills": 1622,
       "deaths": 948,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -390,10 +390,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 968,
+      "kills": 970,
       "deaths": 405,
-      "bandeiras": 38,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "bandeiras": 39,
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1421,6 +1421,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 106,
+      "deaths": 170,
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": ".vM|Shinwell",
       "kills": 106,
       "deaths": 106,
@@ -1435,14 +1443,6 @@
       "bandeiras": 18,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 105,
-      "deaths": 169,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Pulga",
@@ -2117,6 +2117,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "TukuloSakayama",
+      "kills": 54,
+      "deaths": 80,
+      "bandeiras": 6,
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Rain",
       "kills": 54,
       "deaths": 52,
@@ -2131,14 +2139,6 @@
       "bandeiras": 8,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "TukuloSakayama",
-      "kills": 52,
-      "deaths": 79,
-      "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Lecarpla",
@@ -6467,7 +6467,7 @@
       "kills": 1089,
       "deaths": 667,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6483,7 +6483,7 @@
       "kills": 776,
       "deaths": 954,
       "bandeiras": 36,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6680,10 +6680,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 115,
+      "kills": 117,
       "deaths": 40,
-      "bandeiras": 9,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "bandeiras": 10,
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7024,10 +7024,10 @@
     },
     {
       "nick": "Juan.Moreira",
-      "kills": 34,
-      "deaths": 58,
+      "kills": 35,
+      "deaths": 59,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7543,6 +7543,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TukuloSakayama",
+      "kills": 4,
+      "deaths": 10,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T00:07:44-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Cranium",
       "kills": 4,
       "deaths": 37,
@@ -7620,14 +7628,6 @@
       "deaths": 4,
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-16T00:50:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "TukuloSakayama",
-      "kills": 2,
-      "deaths": 9,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T00:06:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8089,23 +8089,23 @@
       "mapa": "ac_village",
       "jogadores": {
         "Lestat": {
-          "kills": 27,
+          "kills": 29,
           "deaths": 5,
-          "bandeiras": 2
+          "bandeiras": 3
+        },
+        "Juan.Moreira": {
+          "kills": 13,
+          "deaths": 22,
+          "bandeiras": 1
         },
         "TrueHeart": {
           "kills": 13,
           "deaths": 9,
           "bandeiras": 0
         },
-        "Juan.Moreira": {
-          "kills": 12,
-          "deaths": 21,
-          "bandeiras": 1
-        },
         "TukuloSakayama": {
-          "kills": 2,
-          "deaths": 10,
+          "kills": 4,
+          "deaths": 11,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
