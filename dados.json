@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T08:05:43-03:00",
+  "atualizado_em": "2026-12-18T08:06:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_lainio",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 2,
+      "minutos_restantes": 1,
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,19 +24,19 @@
           "cn": 2,
           "nick": "SteveRoger=zZz=",
           "time": "RVSF",
-          "kills": 22,
-          "deaths": 6,
+          "kills": 24,
+          "deaths": 8,
           "bandeiras": 22,
           "ping": 166,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "lk",
           "time": "RVSF",
-          "kills": 6,
-          "deaths": 22,
+          "kills": 8,
+          "deaths": 24,
           "bandeiras": 0,
           "ping": 147,
           "role": 0,
@@ -2120,6 +2120,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 64,
+      "deaths": 37,
+      "bandeiras": 25,
+      "segundos": 661,
+      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "punisher",
       "kills": 64,
       "deaths": 73,
@@ -2154,15 +2163,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "SteveRoger=zZz=",
-      "kills": 62,
-      "deaths": 35,
-      "bandeiras": 25,
-      "segundos": 611,
-      "ultimo_visto_ts": "2026-12-18T08:05:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Sloba_-----",
@@ -4298,6 +4298,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "lk",
+      "kills": 9,
+      "deaths": 40,
+      "bandeiras": 0,
+      "segundos": 1141,
+      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "ELAXEL",
       "kills": 9,
       "deaths": 45,
@@ -4530,15 +4539,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "lk",
-      "kills": 7,
-      "deaths": 38,
-      "bandeiras": 0,
-      "segundos": 1091,
-      "ultimo_visto_ts": "2026-12-18T08:05:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "cleansky",
@@ -8044,6 +8044,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 27,
+      "deaths": 12,
+      "bandeiras": 22,
+      "segundos": 661,
+      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "yokiu",
       "kills": 26,
       "deaths": 25,
@@ -8060,15 +8069,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:54:29-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "SteveRoger=zZz=",
-      "kills": 25,
-      "deaths": 10,
-      "bandeiras": 22,
-      "segundos": 611,
-      "ultimo_visto_ts": "2026-12-18T08:05:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ankin",
@@ -8386,6 +8386,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "lk",
+      "kills": 9,
+      "deaths": 40,
+      "bandeiras": 0,
+      "segundos": 1141,
+      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "mega-mix",
       "kills": 8,
       "deaths": 13,
@@ -8446,15 +8455,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T00:10:43-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "lk",
-      "kills": 7,
-      "deaths": 38,
-      "bandeiras": 0,
-      "segundos": 1091,
-      "ultimo_visto_ts": "2026-12-18T08:05:43-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9233,13 +9233,13 @@
       "mapa": "ac_lainio",
       "jogadores": {
         "SteveRoger=zZz=": {
-          "kills": 22,
-          "deaths": 6,
+          "kills": 24,
+          "deaths": 8,
           "bandeiras": 22
         },
         "lk": {
-          "kills": 6,
-          "deaths": 22,
+          "kills": 8,
+          "deaths": 24,
           "bandeiras": 0
         }
       }
