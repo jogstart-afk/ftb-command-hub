@@ -205,7 +205,7 @@ def consultar_info_basica(sock: socket.socket, addr: tuple) -> dict | None:
         "protocolo": protocolo,
         "modo": MODOS_AC.get(modo, f"Modo {modo}"),
         "jogadores_online": max(0, int(num_clientes)),
-        "minutos_restantes": min_restantes,
+        "minutos_restantes": max(0, int(min_restantes)),
         "mapa": mapa or "-",
         "descricao": limpar_nick(descricao),
         "jogadores_max": max_clientes if max_clientes > 0 else 16,
@@ -352,6 +352,7 @@ def consultar_servidor(cfg: dict) -> dict:
 
     print(
         f"[{cfg['nome']}] ONLINE | mapa={info['mapa']} | modo={info['modo']} | "
+        f"min_restantes={info['minutos_restantes']} | "
         f"online={info['jogadores_online']} | extinfo_jogadores={len(jogadores)}"
     )
 
@@ -364,6 +365,7 @@ def consultar_servidor(cfg: dict) -> dict:
         "status": "online",
         "mapa": info["mapa"],
         "modo": info["modo"],
+        "minutos_restantes": info["minutos_restantes"],
         "jogadores_online": q_online,
         "jogadores_max": info["jogadores_max"],
         "jogadores": jogadores,
