@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:41:33-03:00",
+  "atualizado_em": "2026-12-18T04:42:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,12 +14,24 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_industrial",
+      "modo": "Team Keep the Flag",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 90,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -62,6 +74,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "04:42:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
     {
       "hora": "04:40:49",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "03:02:14",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "02:52:02",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] SamCoreGamer saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -266,7 +278,7 @@
       "deaths": 1080,
       "bandeiras": 293,
       "segundos": 2698,
-      "ultimo_visto_ts": "2026-12-18T04:39:26-03:00",
+      "ultimo_visto_ts": "2026-12-18T04:42:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7261,7 +7273,7 @@
       "deaths": 799,
       "bandeiras": 188,
       "segundos": 2698,
-      "ultimo_visto_ts": "2026-12-18T04:39:26-03:00",
+      "ultimo_visto_ts": "2026-12-18T04:42:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9180,8 +9192,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_industrial",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
