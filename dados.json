@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T01:24:45-03:00",
+  "atualizado_em": "2026-12-18T01:25:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,50 +16,28 @@
       "status": "online",
       "mapa": "ac_desert",
       "modo": "DM",
-      "jogadores_online": 4,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 8,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 94,
-          "role": 0,
-          "state": 1
-        },
         {
           "cn": 1,
           "nick": "tRyexulOv",
           "time": "CLA",
-          "kills": 8,
-          "deaths": 8,
+          "kills": 14,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 21,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
-          "cn": 3,
-          "nick": "anao55",
+          "cn": 0,
+          "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
+          "kills": 10,
+          "deaths": 7,
           "bandeiras": 0,
-          "ping": 195,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "Noleas",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 159,
+          "ping": 96,
           "role": 0,
           "state": 0
         }
@@ -103,6 +81,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:25:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] anao55 saiu da partida."
+    },
+    {
+      "hora": "01:25:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Noleas saiu da partida."
+    },
     {
       "hora": "01:24:45",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] anao55 entrou na partida."
@@ -254,14 +240,6 @@
     {
       "hora": "00:01:59",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] NOh@CK pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "00:01:59",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat entrou na partida."
-    },
-    {
-      "hora": "00:01:59",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Dark saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -307,10 +285,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1630,
-      "deaths": 953,
+      "kills": 1632,
+      "deaths": 955,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T01:24:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:25:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -3666,6 +3644,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "tRyexulOv",
+      "kills": 11,
+      "deaths": 8,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T01:25:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "WD",
       "kills": 11,
       "deaths": 21,
@@ -4248,14 +4234,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "tRyexulOv",
-      "kills": 5,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T01:24:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "claudei",
@@ -6477,10 +6455,10 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1097,
-      "deaths": 672,
+      "kills": 1099,
+      "deaths": 674,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T01:24:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:25:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7340,6 +7318,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "tRyexulOv",
+      "kills": 11,
+      "deaths": 8,
+      "bandeiras": 0,
+      "ultimo_visto_ts": "2026-12-18T01:25:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Anon",
       "kills": 11,
       "deaths": 14,
@@ -7498,14 +7484,6 @@
       "bandeiras": 1,
       "ultimo_visto_ts": "2026-12-17T22:19:50-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "tRyexulOv",
-      "kills": 5,
-      "deaths": 5,
-      "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-18T01:24:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "gander_abuser",
@@ -8125,24 +8103,14 @@
       "status": "online",
       "mapa": "ac_desert",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 8,
-          "deaths": 5,
-          "bandeiras": 0
-        },
         "tRyexulOv": {
-          "kills": 8,
-          "deaths": 8,
+          "kills": 14,
+          "deaths": 11,
           "bandeiras": 0
         },
-        "anao55": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "Noleas": {
-          "kills": 0,
-          "deaths": 2,
+        "TrueHeart": {
+          "kills": 10,
+          "deaths": 7,
           "bandeiras": 0
         }
       }
