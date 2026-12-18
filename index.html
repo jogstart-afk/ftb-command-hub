@@ -196,8 +196,6 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
     <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
     <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
     <button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
-    <button class="tab-btn" type="button" onclick="abrirAba('aba-logs', this)">Leitor Manual de Logs</button>
-    <button class="tab-btn" type="button" onclick="abrirAba('aba-cores', this)">Estúdio de Cores (\f)</button>
   </div>
 
   <div id="aba-servidores" class="tab-content active">
@@ -262,60 +260,6 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
     <div id="palco-ultimo-podio"></div>
     <div id="quadro-medalhas-box"></div>
     <div id="lista-vencedores-semanais"></div>
-  </div>
-
-  <div id="aba-logs" class="tab-content">
-    <div class="card">
-      <div class="srv-title">Leitor Manual de Logs & Migração para o Ranking Histórico</div>
-      <p class="helper" style="margin-top:6px;">
-        Cole trechos ou arquivos de log do servidor (quadros de pontuação com cabeçalho <code>cn name ... frag death</code>). O leitor usa o último quadro de cada jogador por partida e soma partidas diferentes ao Ranking Histórico.
-      </p>
-      <label for="input-ignorar">Nicks ignorados (separados por vírgula ou espaço)</label>
-      <input type="text" id="input-ignorar" value="unarmed" />
-      <label for="input-log">Conteúdo do log</label>
-      <textarea id="input-log" rows="8" placeholder="Cole aqui as linhas do serverlog_*.txt..."></textarea>
-      <div class="btn-row">
-        <button type="button" onclick="processarLogManual()">Processar Log</button>
-        <button type="button" class="btn-secondary" onclick="limparLogManual()">Limpar</button>
-      </div>
-      <div id="resultado-log-manual" style="margin-top:16px;"></div>
-
-      <div class="migrar-box" id="box-migrar-rank" style="display:none;">
-        <div class="srv-title" style="margin-bottom:8px;">Migrar Dados Lidos para o Ranking Histórico</div>
-        <p class="helper">
-          Baixe o <strong>retroativo.json</strong> e envie na raiz do repositório (junto ao <code>dados.json</code>) para o <code>atualizar.py</code> somar uma única vez, ou dispare o workflow direto via token.
-        </p>
-        <div class="btn-row">
-          <button type="button" id="btn-migrar-rank" class="btn-success" onclick="migrarParaRanking()">Migrar para o Ranking (Baixar retroativo.json)</button>
-          <button type="button" class="btn-secondary" onclick="alternarConfigGitHub()">Configurar disparo automático via GitHub API</button>
-        </div>
-        <div class="gh-config" id="gh-config-box">
-          <label for="gh-repo">Repositório (usuário/repo)</label>
-          <input type="text" id="gh-repo" placeholder="jogstart-afk/ftb-command-hub" />
-          <label for="gh-workflow">Arquivo do workflow</label>
-          <input type="text" id="gh-workflow" value="atualizar.yml" />
-          <label for="gh-token">Fine-Grained Token (Actions: Read and write)</label>
-          <input type="password" id="gh-token" placeholder="github_pat_..." />
-          <div class="btn-row">
-            <button type="button" onclick="dispararWorkflowGitHub()">Disparar atualização no GitHub</button>
-            <button type="button" class="btn-secondary" onclick="esquecerTokenGitHub()">Limpar token salvo</button>
-          </div>
-          <div class="helper" style="margin-top:8px;margin-bottom:0;">
-            Dica: primeiro suba o <code>retroativo.json</code> na raiz do repositório e depois clique em <strong>Disparar atualização no GitHub</strong>. O token fica apenas no <code>localStorage</code> deste navegador.
-          </div>
-        </div>
-        <div id="feedback-migracao" class="msg-feedback"></div>
-      </div>
-    </div>
-  </div>
-
-  <div id="aba-cores" class="tab-content">
-    <div class="card">
-      <div class="srv-title">Estúdio de Cores (\f)</div>
-      <input type="text" id="input-cor" value="\f0FURIA \f2TATICA \f1BRASIL \f5- \f0F\f2T\f1B" oninput="atualizarPreviewCor()" />
-      <div class="preview-box" id="preview-cor"></div>
-      <div class="preview-box" id="cmd-cor" style="color:#38bdf8;"></div>
-    </div>
   </div>
 </div>
 
@@ -1098,7 +1042,6 @@ document.getElementById("bg-music").addEventListener("play", atualizarBotaoMusic
 document.getElementById("bg-music").addEventListener("pause", atualizarBotaoMusica);
 
 configurarInicioNaPrimeiraInteracao();
-atualizarPreviewCor();
 atualizarCronometroSemanal();
 carregarDados();
 setInterval(() => {
