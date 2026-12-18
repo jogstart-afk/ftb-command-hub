@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T08:06:33-03:00",
+  "atualizado_em": "2026-12-18T08:07:33-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,31 +16,42 @@
       "status": "online",
       "mapa": "ac_lainio",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 1,
-      "jogadores_online": 2,
+      "minutos_restantes": 0,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 2,
           "nick": "SteveRoger=zZz=",
           "time": "RVSF",
-          "kills": 24,
-          "deaths": 8,
+          "kills": 25,
+          "deaths": 9,
           "bandeiras": 22,
           "ping": 166,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 0,
           "nick": "lk",
           "time": "RVSF",
-          "kills": 8,
-          "deaths": 24,
-          "bandeiras": 0,
+          "kills": 9,
+          "deaths": 25,
+          "bandeiras": 2,
           "ping": 147,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "Player",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 9999,
+          "role": 0,
+          "state": 5
         }
       ]
     },
@@ -85,6 +96,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "08:07:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] lk pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "08:07:33",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Player entrou na partida."
+    },
     {
       "hora": "08:05:43",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SteveRoger=zZz= pontuou +1 bandeira(s)!"
@@ -236,14 +255,6 @@
     {
       "hora": "03:51:28",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
-    },
-    {
-      "hora": "03:51:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "03:51:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -2102,6 +2113,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 65,
+      "deaths": 38,
+      "bandeiras": 25,
+      "segundos": 721,
+      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "hot_gril",
       "kills": 65,
       "deaths": 52,
@@ -2118,15 +2138,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "SteveRoger=zZz=",
-      "kills": 64,
-      "deaths": 37,
-      "bandeiras": 25,
-      "segundos": 661,
-      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "punisher",
@@ -4145,6 +4156,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "lk",
+      "kills": 10,
+      "deaths": 41,
+      "bandeiras": 2,
+      "segundos": 1201,
+      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Avacaiadota/t",
       "kills": 10,
       "deaths": 50,
@@ -4296,15 +4316,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "lk",
-      "kills": 9,
-      "deaths": 40,
-      "bandeiras": 0,
-      "segundos": 1141,
-      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "ELAXEL",
@@ -6611,6 +6622,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Player",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Playing_on_PS3",
       "kills": 0,
       "deaths": 0,
@@ -8017,6 +8037,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 28,
+      "deaths": 13,
+      "bandeiras": 22,
+      "segundos": 721,
+      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Coleman",
       "kills": 28,
       "deaths": 41,
@@ -8041,15 +8070,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T00:31:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "SteveRoger=zZz=",
-      "kills": 27,
-      "deaths": 12,
-      "bandeiras": 22,
-      "segundos": 661,
-      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8350,6 +8370,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "lk",
+      "kills": 10,
+      "deaths": 41,
+      "bandeiras": 2,
+      "segundos": 1201,
+      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "gatosaso_0",
       "kills": 10,
       "deaths": 24,
@@ -8384,15 +8413,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:32:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "lk",
-      "kills": 9,
-      "deaths": 40,
-      "bandeiras": 0,
-      "segundos": 1141,
-      "ultimo_visto_ts": "2026-12-18T08:06:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "mega-mix",
@@ -9034,6 +9054,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Player",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Playing_on_PS3",
       "kills": 0,
       "deaths": 0,
@@ -9233,13 +9262,18 @@
       "mapa": "ac_lainio",
       "jogadores": {
         "SteveRoger=zZz=": {
-          "kills": 24,
-          "deaths": 8,
+          "kills": 25,
+          "deaths": 9,
           "bandeiras": 22
         },
         "lk": {
-          "kills": 8,
-          "deaths": 24,
+          "kills": 9,
+          "deaths": 25,
+          "bandeiras": 2
+        },
+        "Player": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
