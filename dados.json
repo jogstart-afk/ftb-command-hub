@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:44:32-03:00",
+  "atualizado_em": "2026-12-18T04:45:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,18 +16,29 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "minutos_restantes": 10,
-      "jogadores_online": 2,
+      "minutos_restantes": 9,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 1,
+          "kills": 7,
+          "deaths": 4,
           "bandeiras": 0,
           "ping": 91,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "TheGibber",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 110,
           "role": 0,
           "state": 0
         }
@@ -74,6 +85,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "04:45:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TheGibber entrou na partida."
+    },
     {
       "hora": "04:44:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
@@ -229,10 +244,6 @@
     {
       "hora": "03:13:46",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "03:13:46",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
     }
   ],
   "ranking_historico": [
@@ -274,11 +285,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1850,
-      "deaths": 1081,
+      "kills": 1854,
+      "deaths": 1084,
       "bandeiras": 293,
-      "segundos": 2817,
-      "ultimo_visto_ts": "2026-12-18T04:44:32-03:00",
+      "segundos": 2876,
+      "ultimo_visto_ts": "2026-12-18T04:45:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1862,8 +1873,8 @@
       "deaths": 84,
       "bandeiras": 12,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T13:48:39-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T04:45:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Joppa",
@@ -7269,11 +7280,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1317,
-      "deaths": 800,
+      "kills": 1321,
+      "deaths": 803,
       "bandeiras": 188,
-      "segundos": 2817,
-      "ultimo_visto_ts": "2026-12-18T04:44:32-03:00",
+      "segundos": 2876,
+      "ultimo_visto_ts": "2026-12-18T04:45:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7741,8 +7752,8 @@
       "deaths": 71,
       "bandeiras": 7,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T13:48:39-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T04:45:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "curname",
@@ -9195,7 +9206,12 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 3,
+          "kills": 7,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "TheGibber": {
+          "kills": 2,
           "deaths": 1,
           "bandeiras": 0
         }
