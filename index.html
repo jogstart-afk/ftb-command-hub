@@ -129,6 +129,11 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
 .past-podium-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .past-pill{background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:8px 6px;text-align:center;font-size:.78rem}
 .past-pill strong{display:block;color:var(--text);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.an-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:12px 0}
+.an-stat{background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+.an-stat span{display:block;color:var(--muted);font-size:.72rem}.an-stat strong{font-size:1.02rem}
+.an-titulo{font-size:1.25rem;font-weight:900;color:var(--gold);margin:4px 0}
+.an-texto p{line-height:1.55;font-size:.9rem;margin:0 0 10px}.an-aviso{color:var(--muted);font-size:.8rem}
 </style>
 </head>
 <body>
@@ -196,6 +201,7 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
     <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking', this)">Ranking Histórico</button>
     <button class="tab-btn" type="button" onclick="abrirAba('aba-ranking-semanal', this)">Ranking Semanal</button>
     <button class="tab-btn" type="button" onclick="abrirAba('aba-vencedores', this)">Vencedores Semanais</button>
+    <button class="tab-btn" type="button" onclick="abrirAba('aba-analise', this)">Análise de Jogador</button>
   </div>
 
   <div id="aba-servidores" class="tab-content active">
@@ -260,6 +266,16 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
     <div id="palco-ultimo-podio"></div>
     <div id="quadro-medalhas-box"></div>
     <div id="lista-vencedores-semanais"></div>
+  </div>
+
+  <div id="aba-analise" class="tab-content">
+    <div class="card" style="margin-bottom:18px;">
+      <div class="srv-title">Análise de Jogador</div>
+      <p class="helper" style="margin-top:6px;">Escolha um jogador do ranking. A leitura compara os números dele com o equilíbrio (50% kills / 50% mortes) e com os jogadores ativos do clã (a partir de 100 ações).</p>
+      <input type="text" id="input-analise" list="lista-nicks-analise" placeholder="Digite ou escolha um nick..." oninput="renderizarAnalise()" autocomplete="off" />
+      <datalist id="lista-nicks-analise"></datalist>
+    </div>
+    <div id="resultado-analise"></div>
   </div>
 </div>
 
@@ -806,6 +822,7 @@ function renderizar(dados) {
   renderizarRankingsSemanais();
 
   renderizarVencedoresSemanais();
+  renderizarAnalise();
   atualizarCronometroSemanal();
 }
 
@@ -1044,6 +1061,177 @@ function atualizarPreviewCor() {
     else html += `<span style="color:${cor}">${esc(p)}</span>`;
   });
   document.getElementById("preview-cor").innerHTML = html;
+}
+
+
+/* ===== Análise de Jogador ===== */
+const PISO_ACOES = 100, MIN_GRUPO = 10;
+
+function percentil(vals, p) {
+  if (!vals.length) return 0;
+  const o = [...vals].sort((a, b) => a - b);
+  return o[Math.floor((o.length - 1) * p)];
+}
+function hashNick(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; }
+function escolher(arr, nick, salt) { return arr[(hashNick(nick) + salt) % arr.length]; }
+function fmtTexto(t, v) { return t.replace(/\{(\w+)\}/g, (_, k) => v[k]); }
+function kdDe(j) { return j.deaths > 0 ? j.kills / j.deaths : j.kills; }
+
+function calcularReguas(lista) {
+  const pool = lista.filter(j => j.kills + j.deaths >= PISO_ACOES);
+  const pr = a => ({ p25: percentil(a, .25), p50: percentil(a, .5), p75: percentil(a, .75), p90: percentil(a, .9) });
+  const fl = pool.filter(j => j.bandeiras >= 1);
+  const tp = pool.filter(j => (j.segundos || 0) >= 3600);
+  return {
+    n: pool.length,
+    vol: pr(pool.map(j => j.kills + j.deaths)),
+    kills: pr(pool.map(j => j.kills)),
+    deaths: pr(pool.map(j => j.deaths)),
+    kd: pr(pool.map(kdDe)),
+    flags: fl.length >= MIN_GRUPO ? { n: fl.length, ...pr(fl.map(j => j.bandeiras * 100 / Math.max(1, j.kills))) } : null,
+    tempo: tp.length >= MIN_GRUPO ? { n: tp.length, ...pr(tp.map(j => j.segundos)) } : null,
+  };
+}
+
+const NV = ["muito baixo", "baixo", "médio", "alto", "elite"];
+function nivel(v, r) { return v >= r.p90 ? 4 : v >= r.p75 ? 3 : v >= r.p50 ? 2 : v >= r.p25 ? 1 : 0; }
+function fmtTempo(seg) { seg = Number(seg || 0); if (seg < 60) return "-"; const h = Math.floor(seg / 3600), m = Math.floor((seg % 3600) / 60); return h > 0 ? `${h}h ${String(m).padStart(2, "0")}min` : `${m}min`; }
+
+/* Perfis em ordem de prioridade: vale o primeiro que combinar.
+   c: ef 0-5 (equilíbrio kills/mortes), kl/dl/kd/vl 0-4 (régua do clã), fl 0-3 (flags), tl -1..4 (tempo), sm 0-2 (semana) */
+const AN_PERFIS = [
+  { n: "Lenda Completa", w: c => c.kd >= 3 && c.fl >= 2 && c.vl >= 3 && c.ef >= 4,
+    t: ["{nick} reúne tudo: K/D {kd}, {f} flags e {ac} ações de estrada. É o jogador que o clã quer ter no time.", "Mira, objetivo e experiência no mesmo pacote: {k} kills, {d} mortes e {f} flags fazem de {nick} uma referência."],
+    d: "Mantenha o ritmo e use a experiência para puxar o time. O próximo desafio é ser a régua dos outros." },
+  { n: "Mestre das Bandeiras", w: c => c.fl === 3 && c.ef >= 3,
+    t: ["{nick} vive do objetivo: {f} flags ({tx} por 100 kills) e saldo positivo de combate. Joga pelo placar do time.", "Partida se decide em bandeira, e {nick} sabe disso: {f} flags com {pct}% das ações a favor."],
+    d: "Falta liderar: puxe o time para o objetivo e a taxa dele sobe junto." },
+  { n: "Ceifador Solitário", w: c => c.ef >= 4 && c.fl === 0,
+    t: ["{nick} é puro frag: K/D {kd}, mas nenhuma bandeira. Mata muito e ignora o objetivo.", "Mira de primeira linha ({k} kills x {d} mortes) e zero flags. Um predador que caça sozinho."],
+    d: "Com essa mira, uma bandeira por partida mudaria o placar do time inteiro." },
+  { n: "Predador Consistente", w: c => c.ef >= 4,
+    t: ["{nick} manda no confronto: K/D {kd}, {pct}% das ações a favor e {f} flags.", "Entre os mais eficientes do clã: {k} kills para {d} mortes."],
+    d: "O combate está resolvido. Suba o objetivo e o volume para chegar ao topo." },
+  { n: "Atirador Frio", w: c => c.kd >= 3 && c.kl <= 1,
+    t: ["{nick} mata pouco e morre menos ainda: K/D {kd} com só {k} kills. Escolhe bem as brigas.", "Poucas kills e K/D acima do padrão: um jogador seguro e econômico."],
+    d: "Arrisque um pouco mais. Com esse controle, mais confrontos viram mais kills sem derrubar o K/D." },
+  { n: "Pistoleiro Sólido", w: c => c.ef === 3 && c.fl < 2,
+    t: ["{nick} tem saldo positivo ({k} x {d}, K/D {kd}) e contribui pouco no objetivo.", "Mata mais do que morre e confia na mira. As bandeiras ficam para os outros."],
+    d: "Já tem a mira. Converta esse saldo em pontos de objetivo." },
+  { n: "Kamikaze da Bandeira", w: c => c.fl >= 2 && c.ef <= 2,
+    t: ["{nick} corre pela bandeira apesar do prejuízo: {f} flags, mas K/D {kd}. Morre no caminho e ainda entrega.", "Objetivo acima de tudo: {f} flags e {d} mortes. O time agradece, o K/D nem tanto."],
+    d: "Aprenda a chegar vivo à bandeira: espere o aliado limpar o caminho." },
+  { n: "Capturador Oportunista", w: c => c.fl >= 2,
+    t: ["{nick} pega bandeira com regularidade ({f} flags, {tx} por 100 kills) e equilibra com o combate.", "Sabe a hora de buscar o objetivo: {f} flags, acima da mediana dos capturadores."],
+    d: "Aumente a taxa de bandeira e ele entra no grupo de elite do objetivo." },
+  { n: "Bucha de Canhão", w: c => c.dl >= 3 && c.ef <= 1,
+    t: ["{nick} é presença constante na lista de mortes: {d} contra {k} kills. Aparece muito e cai muito.", "Morre acima da maioria dos ativos ({d} mortes) com saldo negativo (K/D {kd})."],
+    d: "Fique mais atrás: sobreviver rende mais do que insistir no confronto perdido." },
+  { n: "Veterano Desgastado", w: c => c.vl >= 3 && c.ef <= 1,
+    t: ["{nick} joga muito ({ac} ações) e ainda paga mais mortes do que cobra kills.", "Muita estrada e saldo no vermelho: {k} x {d}."],
+    d: "Com tanta experiência, pequenas mudanças de posicionamento mudam o K/D." },
+  { n: "Alérgico ao Objetivo", w: c => c.fl === 0 && c.vl >= 2,
+    t: ["{nick} tem {ac} ações e nenhuma bandeira. O objetivo não faz parte do jogo dele.", "Zero flags com volume acima da mediana do clã."],
+    d: "Tente capturar uma bandeira por partida e o perfil muda." },
+  { n: "Maratonista", w: c => c.tl >= 3,
+    t: ["{nick} é presença fixa no servidor: tempo conectado entre os maiores do clã.", "Poucos ficam tanto tempo online quanto {nick}."],
+    d: "Dedicação não falta. Agora é transformar as horas em saldo." },
+  { n: "Veterano de Guerra", w: c => c.vl === 4,
+    t: ["{nick} é dos mais rodados do clã, com {ac} ações. Já viu de tudo nesses mapas.", "{ac} ações colocam {nick} entre os 10% mais ativos."],
+    d: "Experiência é o ativo. Use-a para ensinar quem está chegando." },
+  { n: "Alvo Favorito", w: c => c.ef === 0,
+    t: ["{nick} morre bem mais do que mata: {k} kills contra {d} mortes, só {pct}% das ações a favor.", "Com {k} kills e {d} mortes, {nick} vive no prejuízo."],
+    d: "Antes das kills, jogue para sobreviver: cobertura, não entrar sozinho, deixar o inimigo vir." },
+  { n: "Aprendiz Teimoso", w: c => c.ef === 1,
+    t: ["{nick} está um pouco abaixo do equilíbrio: {k} x {d} ({pct}% a favor), perto de virar o jogo.", "O saldo ({k} x {d}) é de quem está aprendendo e perde por pouco."],
+    d: "Escolha melhor as brigas. Cada morte evitada pesa mais no K/D do que uma kill a mais." },
+  { n: "Operário do Lobby", w: c => true,
+    t: ["{nick} está em equilíbrio quase perfeito: {k} x {d} ({pct}% a favor). Cumpre o papel sem fazer barulho.", "Mata na mesma medida em que morre. É quem segura o meio do mapa."],
+    d: "Para sair do meio do pelotão, o caminho é o objetivo e o jogo em equipe." },
+];
+
+function gerarAnalise(j, reg, semJ, posPts) {
+  const k = j.kills, d = j.deaths, f = j.bandeiras, ac = k + d, seg = Number(j.segundos || 0);
+  const pct = ac ? k * 100 / ac : 0, kdv = kdDe(j), tx = f * 100 / Math.max(1, k);
+  const v = { nick: j.nick, k, d, f, ac, kd: kdv.toFixed(2), pct: pct.toFixed(0), tx: tx.toFixed(1) };
+  const ptsSem = semJ ? semJ.kills + semJ.bandeiras * 2 - semJ.deaths : 0;
+  const sem = semJ && semJ.kills + semJ.deaths > 0 ? semJ : null;
+  const out = { stats: { k, d, kd: v.kd, f, pts: k + f * 2 - d, pct: v.pct, pos: posPts, tempo: fmtTempo(seg) }, paras: [], aviso: "", linhas: [] };
+  const semTxt = !sem ? "Nesta semana: em hibernação, ainda não pontuou."
+    : `Nesta semana: ${sem.kills} kills, ${sem.deaths} mortes e ${sem.bandeiras} ${sem.bandeiras === 1 ? "flag" : "flags"} (${ptsSem} pts). ${ptsSem >= 0 ? "Semana no azul." : "Semana no vermelho, dá para reagir até sábado."}`;
+
+  if (ac < PISO_ACOES) {
+    out.titulo = "Recruta em Aquecimento";
+    out.paras.push(`${j.nick} soma ${k} kills e ${d} mortes até agora. Com ${ac} ações, a amostra ainda é pequena para um perfil confiável: ao passar de ${PISO_ACOES}, ${j.nick} entra na régua do clã e recebe a análise completa.`, semTxt);
+    out.aviso = `Amostra pequena (${ac} de ${PISO_ACOES} ações).`;
+    return out;
+  }
+  const ef = pct < 40 ? 0 : pct < 47 ? 1 : pct < 53 ? 2 : pct < 60 ? 3 : pct < 67 ? 4 : 5;
+  const c = { ef, kl: nivel(k, reg.kills), dl: nivel(d, reg.deaths), kd: nivel(kdv, reg.kd), vl: nivel(ac, reg.vol), fl: 0, tl: -1, sm: !sem ? 0 : ptsSem >= 0 ? 2 : 1 };
+  if (f > 0) c.fl = reg.flags ? (tx >= reg.flags.p90 ? 3 : tx >= reg.flags.p50 ? 2 : 1) : 1;
+  if (reg.tempo && seg >= 3600) c.tl = nivel(seg, reg.tempo);
+
+  const perfil = AN_PERFIS.find(p => p.w(c));
+  out.titulo = perfil.n;
+  out.paras.push(fmtTexto(escolher(perfil.t, j.nick, 1), v));
+
+  // leitura cruzada: combinações entre os indicadores
+  const x = [];
+  if (c.kl >= 3 && c.dl >= 3) x.push("Mata muito e morre muito: jogo agressivo, de alto risco e alto volume.");
+  else if (c.kl >= 3 && c.dl <= 1) x.push("Mata muito sem morrer na mesma proporção, combinação rara no clã.");
+  else if (c.kl <= 1 && c.dl <= 1) x.push("Poucas kills e poucas mortes: joga de forma discreta, aparece pouco no placar.");
+  else if (c.kl <= 1 && c.dl >= 3) x.push("Poucas kills e muitas mortes: entra em confrontos que não consegue fechar.");
+  if (c.vl >= 3 && c.kd <= 1) x.push("Muita experiência com K/D abaixo do padrão: o volume ainda não virou resultado.");
+  if (c.vl <= 1 && c.kd >= 3) x.push("Pouco volume e K/D acima do padrão: promissor, mas a amostra ainda é curta.");
+  if (c.fl >= 2 && c.kd >= 3) x.push("Une mira e objetivo, o que o torna útil em qualquer modo de jogo.");
+  if (c.fl === 0 && c.kd >= 3) x.push("O K/D é de ponta, mas o placar do time perde por falta de bandeiras.");
+  if (c.tl >= 3 && c.kd <= 1) x.push("Passa muito tempo conectado, mas os números ainda não acompanham.");
+  if (c.tl >= 0 && c.tl <= 1 && c.kd >= 3) x.push("Rende bem no pouco tempo que fica online.");
+  if (x.length) out.paras.push(x.slice(0, 2).join(" "));
+
+  if (c.tl >= 0) out.paras.push(`Tempo registrado: ${fmtTempo(seg)} (${seg ? (k / (seg / 3600)).toFixed(0) : 0} kills por hora conectado), nível ${NV[c.tl]} em relação ao clã.`);
+  else if (seg >= 60) out.paras.push(`Tempo registrado desde que a contagem começou: ${fmtTempo(seg)}. A comparação com o clã aparece quando houver dados suficientes.`);
+  out.paras.push(perfil.d, semTxt);
+
+  const lin = (nome, val, l, inv) => ({ nome, val, nivel: l < 0 ? "-" : NV[l], bom: l < 0 ? 0 : (inv ? (l <= 1 ? 1 : l >= 3 ? -1 : 0) : (l >= 3 ? 1 : l <= 1 ? -1 : 0)) });
+  out.linhas = [
+    lin("Kills", k, c.kl), lin("Mortes", d, c.dl, true), lin("K/D", v.kd, c.kd), lin("Volume (ações)", ac, c.vl),
+    f === 0 ? { nome: "Flags", val: 0, nivel: "sem flags", bom: -1 }
+      : reg.flags ? lin(`Flags (${v.tx} por 100 kills)`, f, c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1) : { nome: "Flags", val: f, nivel: "sem régua ainda", bom: 0 },
+    lin("Tempo conectado", fmtTempo(seg), c.tl),
+  ];
+  if (out.linhas[4].nome.startsWith("Flags (")) out.linhas[4].nivel = ["-", "baixo", "médio", "-", "elite"][c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1];
+  return out;
+}
+
+function renderizarAnalise() {
+  const box = document.getElementById("resultado-analise");
+  const inp = document.getElementById("input-analise");
+  const dl = document.getElementById("lista-nicks-analise");
+  if (!box || !inp || !dl) return;
+  if (dl.options.length !== listaRankGeral.length) dl.innerHTML = listaRankGeral.map(j => `<option value="${esc(j.nick)}"></option>`).join("");
+  const nome = inp.value.trim().toLowerCase();
+  const j = nome ? listaRankGeral.find(x => x.nick.toLowerCase() === nome) : null;
+  if (!j) { box.innerHTML = `<div class="empty">${nome ? "Jogador não encontrado no ranking. Escolha um nick da lista." : "Escolha um jogador para ver a análise."}</div>`; return; }
+  const reg = calcularReguas(listaRankGeral);
+  const posPts = ordenarListaRanking(listaRankGeral, "pontos", "desc").findIndex(x => x.nick === j.nick) + 1;
+  const semJ = listaSemanalGeral.find(x => x.nick === j.nick) || null;
+  const a = gerarAnalise(j, reg, semJ, posPts), S = a.stats;
+  const cor = b => b > 0 ? "var(--green)" : b < 0 ? "var(--red)" : "var(--muted)";
+  const tabela = a.linhas.length ? `<table style="margin:12px 0"><thead><tr><th>Indicador</th><th>Valor</th><th>Nível no clã</th></tr></thead><tbody>${a.linhas.map(l => `<tr><td>${esc(l.nome)}</td><td>${esc(l.val)}</td><td style="color:${cor(l.bom)};font-weight:700;">${esc(l.nivel)}</td></tr>`).join("")}</tbody></table>` : "";
+  box.innerHTML = `<div class="card">
+    <div class="srv-title">${esc(j.nick)}</div>
+    <div class="an-titulo">${esc(a.titulo)}</div>
+    ${a.aviso ? `<div class="an-aviso">${esc(a.aviso)}</div>` : ""}
+    <div class="an-stats">
+      <div class="an-stat"><span>Kills</span><strong>${S.k}</strong></div><div class="an-stat"><span>Deaths</span><strong>${S.d}</strong></div>
+      <div class="an-stat"><span>K/D</span><strong>${S.kd}</strong></div><div class="an-stat"><span>% a favor</span><strong>${S.pct}%</strong></div>
+      <div class="an-stat"><span>Flags</span><strong>${S.f}</strong></div><div class="an-stat"><span>Pontos</span><strong>${S.pts}</strong></div>
+      <div class="an-stat"><span>Posição (Pts)</span><strong>${S.pos}º</strong></div><div class="an-stat"><span>Tempo</span><strong>${esc(S.tempo)}</strong></div>
+    </div>
+    ${tabela}
+    <div class="an-texto">${a.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+  </div>`;
 }
 
 document.getElementById("bg-music").addEventListener("play", atualizarBotaoMusica);
