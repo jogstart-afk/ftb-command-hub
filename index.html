@@ -1150,10 +1150,41 @@ const AN_PERFIS = [
     d: "Para sair do meio do pelotão, o caminho é o objetivo e o jogo em equipe." },
 ];
 
+const AN_BANDA_K = ["muito abaixo do equilíbrio", "abaixo do equilíbrio", "equilibrado", "positivo", "forte", "dominante"];
+const AN_BANDA_M = ["muitas", "acima do equilíbrio", "equilibradas", "abaixo do equilíbrio", "poucas", "muito poucas"];
+const AN_COMB = [
+  ["Só {pct}% das ações de {nick} terminam a favor: são {d} mortes ({pm}% do total) contra {k} kills. Morre bem mais do que mata, e isso pesa no placar.", "Com {pm}% das ações terminando em morte, {nick} entrega mais pontos ao adversário do que recebe. O saldo de {k} x {d} é o principal ponto a corrigir."],
+  ["{nick} está um degrau abaixo do equilíbrio: {pm}% das ações são mortes ({d}) e {pct}% são kills ({k}). Perde mais confrontos do que ganha, mas a diferença é curta.", "As {d} mortes são {pm}% das ações, acima do ponto de equilíbrio. Com um pouco mais de cuidado nos confrontos, {nick} vira esse jogo."],
+  ["Kills e mortes estão praticamente empatadas ({k} x {d}, {pct}% a favor). {nick} troca tiro de igual para igual.", "As {d} mortes representam {pm}% das ações, bem no ponto de equilíbrio. {nick} entrega o que recebe."],
+  ["{nick} morre menos do que mata: as {d} mortes são {pm}% das ações, contra {pct}% de kills ({k}). O saldo é positivo e consistente.", "Com {pm}% das ações terminando em morte, {nick} controla bem o risco e fecha mais confrontos do que perde."],
+  ["As mortes de {nick} são poucas perto do que ele mata: {d} mortes ({pm}% das ações) para {k} kills ({pct}%). Joga com segurança e pune quem erra.", "Só {pm}% das ações viram morte. Para cada morte, {nick} faz cerca de {kd} kills, resultado de quem domina o confronto."],
+  ["Morrer é raro para {nick}: {d} mortes são só {pm}% das ações, contra {k} kills. Enfrentá-lo custa caro ao adversário.", "Com K/D {kd} e só {pm}% das ações em morte, {nick} joga num nível em que o adversário pouco reage."],
+];
+const AN_KDCLA = [
+  "O K/D de {kd} está entre os 25% menores do clã (mediana {med} entre {n} jogadores ativos). Dentro do clã, ainda é um ponto fraco.",
+  "O K/D de {kd} está abaixo da mediana dos jogadores ativos ({med}), mas não entre os piores.",
+  "O K/D de {kd} está dentro do padrão do clã (mediana {med}). Nem sobra, nem falta.",
+  "O K/D de {kd} está acima da maioria dos jogadores ativos (mediana {med}). Um resultado de destaque.",
+  "O K/D de {kd} está entre os 10% melhores do clã (mediana {med}). É nível de elite.",
+];
+const AN_FLAG = [
+  ["Não tem nenhuma bandeira. Em {ac} ações, o objetivo nunca entrou no jogo de {nick}, e isso deixa pontos na mesa: cada flag vale 2 pontos no ranking.", "Zero flags: {nick} joga só pelo frag. No ranking, cada bandeira vale 2 pontos, o equivalente a duas kills."],
+  ["Tem {f} flags, mas a taxa de {tx} por 100 kills fica abaixo da maioria de quem captura no clã: o objetivo ainda é secundário perto do combate.", "{f} flags em {k} kills ({tx} por 100) é uma contribuição no objetivo abaixo da mediana dos capturadores."],
+  ["Captura com regularidade: {f} flags, {tx} por 100 kills, acima da mediana dos capturadores do clã.", "O objetivo faz parte do jogo dele: {f} flags ({tx} por 100 kills) o colocam acima da média de quem captura."],
+  ["É referência em bandeiras: {f} flags, {tx} por 100 kills, entre os 10% que mais capturam no clã.", "{f} flags ({tx} por 100 kills): poucos no clã correm tanto atrás do objetivo quanto {nick}."],
+];
+const AN_VOLTXT = [
+  "Em experiência, {nick} está entre os que menos jogaram dos ativos ({ac} ações).",
+  "O volume ({ac} ações) está abaixo da mediana do clã: ainda há pouca estrada para afirmar um padrão.",
+  "O volume ({ac} ações) está na média do clã, o que dá uma amostra confiável.",
+  "Com {ac} ações, {nick} tem mais estrada do que a maioria dos ativos.",
+  "Com {ac} ações, {nick} está entre os 10% mais ativos: os números dele são um retrato bem fiel do jogo.",
+];
+
 function gerarAnalise(j, reg, semJ, posPts) {
   const k = j.kills, d = j.deaths, f = j.bandeiras, ac = k + d, seg = Number(j.segundos || 0);
   const pct = ac ? k * 100 / ac : 0, kdv = kdDe(j), tx = f * 100 / Math.max(1, k);
-  const v = { nick: j.nick, k, d, f, ac, kd: kdv.toFixed(2), pct: pct.toFixed(0), tx: tx.toFixed(1) };
+  const v = { nick: j.nick, k, d, f, ac, kd: kdv.toFixed(2), pct: pct.toFixed(0), pm: (100 - pct).toFixed(0), tx: tx.toFixed(1), med: reg.kd.p50.toFixed(2), n: reg.n };
   const ptsSem = semJ ? semJ.kills + semJ.bandeiras * 2 - semJ.deaths : 0;
   const sem = semJ && semJ.kills + semJ.deaths > 0 ? semJ : null;
   const out = { stats: { k, d, kd: v.kd, f, pts: k + f * 2 - d, pct: v.pct, pos: posPts, tempo: fmtTempo(seg) }, paras: [], aviso: "", linhas: [] };
@@ -1174,33 +1205,55 @@ function gerarAnalise(j, reg, semJ, posPts) {
   const perfil = AN_PERFIS.find(p => p.w(c));
   out.titulo = perfil.n;
   out.paras.push(fmtTexto(escolher(perfil.t, j.nick, 1), v));
+  out.paras.push(fmtTexto(escolher(AN_COMB[ef], j.nick, 2), v));
+  out.paras.push(fmtTexto(AN_KDCLA[c.kd], v));
+  out.paras.push(fmtTexto(escolher(AN_FLAG[c.fl], j.nick, 3), v) + (f > 0 && !reg.flags ? " (O grupo de capturadores ainda é pequeno para classificar.)" : ""));
+  out.paras.push(fmtTexto(AN_VOLTXT[c.vl], v));
 
-  // leitura cruzada: combinações entre os indicadores
+  // leitura cruzada: volume (número bruto no clã) x saldo (proporção do próprio jogador)
   const x = [];
-  if (c.kl >= 3 && c.dl >= 3) x.push("Mata muito e morre muito: jogo agressivo, de alto risco e alto volume.");
-  else if (c.kl >= 3 && c.dl <= 1) x.push("Mata muito sem morrer na mesma proporção, combinação rara no clã.");
-  else if (c.kl <= 1 && c.dl <= 1) x.push("Poucas kills e poucas mortes: joga de forma discreta, aparece pouco no placar.");
-  else if (c.kl <= 1 && c.dl >= 3) x.push("Poucas kills e muitas mortes: entra em confrontos que não consegue fechar.");
+  if (c.kl >= 3 && c.dl >= 3) x.push(ef >= 3 ? "Joga muito: o volume de kills e de mortes está entre os maiores do clã, mas o saldo é favorável. O desgaste vem de jogar bastante, não de jogar mal." : "Joga muito, mas o saldo desfavorável mostra que boa parte desse volume está virando morte.");
+  else if (c.kl >= 3 && c.dl <= 1) x.push("Mata muito sem acumular mortes, combinação rara no clã.");
+  else if (c.kl <= 1 && c.dl <= 1) x.push("Poucas kills e poucas mortes em número absoluto: joga de forma discreta e aparece pouco no placar.");
+  else if (c.kl <= 1 && c.dl >= 3) x.push("Poucas kills e muitas mortes em número absoluto: entra em confrontos que não consegue fechar.");
   if (c.vl >= 3 && c.kd <= 1) x.push("Muita experiência com K/D abaixo do padrão: o volume ainda não virou resultado.");
   if (c.vl <= 1 && c.kd >= 3) x.push("Pouco volume e K/D acima do padrão: promissor, mas a amostra ainda é curta.");
   if (c.fl >= 2 && c.kd >= 3) x.push("Une mira e objetivo, o que o torna útil em qualquer modo de jogo.");
-  if (c.fl === 0 && c.kd >= 3) x.push("O K/D é de ponta, mas o placar do time perde por falta de bandeiras.");
+  if (c.fl === 0 && c.kd >= 3) x.push("O K/D é de ponta, mas o time perde pontos por falta de bandeiras.");
   if (c.tl >= 3 && c.kd <= 1) x.push("Passa muito tempo conectado, mas os números ainda não acompanham.");
   if (c.tl >= 0 && c.tl <= 1 && c.kd >= 3) x.push("Rende bem no pouco tempo que fica online.");
-  if (x.length) out.paras.push(x.slice(0, 2).join(" "));
+  if (x.length) out.paras.push(x.slice(0, 3).join(" "));
 
-  if (c.tl >= 0) out.paras.push(`Tempo registrado: ${fmtTempo(seg)} (${seg ? (k / (seg / 3600)).toFixed(0) : 0} kills por hora conectado), nível ${NV[c.tl]} em relação ao clã.`);
+  if (c.tl >= 0) out.paras.push(`Tempo registrado: ${fmtTempo(seg)} (${(k / (seg / 3600)).toFixed(0)} kills por hora conectado), nível ${NV[c.tl]} em relação ao clã.`);
   else if (seg >= 60) out.paras.push(`Tempo registrado desde que a contagem começou: ${fmtTempo(seg)}. A comparação com o clã aparece quando houver dados suficientes.`);
-  out.paras.push(perfil.d, semTxt);
 
-  const lin = (nome, val, l, inv) => ({ nome, val, nivel: l < 0 ? "-" : NV[l], bom: l < 0 ? 0 : (inv ? (l <= 1 ? 1 : l >= 3 ? -1 : 0) : (l >= 3 ? 1 : l <= 1 ? -1 : 0)) });
+  const fortes = [], fracos = [];
+  if (ef >= 3) fortes.push("saldo de combate"); if (ef <= 1) fracos.push("saldo de combate");
+  if (c.kd >= 3) fortes.push("K/D acima do clã"); if (c.kd <= 1) fracos.push("K/D");
+  if (c.fl >= 2) fortes.push("objetivo (bandeiras)"); if (c.fl === 0) fracos.push("bandeiras"); if (c.fl === 1) fracos.push("taxa de bandeiras");
+  if (c.vl >= 3) fortes.push("experiência"); if (c.vl <= 1) fracos.push("volume de jogo");
+  if (c.tl >= 3) fortes.push("presença no servidor");
+  out.paras.push(`Pontos fortes: ${fortes.length ? fortes.join(", ") : "nenhum se destaca ainda"}. A melhorar: ${fracos.length ? fracos.join(", ") : "nada crítico, é manter o nível"}.`);
+
+  let meta;
+  if (ef <= 2) meta = `Meta concreta: levar as ações a favor de ${pct.toFixed(0)}% para 50%, o que equivale a K/D 1,00.`;
+  else if (c.fl <= 1 && reg.flags) meta = `Meta concreta: subir a taxa de ${tx.toFixed(1)} para ${reg.flags.p50.toFixed(1)} flags por 100 kills, a mediana dos capturadores.`;
+  else if (c.fl === 0) meta = "Meta concreta: pegar a primeira bandeira. Cada flag vale 2 pontos no ranking.";
+  else meta = "Meta concreta: manter o saldo e aumentar o volume, que é o que leva ao topo do ranking.";
+  out.paras.push(perfil.d + " " + meta, semTxt);
+
+  const bom = (l, inv) => (inv ? -1 : 1) * (l >= 3 ? 1 : l <= 1 ? -1 : 0);
+  const lin = (nome, val, nivelTxt, b) => ({ nome, val, nivel: nivelTxt, bom: b });
   out.linhas = [
-    lin("Kills", k, c.kl), lin("Mortes", d, c.dl, true), lin("K/D", v.kd, c.kd), lin("Volume (ações)", ac, c.vl),
-    f === 0 ? { nome: "Flags", val: 0, nivel: "sem flags", bom: -1 }
-      : reg.flags ? lin(`Flags (${v.tx} por 100 kills)`, f, c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1) : { nome: "Flags", val: f, nivel: "sem régua ainda", bom: 0 },
-    lin("Tempo conectado", fmtTempo(seg), c.tl),
+    lin(`Kills (${v.pct}% das ações)`, k, AN_BANDA_K[ef], ef >= 3 ? 1 : ef <= 1 ? -1 : 0),
+    lin(`Mortes (${v.pm}% das ações)`, d, AN_BANDA_M[ef], ef >= 3 ? 1 : ef <= 1 ? -1 : 0),
+    lin("K/D (vs clã)", v.kd, NV[c.kd], bom(c.kd)),
+    lin("Volume (ações, vs clã)", ac, NV[c.vl], bom(c.vl)),
+    f === 0 ? lin("Flags", 0, "sem flags", -1)
+      : reg.flags ? lin(`Flags (${v.tx} por 100 kills)`, f, ["-", "baixo", "médio", "-", "elite"][c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1], bom(c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1))
+      : lin("Flags", f, "sem régua ainda", 0),
+    lin("Tempo conectado", fmtTempo(seg), c.tl < 0 ? "-" : NV[c.tl], c.tl < 0 ? 0 : bom(c.tl)),
   ];
-  if (out.linhas[4].nome.startsWith("Flags (")) out.linhas[4].nivel = ["-", "baixo", "médio", "-", "elite"][c.fl === 3 ? 4 : c.fl === 2 ? 2 : 1];
   return out;
 }
 
