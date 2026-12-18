@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T04:29:31-03:00",
+  "atualizado_em": "2026-12-18T04:30:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,35 +14,12 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_toxic",
-      "modo": "DM",
-      "minutos_restantes": 6,
-      "jogadores_online": 2,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 80,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 94,
-          "role": 0,
-          "state": 1
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -85,6 +62,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "04:30:32",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "04:30:32",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "04:27:43",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] sniper_br saiu da partida."
@@ -236,14 +221,6 @@
     {
       "hora": "02:39:55",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert."
-    },
-    {
-      "hora": "02:31:31",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_power."
-    },
-    {
-      "hora": "02:31:31",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -9203,19 +9180,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_toxic",
-      "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
