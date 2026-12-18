@@ -357,6 +357,8 @@ def consultar_servidor(cfg: dict) -> dict:
     )
 
     q_online = max(info["jogadores_online"], len(jogadores))
+    # Servidor vazio não tem partida real em andamento: não informa o tempo
+    minutos_restantes = info["minutos_restantes"] if q_online > 0 else None
     return {
         "id": cfg["id"],
         "nome": cfg["nome"],
@@ -365,7 +367,7 @@ def consultar_servidor(cfg: dict) -> dict:
         "status": "online",
         "mapa": info["mapa"],
         "modo": info["modo"],
-        "minutos_restantes": info["minutos_restantes"],
+        "minutos_restantes": minutos_restantes,
         "jogadores_online": q_online,
         "jogadores_max": info["jogadores_max"],
         "jogadores": jogadores,
