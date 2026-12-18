@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:49:27-03:00",
+  "atualizado_em": "2026-12-18T03:50:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -13,57 +13,21 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
-      "mapa": "ac_douze",
-      "modo": "DM",
-      "minutos_restantes": 3,
-      "jogadores_online": 3,
+      "status": "offline",
+      "mapa": "-",
+      "modo": "-",
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 1,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 30,
-          "deaths": 9,
-          "bandeiras": 0,
-          "ping": 92,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "RVSF",
-          "kills": 14,
-          "deaths": 23,
-          "bandeiras": 0,
-          "ping": 81,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "Rasputin",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 11,
-          "bandeiras": 0,
-          "ping": 122,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
       "nome": "FURIA TATICA BRASIL - [USA] #2",
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
+      "modo": "-",
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -96,6 +60,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:50:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
+    },
+    {
+      "hora": "03:50:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
+    },
     {
       "hora": "03:48:25",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin entrou na partida."
@@ -247,14 +219,6 @@
     {
       "hora": "02:00:57",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "01:59:55",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:59:55",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] SteveRoger=zZz= saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -9195,30 +9159,14 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "online",
-      "mapa": "ac_douze",
-      "jogadores": {
-        "TrueHeart": {
-          "kills": 30,
-          "deaths": 9,
-          "bandeiras": 0
-        },
-        "FTB|M4Tr!X": {
-          "kills": 14,
-          "deaths": 23,
-          "bandeiras": 0
-        },
-        "Rasputin": {
-          "kills": 4,
-          "deaths": 11,
-          "bandeiras": 0
-        }
-      }
+      "status": "offline",
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
       "porta": 30081,
-      "status": "online",
+      "status": "offline",
       "mapa": "-",
       "jogadores": {}
     },
