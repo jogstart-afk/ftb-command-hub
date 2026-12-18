@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:47:29-03:00",
+  "atualizado_em": "2026-12-18T03:48:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,31 +16,42 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "DM",
-      "minutos_restantes": 5,
-      "jogadores_online": 2,
+      "minutos_restantes": 4,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 19,
-          "deaths": 7,
+          "kills": 26,
+          "deaths": 9,
           "bandeiras": 0,
           "ping": 92,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
-          "kills": 8,
-          "deaths": 18,
+          "kills": 12,
+          "deaths": 21,
           "bandeiras": 0,
           "ping": 81,
           "role": 0,
-          "state": 1
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "Rasputin",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 7,
+          "bandeiras": 0,
+          "ping": 139,
+          "role": 0,
+          "state": 0
         }
       ]
     },
@@ -85,6 +96,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:48:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin entrou na partida."
+    },
     {
       "hora": "03:46:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Rasputin saiu da partida."
@@ -240,10 +255,6 @@
     {
       "hora": "01:59:55",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SteveRoger=zZz= saiu da partida."
-    },
-    {
-      "hora": "01:58:07",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Thomaz pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -276,11 +287,11 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2543,
-      "deaths": 2935,
+      "kills": 2547,
+      "deaths": 2938,
       "bandeiras": 149,
-      "segundos": 297,
-      "ultimo_visto_ts": "2026-12-18T03:47:29-03:00",
+      "segundos": 353,
+      "ultimo_visto_ts": "2026-12-18T03:48:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -294,11 +305,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1744,
-      "deaths": 1035,
+      "kills": 1751,
+      "deaths": 1037,
       "bandeiras": 284,
-      "segundos": 297,
-      "ultimo_visto_ts": "2026-12-18T03:47:29-03:00",
+      "segundos": 353,
+      "ultimo_visto_ts": "2026-12-18T03:48:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2098,7 +2109,7 @@
       "deaths": 105,
       "bandeiras": 0,
       "segundos": 180,
-      "ultimo_visto_ts": "2026-12-18T03:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:48:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7271,11 +7282,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1211,
-      "deaths": 754,
+      "kills": 1218,
+      "deaths": 756,
       "bandeiras": 179,
-      "segundos": 297,
-      "ultimo_visto_ts": "2026-12-18T03:47:29-03:00",
+      "segundos": 353,
+      "ultimo_visto_ts": "2026-12-18T03:48:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7289,11 +7300,11 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 784,
-      "deaths": 972,
+      "kills": 788,
+      "deaths": 975,
       "bandeiras": 36,
-      "segundos": 297,
-      "ultimo_visto_ts": "2026-12-18T03:47:29-03:00",
+      "segundos": 353,
+      "ultimo_visto_ts": "2026-12-18T03:48:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7698,7 +7709,7 @@
       "deaths": 105,
       "bandeiras": 0,
       "segundos": 180,
-      "ultimo_visto_ts": "2026-12-18T03:45:32-03:00",
+      "ultimo_visto_ts": "2026-12-18T03:48:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9188,13 +9199,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 19,
-          "deaths": 7,
+          "kills": 26,
+          "deaths": 9,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 8,
-          "deaths": 18,
+          "kills": 12,
+          "deaths": 21,
+          "bandeiras": 0
+        },
+        "Rasputin": {
+          "kills": 3,
+          "deaths": 7,
           "bandeiras": 0
         }
       }
