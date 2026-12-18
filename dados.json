@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T08:07:33-03:00",
+  "atualizado_em": "2026-12-18T08:08:32-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,44 +14,33 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_lainio",
-      "modo": "Team Keep the Flag",
-      "minutos_restantes": 0,
-      "jogadores_online": 3,
+      "mapa": "ac_alcove",
+      "modo": "CTF",
+      "minutos_restantes": 15,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 2,
           "nick": "SteveRoger=zZz=",
-          "time": "RVSF",
-          "kills": 25,
-          "deaths": 9,
-          "bandeiras": 22,
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
           "ping": 166,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "lk",
-          "time": "RVSF",
-          "kills": 9,
-          "deaths": 25,
-          "bandeiras": 2,
-          "ping": 147,
           "role": 0,
           "state": 0
         },
         {
           "cn": 1,
           "nick": "Player",
-          "time": "SPECTATOR",
+          "time": "RVSF",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 9999,
+          "ping": 167,
           "role": 0,
-          "state": 5
+          "state": 0
         }
       ]
     },
@@ -96,6 +85,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "08:08:32",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_alcove."
+    },
+    {
+      "hora": "08:08:32",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] lk saiu da partida."
+    },
     {
       "hora": "08:07:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] lk pontuou +2 bandeira(s)!"
@@ -247,14 +244,6 @@
     {
       "hora": "03:53:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "03:53:29",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] offensiveacount saiu da partida."
-    },
-    {
-      "hora": "03:51:28",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -2117,8 +2106,8 @@
       "kills": 65,
       "deaths": 38,
       "bandeiras": 25,
-      "segundos": 721,
-      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "segundos": 780,
+      "ultimo_visto_ts": "2026-12-18T08:08:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6622,15 +6611,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Player",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "Playing_on_PS3",
       "kills": 0,
       "deaths": 0,
@@ -6926,6 +6906,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Player",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "segundos": 59,
+      "ultimo_visto_ts": "2026-12-18T08:08:32-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "proplayers24536",
@@ -8041,8 +8030,8 @@
       "kills": 28,
       "deaths": 13,
       "bandeiras": 22,
-      "segundos": 721,
-      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
+      "segundos": 780,
+      "ultimo_visto_ts": "2026-12-18T08:08:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9054,15 +9043,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "Player",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T08:07:33-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "Playing_on_PS3",
       "kills": 0,
       "deaths": 0,
@@ -9180,6 +9160,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Player",
+      "kills": 0,
+      "deaths": 1,
+      "bandeiras": 0,
+      "segundos": 59,
+      "ultimo_visto_ts": "2026-12-18T08:08:32-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "proplayers24536",
       "kills": 0,
       "deaths": 1,
@@ -9259,21 +9248,16 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_lainio",
+      "mapa": "ac_alcove",
       "jogadores": {
         "SteveRoger=zZz=": {
-          "kills": 25,
-          "deaths": 9,
-          "bandeiras": 22
-        },
-        "lk": {
-          "kills": 9,
-          "deaths": 25,
-          "bandeiras": 2
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
         },
         "Player": {
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
