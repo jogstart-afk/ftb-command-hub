@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T01:46:45-03:00",
+  "atualizado_em": "2026-12-18T01:47:25-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,30 +14,30 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_desert",
-      "modo": "DM",
+      "mapa": "ac_casa",
+      "modo": "CTF",
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 64,
-          "deaths": 54,
-          "bandeiras": 0,
-          "ping": 94,
-          "role": 0,
-          "state": 1
-        },
-        {
           "cn": 2,
           "nick": "FTB|Fcz",
           "time": "RVSF",
-          "kills": 37,
-          "deaths": 43,
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 139,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 92,
           "role": 0,
           "state": 1
         },
@@ -45,10 +45,10 @@
           "cn": 3,
           "nick": "Thomaz",
           "time": "CLA",
-          "kills": 21,
-          "deaths": 9,
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 153,
+          "ping": 149,
           "role": 0,
           "state": 0
         }
@@ -92,6 +92,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:47:25",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_casa."
+    },
     {
       "hora": "01:46:45",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] tRyexulOv saiu da partida."
@@ -247,10 +251,6 @@
     {
       "hora": "00:11:48",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TukuloSakayama saiu da partida."
-    },
-    {
-      "hora": "00:10:43",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -299,7 +299,7 @@
       "kills": 1686,
       "deaths": 1002,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T01:46:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -555,7 +555,7 @@
       "kills": 524,
       "deaths": 395,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-18T01:46:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -3019,7 +3019,7 @@
       "kills": 24,
       "deaths": 20,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-18T01:46:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6485,7 +6485,7 @@
       "kills": 1153,
       "deaths": 721,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T01:46:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6581,7 +6581,7 @@
       "kills": 218,
       "deaths": 134,
       "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-18T01:46:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7189,7 +7189,7 @@
       "kills": 24,
       "deaths": 20,
       "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-18T01:46:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T01:47:25-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8144,21 +8144,21 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_desert",
+      "mapa": "ac_casa",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 64,
-          "deaths": 54,
+        "FTB|Fcz": {
+          "kills": 1,
+          "deaths": 0,
           "bandeiras": 0
         },
-        "FTB|Fcz": {
-          "kills": 37,
-          "deaths": 43,
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "Thomaz": {
-          "kills": 21,
-          "deaths": 9,
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
