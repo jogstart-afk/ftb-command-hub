@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T08:01:52-03:00",
+  "atualizado_em": "2026-12-18T08:02:35-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_lainio",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 6,
+      "minutos_restantes": 5,
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,9 +24,9 @@
           "cn": 2,
           "nick": "SteveRoger=zZz=",
           "time": "RVSF",
-          "kills": 12,
+          "kills": 14,
           "deaths": 2,
-          "bandeiras": 13,
+          "bandeiras": 16,
           "ping": 166,
           "role": 0,
           "state": 0
@@ -36,11 +36,11 @@
           "nick": "lk",
           "time": "RVSF",
           "kills": 2,
-          "deaths": 12,
+          "deaths": 14,
           "bandeiras": 0,
           "ping": 148,
           "role": 0,
-          "state": 1
+          "state": 0
         }
       ]
     },
@@ -85,6 +85,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "08:02:35",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] SteveRoger=zZz= pontuou +3 bandeira(s)!"
+    },
     {
       "hora": "08:01:52",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] SteveRoger=zZz= pontuou +2 bandeira(s)!"
@@ -240,10 +244,6 @@
     {
       "hora": "03:51:28",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
-    },
-    {
-      "hora": "03:50:25",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
     }
   ],
   "ranking_historico": [
@@ -2336,6 +2336,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 54,
+      "deaths": 31,
+      "bandeiras": 19,
+      "segundos": 423,
+      "ultimo_visto_ts": "2026-12-18T08:02:35-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "BADS",
       "kills": 54,
       "deaths": 111,
@@ -2370,15 +2379,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "SteveRoger=zZz=",
-      "kills": 52,
-      "deaths": 31,
-      "bandeiras": 16,
-      "segundos": 380,
-      "ultimo_visto_ts": "2026-12-18T08:01:52-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Lecarpla",
@@ -5380,10 +5380,10 @@
     {
       "nick": "lk",
       "kills": 3,
-      "deaths": 28,
+      "deaths": 30,
       "bandeiras": 0,
-      "segundos": 860,
-      "ultimo_visto_ts": "2026-12-18T08:01:52-03:00",
+      "segundos": 903,
+      "ultimo_visto_ts": "2026-12-18T08:02:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8197,6 +8197,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "SteveRoger=zZz=",
+      "kills": 17,
+      "deaths": 6,
+      "bandeiras": 16,
+      "segundos": 423,
+      "ultimo_visto_ts": "2026-12-18T08:02:35-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "kiwipollaCL",
       "kills": 17,
       "deaths": 8,
@@ -8230,15 +8239,6 @@
       "bandeiras": 3,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:30:26-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "SteveRoger=zZz=",
-      "kills": 15,
-      "deaths": 6,
-      "bandeiras": 13,
-      "segundos": 380,
-      "ultimo_visto_ts": "2026-12-18T08:01:52-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8622,10 +8622,10 @@
     {
       "nick": "lk",
       "kills": 3,
-      "deaths": 28,
+      "deaths": 30,
       "bandeiras": 0,
-      "segundos": 860,
-      "ultimo_visto_ts": "2026-12-18T08:01:52-03:00",
+      "segundos": 903,
+      "ultimo_visto_ts": "2026-12-18T08:02:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9233,13 +9233,13 @@
       "mapa": "ac_lainio",
       "jogadores": {
         "SteveRoger=zZz=": {
-          "kills": 12,
+          "kills": 14,
           "deaths": 2,
-          "bandeiras": 13
+          "bandeiras": 16
         },
         "lk": {
           "kills": 2,
-          "deaths": 12,
+          "deaths": 14,
           "bandeiras": 0
         }
       }
