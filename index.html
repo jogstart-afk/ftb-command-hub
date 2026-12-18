@@ -812,6 +812,10 @@ function renderizar(dados) {
     const reg = regiaoSrv(srv.nome, srv.ip, srv.porta);
     const jogs = Array.isArray(srv.jogadores) ? srv.jogadores : [];
     const qOnline = Number(srv.jogadores_online ?? 0);
+    const rawMin = srv.minutos_restantes ?? srv.minutes_left ?? srv.tempo_restante ?? srv.time_left;
+    const tempoTxt = (online && rawMin !== undefined && rawMin !== null && rawMin !== "")
+      ? (Number.isFinite(Number(rawMin)) ? `~${Math.max(0, Math.trunc(Number(rawMin)))} min` : esc(rawMin))
+      : "-";
     const evs = eventos.filter(e => eventoDoServidor(e, reg, tit));
 
     const tabJogs = jogs.length
@@ -834,6 +838,7 @@ function renderizar(dados) {
         <div class="meta-item"><span>Jogadores</span><strong>${qOnline} / ${esc(srv.jogadores_max ?? 16)}</strong></div>
         <div class="meta-item"><span>Mapa Atual</span><strong>${esc(srv.mapa || "-")}</strong></div>
         <div class="meta-item"><span>Modo de Jogo</span><strong>${esc(srv.modo || "-")}</strong></div>
+        <div class="meta-item"><span>Tempo Restante</span><strong>${tempoTxt}</strong></div>
       </div>
       ${tabJogs}
       <div class="srv-feed-box"><div class="srv-feed-title">Feed de Eventos — ${esc(tit)}</div>${feedHtml}</div>
