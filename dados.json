@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T02:27:25-03:00",
+  "atualizado_em": "2026-12-18T02:28:39-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_mines",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 4,
+      "minutos_restantes": 2,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,10 +24,10 @@
           "cn": 1,
           "nick": "ZZ|jiba",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 0,
+          "kills": 9,
+          "deaths": 1,
           "bandeiras": 2,
-          "ping": 202,
+          "ping": 205,
           "role": 0,
           "state": 0
         },
@@ -35,10 +35,10 @@
           "cn": 2,
           "nick": "Killerfrog",
           "time": "CLA",
-          "kills": 0,
-          "deaths": 5,
+          "kills": 1,
+          "deaths": 9,
           "bandeiras": 2,
-          "ping": 180,
+          "ping": 179,
           "role": 0,
           "state": 0
         },
@@ -303,7 +303,7 @@
       "kills": 1725,
       "deaths": 1028,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T02:27:25-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:28:39-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1188,10 +1188,10 @@
     },
     {
       "nick": "Killerfrog",
-      "kills": 141,
-      "deaths": 349,
+      "kills": 142,
+      "deaths": 353,
       "bandeiras": 16,
-      "ultimo_visto_ts": "2026-12-18T02:27:25-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:28:39-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2075,6 +2075,14 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|jiba",
+      "kills": 55,
+      "deaths": 24,
+      "bandeiras": 8,
+      "ultimo_visto_ts": "2026-12-18T02:28:39-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "jugurtha",
       "kills": 55,
       "deaths": 125,
@@ -2137,14 +2145,6 @@
       "bandeiras": 8,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ZZ|jiba",
-      "kills": 51,
-      "deaths": 23,
-      "bandeiras": 8,
-      "ultimo_visto_ts": "2026-12-18T02:27:25-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Lecarpla",
@@ -6497,7 +6497,7 @@
       "kills": 1192,
       "deaths": 747,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T02:27:25-03:00",
+      "ultimo_visto_ts": "2026-12-18T02:28:39-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7165,6 +7165,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Killerfrog",
+      "kills": 26,
+      "deaths": 76,
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-18T02:28:39-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "DES|Mali",
       "kills": 26,
       "deaths": 45,
@@ -7179,14 +7187,6 @@
       "bandeiras": 6,
       "ultimo_visto_ts": "2026-12-17T22:35:43-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Killerfrog",
-      "kills": 25,
-      "deaths": 72,
-      "bandeiras": 3,
-      "ultimo_visto_ts": "2026-12-18T02:27:25-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "hanzzy",
@@ -7381,6 +7381,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ZZ|jiba",
+      "kills": 11,
+      "deaths": 7,
+      "bandeiras": 2,
+      "ultimo_visto_ts": "2026-12-18T02:28:39-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Anon",
       "kills": 11,
       "deaths": 14,
@@ -7459,14 +7467,6 @@
       "bandeiras": 0,
       "ultimo_visto_ts": "2026-12-17T21:28:48-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ZZ|jiba",
-      "kills": 7,
-      "deaths": 6,
-      "bandeiras": 2,
-      "ultimo_visto_ts": "2026-12-18T02:27:25-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "jay",
@@ -8191,13 +8191,13 @@
       "mapa": "ac_mines",
       "jogadores": {
         "ZZ|jiba": {
-          "kills": 5,
-          "deaths": 0,
+          "kills": 9,
+          "deaths": 1,
           "bandeiras": 2
         },
         "Killerfrog": {
-          "kills": 0,
-          "deaths": 5,
+          "kills": 1,
+          "deaths": 9,
           "bandeiras": 2
         },
         "TrueHeart": {
