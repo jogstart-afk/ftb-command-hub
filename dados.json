@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T07:55:32-03:00",
+  "atualizado_em": "2026-12-18T07:56:30-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_africa",
       "modo": "DM",
-      "minutos_restantes": 2,
+      "minutos_restantes": 1,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,10 +24,21 @@
           "cn": 1,
           "nick": "WeenieWarrior",
           "time": "CLA",
-          "kills": 9,
-          "deaths": 3,
+          "kills": 16,
+          "deaths": 4,
           "bandeiras": 0,
           "ping": 73,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "SteveRoger=zZz=",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 164,
           "role": 0,
           "state": 0
         },
@@ -36,22 +47,11 @@
           "nick": "lk",
           "time": "RVSF",
           "kills": 1,
-          "deaths": 11,
+          "deaths": 16,
           "bandeiras": 0,
-          "ping": 148,
+          "ping": 147,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "SteveRoger=zZz=",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 171,
-          "role": 0,
-          "state": 5
         }
       ]
     },
@@ -2662,6 +2662,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "WeenieWarrior",
+      "kills": 43,
+      "deaths": 21,
+      "bandeiras": 0,
+      "segundos": 119,
+      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Botles",
       "kills": 43,
       "deaths": 40,
@@ -2705,6 +2714,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "SteveRoger=zZz=",
+      "kills": 40,
+      "deaths": 29,
+      "bandeiras": 3,
+      "segundos": 58,
+      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "pussyjuice",
@@ -2842,15 +2860,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "SteveRoger=zZz=",
-      "kills": 37,
-      "deaths": 25,
-      "bandeiras": 3,
-      "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T07:55:32-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "ELProkop",
       "kills": 37,
       "deaths": 20,
@@ -2866,15 +2875,6 @@
       "bandeiras": 6,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "WeenieWarrior",
-      "kills": 36,
-      "deaths": 20,
-      "bandeiras": 0,
-      "segundos": 61,
-      "ultimo_visto_ts": "2026-12-18T07:55:32-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6145,15 +6145,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "lk",
-      "kills": 1,
-      "deaths": 11,
-      "bandeiras": 0,
-      "segundos": 480,
-      "ultimo_visto_ts": "2026-12-18T07:55:32-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "riyo",
       "kills": 1,
       "deaths": 11,
@@ -6170,6 +6161,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T00:54:50.195196-03:00",
       "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "lk",
+      "kills": 1,
+      "deaths": 16,
+      "bandeiras": 0,
+      "segundos": 538,
+      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Jimbo",
@@ -8307,6 +8307,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "WeenieWarrior",
+      "kills": 11,
+      "deaths": 2,
+      "bandeiras": 0,
+      "segundos": 119,
+      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Anon",
       "kills": 11,
       "deaths": 14,
@@ -8541,15 +8550,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "WeenieWarrior",
-      "kills": 4,
-      "deaths": 1,
-      "bandeiras": 0,
-      "segundos": 61,
-      "ultimo_visto_ts": "2026-12-18T07:55:32-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -8593,6 +8593,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:21:29-03:00",
       "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "SteveRoger=zZz=",
+      "kills": 3,
+      "deaths": 4,
+      "bandeiras": 0,
+      "segundos": 58,
+      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "chatoul",
@@ -8750,10 +8759,10 @@
     {
       "nick": "lk",
       "kills": 1,
-      "deaths": 11,
+      "deaths": 16,
       "bandeiras": 0,
-      "segundos": 480,
-      "ultimo_visto_ts": "2026-12-18T07:55:32-03:00",
+      "segundos": 538,
+      "ultimo_visto_ts": "2026-12-18T07:56:30-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9099,15 +9108,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "SteveRoger=zZz=",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T07:55:32-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "UltraInstinct",
       "kills": 0,
       "deaths": 0,
@@ -9244,18 +9244,18 @@
       "mapa": "ac_africa",
       "jogadores": {
         "WeenieWarrior": {
-          "kills": 9,
-          "deaths": 3,
+          "kills": 16,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "SteveRoger=zZz=": {
+          "kills": 3,
+          "deaths": 4,
           "bandeiras": 0
         },
         "lk": {
           "kills": 1,
-          "deaths": 11,
-          "bandeiras": 0
-        },
-        "SteveRoger=zZz=": {
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 16,
           "bandeiras": 0
         }
       }
