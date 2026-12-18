@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T03:54:45-03:00",
+  "atualizado_em": "2026-12-18T03:55:31-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_gothic",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 7,
+      "minutos_restantes": 6,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,31 +24,31 @@
           "cn": 2,
           "nick": "TrueHeart",
           "time": "CLA",
-          "kills": 16,
-          "deaths": 5,
+          "kills": 18,
+          "deaths": 7,
           "bandeiras": 2,
           "ping": 90,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "Rasputin",
           "time": "CLA",
-          "kills": 10,
-          "deaths": 11,
+          "kills": 13,
+          "deaths": 12,
           "bandeiras": 0,
-          "ping": 121,
+          "ping": 159,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 0,
           "nick": "FTB|M4Tr!X",
           "time": "RVSF",
           "kills": 4,
-          "deaths": 10,
-          "bandeiras": 0,
+          "deaths": 12,
+          "bandeiras": 1,
           "ping": 80,
           "role": 0,
           "state": 0
@@ -96,6 +96,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "03:55:31",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "03:53:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
@@ -251,10 +255,6 @@
     {
       "hora": "02:12:10",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba saiu da partida."
-    },
-    {
-      "hora": "02:12:10",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] sniper_br saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -288,10 +288,10 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2553,
-      "deaths": 2949,
-      "bandeiras": 149,
-      "segundos": 612,
-      "ultimo_visto_ts": "2026-12-18T03:54:45-03:00",
+      "deaths": 2951,
+      "bandeiras": 150,
+      "segundos": 658,
+      "ultimo_visto_ts": "2026-12-18T03:55:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -305,11 +305,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1767,
-      "deaths": 1042,
+      "kills": 1769,
+      "deaths": 1044,
       "bandeiras": 286,
-      "segundos": 612,
-      "ultimo_visto_ts": "2026-12-18T03:54:45-03:00",
+      "segundos": 658,
+      "ultimo_visto_ts": "2026-12-18T03:55:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1861,6 +1861,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Rasputin",
+      "kills": 80,
+      "deaths": 120,
+      "bandeiras": 0,
+      "segundos": 485,
+      "ultimo_visto_ts": "2026-12-18T03:55:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Old,Warrior",
       "kills": 79,
       "deaths": 73,
@@ -1922,15 +1931,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Rasputin",
-      "kills": 77,
-      "deaths": 119,
-      "bandeiras": 0,
-      "segundos": 439,
-      "ultimo_visto_ts": "2026-12-18T03:54:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "matageys",
@@ -7291,11 +7291,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1234,
-      "deaths": 761,
+      "kills": 1236,
+      "deaths": 763,
       "bandeiras": 181,
-      "segundos": 612,
-      "ultimo_visto_ts": "2026-12-18T03:54:45-03:00",
+      "segundos": 658,
+      "ultimo_visto_ts": "2026-12-18T03:55:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7310,10 +7310,10 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 794,
-      "deaths": 986,
-      "bandeiras": 36,
-      "segundos": 612,
-      "ultimo_visto_ts": "2026-12-18T03:54:45-03:00",
+      "deaths": 988,
+      "bandeiras": 37,
+      "segundos": 658,
+      "ultimo_visto_ts": "2026-12-18T03:55:31-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7659,6 +7659,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Rasputin",
+      "kills": 80,
+      "deaths": 120,
+      "bandeiras": 0,
+      "segundos": 485,
+      "ultimo_visto_ts": "2026-12-18T03:55:31-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "phiexe",
       "kills": 78,
       "deaths": 65,
@@ -7684,15 +7693,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Rasputin",
-      "kills": 77,
-      "deaths": 119,
-      "bandeiras": 0,
-      "segundos": 439,
-      "ultimo_visto_ts": "2026-12-18T03:54:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "|LAG|jConnor",
@@ -9217,19 +9217,19 @@
       "mapa": "ac_gothic",
       "jogadores": {
         "TrueHeart": {
-          "kills": 16,
-          "deaths": 5,
+          "kills": 18,
+          "deaths": 7,
           "bandeiras": 2
         },
         "Rasputin": {
-          "kills": 10,
-          "deaths": 11,
+          "kills": 13,
+          "deaths": 12,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 4,
-          "deaths": 10,
-          "bandeiras": 0
+          "deaths": 12,
+          "bandeiras": 1
         }
       }
     },
