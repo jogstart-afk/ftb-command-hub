@@ -134,8 +134,8 @@ label{font-size:.82rem;color:var(--muted);font-weight:600;display:block}
 
 /* ===== Aba Membros do Clã (Visualizador / Carrossel) ===== */
 .member-viewer{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:24px;display:grid;grid-template-columns:280px 1fr;gap:24px;align-items:center;box-shadow:0 12px 28px rgba(0,0,0,.3)}
-.member-skin-box{background:radial-gradient(circle at center,rgba(56,189,248,.16),rgba(11,17,32,.95));border:1px solid var(--border);border-radius:12px;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
-.member-skin-box img{width:100%;height:100%;object-fit:cover;display:block}
+.member-skin-box{background:radial-gradient(circle at center,rgba(56,189,248,.18) 0%,rgba(19,28,49,.88) 65%,rgba(11,17,32,.98) 100%);border:1px solid var(--border);border-radius:12px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:12px;overflow:hidden;position:relative;box-shadow:inset 0 0 24px rgba(56,189,248,.08)}
+.member-skin-box img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 8px 16px rgba(0,0,0,.55))}
 .member-info{display:flex;flex-direction:column;gap:12px}
 .member-role{display:inline-flex;align-self:flex-start;background:rgba(250,204,21,.14);color:var(--gold);border:1px solid rgba(250,204,21,.45);padding:4px 12px;border-radius:999px;font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
 .member-nick{font-size:1.8rem;font-weight:900;color:#f8fafc;margin:0}
@@ -908,365 +908,73 @@ function renderizar(dados) {
   listaSemanalFtb = listaSemanalGeral.filter(j => j.nick.toLowerCase().includes("ftb"));
   renderizarRankingsSemanais();
 
+  sincronizarMembrosComRanking();
   popularSeletorAnalise();
   renderizarVencedoresSemanais();
   atualizarCronometroSemanal();
 }
 
 function popularSeletorAnalise() {
-  const sel = document.getElementById("select-analise-jogador");
-  if (!sel) return;
-  const atual = sel.value;
-  const ordenados = ordenarListaRanking(listaRankGeral, "kills", "desc");
-  sel.innerHTML = `<option value="">Selecione um jogador...</option>` +
-    ordenados.map((j, idx) => `<option value="${esc(j.nick)}">#${idx + 1} — ${esc(j.nick)} (${j.kills} K / ${j.deaths} D / ${j.bandeiras} F)</option>`).join("");
-
-  if (atual && ordenados.some(j => j.nick === atual)) {
-    sel.value = atual;
-    renderizarAnaliseJogador(atual);
-  } else if (ordenados.length > 0) {
-    sel.value = ordenados[0].nick;
-    renderizarAnaliseJogador(ordenados[0].nick);
-  } else {
-    document.getElementById("resultado-analise-jogador").innerHTML = `<div class="empty">Ainda não há jogadores suficientes no ranking histórico para análise.</div>`;
-  }
-}
-
-function buscarJogadorAnalise(termo) {
-  const limpo = String(termo || "").trim().toLowerCase();
-  if (!limpo) return;
-  const achado = listaRankGeral.find(j => j.nick.toLowerCase() === limpo)
-    || listaRankGeral.find(j => j.nick.toLowerCase().includes(limpo));
-  if (achado) {
-    const sel = document.getElementById("select-analise-jogador");
-    if (sel) sel.value = achado.nick;
-    renderizarAnaliseJogador(achado.nick);
-  }
-}
-
-function gerarDiagnosticoCritico(j, posGeral, totalJogadores, semanalInfo) {
-  const k = Number(j.kills || 0);
-  const d = Number(j.deaths || 0);
-  const f = Number(j.bandeiras || 0);
-  const pts = k + (f * 2) - d;
-  const kd = d > 0 ? k / d : k;
-  const kdStr = kd.toFixed(2);
-  const ratioFlag = k > 0 ? f / k : 0;
-  const volume = k + d;
-
-  let arquetipo = "Soldado Regular";
-  let icone = "🎯";
-  let critica = "";
-  let pontoForte = "";
-  let pontoFraco = "";
-
-  if (volume < 25) {
-    arquetipo = "Recruta em Aquecimento";
-    icone = "🪖";
-    critica = `Os números de <strong>${esc(j.nick)}</strong> ainda são pequenos demais para bancar qualquer moral no lobby. Com apenas <strong>${k} kills</strong> e <strong>${d} mortes</strong>, o diagnóstico é direto: falta tempo de servidor. Aparecer de vez em quando não intimida ninguém — precisa jogar mais rodadas para mostrar se é jogador de impacto ou só turista.`;
-    pontoForte = "Ainda tem margem total para construir um K/D limpo sem carregar vícios antigos.";
-    pontoFraco = "Volume baixíssimo de combate. Não dá para confiar como peça fixa de CF ainda.";
-  } else if (kd >= 2.0 && ratioFlag >= 0.08) {
-    arquetipo = "Monstro Completo (Carry)";
-    icone = "👑";
-    critica = `Não tem muito o que discutir aqui: <strong>${esc(j.nick)}</strong> é o tipo de jogador que carrega o servidor nas costas. Um K/D absurdo de <strong>${kdStr}</strong> somado a <strong>${f} bandeiras</strong> mostra que não se trata apenas de ficar caçando frag fácil — o sujeito mata muito e ainda resolve o objetivo. Se jogar sério no mesmo time, o adversário precisa de plano B.`;
-    pontoForte = "Domínio completo: letal na trocação e presente no objetivo do mapa.";
-    pontoFraco = "Corre o risco de ficar sobrecarregado ou se acomodar quando o lobby está fraco.";
-  } else if (kd >= 1.75 && f === 0) {
-    arquetipo = "Lobo Solitário de Frag";
-    icone = "🐺";
-    critica = `<strong>${esc(j.nick)}</strong> sabe atirar, isso é fato — <strong>${kdStr} de K/D</strong> não cai do céu. Porém, <strong>zero bandeiras</strong> acumuladas conta outra história: parece aquele jogador que trata partida de CTF como mata-mata individual. Ótimo para abrir espaço e assustar no placar de kills, mas se o time precisar de alguém para se jogar na bandeira inimiga, é bom não contar muito com ele.`;
-    pontoForte = "Mira afiada e excelente taxa de sobrevivência nas trocas diretas.";
-    pontoFraco = "Alergia declarada ao objetivo (0 flags). Frag bonito nem sempre ganha o mapa.";
-  } else if (ratioFlag >= 0.14 && kd < 1.3) {
-    arquetipo = "Kamikaze da Bandeira";
-    icone = "🚩";
-    critica = `Respeito total pela entrega: <strong>${esc(j.nick)}</strong> não tem medo de morrer pelo time. Com <strong>${f} bandeiras</strong> em um K/D de <strong>${kdStr}</strong>, fica claro que o foco é correr para o objetivo a qualquer custo. O problema? Morrer <strong>${d} vezes</strong> entrega muitos pontos e deixa a defesa desfalcada. Se aprender a segurar o dedo um segundo antes de rushear, vira peça de ouro.`;
-    pontoForte = "Coragem e leitura de objetivo muito acima da média do servidor.";
-    pontoFraco = "Excesso de mortes por rush precipitado. Precisa trocar mais e se expor menos.";
-  } else if (kd >= 1.35) {
-    arquetipo = "Predador Consistente";
-    icone = "⚡";
-    critica = `<strong>${esc(j.nick)}</strong> entrega exatamente o que um clã competitivo espera: solidez. Com <strong>${k} kills</strong>, <strong>${d} deaths</strong> (K/D <strong>${kdStr}</strong>) e <strong>${f} bandeiras</strong>, é um jogador difícil de anular. Não é invencível, mas raramente afunda o time. Um pouco mais de agressividade na bandeira inimiga colocaria esse perfil facilmente no topo absoluto.`;
-    pontoForte = "Consistência acima da média e bom saldo de pontos (${pts}).".replace("${pts}", pts);
-    pontoFraco = "Pode arriscar mais jogadas decisivas para sair da zona de conforto.";
-  } else if (kd >= 0.9 && kd < 1.35) {
-    arquetipo = "Operário do Lobby";
-    icone = "🛠️";
-    critica = `O perfil de <strong>${esc(j.nick)}</strong> é o famoso "nem fede, nem cheira" — com respeito, claro. Um K/D de <strong>${kdStr}</strong> mostra que entrega uma trocação honesta: mata um, morre um. Para um jogador casual está ótimo; mas se a ambição for brigar pelo pódio semanal do FTB, vai precisar parar de aceitar o empate nos duelos e punir mais os erros dos adversários.`;
-    pontoForte = "Equilíbrio razoável e presença constante sem comprometer completamente o saldo.";
-    pontoFraco = "Falta poder de decisão. Trocar 1 por 1 não vira partida apertada.";
-  } else {
-    arquetipo = "Alvo Favorito do Servidor";
-    icone = "💀";
-    critica = `Vou ser sincero com os números na mesa: <strong>${esc(j.nick)}</strong> está sofrendo no servidor. São <strong>${k} kills</strong> contra <strong>${d} mortes</strong> (K/D <strong>${kdStr}</strong>) e um saldo de <strong>${pts} pontos</strong>. Ou está jogando de peito aberto no meio do mapa sem cobertura, ou está enfrentando gente bem mais experiente e insistindo no mesmo erro. A boa notícia? Dá para virar esse jogo com posicionamento e menos pressa na hora de avançar.`;
-    pontoForte = "Persistência de continuar entrando no servidor e enfrentando o lobby.";
-    pontoFraco = "Exposição excessiva e taxa de mortes muito alta. Precisa priorizar posicionamento e cover.";
-  }
-
-  let notaSemanal = "";
-  if (semanalInfo) {
-    const sk = Number(semanalInfo.kills || 0);
-    const sd = Number(semanalInfo.deaths || 0);
-    const skd = sd > 0 ? (sk / sd).toFixed(2) : sk.toFixed(2);
-    notaSemanal = ` Nesta semana, já registrou <strong>${sk} kills / ${sd} deaths</strong> (K/D ${skd}).`;
-  } else {
-    notaSemanal = ` Nesta semana ainda não pontuou no ranking semanal — está em modo hibernação.`;
-  }
-
-  return {
-    arquetipo,
-    icone,
-    critica: critica + notaSemanal,
-    pontoForte,
-    pontoFraco,
-    pts,
-    kdStr,
-    posGeral,
-    totalJogadores
-  };
-}
-
-function renderizarAnaliseJogador(nickSelecionado) {
-  const container = document.getElementById("resultado-analise-jogador");
-  if (!container) return;
-
-  const ordenados = ordenarListaRanking(listaRankGeral, "kills", "desc");
-  const idx = ordenados.findIndex(j => j.nick === nickSelecionado);
-  if (idx === -1) {
-    container.innerHTML = `<div class="empty">Selecione um jogador válido na lista acima.</div>`;
-    return;
-  }
-
-  const jogador = ordenados[idx];
-  const semanalInfo = listaSemanalGeral.find(j => j.nick === jogador.nick) || null;
-  const diag = gerarDiagnosticoCritico(jogador, idx + 1, ordenados.length, semanalInfo);
-  const visto = formatarUltimoVisto(jogador.ultimo_visto_ts, jogador.ultimo_visto_srv);
-
-  container.innerHTML = `
-    <div class="profile-hero">
-      <div class="profile-top">
-        <div>
-          <h3 class="profile-name">${esc(jogador.nick)}</h3>
-          <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
-            Posição no Histórico Geral: <strong style="color:#f8fafc;">#${diag.posGeral} de ${diag.totalJogadores}</strong> · ${esc(visto.texto)}
-          </div>
-        </div>
-        <span class="profile-archetype">${diag.icone} ${esc(diag.arquetipo)}</span>
-      </div>
-
-      <div class="stats-strip">
-        <div class="stat-box"><span>Kills</span><strong style="color:#38bdf8;">${jogador.kills}</strong></div>
-        <div class="stat-box"><span>Deaths</span><strong style="color:#fb7185;">${jogador.deaths}</strong></div>
-        <div class="stat-box"><span>K/D Ratio</span><strong style="color:#facc15;">${diag.kdStr}</strong></div>
-        <div class="stat-box"><span>Bandeiras</span><strong style="color:#22c55e;">${jogador.bandeiras}</strong></div>
-        <div class="stat-box"><span>Saldo Pts</span><strong style="color:${diag.pts >= 0 ? "#facc15" : "#ef4444"};">${diag.pts}</strong></div>
-      </div>
-
-      <div class="critique-box">
-        <div class="critique-title">🎙️ Veredito Crítico da Central FTB</div>
-        <div>${diag.critica}</div>
-      </div>
-
-      <div class="verdict-grid">
-        <div class="verdict-card good">
-          <h4>✓ O que salva / Ponto Forte</h4>
-          <div>${esc(diag.pontoForte)}</div>
-        </div>
-        <div class="verdict-card warn">
-          <h4>! Onde precisa melhorar</h4>
-          <div>${esc(diag.pontoFraco)}</div>
-        </div>
-      </div>
-    </div>`;
-}
-
-async function carregarDados(manual = false) {
-  const info = document.getElementById("info-sync");
-  if (manual) info.textContent = "A atualizar...";
-  try {
-    const r = await fetch(`dados.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    renderizar(await r.json());
-    const agoraBr = new Date().toLocaleString("pt-BR", {
-      timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric",
-      hour: "2-digit", minute: "2-digit", second: "2-digit",
-    }).replace(",", "");
-    info.textContent = `Última verificação: ${agoraBr} (BRT)`;
-  } catch (err) {
-    info.textContent = `Erro ao ler dados.json: ${err.message}`;
-  } finally {
-    restantes = 60;
-    document.getElementById("contador-proxima").innerHTML = `Próxima atualização: <strong>${restantes}s</strong>`;
-  }
-}
-
-function limparCorAC(str) {
-  return String(str || "")
-    .replace(/[\x0c\u000c].?/g, "")
-    .replace(/\\f[0-9r]/gi, "")
-    .replace(/[\x00-\x1f\x7f]/g, "")
-    .trim();
-}
-
-function obterNicksIgnorados() {
-  const raw = document.getElementById("input-ignorar").value || "";
-  return new Set(raw.split(/[\s,;]+/).map(s => limparCorAC(s).toLowerCase()).filter(Boolean));
-}
-
-function detectarCabecalhoTabela(tokens) {
-  const lower = tokens.map(t => t.toLowerCase());
-  const idxCn = lower.indexOf("cn");
-  const idxName = lower.indexOf("name") !== -1 ? lower.indexOf("name") : lower.indexOf("nick");
-  const idxFrag = lower.indexOf("frag") !== -1 ? lower.indexOf("frag") : lower.indexOf("frags");
-  const idxDeath = lower.indexOf("death") !== -1 ? lower.indexOf("death") : lower.indexOf("deaths");
-  if (idxCn === -1 || idxName === -1 || idxFrag === -1 || idxDeath === -1) return null;
-  const idxTeam = lower.indexOf("team");
-  const idxFlag = lower.indexOf("flag") !== -1 ? lower.indexOf("flag") : lower.indexOf("flags");
-  const colsAposName = tokens.length - (idxName + 1);
-  if (colsAposName < 2) return null;
-  return { idxCn, idxName, idxTeam, idxFlag, idxFrag, idxDeath, colsAposName };
-}
-
-function parsearLinhaTabela(tokens, cab) {
-  if (tokens.length < cab.idxName + 1 + cab.colsAposName) return null;
-  const cn = Number(tokens[cab.idxCn]);
-  if (!Number.isInteger(cn) || cn < 0 || cn > 64) return null;
-  const nameStart = cab.idxName;
-  const nameEnd = tokens.length - cab.colsAposName;
-  if (nameEnd <= nameStart) return null;
-  const nick = limparCorAC(tokens.slice(nameStart, nameEnd).join(" "));
-  if (!nick || nick.length > 24) return null;
-  const posBase = nameEnd - (cab.idxName + 1);
-  const getCol = idx => idx === -1 ? 0 : Number(tokens[idx + posBase]);
-  const frag = getCol(cab.idxFrag), death = getCol(cab.idxDeath);
-  const flag = cab.idxFlag === -1 ? 0 : getCol(cab.idxFlag);
-  if (!Number.isFinite(frag) || !Number.isFinite(death) || !Number.isFinite(flag)) return null;
-  if (frag < -200 || frag > 2000 || death < 0 || death > 2000 || flag < 0 || flag > 200) return null;
-  return { cn, nick, kills: Math.max(0, Math.trunc(frag)), deaths: Math.max(0, Math.trunc(death)), bandeiras: Math.max(0, Math.trunc(flag)) };
-}
-
-function extrairEstatisticasLog(textoLog, ignoradosSet) {
-  const linhas = String(textoLog || "").split(/\r?\n/);
-  let cabAtual = null;
-  let quadroAtual = new Map();
-  const quadros = [];
-  let totalQuadros = 0;
-
-  function fecharQuadro() {
-    if (quadroAtual.size > 0) { quadros.push(Array.from(quadroAtual.values())); totalQuadros++; }
-    cabAtual = null;
-    quadroAtual = new Map();
-  }
-
-  for (const linhaBruta of linhas) {
-    const linha = linhaBruta.trim();
-    if (!linha) { if (cabAtual) fecharQuadro(); continue; }
-    if (/^team\s+[a-z0-9_-]+\s*:/i.test(linha)) continue;
-
-    const semPrefixo = linha.replace(/^\[[^\]]+\]\s*|\b(info|status|game status)\s*:\s*/gi, "").trim();
-    const tokens = semPrefixo.split(/\s+/).filter(Boolean);
-
-    const cabDetectado = detectarCabecalhoTabela(tokens);
-    if (cabDetectado) {
-      if (cabAtual && quadroAtual.size > 0) fecharQuadro();
-      cabAtual = cabDetectado;
-      quadroAtual = new Map();
-      continue;
-    }
-
-    if (cabAtual) {
-      const parsed = parsearLinhaTabela(tokens, cabAtual);
-      if (parsed) {
-        if (ignoradosSet.has(parsed.nick.toLowerCase())) continue;
-        quadroAtual.set(parsed.nick, { nick: parsed.nick, kills: parsed.kills, deaths: parsed.deaths, bandeiras: parsed.bandeiras });
-        continue;
-      }
-    }
-  }
-  if (quadroAtual.size > 0) fecharQuadro();
-
-  const acumulado = new Map();
-  for (const listaQuadro of quadros) {
-    for (const jog of listaQuadro) {
-      const prev = acumulado.get(jog.nick) || { nick: jog.nick, kills: 0, deaths: 0, bandeiras: 0 };
-      prev.kills += jog.kills; prev.deaths += jog.deaths; prev.bandeiras += jog.bandeiras;
-      acumulado.set(jog.nick, prev);
-    }
-  }
-  const lista = Array.from(acumulado.values()).sort((a, b) => b.kills - a.kills || b.bandeiras - a.bandeiras || a.deaths - b.deaths);
-  return { lista, totalQuadros };
-}
-
-function processarLogManual() {
-  const texto = document.getElementById("input-log").value;
-  const { lista, totalQuadros } = extrairEstatisticasLog(texto, obterNicksIgnorados());
-  ultimoLogProcessado = lista;
-  document.getElementById("feedback-migracao").innerHTML = "";
-  const boxMigrar = document.getElementById("box-migrar-rank");
-  if (!lista.length) {
-    ultimoLogProcessado = [];
-    boxMigrar.style.display = "none";
-    document.getElementById("resultado-log-manual").innerHTML = `<div class="empty">Nenhum quadro ou estatística reconhecida no log informado.</div>`;
-    return;
-  }
-  boxMigrar.style.display = "block";
-  document.getElementById("resultado-log-manual").innerHTML =
-    `<div class="resumo-box">Quadros/blocos lidos: <strong>${totalQuadros}</strong> · Jogadores encontrados: <strong>${lista.length}</strong></div>` +
-    tabelaRank(lista, "Nada encontrado.");
-}
-
-function limparLogManual() {
-  document.getElementById("input-log").value = "";
-  document.getElementById("resultado-log-manual").innerHTML = "";
-  document.getElementById("feedback-migracao").innerHTML = "";
-  document.getElementById("box-migrar-rank").style.display = "none";
-  ultimoLogProcessado = [];
-}
-
-function gerarPayloadRetroativo() {
-  const agora = new Date();
-  const stamp = agora.toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
-  const rand = Math.random().toString(36).slice(2, 7);
-  box.innerHTML = `<div class="card">
-    <div class="srv-title">${esc(j.nick)}</div>
-    <div class="an-titulo">${esc(a.titulo)}</div>
-    ${a.aviso ? `<div class="an-aviso">${esc(a.aviso)}</div>` : ""}
-    <div class="an-stats">
-      <div class="an-stat"><span>Kills</span><strong>${S.k}</strong></div><div class="an-stat"><span>Deaths</span><strong>${S.d}</strong></div>
-      <div class="an-stat"><span>K/D</span><strong>${S.kd}</strong></div><div class="an-stat"><span>% a favor</span><strong>${S.pct}%</strong></div>
-      <div class="an-stat"><span>Flags</span><strong>${S.f}</strong></div><div class="an-stat"><span>Pontos</span><strong>${S.pts}</strong></div>
-      <div class="an-stat"><span>Posição (Pts)</span><strong>${S.pos}º</strong></div><div class="an-stat"><span>Tempo</span><strong>${esc(S.tempo)}</strong></div>
-    </div>
-    ${tabela}
-    <div class="an-texto">${a.paras.map(p => `<p>${esc(p)}</p>`).join("")}</div>
-  </div>`;
-}
-
-/* ===== Membros do Clã (Visualizador / Carrossel) =====
-   Para adicionar ou editar membros, basta alterar a lista abaixo.
-   Coloque o arquivo da skin (ex.: skin-gil.png) na mesma pasta do HTML. */
-const MEMBROS_CLA = [
-  {
-    nick: "FTB|Gil/Brasil",
-    cargo: "Líder / Fundador",
+/* ===== Membros do Clã (Visualizador / Carrossel dinâmico do Ranking FTB) =====
+   Os membros são carregados automaticamente de quem aparece no Ranking FTB.
+   O FTB Buga é sempre fixado em primeiro lugar como Membro Fundador.
+   Para adicionar a foto da skin e a bio de cada um, basta preencher no mapa abaixo. */
+const PERFIS_MEMBROS_CUSTOM = {
+  "ftb buga": {
+    cargo: "Membro Fundador",
+    imagem: "skin-buga.png",
+    descricao: "Membro fundador do clã Fúria Tática Brasil (FTB)."
+  },
+  "ftb|gil/brasil": {
+    cargo: "Membro FTB",
     imagem: "skin-gil.png",
     descricao: "Texto de autodescrição será preenchido em breve."
-  },
+  }
+};
+
+let MEMBROS_CLA = [
   {
-    nick: "1Cap",
-    cargo: "Membro FTB",
-    imagem: "skin-1cap.png",
-    descricao: "Texto de autodescrição será preenchido em breve."
-  },
-  {
-    nick: "Noobinho",
-    cargo: "Membro FTB",
-    imagem: "skin-noobinho.png",
-    descricao: "Texto de autodescrição será preenchido em breve."
+    nick: "FTB Buga",
+    cargo: "Membro Fundador",
+    imagem: "skin-buga.png",
+    descricao: "Membro fundador do clã Fúria Tática Brasil (FTB)."
   }
 ];
 let indiceMembroAtual = 0;
+
+function sincronizarMembrosComRanking() {
+  const ordenados = ordenarListaRanking(listaRankFtb, "kills", "desc");
+  const mapa = new Map();
+
+  // Garante FTB Buga sempre em primeiro lugar como Membro Fundador
+  const achadoBuga = ordenados.find(j => j.nick.toLowerCase().includes("buga"));
+  const nickBuga = achadoBuga ? achadoBuga.nick : "FTB Buga";
+  const cfgBuga = PERFIS_MEMBROS_CUSTOM[nickBuga.toLowerCase()] || PERFIS_MEMBROS_CUSTOM["ftb buga"];
+  mapa.set(nickBuga.toLowerCase(), {
+    nick: nickBuga,
+    cargo: cfgBuga.cargo || "Membro Fundador",
+    imagem: cfgBuga.imagem || "skin-buga.png",
+    descricao: cfgBuga.descricao || "Membro fundador do clã Fúria Tática Brasil (FTB)."
+  });
+
+  // Adiciona automaticamente todos os demais membros reais do Ranking FTB
+  ordenados.forEach(j => {
+    const key = j.nick.toLowerCase();
+    if (mapa.has(key)) return;
+    const custom = PERFIS_MEMBROS_CUSTOM[key] || {};
+    const slug = key.replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    mapa.set(key, {
+      nick: j.nick,
+      cargo: custom.cargo || "Membro FTB",
+      imagem: custom.imagem || `skin-${slug}.png`,
+      descricao: custom.descricao || "Texto de autodescrição será preenchido em breve."
+    });
+  });
+
+  MEMBROS_CLA = Array.from(mapa.values());
+  if (indiceMembroAtual >= MEMBROS_CLA.length) indiceMembroAtual = 0;
+  renderizarMembroCla();
+}
 
 function renderizarMembroCla() {
   const viewer = document.getElementById("viewer-membro-cla");
