@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T00:02:45-03:00",
+  "atualizado_em": "2026-12-18T00:03:48-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -26,18 +26,18 @@
           "kills": 13,
           "deaths": 9,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 91,
           "role": 0,
           "state": 5
         },
         {
-          "cn": 3,
-          "nick": "NOh@CK",
-          "time": "CLA",
-          "kills": 7,
-          "deaths": 6,
-          "bandeiras": 3,
-          "ping": 44,
+          "cn": 1,
+          "nick": "Lestat",
+          "time": "RVSF",
+          "kills": 9,
+          "deaths": 3,
+          "bandeiras": 1,
+          "ping": 79,
           "role": 0,
           "state": 0
         },
@@ -45,21 +45,21 @@
           "cn": 5,
           "nick": "Juan.Moreira",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 9,
+          "kills": 8,
+          "deaths": 12,
           "bandeiras": 1,
           "ping": 165,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
-          "cn": 1,
-          "nick": "Lestat",
+          "cn": 2,
+          "nick": "erikkk",
           "time": "RVSF",
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 76,
+          "kills": 0,
+          "deaths": 8,
+          "bandeiras": 2,
+          "ping": 157,
           "role": 0,
           "state": 0
         },
@@ -75,13 +75,13 @@
           "state": 5
         },
         {
-          "cn": 2,
-          "nick": "erikkk",
-          "time": "RVSF",
+          "cn": 3,
+          "nick": "TukuloSakayama",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 8,
+          "deaths": 1,
           "bandeiras": 0,
-          "ping": 160,
+          "ping": 135,
           "role": 0,
           "state": 0
         }
@@ -125,6 +125,22 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:03:48",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Lestat pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "00:03:48",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] erikkk pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "00:03:48",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TukuloSakayama entrou na partida."
+    },
+    {
+      "hora": "00:03:48",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] NOh@CK saiu da partida."
+    },
     {
       "hora": "00:01:59",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] NOh@CK pontuou +2 bandeira(s)!"
@@ -268,22 +284,6 @@
     {
       "hora": "23:44:50",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] iBeTony pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:43:49",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_desert3."
-    },
-    {
-      "hora": "23:42:48",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_avenue."
-    },
-    {
-      "hora": "23:40:50",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:40:50",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -316,7 +316,7 @@
       "kills": 2535,
       "deaths": 2917,
       "bandeiras": 149,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -332,7 +332,7 @@
       "kills": 1622,
       "deaths": 948,
       "bandeiras": 284,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -401,10 +401,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 944,
-      "deaths": 402,
-      "bandeiras": 36,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "kills": 950,
+      "deaths": 403,
+      "bandeiras": 37,
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1480,20 +1480,20 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 101,
+      "deaths": 160,
+      "bandeiras": 11,
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "s0cio",
       "kills": 101,
       "deaths": 79,
       "bandeiras": 3,
       "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 100,
-      "deaths": 157,
-      "bandeiras": 11,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "TiAg0-22",
@@ -2196,8 +2196,8 @@
       "kills": 50,
       "deaths": 70,
       "bandeiras": 6,
-      "ultimo_visto_ts": "2026-12-17T21:00:46-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Uol",
@@ -2571,8 +2571,8 @@
       "nick": "erikkk",
       "kills": 37,
       "deaths": 109,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6478,7 +6478,7 @@
       "kills": 1089,
       "deaths": 667,
       "bandeiras": 179,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6494,7 +6494,7 @@
       "kills": 776,
       "deaths": 954,
       "bandeiras": 36,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -6723,10 +6723,10 @@
     },
     {
       "nick": "Lestat",
-      "kills": 91,
-      "deaths": 37,
-      "bandeiras": 7,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "kills": 97,
+      "deaths": 38,
+      "bandeiras": 8,
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7029,8 +7029,8 @@
       "nick": "erikkk",
       "kills": 37,
       "deaths": 109,
-      "bandeiras": 1,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
+      "bandeiras": 3,
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7074,6 +7074,14 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 30,
+      "deaths": 49,
+      "bandeiras": 4,
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Wy6!Husk",
       "kills": 30,
       "deaths": 31,
@@ -7088,14 +7096,6 @@
       "bandeiras": 15,
       "ultimo_visto_ts": "2026-12-17T14:27:31-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 29,
-      "deaths": 46,
-      "bandeiras": 4,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Coleman",
@@ -7982,8 +7982,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "ultimo_visto_ts": "2026-12-17T21:00:46-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-18T00:03:48-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "UltraInstinct",
@@ -8104,29 +8104,29 @@
           "deaths": 9,
           "bandeiras": 0
         },
-        "NOh@CK": {
-          "kills": 7,
-          "deaths": 6,
-          "bandeiras": 3
-        },
-        "Juan.Moreira": {
-          "kills": 7,
-          "deaths": 9,
+        "Lestat": {
+          "kills": 9,
+          "deaths": 3,
           "bandeiras": 1
         },
-        "Lestat": {
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 0
+        "Juan.Moreira": {
+          "kills": 8,
+          "deaths": 12,
+          "bandeiras": 1
+        },
+        "erikkk": {
+          "kills": 0,
+          "deaths": 8,
+          "bandeiras": 2
         },
         "FTB|M4Tr!X": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
         },
-        "erikkk": {
+        "TukuloSakayama": {
           "kills": 0,
-          "deaths": 8,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
