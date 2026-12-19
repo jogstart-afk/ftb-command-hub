@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:40:13-03:00",
+  "atualizado_em": "2026-12-19T00:41:02-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -27,24 +27,12 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_rampart",
-      "modo": "DM",
-      "minutos_restantes": 10,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "uk",
@@ -65,15 +53,35 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_arabian",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 99,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "00:41:02",
+      "texto": "[FURIA TATICA BRASIL - [USA] #2] TrueHeart saiu da partida."
+    },
+    {
+      "hora": "00:41:02",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart entrou na partida."
+    },
     {
       "hora": "00:40:13",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -225,14 +233,6 @@
     {
       "hora": "12:12:33",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
-    },
-    {
-      "hora": "12:11:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "12:10:27",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -278,8 +278,8 @@
       "deaths": 1084,
       "bandeiras": 293,
       "segundos": 3110,
-      "ultimo_visto_ts": "2026-12-19T00:40:13-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-19T00:41:02-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|TATU",
@@ -7309,8 +7309,8 @@
       "deaths": 803,
       "bandeiras": 188,
       "segundos": 3110,
-      "ultimo_visto_ts": "2026-12-19T00:40:13-03:00",
-      "ultimo_visto_srv": "[USA] #2"
+      "ultimo_visto_ts": "2026-12-19T00:41:02-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|CAMILO",
@@ -9280,14 +9280,8 @@
       "ip": "51.81.49.151",
       "porta": 30081,
       "status": "online",
-      "mapa": "ac_rampart",
-      "jogadores": {
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "uk": {
       "ip": "warden.craftyservers.com",
@@ -9300,8 +9294,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_arabian",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
