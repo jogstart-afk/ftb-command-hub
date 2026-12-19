@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:55:40-03:00",
+  "atualizado_em": "2026-12-19T00:56:02-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,31 +16,31 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 8,
+      "minutos_restantes": 7,
       "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 1,
+          "nick": "dressa",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 147,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
           "kills": 2,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0,
           "ping": 94,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "dressa",
-          "time": "CLA",
-          "kills": 1,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 148,
-          "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     },
@@ -286,10 +286,10 @@
     {
       "nick": "TrueHeart",
       "kills": 1856,
-      "deaths": 1085,
+      "deaths": 1086,
       "bandeiras": 293,
-      "segundos": 3581,
-      "ultimo_visto_ts": "2026-12-19T00:55:40-03:00",
+      "segundos": 3603,
+      "ultimo_visto_ts": "2026-12-19T00:56:02-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5459,6 +5459,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "dressa",
+      "kills": 2,
+      "deaths": 2,
+      "bandeiras": 0,
+      "segundos": 93,
+      "ultimo_visto_ts": "2026-12-19T00:56:02-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "pio",
       "kills": 2,
       "deaths": 2,
@@ -5979,15 +5988,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:04:49-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "dressa",
-      "kills": 1,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 71,
-      "ultimo_visto_ts": "2026-12-19T00:55:40-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "murilo",
@@ -7326,10 +7326,10 @@
     {
       "nick": "TrueHeart",
       "kills": 1323,
-      "deaths": 804,
+      "deaths": 805,
       "bandeiras": 188,
-      "segundos": 3581,
-      "ultimo_visto_ts": "2026-12-19T00:55:40-03:00",
+      "segundos": 3603,
+      "ultimo_visto_ts": "2026-12-19T00:56:02-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8674,6 +8674,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "dressa",
+      "kills": 2,
+      "deaths": 2,
+      "bandeiras": 0,
+      "segundos": 93,
+      "ultimo_visto_ts": "2026-12-19T00:56:02-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "migyek",
       "kills": 2,
       "deaths": 2,
@@ -8762,15 +8771,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:04:49-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "dressa",
-      "kills": 1,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 71,
-      "ultimo_visto_ts": "2026-12-19T00:55:40-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "anderPENE2",
@@ -9304,13 +9304,13 @@
       "status": "online",
       "mapa": "ac_douze",
       "jogadores": {
-        "TrueHeart": {
+        "dressa": {
           "kills": 2,
-          "deaths": 1,
+          "deaths": 2,
           "bandeiras": 0
         },
-        "dressa": {
-          "kills": 1,
+        "TrueHeart": {
+          "kills": 2,
           "deaths": 2,
           "bandeiras": 0
         }
