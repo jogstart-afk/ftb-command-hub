@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T01:02:00-03:00",
+  "atualizado_em": "2026-12-19T01:03:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,42 +14,20 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
-      "modo": "Team Keep the Flag",
-      "minutos_restantes": 1,
-      "jogadores_online": 4,
+      "mapa": "ac_dusk",
+      "modo": "CTF",
+      "minutos_restantes": 15,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "dressa",
-          "time": "CLA",
-          "kills": 8,
-          "deaths": 10,
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 146,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 6,
-          "deaths": 4,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 5
-        },
-        {
-          "cn": 2,
-          "nick": "INOSUKE",
-          "time": "CLA",
-          "kills": 4,
-          "deaths": 4,
-          "bandeiras": 0,
-          "ping": 268,
           "role": 0,
           "state": 0
         },
@@ -60,9 +38,20 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 150,
+          "ping": 148,
           "role": 0,
-          "state": 5
+          "state": 1
+        },
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 95,
+          "role": 0,
+          "state": 1
         }
       ]
     },
@@ -107,6 +96,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:03:04",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_dusk."
+    },
+    {
+      "hora": "01:03:04",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] INOSUKE saiu da partida."
+    },
     {
       "hora": "01:02:00",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|CAMILO entrou na partida."
@@ -258,14 +255,6 @@
     {
       "hora": "23:26:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] Omega entrou na partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] JihadJoe entrou na partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -274,8 +263,8 @@
       "kills": 7663,
       "deaths": 5272,
       "bandeiras": 640,
-      "segundos": 140,
-      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "segundos": 204,
+      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -310,8 +299,8 @@
       "kills": 1860,
       "deaths": 1088,
       "bandeiras": 293,
-      "segundos": 3961,
-      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "segundos": 4025,
+      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -4396,8 +4385,8 @@
       "kills": 8,
       "deaths": 10,
       "bandeiras": 0,
-      "segundos": 451,
-      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "segundos": 515,
+      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7359,8 +7348,8 @@
       "kills": 1327,
       "deaths": 807,
       "bandeiras": 188,
-      "segundos": 3961,
-      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "segundos": 4025,
+      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7368,8 +7357,8 @@
       "kills": 871,
       "deaths": 634,
       "bandeiras": 40,
-      "segundos": 140,
-      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "segundos": 204,
+      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8484,8 +8473,8 @@
       "kills": 8,
       "deaths": 10,
       "bandeiras": 0,
-      "segundos": 451,
-      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "segundos": 515,
+      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9342,24 +9331,19 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_douze",
+      "mapa": "ac_dusk",
       "jogadores": {
         "dressa": {
-          "kills": 8,
-          "deaths": 10,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 6,
-          "deaths": 4,
-          "bandeiras": 0
-        },
-        "INOSUKE": {
-          "kills": 4,
-          "deaths": 4,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "TrueHeart": {
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0
