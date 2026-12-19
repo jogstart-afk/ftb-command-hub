@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:59:23-03:00",
+  "atualizado_em": "2026-12-19T01:00:06-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,31 +16,42 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 4,
-      "jogadores_online": 2,
+      "minutos_restantes": 3,
+      "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 0,
           "nick": "TrueHeart",
-          "time": "RVSF",
-          "kills": 5,
+          "time": "SPECTATOR",
+          "kills": 6,
           "deaths": 4,
           "bandeiras": 0,
           "ping": 94,
           "role": 0,
-          "state": 0
+          "state": 5
         },
         {
           "cn": 1,
           "nick": "dressa",
           "time": "CLA",
-          "kills": 4,
-          "deaths": 5,
+          "kills": 5,
+          "deaths": 6,
           "bandeiras": 0,
           "ping": 147,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "INOSUKE",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 270,
+          "role": 0,
+          "state": 1
         }
       ]
     },
@@ -78,7 +89,7 @@
       "status": "online",
       "mapa": "ac_africa",
       "modo": "DM",
-      "minutos_restantes": 10,
+      "minutos_restantes": 9,
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
@@ -89,7 +100,7 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 145,
+          "ping": 146,
           "role": 0,
           "state": 0
         }
@@ -97,6 +108,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:00:06",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] INOSUKE entrou na partida."
+    },
     {
       "hora": "00:59:01",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
@@ -252,10 +267,6 @@
     {
       "hora": "23:26:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] BlackCatBones entrou na partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Friend_0f_P entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -264,8 +275,8 @@
       "kills": 7663,
       "deaths": 5272,
       "bandeiras": 640,
-      "segundos": 22,
-      "ultimo_visto_ts": "2026-12-19T00:59:23-03:00",
+      "segundos": 65,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -297,11 +308,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1859,
+      "kills": 1860,
       "deaths": 1088,
       "bandeiras": 293,
-      "segundos": 3804,
-      "ultimo_visto_ts": "2026-12-19T00:59:23-03:00",
+      "segundos": 3847,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -4769,6 +4780,15 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "dressa",
+      "kills": 5,
+      "deaths": 6,
+      "bandeiras": 0,
+      "segundos": 337,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "wwww",
       "kills": 5,
       "deaths": 7,
@@ -5091,15 +5111,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "dressa",
-      "kills": 4,
-      "deaths": 5,
-      "bandeiras": 0,
-      "segundos": 294,
-      "ultimo_visto_ts": "2026-12-19T00:59:23-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "adam_121",
@@ -6524,6 +6535,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "INOSUKE",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "itz_koroshAC",
       "kills": 0,
       "deaths": 0,
@@ -7337,11 +7357,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1326,
+      "kills": 1327,
       "deaths": 807,
       "bandeiras": 188,
-      "segundos": 3804,
-      "ultimo_visto_ts": "2026-12-19T00:59:23-03:00",
+      "segundos": 3847,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7349,8 +7369,8 @@
       "kills": 871,
       "deaths": 634,
       "bandeiras": 40,
-      "segundos": 22,
-      "ultimo_visto_ts": "2026-12-19T00:59:23-03:00",
+      "segundos": 65,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8560,6 +8580,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "dressa",
+      "kills": 5,
+      "deaths": 6,
+      "bandeiras": 0,
+      "segundos": 337,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "gander_abuser",
       "kills": 5,
       "deaths": 9,
@@ -8603,15 +8632,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T22:31:48-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "dressa",
-      "kills": 4,
-      "deaths": 5,
-      "bandeiras": 0,
-      "segundos": 294,
-      "ultimo_visto_ts": "2026-12-19T00:59:23-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Princ",
@@ -9010,6 +9030,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "INOSUKE",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T01:00:06-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "John",
       "kills": 0,
       "deaths": 0,
@@ -9317,13 +9346,18 @@
       "mapa": "ac_douze",
       "jogadores": {
         "TrueHeart": {
-          "kills": 5,
+          "kills": 6,
           "deaths": 4,
           "bandeiras": 0
         },
         "dressa": {
-          "kills": 4,
-          "deaths": 5,
+          "kills": 5,
+          "deaths": 6,
+          "bandeiras": 0
+        },
+        "INOSUKE": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
