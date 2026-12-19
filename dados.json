@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T21:32:02-03:00",
+  "atualizado_em": "2026-12-18T21:32:58-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,27 +53,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_lotus",
-      "modo": "DM",
-      "minutos_restantes": 10,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|Gil/Brasil",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 125,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "21:32:58",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Gil/Brasil saiu da partida."
+    },
     {
       "hora": "21:32:02",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Gil/Brasil entrou na partida."
@@ -229,10 +221,6 @@
     {
       "hora": "04:39:26",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "04:30:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -9258,14 +9246,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_lotus",
-      "jogadores": {
-        "FTB|Gil/Brasil": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
