@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:34:03-03:00",
+  "atualizado_em": "2026-12-19T00:35:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,14 +55,14 @@
       "status": "online",
       "mapa": "ac_arctic2",
       "modo": "Hunt the Flag",
-      "minutos_restantes": 9,
+      "minutos_restantes": 8,
       "jogadores_online": 1,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 1,
-          "nick": "Omega-3",
-          "time": "CLA",
+          "cn": 0,
+          "nick": "user",
+          "time": "RVSF",
           "kills": 4,
           "deaths": 6,
           "bandeiras": 0,
@@ -74,6 +74,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:35:03",
+      "texto": "[FURIA TATICA BRASIL - [BR]] user entrou na partida."
+    },
+    {
+      "hora": "00:35:03",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Omega-3 saiu da partida."
+    },
     {
       "hora": "00:31:00",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arctic2."
@@ -225,14 +233,6 @@
     {
       "hora": "12:05:50",
       "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
-    },
-    {
-      "hora": "12:04:31",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "11:03:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -6699,6 +6699,15 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "user",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T00:35:03-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "voixed",
       "kills": 0,
       "deaths": 0,
@@ -9149,6 +9158,15 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "user",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T00:35:03-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "yveltal",
       "kills": 0,
       "deaths": 0,
@@ -9278,7 +9296,7 @@
       "status": "online",
       "mapa": "ac_arctic2",
       "jogadores": {
-        "Omega-3": {
+        "user": {
           "kills": 4,
           "deaths": 6,
           "bandeiras": 0
