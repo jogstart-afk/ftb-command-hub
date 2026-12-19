@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T01:01:21-03:00",
+  "atualizado_em": "2026-12-19T01:02:00-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,20 +16,20 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 2,
-      "jogadores_online": 3,
+      "minutos_restantes": 1,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 1,
           "nick": "dressa",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 8,
+          "kills": 8,
+          "deaths": 10,
           "bandeiras": 0,
-          "ping": 148,
+          "ping": 146,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
@@ -38,7 +38,7 @@
           "kills": 6,
           "deaths": 4,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 95,
           "role": 0,
           "state": 5
         },
@@ -46,12 +46,23 @@
           "cn": 2,
           "nick": "INOSUKE",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 3,
+          "kills": 4,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 269,
+          "ping": 268,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "FTB|CAMILO",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 150,
+          "role": 0,
+          "state": 5
         }
       ]
     },
@@ -87,27 +98,23 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_africa",
-      "modo": "DM",
-      "minutos_restantes": 8,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|CAMILO",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 147,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "01:02:00",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|CAMILO entrou na partida."
+    },
+    {
+      "hora": "01:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
+    },
     {
       "hora": "01:00:06",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] INOSUKE entrou na partida."
@@ -259,14 +266,6 @@
     {
       "hora": "23:26:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS entrou na partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BlackCatBones entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -276,8 +275,8 @@
       "deaths": 5272,
       "bandeiras": 640,
       "segundos": 140,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|buga",
@@ -311,8 +310,8 @@
       "kills": 1860,
       "deaths": 1088,
       "bandeiras": 293,
-      "segundos": 3922,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
+      "segundos": 3961,
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -4393,6 +4392,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "dressa",
+      "kills": 8,
+      "deaths": 10,
+      "bandeiras": 0,
+      "segundos": 451,
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "S",
       "kills": 8,
       "deaths": 15,
@@ -4499,15 +4507,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "dressa",
-      "kills": 7,
-      "deaths": 8,
-      "bandeiras": 0,
-      "segundos": 412,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "G.S",
@@ -5059,6 +5058,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "INOSUKE",
+      "kills": 4,
+      "deaths": 3,
+      "bandeiras": 0,
+      "segundos": 114,
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "ccc",
       "kills": 4,
       "deaths": 4,
@@ -5489,15 +5497,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "INOSUKE",
-      "kills": 2,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 75,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "pio",
@@ -7360,8 +7359,8 @@
       "kills": 1327,
       "deaths": 807,
       "bandeiras": 188,
-      "segundos": 3922,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
+      "segundos": 3961,
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7370,8 +7369,8 @@
       "deaths": 634,
       "bandeiras": 40,
       "segundos": 140,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|M4Tr!X",
@@ -8481,6 +8480,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "dressa",
+      "kills": 8,
+      "deaths": 10,
+      "bandeiras": 0,
+      "segundos": 451,
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "jay",
       "kills": 7,
       "deaths": 15,
@@ -8496,15 +8504,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:45:27-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "dressa",
-      "kills": 7,
-      "deaths": 8,
-      "bandeiras": 0,
-      "segundos": 412,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8634,6 +8633,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "INOSUKE",
+      "kills": 4,
+      "deaths": 3,
+      "bandeiras": 0,
+      "segundos": 114,
+      "ultimo_visto_ts": "2026-12-19T01:02:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Princ",
       "kills": 4,
       "deaths": 7,
@@ -8713,15 +8721,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "INOSUKE",
-      "kills": 2,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 75,
-      "ultimo_visto_ts": "2026-12-19T01:01:21-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "migyek",
@@ -9346,8 +9345,8 @@
       "mapa": "ac_douze",
       "jogadores": {
         "dressa": {
-          "kills": 7,
-          "deaths": 8,
+          "kills": 8,
+          "deaths": 10,
           "bandeiras": 0
         },
         "TrueHeart": {
@@ -9356,8 +9355,13 @@
           "bandeiras": 0
         },
         "INOSUKE": {
-          "kills": 2,
-          "deaths": 3,
+          "kills": 4,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "FTB|CAMILO": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
@@ -9380,14 +9384,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_africa",
-      "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
