@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:57:23-03:00",
+  "atualizado_em": "2026-12-19T00:58:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,8 +16,8 @@
       "status": "online",
       "mapa": "ac_douze",
       "modo": "Team Keep the Flag",
-      "minutos_restantes": 6,
-      "jogadores_online": 3,
+      "minutos_restantes": 5,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
@@ -25,33 +25,22 @@
           "nick": "dressa",
           "time": "CLA",
           "kills": 4,
-          "deaths": 2,
+          "deaths": 4,
           "bandeiras": 0,
-          "ping": 151,
+          "ping": 149,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "TrueHeart",
           "time": "RVSF",
-          "kills": 2,
+          "kills": 4,
           "deaths": 4,
           "bandeiras": 0,
           "ping": 94,
           "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "TiAg0",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 159,
-          "role": 0,
-          "state": 5
+          "state": 0
         }
       ]
     },
@@ -96,6 +85,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:58:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TiAg0 saiu da partida."
+    },
     {
       "hora": "00:57:23",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TiAg0 entrou na partida."
@@ -251,10 +244,6 @@
     {
       "hora": "23:26:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] Nsfrvr entrou na partida."
-    },
-    {
-      "hora": "22:38:17",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -296,11 +285,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1856,
+      "kills": 1858,
       "deaths": 1088,
       "bandeiras": 293,
-      "segundos": 3684,
-      "ultimo_visto_ts": "2026-12-19T00:57:23-03:00",
+      "segundos": 3724,
+      "ultimo_visto_ts": "2026-12-19T00:58:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -5038,15 +5027,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "dressa",
-      "kills": 4,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 174,
-      "ultimo_visto_ts": "2026-12-19T00:57:23-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "ccc",
       "kills": 4,
       "deaths": 4,
@@ -5054,6 +5034,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "dressa",
+      "kills": 4,
+      "deaths": 4,
+      "bandeiras": 0,
+      "segundos": 214,
+      "ultimo_visto_ts": "2026-12-19T00:58:03-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "e",
@@ -7336,11 +7325,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1323,
+      "kills": 1325,
       "deaths": 807,
       "bandeiras": 188,
-      "segundos": 3684,
-      "ultimo_visto_ts": "2026-12-19T00:57:23-03:00",
+      "segundos": 3724,
+      "ultimo_visto_ts": "2026-12-19T00:58:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8606,10 +8595,10 @@
     {
       "nick": "dressa",
       "kills": 4,
-      "deaths": 2,
+      "deaths": 4,
       "bandeiras": 0,
-      "segundos": 174,
-      "ultimo_visto_ts": "2026-12-19T00:57:23-03:00",
+      "segundos": 214,
+      "ultimo_visto_ts": "2026-12-19T00:58:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9317,17 +9306,12 @@
       "jogadores": {
         "dressa": {
           "kills": 4,
-          "deaths": 2,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 2,
           "deaths": 4,
           "bandeiras": 0
         },
-        "TiAg0": {
-          "kills": 0,
-          "deaths": 0,
+        "TrueHeart": {
+          "kills": 4,
+          "deaths": 4,
           "bandeiras": 0
         }
       }
