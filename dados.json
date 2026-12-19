@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T21:31:03-03:00",
+  "atualizado_em": "2026-12-18T21:32:02-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,15 +53,31 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_lotus",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|Gil/Brasil",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 125,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "21:32:02",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Gil/Brasil entrou na partida."
+    },
     {
       "hora": "20:37:13",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
@@ -217,10 +233,6 @@
     {
       "hora": "04:30:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "04:30:32",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -284,7 +296,7 @@
       "deaths": 1737,
       "bandeiras": 142,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
+      "ultimo_visto_ts": "2026-12-18T21:32:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7414,7 +7426,7 @@
       "deaths": 216,
       "bandeiras": 15,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T22:55:48-03:00",
+      "ultimo_visto_ts": "2026-12-18T21:32:02-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9246,8 +9258,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_lotus",
+      "jogadores": {
+        "FTB|Gil/Brasil": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
