@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T22:37:00-03:00",
+  "atualizado_em": "2026-12-18T22:38:17-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,15 +53,31 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_shine",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 72,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "22:38:17",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
     {
       "hora": "22:24:12",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Mcjef saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "04:44:32",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_douze."
-    },
-    {
-      "hora": "04:42:33",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -257,8 +269,8 @@
       "deaths": 2986,
       "bandeiras": 151,
       "segundos": 2698,
-      "ultimo_visto_ts": "2026-12-18T04:29:31-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-18T22:38:17-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "TrueHeart",
@@ -7297,8 +7309,8 @@
       "deaths": 1023,
       "bandeiras": 38,
       "segundos": 2698,
-      "ultimo_visto_ts": "2026-12-18T04:29:31-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-18T22:38:17-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Pantriste(ARG)",
@@ -9246,8 +9258,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_shine",
+      "jogadores": {
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
