@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:38:14-03:00",
+  "atualizado_em": "2026-12-19T00:39:15-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,12 +14,24 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_desert",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 91,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -62,6 +74,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:39:15",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
     {
       "hora": "00:36:01",
       "texto": "[FURIA TATICA BRASIL - [BR]] user saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "12:06:31",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
-    },
-    {
-      "hora": "12:05:50",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
     }
   ],
   "ranking_historico": [
@@ -266,8 +278,8 @@
       "deaths": 1084,
       "bandeiras": 293,
       "segundos": 3110,
-      "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-19T00:39:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|TATU",
@@ -7297,8 +7309,8 @@
       "deaths": 803,
       "bandeiras": 188,
       "segundos": 3110,
-      "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-19T00:39:15-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|CAMILO",
@@ -9261,8 +9273,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_desert",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
