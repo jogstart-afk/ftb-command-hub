@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T01:15:00-03:00",
+  "atualizado_em": "2026-12-19T01:16:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_dusk",
       "modo": "CTF",
-      "minutos_restantes": 3,
+      "minutos_restantes": 2,
       "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
@@ -24,8 +24,8 @@
           "cn": 3,
           "nick": "Duna",
           "time": "CLA",
-          "kills": 23,
-          "deaths": 14,
+          "kills": 26,
+          "deaths": 17,
           "bandeiras": 2,
           "ping": 150,
           "role": 0,
@@ -35,9 +35,9 @@
           "cn": 2,
           "nick": "SoF.Joga.01",
           "time": "RVSF",
-          "kills": 15,
-          "deaths": 15,
-          "bandeiras": 2,
+          "kills": 19,
+          "deaths": 17,
+          "bandeiras": 4,
           "ping": 127,
           "role": 0,
           "state": 0
@@ -46,10 +46,10 @@
           "cn": 4,
           "nick": "Juan.Moreira",
           "time": "RVSF",
-          "kills": 10,
-          "deaths": 14,
+          "kills": 11,
+          "deaths": 17,
           "bandeiras": 2,
-          "ping": 161,
+          "ping": 182,
           "role": 0,
           "state": 0
         },
@@ -57,10 +57,10 @@
           "cn": 1,
           "nick": "ddd",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 15,
-          "bandeiras": 0,
-          "ping": 272,
+          "kills": 4,
+          "deaths": 17,
+          "bandeiras": 1,
+          "ping": 279,
           "role": 0,
           "state": 0
         }
@@ -107,6 +107,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:16:04",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] SoF.Joga.01 pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "01:16:04",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ddd pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "01:15:00",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Juan.Moreira pontuou +1 bandeira(s)!"
@@ -258,14 +266,6 @@
     {
       "hora": "00:35:03",
       "texto": "[FURIA TATICA BRASIL - [BR]] Omega-3 saiu da partida."
-    },
-    {
-      "hora": "00:31:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_arctic2."
-    },
-    {
-      "hora": "00:31:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Omega-3 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -460,11 +460,11 @@
     },
     {
       "nick": "SoF.Joga.01",
-      "kills": 803,
-      "deaths": 598,
-      "bandeiras": 50,
-      "segundos": 293,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
+      "kills": 807,
+      "deaths": 600,
+      "bandeiras": 52,
+      "segundos": 357,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1413,6 +1413,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ddd",
+      "kills": 130,
+      "deaths": 164,
+      "bandeiras": 4,
+      "segundos": 357,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "greenmeteor",
       "kills": 128,
       "deaths": 276,
@@ -1420,15 +1429,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ddd",
-      "kills": 128,
-      "deaths": 162,
-      "bandeiras": 3,
-      "segundos": 293,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "sniper_br",
@@ -1449,6 +1449,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Juan.Moreira",
+      "kills": 123,
+      "deaths": 194,
+      "bandeiras": 19,
+      "segundos": 303,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Ze_da_Manga",
       "kills": 123,
       "deaths": 143,
@@ -1465,15 +1474,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T12:52:05-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Juan.Moreira",
-      "kills": 122,
-      "deaths": 191,
-      "bandeiras": 19,
-      "segundos": 239,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "troll",
@@ -3348,6 +3348,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Duna",
+      "kills": 25,
+      "deaths": 17,
+      "bandeiras": 2,
+      "segundos": 357,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "hanzzy",
       "kills": 25,
       "deaths": 51,
@@ -3481,15 +3490,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Duna",
-      "kills": 22,
-      "deaths": 14,
-      "bandeiras": 2,
-      "segundos": 293,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "worry|tWo|",
@@ -7905,11 +7905,11 @@
     },
     {
       "nick": "Juan.Moreira",
-      "kills": 51,
-      "deaths": 80,
+      "kills": 52,
+      "deaths": 83,
       "bandeiras": 12,
-      "segundos": 239,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
+      "segundos": 303,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8156,6 +8156,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Duna",
+      "kills": 25,
+      "deaths": 17,
+      "bandeiras": 2,
+      "segundos": 357,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "hanzzy",
       "kills": 25,
       "deaths": 51,
@@ -8171,6 +8180,15 @@
       "bandeiras": 11,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "SoF.Joga.01",
+      "kills": 24,
+      "deaths": 19,
+      "bandeiras": 3,
+      "segundos": 357,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8201,15 +8219,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "Duna",
-      "kills": 22,
-      "deaths": 14,
-      "bandeiras": 2,
-      "segundos": 293,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
       "nick": "mahariba",
       "kills": 22,
       "deaths": 97,
@@ -8234,15 +8243,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T23:47:49-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "SoF.Joga.01",
-      "kills": 20,
-      "deaths": 17,
-      "bandeiras": 1,
-      "segundos": 293,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8651,6 +8651,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ddd",
+      "kills": 4,
+      "deaths": 16,
+      "bandeiras": 1,
+      "segundos": 357,
+      "ultimo_visto_ts": "2026-12-19T01:16:04-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "INOSUKE",
       "kills": 4,
       "deaths": 3,
@@ -8792,15 +8801,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T01:29:25-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "ddd",
-      "kills": 2,
-      "deaths": 14,
-      "bandeiras": 0,
-      "segundos": 293,
-      "ultimo_visto_ts": "2026-12-19T01:15:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9372,24 +9372,24 @@
       "mapa": "ac_dusk",
       "jogadores": {
         "Duna": {
-          "kills": 23,
-          "deaths": 14,
+          "kills": 26,
+          "deaths": 17,
           "bandeiras": 2
         },
         "SoF.Joga.01": {
-          "kills": 15,
-          "deaths": 15,
-          "bandeiras": 2
+          "kills": 19,
+          "deaths": 17,
+          "bandeiras": 4
         },
         "Juan.Moreira": {
-          "kills": 10,
-          "deaths": 14,
+          "kills": 11,
+          "deaths": 17,
           "bandeiras": 2
         },
         "ddd": {
-          "kills": 2,
-          "deaths": 15,
-          "bandeiras": 0
+          "kills": 4,
+          "deaths": 17,
+          "bandeiras": 1
         }
       }
     },
