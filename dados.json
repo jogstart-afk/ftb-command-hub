@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T02:08:15-03:00",
+  "atualizado_em": "2026-12-19T02:09:01-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -24,8 +24,8 @@
           "cn": 7,
           "nick": "ZZ|ShootMup",
           "time": "RVSF",
-          "kills": 21,
-          "deaths": 19,
+          "kills": 25,
+          "deaths": 21,
           "bandeiras": 0,
           "ping": 29,
           "role": 0,
@@ -35,43 +35,43 @@
           "cn": 8,
           "nick": "Duna",
           "time": "RVSF",
-          "kills": 18,
-          "deaths": 16,
+          "kills": 24,
+          "deaths": 18,
           "bandeiras": 0,
           "ping": 137,
           "role": 0,
-          "state": 0
+          "state": 1
+        },
+        {
+          "cn": 9,
+          "nick": "ZZ|jiba",
+          "time": "CLA",
+          "kills": 17,
+          "deaths": 18,
+          "bandeiras": 1,
+          "ping": 209,
+          "role": 0,
+          "state": 1
         },
         {
           "cn": 5,
           "nick": "Wy6!Emoposer",
           "time": "CLA",
           "kills": 16,
+          "deaths": 16,
+          "bandeiras": 1,
+          "ping": 24,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "ddd",
+          "time": "CLA",
+          "kills": 5,
           "deaths": 13,
-          "bandeiras": 1,
-          "ping": 31,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 9,
-          "nick": "ZZ|jiba",
-          "time": "CLA",
-          "kills": 16,
-          "deaths": 14,
-          "bandeiras": 1,
-          "ping": 209,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 15,
-          "deaths": 9,
-          "bandeiras": 1,
-          "ping": 94,
+          "bandeiras": 0,
+          "ping": 304,
           "role": 0,
           "state": 0
         },
@@ -82,20 +82,20 @@
           "kills": 2,
           "deaths": 11,
           "bandeiras": 0,
-          "ping": 307,
+          "ping": 305,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
-          "cn": 1,
-          "nick": "ddd",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 11,
+          "cn": 3,
+          "nick": "FTB|M4Tr!X",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 352,
+          "ping": 84,
           "role": 0,
-          "state": 1
+          "state": 5
         }
       ]
     },
@@ -140,6 +140,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "02:09:01",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "02:09:01",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "02:08:15",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
@@ -291,14 +299,6 @@
     {
       "hora": "01:37:01",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:36:03",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:36:03",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] o_0 entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -335,7 +335,7 @@
       "deaths": 2994,
       "bandeiras": 151,
       "segundos": 2698,
-      "ultimo_visto_ts": "2026-12-19T02:04:03-03:00",
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -521,10 +521,10 @@
     {
       "nick": "Wy6!Emoposer",
       "kills": 705,
-      "deaths": 490,
+      "deaths": 493,
       "bandeiras": 62,
-      "segundos": 1626,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
+      "segundos": 1672,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -1023,6 +1023,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ddd",
+      "kills": 229,
+      "deaths": 268,
+      "bandeiras": 29,
+      "segundos": 3534,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "KimKardashian",
       "kills": 229,
       "deaths": 220,
@@ -1039,15 +1048,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ddd",
-      "kills": 226,
-      "deaths": 266,
-      "bandeiras": 29,
-      "segundos": 3488,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "bij0op}nacho",
@@ -1068,6 +1068,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|ShootMup",
+      "kills": 218,
+      "deaths": 104,
+      "bandeiras": 19,
+      "segundos": 361,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "warJUNK",
       "kills": 217,
       "deaths": 199,
@@ -1084,15 +1093,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ZZ|ShootMup",
-      "kills": 214,
-      "deaths": 102,
-      "bandeiras": 19,
-      "segundos": 315,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "vurdumlan",
@@ -1959,6 +1959,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ZZ|jiba",
+      "kills": 77,
+      "deaths": 43,
+      "bandeiras": 10,
+      "segundos": 361,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Sneeze",
       "kills": 77,
       "deaths": 152,
@@ -1984,15 +1993,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ZZ|jiba",
-      "kills": 76,
-      "deaths": 39,
-      "bandeiras": 10,
-      "segundos": 315,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "modal",
@@ -2083,6 +2083,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "Duna",
+      "kills": 70,
+      "deaths": 53,
+      "bandeiras": 6,
+      "segundos": 1135,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "benhitt",
@@ -2191,15 +2200,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Duna",
-      "kills": 64,
-      "deaths": 51,
-      "bandeiras": 6,
-      "segundos": 1089,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "punisher",
@@ -3430,8 +3430,8 @@
       "kills": 25,
       "deaths": 73,
       "bandeiras": 0,
-      "segundos": 2295,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
+      "segundos": 2341,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7447,7 +7447,7 @@
       "deaths": 1031,
       "bandeiras": 38,
       "segundos": 2698,
-      "ultimo_visto_ts": "2026-12-19T02:04:03-03:00",
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7462,10 +7462,10 @@
     {
       "nick": "Wy6!Emoposer",
       "kills": 461,
-      "deaths": 296,
+      "deaths": 299,
       "bandeiras": 39,
-      "segundos": 1626,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
+      "segundos": 1672,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7604,6 +7604,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "ZZ|ShootMup",
+      "kills": 154,
+      "deaths": 71,
+      "bandeiras": 13,
+      "segundos": 361,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Reptiloid",
       "kills": 154,
       "deaths": 92,
@@ -7620,15 +7629,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T00:25:27-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ZZ|ShootMup",
-      "kills": 150,
-      "deaths": 69,
-      "bandeiras": 13,
-      "segundos": 315,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "zaidy",
@@ -7721,6 +7721,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ddd",
+      "kills": 103,
+      "deaths": 120,
+      "bandeiras": 26,
+      "segundos": 3534,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "s0cio",
       "kills": 101,
       "deaths": 79,
@@ -7728,15 +7737,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T15:38:29-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ddd",
-      "kills": 100,
-      "deaths": 118,
-      "bandeiras": 26,
-      "segundos": 3488,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "tRyexulOv",
@@ -7874,6 +7874,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Duna",
+      "kills": 70,
+      "deaths": 53,
+      "bandeiras": 6,
+      "segundos": 1135,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Old.Warrior.Hun",
       "kills": 66,
       "deaths": 55,
@@ -7881,15 +7890,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:37:26-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Duna",
-      "kills": 64,
-      "deaths": 51,
-      "bandeiras": 6,
-      "segundos": 1089,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "NarizdeBatata",
@@ -8135,6 +8135,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ZZ|jiba",
+      "kills": 33,
+      "deaths": 26,
+      "bandeiras": 4,
+      "segundos": 361,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Friend_0f_P",
       "kills": 33,
       "deaths": 69,
@@ -8142,15 +8151,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ZZ|jiba",
-      "kills": 32,
-      "deaths": 22,
-      "bandeiras": 4,
-      "segundos": 315,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "unarme",
@@ -8292,8 +8292,8 @@
       "kills": 25,
       "deaths": 73,
       "bandeiras": 0,
-      "segundos": 2295,
-      "ultimo_visto_ts": "2026-12-19T02:08:15-03:00",
+      "segundos": 2341,
+      "ultimo_visto_ts": "2026-12-19T02:09:01-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9468,38 +9468,38 @@
       "mapa": "ac_ingress",
       "jogadores": {
         "ZZ|ShootMup": {
-          "kills": 21,
-          "deaths": 19,
+          "kills": 25,
+          "deaths": 21,
           "bandeiras": 0
         },
         "Duna": {
-          "kills": 18,
-          "deaths": 16,
+          "kills": 24,
+          "deaths": 18,
           "bandeiras": 0
+        },
+        "ZZ|jiba": {
+          "kills": 17,
+          "deaths": 18,
+          "bandeiras": 1
         },
         "Wy6!Emoposer": {
           "kills": 16,
+          "deaths": 16,
+          "bandeiras": 1
+        },
+        "ddd": {
+          "kills": 5,
           "deaths": 13,
-          "bandeiras": 1
-        },
-        "ZZ|jiba": {
-          "kills": 16,
-          "deaths": 14,
-          "bandeiras": 1
-        },
-        "TrueHeart": {
-          "kills": 15,
-          "deaths": 9,
-          "bandeiras": 1
+          "bandeiras": 0
         },
         "BLACK_ARROWS": {
           "kills": 2,
           "deaths": 11,
           "bandeiras": 0
         },
-        "ddd": {
-          "kills": 2,
-          "deaths": 11,
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
