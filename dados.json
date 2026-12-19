@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:52:03-03:00",
+  "atualizado_em": "2026-12-19T00:53:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,12 +14,24 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_douze",
+      "modo": "Team Keep the Flag",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 91,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -62,6 +74,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "00:53:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
     {
       "hora": "00:48:01",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "22:23:04",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Mcjef entrou na partida."
-    },
-    {
-      "hora": "21:32:58",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Gil/Brasil saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -266,7 +278,7 @@
       "deaths": 1084,
       "bandeiras": 293,
       "segundos": 3424,
-      "ultimo_visto_ts": "2026-12-19T00:47:17-03:00",
+      "ultimo_visto_ts": "2026-12-19T00:53:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7297,7 +7309,7 @@
       "deaths": 803,
       "bandeiras": 188,
       "segundos": 3424,
-      "ultimo_visto_ts": "2026-12-19T00:47:17-03:00",
+      "ultimo_visto_ts": "2026-12-19T00:53:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9261,8 +9273,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_douze",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
