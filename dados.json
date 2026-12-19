@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:35:03-03:00",
+  "atualizado_em": "2026-12-19T00:36:01-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,27 +53,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
-      "modo": "Hunt the Flag",
-      "minutos_restantes": 8,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "user",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 6,
-          "bandeiras": 0,
-          "ping": 10,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "00:36:01",
+      "texto": "[FURIA TATICA BRASIL - [BR]] user saiu da partida."
+    },
     {
       "hora": "00:35:03",
       "texto": "[FURIA TATICA BRASIL - [BR]] user entrou na partida."
@@ -229,10 +221,6 @@
     {
       "hora": "12:05:50",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou OFFLINE."
-    },
-    {
-      "hora": "12:05:50",
-      "texto": "[FURIA TATICA BRASIL - [USA] #2] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -9294,14 +9282,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
-      "jogadores": {
-        "user": {
-          "kills": 4,
-          "deaths": 6,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
