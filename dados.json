@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T01:03:04-03:00",
+  "atualizado_em": "2026-12-19T01:04:03-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,7 +16,7 @@
       "status": "online",
       "mapa": "ac_dusk",
       "modo": "CTF",
-      "minutos_restantes": 15,
+      "minutos_restantes": 14,
       "jogadores_online": 3,
       "jogadores_max": 16,
       "jogadores": [
@@ -26,8 +26,8 @@
           "time": "RVSF",
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0,
-          "ping": 146,
+          "bandeiras": 3,
+          "ping": 149,
           "role": 0,
           "state": 0
         },
@@ -96,6 +96,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:04:03",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] dressa pontuou +3 bandeira(s)!"
+    },
     {
       "hora": "01:03:04",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_dusk."
@@ -251,10 +255,6 @@
     {
       "hora": "23:26:32",
       "texto": "[FURIA TATICA BRASIL - [BR]] SteveRoger=zZz= entrou na partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Omega entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -263,8 +263,8 @@
       "kills": 7663,
       "deaths": 5272,
       "bandeiras": 640,
-      "segundos": 204,
-      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
+      "segundos": 263,
+      "ultimo_visto_ts": "2026-12-19T01:04:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -299,8 +299,8 @@
       "kills": 1860,
       "deaths": 1088,
       "bandeiras": 293,
-      "segundos": 4025,
-      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
+      "segundos": 4084,
+      "ultimo_visto_ts": "2026-12-19T01:04:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -4345,6 +4345,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "dressa",
+      "kills": 8,
+      "deaths": 10,
+      "bandeiras": 3,
+      "segundos": 574,
+      "ultimo_visto_ts": "2026-12-19T01:04:03-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "TaylorSwift",
       "kills": 8,
       "deaths": 6,
@@ -4379,15 +4388,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "dressa",
-      "kills": 8,
-      "deaths": 10,
-      "bandeiras": 0,
-      "segundos": 515,
-      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "S",
@@ -7348,8 +7348,8 @@
       "kills": 1327,
       "deaths": 807,
       "bandeiras": 188,
-      "segundos": 4025,
-      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
+      "segundos": 4084,
+      "ultimo_visto_ts": "2026-12-19T01:04:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7357,8 +7357,8 @@
       "kills": 871,
       "deaths": 634,
       "bandeiras": 40,
-      "segundos": 204,
-      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
+      "segundos": 263,
+      "ultimo_visto_ts": "2026-12-19T01:04:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8460,6 +8460,15 @@
       "ultimo_visto_srv": "[USA] #2"
     },
     {
+      "nick": "dressa",
+      "kills": 8,
+      "deaths": 10,
+      "bandeiras": 3,
+      "segundos": 574,
+      "ultimo_visto_ts": "2026-12-19T01:04:03-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "L",
       "kills": 8,
       "deaths": 9,
@@ -8467,15 +8476,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:28:48-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "dressa",
-      "kills": 8,
-      "deaths": 10,
-      "bandeiras": 0,
-      "segundos": 515,
-      "ultimo_visto_ts": "2026-12-19T01:03:04-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "jay",
@@ -9336,7 +9336,7 @@
         "dressa": {
           "kills": 0,
           "deaths": 0,
-          "bandeiras": 0
+          "bandeiras": 3
         },
         "FTB|CAMILO": {
           "kills": 0,
