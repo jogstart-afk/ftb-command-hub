@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T01:09:03-03:00",
+  "atualizado_em": "2026-12-19T01:10:07-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,10 +16,32 @@
       "status": "online",
       "mapa": "ac_dusk",
       "modo": "CTF",
-      "minutos_restantes": 9,
-      "jogadores_online": 1,
+      "minutos_restantes": 8,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 2,
+          "nick": "SoF.Joga.01",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 1,
+          "ping": 126,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Duna",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 150,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 0,
           "nick": "TrueHeart",
@@ -27,9 +49,20 @@
           "kills": 0,
           "deaths": 0,
           "bandeiras": 0,
-          "ping": 93,
+          "ping": 96,
           "role": 0,
           "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "ddd",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 282,
+          "role": 0,
+          "state": 0
         }
       ]
     },
@@ -74,6 +107,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:10:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] SoF.Joga.01 entrou na partida."
+    },
+    {
+      "hora": "01:10:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Duna entrou na partida."
+    },
+    {
+      "hora": "01:10:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ddd entrou na partida."
+    },
     {
       "hora": "01:07:01",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|CAMILO saiu da partida."
@@ -221,18 +266,6 @@
     {
       "hora": "00:31:00",
       "texto": "[FURIA TATICA BRASIL - [BR]] BlackCatBones saiu da partida."
-    },
-    {
-      "hora": "00:31:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Friend_0f_P saiu da partida."
-    },
-    {
-      "hora": "00:31:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Nsfrvr saiu da partida."
-    },
-    {
-      "hora": "23:26:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_ingress."
     }
   ],
   "ranking_historico": [
@@ -277,8 +310,8 @@
       "kills": 1860,
       "deaths": 1088,
       "bandeiras": 293,
-      "segundos": 4384,
-      "ultimo_visto_ts": "2026-12-19T01:09:03-03:00",
+      "segundos": 4448,
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -431,8 +464,8 @@
       "deaths": 584,
       "bandeiras": 49,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T19:46:28-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "CHUBBY",
@@ -1403,8 +1436,8 @@
       "deaths": 148,
       "bandeiras": 3,
       "segundos": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Peter",
@@ -6438,6 +6471,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Duna",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Eyas",
       "kills": 0,
       "deaths": 0,
@@ -7326,8 +7368,8 @@
       "kills": 1327,
       "deaths": 807,
       "bandeiras": 188,
-      "segundos": 4384,
-      "ultimo_visto_ts": "2026-12-19T01:09:03-03:00",
+      "segundos": 4448,
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8515,8 +8557,8 @@
       "deaths": 3,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T19:46:28-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "(.)",
@@ -8942,6 +8984,24 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ddd",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "Duna",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T01:10:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Eyas",
       "kills": 0,
       "deaths": 0,
@@ -9311,9 +9371,24 @@
       "status": "online",
       "mapa": "ac_dusk",
       "jogadores": {
+        "SoF.Joga.01": {
+          "kills": 1,
+          "deaths": 1,
+          "bandeiras": 1
+        },
+        "Duna": {
+          "kills": 1,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "TrueHeart": {
           "kills": 0,
           "deaths": 0,
+          "bandeiras": 0
+        },
+        "ddd": {
+          "kills": 0,
+          "deaths": 1,
           "bandeiras": 0
         }
       }
