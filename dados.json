@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T01:52:02-03:00",
+  "atualizado_em": "2026-12-19T01:53:00-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -16,40 +16,40 @@
       "status": "online",
       "mapa": "ac_sunset",
       "modo": "CTF",
-      "minutos_restantes": 12,
-      "jogadores_online": 7,
+      "minutos_restantes": 11,
+      "jogadores_online": 8,
       "jogadores_max": 16,
       "jogadores": [
-        {
-          "cn": 0,
-          "nick": "TrueHeart",
-          "time": "CLA",
-          "kills": 12,
-          "deaths": 0,
-          "bandeiras": 2,
-          "ping": 94,
-          "role": 0,
-          "state": 0
-        },
         {
           "cn": 5,
           "nick": "Wy6!Emoposer",
           "time": "CLA",
-          "kills": 11,
-          "deaths": 7,
-          "bandeiras": 1,
-          "ping": 24,
+          "kills": 17,
+          "deaths": 9,
+          "bandeiras": 2,
+          "ping": 23,
           "role": 0,
           "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 14,
+          "deaths": 1,
+          "bandeiras": 2,
+          "ping": 94,
+          "role": 0,
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "ddd",
           "time": "CLA",
-          "kills": 6,
-          "deaths": 7,
+          "kills": 8,
+          "deaths": 9,
           "bandeiras": 0,
-          "ping": 292,
+          "ping": 276,
           "role": 0,
           "state": 0
         },
@@ -57,43 +57,43 @@
           "cn": 6,
           "nick": "Lady_Connie",
           "time": "RVSF",
-          "kills": 5,
-          "deaths": 7,
+          "kills": 6,
+          "deaths": 11,
           "bandeiras": 0,
           "ping": 144,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "Ctrl-Alt-Del",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 8,
-          "bandeiras": 0,
-          "ping": 19,
-          "role": 0,
           "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "BLACK_ARROWS",
-          "time": "RVSF",
-          "kills": 2,
-          "deaths": 6,
-          "bandeiras": 0,
-          "ping": 308,
-          "role": 0,
-          "state": 0
         },
         {
           "cn": 4,
           "nick": "o_0",
           "time": "RVSF",
-          "kills": 2,
+          "kills": 5,
+          "deaths": 10,
+          "bandeiras": 1,
+          "ping": 142,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "BLACK_ARROWS",
+          "time": "RVSF",
+          "kills": 3,
           "deaths": 8,
           "bandeiras": 0,
-          "ping": 146,
+          "ping": 313,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "Ctrl-Alt-Del",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 9,
+          "bandeiras": 0,
+          "ping": 19,
           "role": 0,
           "state": 0
         }
@@ -140,6 +140,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "01:53:00",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Wy6!Emoposer pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "01:53:00",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] o_0 pontuou +1 bandeira(s)!"
+    },
     {
       "hora": "01:52:02",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
@@ -291,14 +299,6 @@
     {
       "hora": "01:26:02",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "01:26:02",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ddd pontuou +4 bandeira(s)!"
-    },
-    {
-      "hora": "01:25:00",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +6 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -340,11 +340,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1944,
-      "deaths": 1112,
+      "kills": 1946,
+      "deaths": 1113,
       "bandeiras": 333,
-      "segundos": 6306,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
+      "segundos": 6364,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -564,6 +564,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "Wy6!Emoposer",
+      "kills": 642,
+      "deaths": 456,
+      "bandeiras": 60,
+      "segundos": 711,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Friend_0f_P",
       "kills": 637,
       "deaths": 1323,
@@ -571,15 +580,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Wy6!Emoposer",
-      "kills": 636,
-      "deaths": 454,
-      "bandeiras": 59,
-      "segundos": 653,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": ".BRV3!0*",
@@ -1113,6 +1113,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "ddd",
+      "kills": 203,
+      "deaths": 231,
+      "bandeiras": 29,
+      "segundos": 2573,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "H2O",
       "kills": 201,
       "deaths": 247,
@@ -1120,15 +1129,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "ddd",
-      "kills": 201,
-      "deaths": 229,
-      "bandeiras": 29,
-      "segundos": 2515,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "iBeTony",
@@ -1340,10 +1340,10 @@
     {
       "nick": "Ctrl-Alt-Del",
       "kills": 152,
-      "deaths": 265,
+      "deaths": 266,
       "bandeiras": 7,
-      "segundos": 1322,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
+      "segundos": 1380,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -2409,6 +2409,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Lady_Connie",
+      "kills": 54,
+      "deaths": 132,
+      "bandeiras": 12,
+      "segundos": 417,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "22-TiAg0",
       "kills": 54,
       "deaths": 22,
@@ -2425,15 +2434,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Lady_Connie",
-      "kills": 53,
-      "deaths": 128,
-      "bandeiras": 12,
-      "segundos": 359,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "1|plumber",
@@ -3309,6 +3309,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "o_0",
+      "kills": 27,
+      "deaths": 46,
+      "bandeiras": 2,
+      "segundos": 1017,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Optimus_Prime",
       "kills": 27,
       "deaths": 55,
@@ -3424,15 +3433,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T14:09:37.890507-03:00",
       "ultimo_visto_srv": "[UK]"
-    },
-    {
-      "nick": "o_0",
-      "kills": 24,
-      "deaths": 44,
-      "bandeiras": 1,
-      "segundos": 959,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "3geri",
@@ -3696,6 +3696,15 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
+      "nick": "BLACK_ARROWS",
+      "kills": 19,
+      "deaths": 45,
+      "bandeiras": 0,
+      "segundos": 1380,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "8647Treason",
       "kills": 19,
       "deaths": 48,
@@ -3766,15 +3775,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T13:32:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "BLACK_ARROWS",
-      "kills": 18,
-      "deaths": 43,
-      "bandeiras": 0,
-      "segundos": 1322,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "NIYAZI",
@@ -7416,11 +7416,11 @@
     },
     {
       "nick": "TrueHeart",
-      "kills": 1411,
-      "deaths": 831,
+      "kills": 1413,
+      "deaths": 832,
       "bandeiras": 228,
-      "segundos": 6306,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
+      "segundos": 6364,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7461,11 +7461,11 @@
     },
     {
       "nick": "Wy6!Emoposer",
-      "kills": 392,
-      "deaths": 260,
-      "bandeiras": 36,
-      "segundos": 653,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
+      "kills": 398,
+      "deaths": 262,
+      "bandeiras": 37,
+      "segundos": 711,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -7820,6 +7820,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "ddd",
+      "kills": 77,
+      "deaths": 83,
+      "bandeiras": 26,
+      "segundos": 2573,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Camiloco_loco",
       "kills": 77,
       "deaths": 149,
@@ -7827,15 +7836,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T01:06:25-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "ddd",
-      "kills": 75,
-      "deaths": 81,
-      "bandeiras": 26,
-      "segundos": 2515,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "|LAG|jConnor",
@@ -8083,10 +8083,10 @@
     {
       "nick": "Ctrl-Alt-Del",
       "kills": 37,
-      "deaths": 50,
+      "deaths": 51,
       "bandeiras": 1,
-      "segundos": 1322,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
+      "segundos": 1380,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8216,6 +8216,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "o_0",
+      "kills": 27,
+      "deaths": 46,
+      "bandeiras": 2,
+      "segundos": 1017,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "yokiu",
       "kills": 26,
       "deaths": 25,
@@ -8258,15 +8267,6 @@
       "bandeiras": 11,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T02:03:24-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "o_0",
-      "kills": 24,
-      "deaths": 44,
-      "bandeiras": 1,
-      "segundos": 959,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8324,6 +8324,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Lady_Connie",
+      "kills": 21,
+      "deaths": 41,
+      "bandeiras": 0,
+      "segundos": 417,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 20,
       "deaths": 15,
@@ -8340,15 +8349,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:05:30-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Lady_Connie",
-      "kills": 20,
-      "deaths": 37,
-      "bandeiras": 0,
-      "segundos": 359,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "[MARIN_JORDAN]",
@@ -8369,6 +8369,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "BLACK_ARROWS",
+      "kills": 19,
+      "deaths": 45,
+      "bandeiras": 0,
+      "segundos": 1380,
+      "ultimo_visto_ts": "2026-12-19T01:53:00-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "8647Treason",
       "kills": 19,
       "deaths": 48,
@@ -8376,15 +8385,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:49:43-03:00",
       "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "BLACK_ARROWS",
-      "kills": 18,
-      "deaths": 43,
-      "bandeiras": 0,
-      "segundos": 1322,
-      "ultimo_visto_ts": "2026-12-19T01:52:02-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Nsfrvr",
@@ -9449,39 +9449,39 @@
       "status": "online",
       "mapa": "ac_sunset",
       "jogadores": {
-        "TrueHeart": {
-          "kills": 12,
-          "deaths": 0,
+        "Wy6!Emoposer": {
+          "kills": 17,
+          "deaths": 9,
           "bandeiras": 2
         },
-        "Wy6!Emoposer": {
-          "kills": 11,
-          "deaths": 7,
-          "bandeiras": 1
+        "TrueHeart": {
+          "kills": 14,
+          "deaths": 1,
+          "bandeiras": 2
         },
         "ddd": {
-          "kills": 6,
-          "deaths": 7,
+          "kills": 8,
+          "deaths": 9,
           "bandeiras": 0
         },
         "Lady_Connie": {
-          "kills": 5,
-          "deaths": 7,
-          "bandeiras": 0
-        },
-        "Ctrl-Alt-Del": {
-          "kills": 4,
-          "deaths": 8,
-          "bandeiras": 0
-        },
-        "BLACK_ARROWS": {
-          "kills": 2,
-          "deaths": 6,
+          "kills": 6,
+          "deaths": 11,
           "bandeiras": 0
         },
         "o_0": {
-          "kills": 2,
+          "kills": 5,
+          "deaths": 10,
+          "bandeiras": 1
+        },
+        "BLACK_ARROWS": {
+          "kills": 3,
           "deaths": 8,
+          "bandeiras": 0
+        },
+        "Ctrl-Alt-Del": {
+          "kills": 3,
+          "deaths": 9,
           "bandeiras": 0
         }
       }
