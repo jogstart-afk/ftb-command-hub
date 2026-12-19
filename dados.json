@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T22:22:06-03:00",
+  "atualizado_em": "2026-12-18T22:23:04-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -14,12 +14,24 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_desert3",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|Mcjef",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 149,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -62,6 +74,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:23:04",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|Mcjef entrou na partida."
+    },
     {
       "hora": "21:32:58",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Gil/Brasil saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "04:40:49",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "04:39:26",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -248,7 +260,7 @@
       "deaths": 3451,
       "bandeiras": 182,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-15T23:57:42-03:00",
+      "ultimo_visto_ts": "2026-12-18T22:23:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -8089,7 +8101,7 @@
       "deaths": 18,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-15T23:57:42-03:00",
+      "ultimo_visto_ts": "2026-12-18T22:23:04-03:00",
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
@@ -9225,8 +9237,14 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_desert3",
+      "jogadores": {
+        "FTB|Mcjef": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
