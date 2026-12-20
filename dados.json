@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T22:06:59-03:00",
+  "atualizado_em": "2026-12-19T22:07:54-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,7 +55,7 @@
       "status": "online",
       "mapa": "ac_arctic2",
       "modo": "CTF",
-      "minutos_restantes": 11,
+      "minutos_restantes": 10,
       "jogadores_online": 9,
       "jogadores_max": 16,
       "jogadores": [
@@ -63,21 +63,10 @@
           "cn": 4,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 8,
+          "kills": 9,
           "deaths": 4,
           "bandeiras": 0,
-          "ping": 147,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 5,
-          "nick": "BLACK_ARROWS",
-          "time": "RVSF",
-          "kills": 7,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 257,
+          "ping": 148,
           "role": 0,
           "state": 0
         },
@@ -85,32 +74,65 @@
           "cn": 11,
           "nick": "kiteless",
           "time": "CLA",
-          "kills": 7,
-          "deaths": 6,
+          "kills": 9,
+          "deaths": 8,
           "bandeiras": 0,
           "ping": 154,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 7,
-          "nick": "warJUNK",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 4,
+          "cn": 6,
+          "nick": "Atrimos",
+          "time": "CLA",
+          "kills": 8,
+          "deaths": 7,
           "bandeiras": 1,
-          "ping": 101,
+          "ping": 62,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 6,
-          "nick": "Atrimos",
-          "time": "CLA",
-          "kills": 4,
-          "deaths": 5,
+          "cn": 7,
+          "nick": "warJUNK",
+          "time": "RVSF",
+          "kills": 6,
+          "deaths": 7,
           "bandeiras": 1,
-          "ping": 61,
+          "ping": 102,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "BLACK_ARROWS",
+          "time": "RVSF",
+          "kills": 6,
+          "deaths": 6,
+          "bandeiras": 0,
+          "ping": 252,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 10,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 70,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 8,
+          "nick": "unarme",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 5,
+          "bandeiras": 0,
+          "ping": 130,
           "role": 0,
           "state": 0
         },
@@ -118,34 +140,12 @@
           "cn": 0,
           "nick": "BROWSER.ONI",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 6,
+          "kills": 1,
+          "deaths": 9,
           "bandeiras": 0,
           "ping": 142,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 8,
-          "nick": "unarme",
-          "time": "RVSF",
-          "kills": 1,
-          "deaths": 4,
-          "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 10,
-          "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 70,
-          "role": 0,
-          "state": 5
+          "state": 1
         }
       ]
     }
@@ -315,11 +315,11 @@
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7772,
+      "kills": 7773,
       "deaths": 5333,
       "bandeiras": 644,
-      "segundos": 2018,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 2073,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -342,11 +342,11 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2746,
-      "deaths": 3080,
+      "kills": 2748,
+      "deaths": 3083,
       "bandeiras": 152,
-      "segundos": 4448,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 4503,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -477,11 +477,11 @@
     },
     {
       "nick": "kiteless",
-      "kills": 846,
-      "deaths": 412,
+      "kills": 848,
+      "deaths": 414,
       "bandeiras": 17,
-      "segundos": 126,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 181,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -945,11 +945,11 @@
     },
     {
       "nick": "unarme",
-      "kills": 285,
-      "deaths": 594,
+      "kills": 286,
+      "deaths": 595,
       "bandeiras": 9,
-      "segundos": 855,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 910,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1034,6 +1034,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "warJUNK",
+      "kills": 238,
+      "deaths": 217,
+      "bandeiras": 17,
+      "segundos": 548,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ddd",
       "kills": 236,
       "deaths": 280,
@@ -1041,15 +1050,6 @@
       "segundos": 3716,
       "ultimo_visto_ts": "2026-12-19T02:12:03-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "warJUNK",
-      "kills": 236,
-      "deaths": 214,
-      "bandeiras": 17,
-      "segundos": 493,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "ZZ|ShootMup",
@@ -1178,6 +1178,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Atrimos",
+      "kills": 198,
+      "deaths": 158,
+      "bandeiras": 19,
+      "segundos": 968,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Zenyatta",
       "kills": 195,
       "deaths": 168,
@@ -1185,15 +1194,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "Atrimos",
-      "kills": 194,
-      "deaths": 156,
-      "bandeiras": 19,
-      "segundos": 913,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Lula's_Soldier",
@@ -2764,10 +2764,10 @@
     {
       "nick": "BLACK_ARROWS",
       "kills": 43,
-      "deaths": 100,
+      "deaths": 101,
       "bandeiras": 0,
-      "segundos": 3257,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 3312,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4186,10 +4186,10 @@
     {
       "nick": "BROWSER.ONI",
       "kills": 12,
-      "deaths": 23,
+      "deaths": 26,
       "bandeiras": 0,
-      "segundos": 539,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 594,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7499,20 +7499,20 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 987,
-      "deaths": 1117,
+      "kills": 989,
+      "deaths": 1120,
       "bandeiras": 39,
-      "segundos": 4448,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 4503,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 980,
+      "kills": 981,
       "deaths": 695,
       "bandeiras": 44,
-      "segundos": 2018,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 2073,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7670,11 +7670,11 @@
     },
     {
       "nick": "kiteless",
-      "kills": 163,
-      "deaths": 107,
+      "kills": 165,
+      "deaths": 109,
       "bandeiras": 1,
-      "segundos": 126,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 181,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8047,6 +8047,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "unarme",
+      "kills": 57,
+      "deaths": 113,
+      "bandeiras": 4,
+      "segundos": 910,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "NERF",
       "kills": 57,
       "deaths": 61,
@@ -8062,15 +8071,6 @@
       "bandeiras": 5,
       "segundos": 62,
       "ultimo_visto_ts": "2026-12-19T21:42:45-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "unarme",
-      "kills": 56,
-      "deaths": 112,
-      "bandeiras": 4,
-      "segundos": 855,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8093,11 +8093,11 @@
     },
     {
       "nick": "Atrimos",
-      "kills": 48,
-      "deaths": 40,
+      "kills": 52,
+      "deaths": 42,
       "bandeiras": 5,
-      "segundos": 913,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 968,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8148,10 +8148,10 @@
     {
       "nick": "BLACK_ARROWS",
       "kills": 43,
-      "deaths": 100,
+      "deaths": 101,
       "bandeiras": 0,
-      "segundos": 3257,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 3312,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8461,6 +8461,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "warJUNK",
+      "kills": 21,
+      "deaths": 18,
+      "bandeiras": 1,
+      "segundos": 548,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "MoriVictima",
       "kills": 20,
       "deaths": 15,
@@ -8476,15 +8485,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:05:30-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "warJUNK",
-      "kills": 19,
-      "deaths": 15,
-      "bandeiras": 1,
-      "segundos": 493,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8616,10 +8616,10 @@
     {
       "nick": "BROWSER.ONI",
       "kills": 12,
-      "deaths": 23,
+      "deaths": 26,
       "bandeiras": 0,
-      "segundos": 539,
-      "ultimo_visto_ts": "2026-12-19T22:06:59-03:00",
+      "segundos": 594,
+      "ultimo_visto_ts": "2026-12-19T22:07:54-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9644,43 +9644,43 @@
       "mapa": "ac_arctic2",
       "jogadores": {
         "FTB|CAMILO": {
-          "kills": 8,
+          "kills": 9,
           "deaths": 4,
-          "bandeiras": 0
-        },
-        "BLACK_ARROWS": {
-          "kills": 7,
-          "deaths": 5,
           "bandeiras": 0
         },
         "kiteless": {
-          "kills": 7,
-          "deaths": 6,
+          "kills": 9,
+          "deaths": 8,
           "bandeiras": 0
-        },
-        "warJUNK": {
-          "kills": 4,
-          "deaths": 4,
-          "bandeiras": 1
         },
         "Atrimos": {
-          "kills": 4,
-          "deaths": 5,
+          "kills": 8,
+          "deaths": 7,
           "bandeiras": 1
         },
-        "BROWSER.ONI": {
-          "kills": 2,
-          "deaths": 6,
-          "bandeiras": 0
+        "warJUNK": {
+          "kills": 6,
+          "deaths": 7,
+          "bandeiras": 1
         },
-        "unarme": {
-          "kills": 1,
-          "deaths": 4,
+        "BLACK_ARROWS": {
+          "kills": 6,
+          "deaths": 6,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "unarme": {
+          "kills": 2,
+          "deaths": 5,
+          "bandeiras": 0
+        },
+        "BROWSER.ONI": {
+          "kills": 1,
+          "deaths": 9,
           "bandeiras": 0
         }
       }
