@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T21:46:44-03:00",
+  "atualizado_em": "2026-12-19T21:47:44-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,18 +53,40 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_wasteland",
-      "modo": "DM",
-      "minutos_restantes": 1,
+      "mapa": "ac_africa",
+      "modo": "CTF",
+      "minutos_restantes": 15,
       "jogadores_online": 6,
       "jogadores_max": 16,
       "jogadores": [
         {
+          "cn": 5,
+          "nick": "CHUCHODEFRIO",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 166,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "FTB|CAMILO",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 151,
+          "role": 0,
+          "state": 0
+        },
+        {
           "cn": 2,
           "nick": "FTB|M4Tr!X",
-          "time": "CLA",
-          "kills": 68,
-          "deaths": 30,
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 71,
           "role": 0,
@@ -73,31 +95,20 @@
         {
           "cn": 0,
           "nick": "FTB|Villa_Real",
-          "time": "RVSF",
-          "kills": 44,
-          "deaths": 21,
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 137,
+          "ping": 138,
           "role": 0,
           "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "FTB|CAMILO",
-          "time": "RVSF",
-          "kills": 41,
-          "deaths": 20,
-          "bandeiras": 0,
-          "ping": 149,
-          "role": 0,
-          "state": 1
         },
         {
           "cn": 1,
           "nick": "FTB|Ze_Faquinha",
           "time": "CLA",
-          "kills": 22,
-          "deaths": 21,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
           "ping": 137,
           "role": 0,
@@ -107,21 +118,10 @@
           "cn": 3,
           "nick": "mahariba",
           "time": "CLA",
-          "kills": 16,
-          "deaths": 15,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 103,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 5,
-          "nick": "CHUCHODEFRIO",
-          "time": "RVSF",
-          "kills": 9,
-          "deaths": 7,
-          "bandeiras": 0,
-          "ping": 166,
+          "ping": 102,
           "role": 0,
           "state": 0
         }
@@ -129,6 +129,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "21:47:44",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_africa."
+    },
     {
       "hora": "21:43:46",
       "texto": "[FURIA TATICA BRASIL - [BR]] CHUCHODEFRIO entrou na partida."
@@ -284,10 +288,6 @@
     {
       "hora": "02:03:00",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Duna pontuou +3 bandeira(s)!"
-    },
-    {
-      "hora": "02:03:00",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|jiba entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -296,8 +296,8 @@
       "kills": 7699,
       "deaths": 5292,
       "bandeiras": 640,
-      "segundos": 803,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 863,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -323,8 +323,8 @@
       "kills": 2674,
       "deaths": 3024,
       "bandeiras": 151,
-      "segundos": 3361,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 3421,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -872,8 +872,8 @@
       "kills": 303,
       "deaths": 437,
       "bandeiras": 32,
-      "segundos": 178,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 238,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1223,8 +1223,8 @@
       "kills": 184,
       "deaths": 309,
       "bandeiras": 0,
-      "segundos": 539,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 599,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2213,8 +2213,8 @@
       "kills": 63,
       "deaths": 194,
       "bandeiras": 3,
-      "segundos": 239,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 299,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -2672,8 +2672,8 @@
       "kills": 44,
       "deaths": 21,
       "bandeiras": 0,
-      "segundos": 539,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 599,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7435,8 +7435,8 @@
       "kills": 915,
       "deaths": 1061,
       "bandeiras": 38,
-      "segundos": 3361,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 3421,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7444,8 +7444,8 @@
       "kills": 907,
       "deaths": 654,
       "bandeiras": 40,
-      "segundos": 803,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 863,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8020,8 +8020,8 @@
       "kills": 44,
       "deaths": 21,
       "bandeiras": 0,
-      "segundos": 539,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 599,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8137,8 +8137,8 @@
       "kills": 38,
       "deaths": 112,
       "bandeiras": 2,
-      "segundos": 239,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 299,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8371,8 +8371,8 @@
       "kills": 22,
       "deaths": 21,
       "bandeiras": 0,
-      "segundos": 539,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 599,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8398,8 +8398,8 @@
       "kills": 19,
       "deaths": 39,
       "bandeiras": 4,
-      "segundos": 178,
-      "ultimo_visto_ts": "2026-12-19T21:46:44-03:00",
+      "segundos": 238,
+      "ultimo_visto_ts": "2026-12-19T21:47:44-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9502,36 +9502,36 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_wasteland",
+      "mapa": "ac_africa",
       "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 68,
-          "deaths": 30,
-          "bandeiras": 0
-        },
-        "FTB|Villa_Real": {
-          "kills": 44,
-          "deaths": 21,
+        "CHUCHODEFRIO": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|CAMILO": {
-          "kills": 41,
-          "deaths": 20,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|Villa_Real": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "FTB|Ze_Faquinha": {
-          "kills": 22,
-          "deaths": 21,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         },
         "mahariba": {
-          "kills": 16,
-          "deaths": 15,
-          "bandeiras": 0
-        },
-        "CHUCHODEFRIO": {
-          "kills": 9,
-          "deaths": 7,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
