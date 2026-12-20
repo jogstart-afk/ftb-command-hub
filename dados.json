@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T21:38:43-03:00",
+  "atualizado_em": "2026-12-19T21:39:46-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,58 +55,73 @@
       "status": "online",
       "mapa": "ac_wasteland",
       "modo": "DM",
-      "minutos_restantes": 9,
-      "jogadores_online": 4,
+      "minutos_restantes": 8,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
+        {
+          "cn": 4,
+          "nick": "FTB|CAMILO",
+          "time": "RVSF",
+          "kills": 5,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 150,
+          "role": 0,
+          "state": 0
+        },
         {
           "cn": 1,
           "nick": "FTB|Ze_Faquinha",
           "time": "CLA",
           "kills": 4,
-          "deaths": 0,
+          "deaths": 2,
           "bandeiras": 0,
           "ping": 137,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "MushroomMan#1",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 140,
           "role": 0,
           "state": 0
         },
         {
           "cn": 2,
           "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
+          "time": "CLA",
           "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0,
           "ping": 71,
           "role": 0,
-          "state": 5
-        },
-        {
-          "cn": 3,
-          "nick": "MushroomMan#1",
-          "time": "CLA",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 125,
-          "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 0,
           "nick": "FTB|Villa_Real",
           "time": "RVSF",
           "kills": 0,
-          "deaths": 2,
+          "deaths": 5,
           "bandeiras": 0,
           "ping": 137,
           "role": 0,
-          "state": 0
+          "state": 1
         }
       ]
     }
   ],
   "eventos": [
+    {
+      "hora": "21:39:46",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
     {
       "hora": "21:38:43",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
@@ -262,10 +277,6 @@
     {
       "hora": "01:52:02",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "01:49:02",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para ac_sunset."
     }
   ],
   "ranking_historico": [
@@ -275,7 +286,7 @@
       "deaths": 5272,
       "bandeiras": 640,
       "segundos": 385,
-      "ultimo_visto_ts": "2026-12-19T01:11:01-03:00",
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -299,10 +310,10 @@
     {
       "nick": "FTB|M4Tr!X",
       "kills": 2606,
-      "deaths": 2994,
+      "deaths": 2995,
       "bandeiras": 151,
-      "segundos": 2880,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
+      "segundos": 2943,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1244,10 +1255,10 @@
     {
       "nick": "FTB|Ze_Faquinha",
       "kills": 166,
-      "deaths": 288,
+      "deaths": 290,
       "bandeiras": 0,
-      "segundos": 58,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
+      "segundos": 121,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4050,6 +4061,15 @@
       "ultimo_visto_srv": "[UK]"
     },
     {
+      "nick": "MushroomMan#1",
+      "kills": 13,
+      "deaths": 28,
+      "bandeiras": 0,
+      "segundos": 63,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "drunk",
       "kills": 13,
       "deaths": 40,
@@ -4147,15 +4167,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "MushroomMan#1",
-      "kills": 11,
-      "deaths": 27,
-      "bandeiras": 0,
-      "segundos": 0,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Hugo",
@@ -7119,15 +7130,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "FTB|Villa_Real",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 58,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "man",
       "kills": 0,
       "deaths": 2,
@@ -7281,6 +7283,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "FTB|Villa_Real",
+      "kills": 0,
+      "deaths": 5,
+      "bandeiras": 0,
+      "segundos": 121,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Asep226",
       "kills": 0,
       "deaths": 6,
@@ -7414,16 +7425,16 @@
       "deaths": 634,
       "bandeiras": 40,
       "segundos": 385,
-      "ultimo_visto_ts": "2026-12-19T01:11:01-03:00",
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
       "kills": 847,
-      "deaths": 1031,
+      "deaths": 1032,
       "bandeiras": 38,
-      "segundos": 2880,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
+      "segundos": 2943,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8725,10 +8736,10 @@
     {
       "nick": "FTB|Ze_Faquinha",
       "kills": 4,
-      "deaths": 0,
+      "deaths": 2,
       "bandeiras": 0,
-      "segundos": 58,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
+      "segundos": 121,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8819,6 +8830,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "MushroomMan#1",
+      "kills": 2,
+      "deaths": 1,
+      "bandeiras": 0,
+      "segundos": 63,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9191,15 +9211,6 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
-      "nick": "MushroomMan#1",
-      "kills": 0,
-      "deaths": 0,
-      "bandeiras": 0,
-      "segundos": 0,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "niganiga",
       "kills": 0,
       "deaths": 0,
@@ -9398,15 +9409,6 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "FTB|Villa_Real",
-      "kills": 0,
-      "deaths": 2,
-      "bandeiras": 0,
-      "segundos": 58,
-      "ultimo_visto_ts": "2026-12-19T21:38:43-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "Ned_Fl",
       "kills": 0,
       "deaths": 2,
@@ -9441,6 +9443,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T06:42:26-03:00",
       "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "FTB|Villa_Real",
+      "kills": 0,
+      "deaths": 5,
+      "bandeiras": 0,
+      "segundos": 121,
+      "ultimo_visto_ts": "2026-12-19T21:39:46-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Irina",
@@ -9482,24 +9493,29 @@
       "status": "online",
       "mapa": "ac_wasteland",
       "jogadores": {
+        "FTB|CAMILO": {
+          "kills": 5,
+          "deaths": 0,
+          "bandeiras": 0
+        },
         "FTB|Ze_Faquinha": {
           "kills": 4,
-          "deaths": 0,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "MushroomMan#1": {
+          "kills": 2,
+          "deaths": 1,
           "bandeiras": 0
         },
         "FTB|M4Tr!X": {
           "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "MushroomMan#1": {
-          "kills": 0,
-          "deaths": 0,
+          "deaths": 1,
           "bandeiras": 0
         },
         "FTB|Villa_Real": {
           "kills": 0,
-          "deaths": 2,
+          "deaths": 5,
           "bandeiras": 0
         }
       }
