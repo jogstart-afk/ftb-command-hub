@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T21:36:13-03:00",
+  "atualizado_em": "2026-12-19T21:37:45-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,15 +53,46 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_wasteland",
+      "modo": "DM",
+      "minutos_restantes": 10,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|Villa_Real",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 141,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "FTB|Ze_Faquinha",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 156,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "21:37:45",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Villa_Real entrou na partida."
+    },
+    {
+      "hora": "21:37:45",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Ze_Faquinha entrou na partida."
+    },
     {
       "hora": "05:21:17",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ZZ|ShootMup saiu da partida."
@@ -213,14 +244,6 @@
     {
       "hora": "01:48:03",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Ctrl-Alt-Del pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:47:11",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] o_0 pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "01:46:03",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -1220,7 +1243,7 @@
       "deaths": 288,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
+      "ultimo_visto_ts": "2026-12-19T21:37:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6498,6 +6521,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|Villa_Real",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T21:37:45-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "goatednigger",
       "kills": 0,
       "deaths": 0,
@@ -9047,12 +9079,21 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "FTB|Villa_Real",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T21:37:45-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|Ze_Faquinha",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T23:26:32-03:00",
+      "ultimo_visto_ts": "2026-12-19T21:37:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9408,8 +9449,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_wasteland",
+      "jogadores": {
+        "FTB|Villa_Real": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "FTB|Ze_Faquinha": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
