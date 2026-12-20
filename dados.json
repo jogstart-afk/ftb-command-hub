@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T22:21:47-03:00",
+  "atualizado_em": "2026-12-19T22:23:05-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,16 +55,16 @@
       "status": "online",
       "mapa": "ac_casa",
       "modo": "CTF",
-      "minutos_restantes": 12,
-      "jogadores_online": 2,
+      "minutos_restantes": 11,
+      "jogadores_online": 5,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 4,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 8,
-          "deaths": 3,
+          "kills": 12,
+          "deaths": 5,
           "bandeiras": 3,
           "ping": 147,
           "role": 0,
@@ -74,10 +74,43 @@
           "cn": 10,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 3,
-          "deaths": 8,
-          "bandeiras": 0,
+          "kills": 7,
+          "deaths": 10,
+          "bandeiras": 1,
           "ping": 70,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "NOh@CK",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 34,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "Epoch",
+          "time": "CLA",
+          "kills": 1,
+          "deaths": 4,
+          "bandeiras": 0,
+          "ping": 77,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "xilinx",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 51,
           "role": 0,
           "state": 0
         }
@@ -85,6 +118,22 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:23:05",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:23:05",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK entrou na partida."
+    },
+    {
+      "hora": "22:23:05",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Epoch entrou na partida."
+    },
+    {
+      "hora": "22:23:05",
+      "texto": "[FURIA TATICA BRASIL - [BR]] xilinx entrou na partida."
+    },
     {
       "hora": "22:21:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
@@ -228,32 +277,16 @@
     {
       "hora": "21:58:00",
       "texto": "[FURIA TATICA BRASIL - [BR]] unarme pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:58:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BROWSER.ONI entrou na partida."
-    },
-    {
-      "hora": "21:58:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] bonerzz saiu da partida."
-    },
-    {
-      "hora": "21:56:46",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:56:46",
-      "texto": "[FURIA TATICA BRASIL - [BR]] bonerzz entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7806,
-      "deaths": 5350,
+      "kills": 7810,
+      "deaths": 5352,
       "bandeiras": 650,
-      "segundos": 2906,
-      "ultimo_visto_ts": "2026-12-19T22:21:47-03:00",
+      "segundos": 2984,
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -276,11 +309,11 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2765,
-      "deaths": 3107,
-      "bandeiras": 154,
-      "segundos": 5336,
-      "ultimo_visto_ts": "2026-12-19T22:21:47-03:00",
+      "kills": 2769,
+      "deaths": 3109,
+      "bandeiras": 155,
+      "segundos": 5414,
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -577,8 +610,8 @@
       "deaths": 554,
       "bandeiras": 53,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "riepar",
@@ -3196,8 +3229,8 @@
       "deaths": 18,
       "bandeiras": 3,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-15T13:18:20.508672-03:00",
-      "ultimo_visto_srv": "[USA]"
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "CaptAmerica",
@@ -3403,7 +3436,7 @@
       "deaths": 23,
       "bandeiras": 2,
       "segundos": 66,
-      "ultimo_visto_ts": "2026-12-19T22:04:53-03:00",
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7433,20 +7466,20 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 1014,
-      "deaths": 712,
+      "kills": 1018,
+      "deaths": 714,
       "bandeiras": 50,
-      "segundos": 2906,
-      "ultimo_visto_ts": "2026-12-19T22:21:47-03:00",
+      "segundos": 2984,
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1006,
-      "deaths": 1144,
-      "bandeiras": 41,
-      "segundos": 5336,
-      "ultimo_visto_ts": "2026-12-19T22:21:47-03:00",
+      "kills": 1010,
+      "deaths": 1146,
+      "bandeiras": 42,
+      "segundos": 5414,
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7779,8 +7812,8 @@
       "deaths": 97,
       "bandeiras": 16,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-18T00:02:45-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Duna",
@@ -8985,7 +9018,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 66,
-      "ultimo_visto_ts": "2026-12-19T22:04:53-03:00",
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9166,6 +9199,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T21:12:43-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Epoch",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-19T22:23:05-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9578,13 +9620,28 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|CAMILO": {
-          "kills": 8,
-          "deaths": 3,
+          "kills": 12,
+          "deaths": 5,
           "bandeiras": 3
         },
         "FTB|M4Tr!X": {
-          "kills": 3,
-          "deaths": 8,
+          "kills": 7,
+          "deaths": 10,
+          "bandeiras": 1
+        },
+        "NOh@CK": {
+          "kills": 2,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "Epoch": {
+          "kills": 1,
+          "deaths": 4,
+          "bandeiras": 0
+        },
+        "xilinx": {
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
