@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T22:17:47-03:00",
+  "atualizado_em": "2026-12-19T22:18:45-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -53,31 +53,20 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
+      "mapa": "ac_casa",
       "modo": "CTF",
-      "minutos_restantes": 1,
-      "jogadores_online": 4,
+      "minutos_restantes": 15,
+      "jogadores_online": 2,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 4,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 34,
-          "deaths": 18,
-          "bandeiras": 3,
-          "ping": 148,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 6,
-          "nick": "Atrimos",
-          "time": "CLA",
-          "kills": 21,
-          "deaths": 21,
-          "bandeiras": 2,
-          "ping": 62,
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 142,
           "role": 0,
           "state": 0
         },
@@ -85,21 +74,10 @@
           "cn": 10,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 16,
-          "deaths": 19,
-          "bandeiras": 2,
-          "ping": 70,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 5,
-          "nick": "BLACK_ARROWS",
-          "time": "RVSF",
-          "kills": 9,
-          "deaths": 14,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 251,
+          "ping": 70,
           "role": 0,
           "state": 0
         }
@@ -107,6 +85,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:18:45",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_casa."
+    },
+    {
+      "hora": "22:18:45",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Atrimos saiu da partida."
+    },
+    {
+      "hora": "22:18:45",
+      "texto": "[FURIA TATICA BRASIL - [BR]] BLACK_ARROWS saiu da partida."
+    },
     {
       "hora": "22:17:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
@@ -254,18 +244,6 @@
     {
       "hora": "21:55:46",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Ze_Faquinha saiu da partida."
-    },
-    {
-      "hora": "21:54:45",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Atrimos pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:54:45",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarme pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "21:54:45",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BLACK_ARROWS entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -274,8 +252,8 @@
       "kills": 7798,
       "deaths": 5347,
       "bandeiras": 647,
-      "segundos": 2666,
-      "ultimo_visto_ts": "2026-12-19T22:17:47-03:00",
+      "segundos": 2724,
+      "ultimo_visto_ts": "2026-12-19T22:18:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -301,8 +279,8 @@
       "kills": 2762,
       "deaths": 3099,
       "bandeiras": 154,
-      "segundos": 5096,
-      "ultimo_visto_ts": "2026-12-19T22:17:47-03:00",
+      "segundos": 5154,
+      "ultimo_visto_ts": "2026-12-19T22:18:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7458,8 +7436,8 @@
       "kills": 1006,
       "deaths": 709,
       "bandeiras": 47,
-      "segundos": 2666,
-      "ultimo_visto_ts": "2026-12-19T22:17:47-03:00",
+      "segundos": 2724,
+      "ultimo_visto_ts": "2026-12-19T22:18:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7467,8 +7445,8 @@
       "kills": 1003,
       "deaths": 1136,
       "bandeiras": 41,
-      "segundos": 5096,
-      "ultimo_visto_ts": "2026-12-19T22:17:47-03:00",
+      "segundos": 5154,
+      "ultimo_visto_ts": "2026-12-19T22:18:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9597,26 +9575,16 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_arctic2",
+      "mapa": "ac_casa",
       "jogadores": {
         "FTB|CAMILO": {
-          "kills": 34,
-          "deaths": 18,
-          "bandeiras": 3
-        },
-        "Atrimos": {
-          "kills": 21,
-          "deaths": 21,
-          "bandeiras": 2
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
         },
         "FTB|M4Tr!X": {
-          "kills": 16,
-          "deaths": 19,
-          "bandeiras": 2
-        },
-        "BLACK_ARROWS": {
-          "kills": 9,
-          "deaths": 14,
+          "kills": 0,
+          "deaths": 0,
           "bandeiras": 0
         }
       }
