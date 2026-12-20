@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T22:30:45-03:00",
+  "atualizado_em": "2026-12-19T22:31:46-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,38 +55,38 @@
       "status": "online",
       "mapa": "ac_casa",
       "modo": "CTF",
-      "minutos_restantes": 3,
-      "jogadores_online": 9,
+      "minutos_restantes": 2,
+      "jogadores_online": 11,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 4,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 53,
-          "deaths": 16,
+          "kills": 58,
+          "deaths": 21,
           "bandeiras": 7,
           "ping": 149,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 10,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 31,
-          "deaths": 30,
-          "bandeiras": 1,
+          "kills": 34,
+          "deaths": 34,
+          "bandeiras": 3,
           "ping": 70,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 1,
           "nick": "NOh@CK",
           "time": "RVSF",
-          "kills": 18,
-          "deaths": 27,
+          "kills": 22,
+          "deaths": 31,
           "bandeiras": 0,
           "ping": 37,
           "role": 0,
@@ -96,43 +96,65 @@
           "cn": 5,
           "nick": "PurpleJoe",
           "time": "CLA",
-          "kills": 12,
-          "deaths": 15,
+          "kills": 15,
+          "deaths": 18,
           "bandeiras": 1,
           "ping": 107,
           "role": 0,
-          "state": 1
+          "state": 0
         },
         {
           "cn": 3,
           "nick": "CHUCHODEFRIO",
           "time": "RVSF",
-          "kills": 11,
-          "deaths": 14,
+          "kills": 13,
+          "deaths": 17,
           "bandeiras": 2,
           "ping": 165,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 6,
-          "nick": "candeteamo",
-          "time": "RVSF",
-          "kills": 5,
-          "deaths": 7,
-          "bandeiras": 1,
-          "ping": 162,
+          "cn": 2,
+          "nick": "ZZ|ShootMup",
+          "time": "CLA",
+          "kills": 12,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 33,
           "role": 0,
           "state": 0
         },
         {
-          "cn": 2,
-          "nick": "ZZ|ShootMup",
-          "time": "CLA",
+          "cn": 8,
+          "nick": "xilinx",
+          "time": "RVSF",
+          "kills": 11,
+          "deaths": 22,
+          "bandeiras": 1,
+          "ping": 50,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 6,
+          "nick": "candeteamo",
+          "time": "RVSF",
           "kills": 5,
-          "deaths": 2,
+          "deaths": 10,
+          "bandeiras": 1,
+          "ping": 161,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 9,
+          "nick": "eveready",
+          "time": "CLA",
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0,
-          "ping": 33,
+          "ping": 93,
           "role": 0,
           "state": 0
         },
@@ -141,11 +163,11 @@
           "nick": "f_swag",
           "time": "CLA",
           "kills": 1,
-          "deaths": 11,
+          "deaths": 15,
           "bandeiras": 0,
-          "ping": 154,
+          "ping": 149,
           "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 7,
@@ -162,6 +184,18 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:31:46",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +2 bandeira(s)!"
+    },
+    {
+      "hora": "22:31:46",
+      "texto": "[FURIA TATICA BRASIL - [BR]] xilinx entrou na partida."
+    },
+    {
+      "hora": "22:31:46",
+      "texto": "[FURIA TATICA BRASIL - [BR]] eveready entrou na partida."
+    },
     {
       "hora": "22:29:57",
       "texto": "[FURIA TATICA BRASIL - [BR]] PurpleJoe pontuou +1 bandeira(s)!"
@@ -309,28 +343,16 @@
     {
       "hora": "22:12:44",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:11:44",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarme pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:10:45",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Atrimos pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "22:06:59",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Atrimos pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7851,
-      "deaths": 5363,
+      "kills": 7856,
+      "deaths": 5368,
       "bandeiras": 654,
-      "segundos": 3444,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 3505,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -353,11 +375,11 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2793,
-      "deaths": 3129,
-      "bandeiras": 155,
-      "segundos": 5874,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "kills": 2796,
+      "deaths": 3133,
+      "bandeiras": 157,
+      "segundos": 5935,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -474,7 +496,7 @@
       "deaths": 887,
       "bandeiras": 40,
       "segundos": 62,
-      "ultimo_visto_ts": "2026-12-19T21:42:45-03:00",
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -641,11 +663,11 @@
     },
     {
       "nick": "NOh@CK",
-      "kills": 556,
-      "deaths": 578,
+      "kills": 560,
+      "deaths": 582,
       "bandeiras": 53,
-      "segundos": 460,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 521,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -874,21 +896,21 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "CHUCHODEFRIO",
+      "kills": 337,
+      "deaths": 500,
+      "bandeiras": 35,
+      "segundos": 1670,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "IsraelGenocida",
       "kills": 336,
       "deaths": 314,
       "bandeiras": 30,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:23:49-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "CHUCHODEFRIO",
-      "kills": 335,
-      "deaths": 497,
-      "bandeiras": 35,
-      "segundos": 1609,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1055,11 +1077,11 @@
     },
     {
       "nick": "ZZ|ShootMup",
-      "kills": 237,
-      "deaths": 115,
+      "kills": 244,
+      "deaths": 116,
       "bandeiras": 20,
-      "segundos": 591,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 652,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -3003,7 +3025,7 @@
       "deaths": 43,
       "bandeiras": 3,
       "segundos": 406,
-      "ultimo_visto_ts": "2026-12-19T22:28:45-03:00",
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -4213,6 +4235,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "PurpleJoe",
+      "kills": 11,
+      "deaths": 15,
+      "bandeiras": 1,
+      "segundos": 298,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "EnforcexH",
       "kills": 11,
       "deaths": 23,
@@ -4481,15 +4512,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
-    },
-    {
-      "nick": "PurpleJoe",
-      "kills": 8,
-      "deaths": 12,
-      "bandeiras": 1,
-      "segundos": 237,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Tigercub2",
@@ -4906,15 +4928,6 @@
       "ultimo_visto_srv": "[USA]"
     },
     {
-      "nick": "candeteamo",
-      "kills": 5,
-      "deaths": 7,
-      "bandeiras": 0,
-      "segundos": 182,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "wwww",
       "kills": 5,
       "deaths": 7,
@@ -4958,6 +4971,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "",
       "ultimo_visto_srv": ""
+    },
+    {
+      "nick": "candeteamo",
+      "kills": 5,
+      "deaths": 10,
+      "bandeiras": 0,
+      "segundos": 243,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "gg",
@@ -6319,15 +6341,6 @@
       "ultimo_visto_srv": ""
     },
     {
-      "nick": "f_swag",
-      "kills": 1,
-      "deaths": 11,
-      "bandeiras": 0,
-      "segundos": 237,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "riyo",
       "kills": 1,
       "deaths": 11,
@@ -6344,6 +6357,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-14T00:54:50.195196-03:00",
       "ultimo_visto_srv": "[USA]"
+    },
+    {
+      "nick": "f_swag",
+      "kills": 1,
+      "deaths": 15,
+      "bandeiras": 0,
+      "segundos": 298,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Jimbo",
@@ -6701,8 +6723,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "segundos": 182,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 243,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7555,20 +7577,20 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 1059,
-      "deaths": 725,
+      "kills": 1064,
+      "deaths": 730,
       "bandeiras": 54,
-      "segundos": 3444,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 3505,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 1034,
-      "deaths": 1166,
-      "bandeiras": 42,
-      "segundos": 5874,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "kills": 1037,
+      "deaths": 1170,
+      "bandeiras": 44,
+      "segundos": 5935,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7717,11 +7739,11 @@
     },
     {
       "nick": "ZZ|ShootMup",
-      "kills": 173,
-      "deaths": 82,
+      "kills": 180,
+      "deaths": 83,
       "bandeiras": 14,
-      "segundos": 591,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 652,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7852,11 +7874,11 @@
     },
     {
       "nick": "NOh@CK",
-      "kills": 103,
-      "deaths": 121,
+      "kills": 107,
+      "deaths": 125,
       "bandeiras": 16,
-      "segundos": 460,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 521,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8135,7 +8157,7 @@
       "deaths": 71,
       "bandeiras": 5,
       "segundos": 62,
-      "ultimo_visto_ts": "2026-12-19T21:42:45-03:00",
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8148,21 +8170,21 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "CHUCHODEFRIO",
+      "kills": 53,
+      "deaths": 102,
+      "bandeiras": 7,
+      "segundos": 1670,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": ">gtrx<",
       "kills": 53,
       "deaths": 36,
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T16:54:27-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "CHUCHODEFRIO",
-      "kills": 51,
-      "deaths": 99,
-      "bandeiras": 7,
-      "segundos": 1609,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8675,7 +8697,7 @@
       "deaths": 20,
       "bandeiras": 1,
       "segundos": 406,
-      "ultimo_visto_ts": "2026-12-19T22:28:45-03:00",
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8685,6 +8707,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T14:43:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "PurpleJoe",
+      "kills": 11,
+      "deaths": 15,
+      "bandeiras": 1,
+      "segundos": 298,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8785,15 +8816,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T01:56:25-03:00",
       "ultimo_visto_srv": "[USA] #2"
-    },
-    {
-      "nick": "PurpleJoe",
-      "kills": 8,
-      "deaths": 12,
-      "bandeiras": 1,
-      "segundos": 237,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "L",
@@ -8904,21 +8926,21 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
-      "nick": "candeteamo",
-      "kills": 5,
-      "deaths": 7,
-      "bandeiras": 0,
-      "segundos": 182,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
       "nick": "gander_abuser",
       "kills": 5,
       "deaths": 9,
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-16T23:37:27-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "candeteamo",
+      "kills": 5,
+      "deaths": 10,
+      "bandeiras": 0,
+      "segundos": 243,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9176,10 +9198,10 @@
     {
       "nick": "f_swag",
       "kills": 1,
-      "deaths": 11,
+      "deaths": 15,
       "bandeiras": 0,
-      "segundos": 237,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 298,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9385,8 +9407,8 @@
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
-      "segundos": 182,
-      "ultimo_visto_ts": "2026-12-19T22:30:45-03:00",
+      "segundos": 243,
+      "ultimo_visto_ts": "2026-12-19T22:31:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9754,43 +9776,53 @@
       "mapa": "ac_casa",
       "jogadores": {
         "FTB|CAMILO": {
-          "kills": 53,
-          "deaths": 16,
+          "kills": 58,
+          "deaths": 21,
           "bandeiras": 7
         },
         "FTB|M4Tr!X": {
-          "kills": 31,
-          "deaths": 30,
-          "bandeiras": 1
+          "kills": 34,
+          "deaths": 34,
+          "bandeiras": 3
         },
         "NOh@CK": {
-          "kills": 18,
-          "deaths": 27,
+          "kills": 22,
+          "deaths": 31,
           "bandeiras": 0
         },
         "PurpleJoe": {
-          "kills": 12,
-          "deaths": 15,
+          "kills": 15,
+          "deaths": 18,
           "bandeiras": 1
         },
         "CHUCHODEFRIO": {
-          "kills": 11,
-          "deaths": 14,
+          "kills": 13,
+          "deaths": 17,
           "bandeiras": 2
+        },
+        "ZZ|ShootMup": {
+          "kills": 12,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "xilinx": {
+          "kills": 11,
+          "deaths": 22,
+          "bandeiras": 1
         },
         "candeteamo": {
           "kills": 5,
-          "deaths": 7,
+          "deaths": 10,
           "bandeiras": 1
         },
-        "ZZ|ShootMup": {
-          "kills": 5,
-          "deaths": 2,
+        "eveready": {
+          "kills": 2,
+          "deaths": 0,
           "bandeiras": 0
         },
         "f_swag": {
           "kills": 1,
-          "deaths": 11,
+          "deaths": 15,
           "bandeiras": 0
         },
         "hungry_joe": {
