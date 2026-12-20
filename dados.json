@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T22:14:46-03:00",
+  "atualizado_em": "2026-12-19T22:15:56-03:00",
   "semana_atual": {
     "id": "2026-12-13",
     "inicio_iso": "2026-12-13T00:00:00-03:00",
@@ -55,16 +55,16 @@
       "status": "online",
       "mapa": "ac_arctic2",
       "modo": "CTF",
-      "minutos_restantes": 4,
-      "jogadores_online": 5,
+      "minutos_restantes": 2,
+      "jogadores_online": 4,
       "jogadores_max": 16,
       "jogadores": [
         {
           "cn": 4,
           "nick": "FTB|CAMILO",
           "time": "RVSF",
-          "kills": 26,
-          "deaths": 12,
+          "kills": 30,
+          "deaths": 16,
           "bandeiras": 2,
           "ping": 148,
           "role": 0,
@@ -74,31 +74,20 @@
           "cn": 6,
           "nick": "Atrimos",
           "time": "CLA",
-          "kills": 17,
-          "deaths": 17,
+          "kills": 18,
+          "deaths": 20,
           "bandeiras": 2,
           "ping": 62,
           "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 7,
-          "nick": "warJUNK",
-          "time": "RVSF",
-          "kills": 17,
-          "deaths": 16,
-          "bandeiras": 1,
-          "ping": 103,
-          "role": 0,
-          "state": 0
+          "state": 1
         },
         {
           "cn": 10,
           "nick": "FTB|M4Tr!X",
           "time": "CLA",
-          "kills": 11,
-          "deaths": 15,
-          "bandeiras": 0,
+          "kills": 15,
+          "deaths": 16,
+          "bandeiras": 1,
           "ping": 70,
           "role": 0,
           "state": 0
@@ -108,9 +97,9 @@
           "nick": "BLACK_ARROWS",
           "time": "RVSF",
           "kills": 9,
-          "deaths": 11,
+          "deaths": 12,
           "bandeiras": 0,
-          "ping": 254,
+          "ping": 253,
           "role": 0,
           "state": 0
         }
@@ -118,6 +107,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "22:15:56",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
+    },
+    {
+      "hora": "22:15:56",
+      "texto": "[FURIA TATICA BRASIL - [BR]] warJUNK saiu da partida."
+    },
     {
       "hora": "22:14:46",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
@@ -269,24 +266,16 @@
     {
       "hora": "21:54:45",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Villa_Real saiu da partida."
-    },
-    {
-      "hora": "21:54:45",
-      "texto": "[FURIA TATICA BRASIL - [BR]] zen saiu da partida."
-    },
-    {
-      "hora": "21:53:44",
-      "texto": "[FURIA TATICA BRASIL - [BR]] zen entrou na partida."
     }
   ],
   "ranking_historico": [
     {
       "nick": "FTB|CAMILO",
-      "kills": 7790,
-      "deaths": 5341,
+      "kills": 7794,
+      "deaths": 5345,
       "bandeiras": 646,
-      "segundos": 2485,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
+      "segundos": 2555,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -309,11 +298,11 @@
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 2757,
-      "deaths": 3095,
-      "bandeiras": 152,
-      "segundos": 4915,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
+      "kills": 2761,
+      "deaths": 3096,
+      "bandeiras": 153,
+      "segundos": 4985,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1091,6 +1080,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Atrimos",
+      "kills": 208,
+      "deaths": 171,
+      "bandeiras": 20,
+      "segundos": 1450,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Mr.Right",
       "kills": 208,
       "deaths": 159,
@@ -1098,15 +1096,6 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-18T02:20:35-03:00",
       "ultimo_visto_srv": "[USA] 1#"
-    },
-    {
-      "nick": "Atrimos",
-      "kills": 207,
-      "deaths": 168,
-      "bandeiras": 20,
-      "segundos": 1380,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
-      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "bob",
@@ -2596,10 +2585,10 @@
     {
       "nick": "BLACK_ARROWS",
       "kills": 46,
-      "deaths": 106,
+      "deaths": 107,
       "bandeiras": 0,
-      "segundos": 3724,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
+      "segundos": 3794,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7466,20 +7455,20 @@
     },
     {
       "nick": "FTB|CAMILO",
-      "kills": 998,
-      "deaths": 703,
+      "kills": 1002,
+      "deaths": 707,
       "bandeiras": 46,
-      "segundos": 2485,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
+      "segundos": 2555,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|M4Tr!X",
-      "kills": 998,
-      "deaths": 1132,
-      "bandeiras": 39,
-      "segundos": 4915,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
+      "kills": 1002,
+      "deaths": 1133,
+      "bandeiras": 40,
+      "segundos": 4985,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7951,6 +7940,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Atrimos",
+      "kills": 62,
+      "deaths": 55,
+      "bandeiras": 6,
+      "segundos": 1450,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Sloba_-----",
       "kills": 62,
       "deaths": 79,
@@ -7966,15 +7964,6 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-17T20:24:44-03:00",
-      "ultimo_visto_srv": "[BR]"
-    },
-    {
-      "nick": "Atrimos",
-      "kills": 61,
-      "deaths": 52,
-      "bandeiras": 6,
-      "segundos": 1380,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8079,10 +8068,10 @@
     {
       "nick": "BLACK_ARROWS",
       "kills": 46,
-      "deaths": 106,
+      "deaths": 107,
       "bandeiras": 0,
-      "segundos": 3724,
-      "ultimo_visto_ts": "2026-12-19T22:14:46-03:00",
+      "segundos": 3794,
+      "ultimo_visto_ts": "2026-12-19T22:15:56-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -9611,28 +9600,23 @@
       "mapa": "ac_arctic2",
       "jogadores": {
         "FTB|CAMILO": {
-          "kills": 26,
-          "deaths": 12,
+          "kills": 30,
+          "deaths": 16,
           "bandeiras": 2
         },
         "Atrimos": {
-          "kills": 17,
-          "deaths": 17,
+          "kills": 18,
+          "deaths": 20,
           "bandeiras": 2
         },
-        "warJUNK": {
-          "kills": 17,
+        "FTB|M4Tr!X": {
+          "kills": 15,
           "deaths": 16,
           "bandeiras": 1
         },
-        "FTB|M4Tr!X": {
-          "kills": 11,
-          "deaths": 15,
-          "bandeiras": 0
-        },
         "BLACK_ARROWS": {
           "kills": 9,
-          "deaths": 11,
+          "deaths": 12,
           "bandeiras": 0
         }
       }
