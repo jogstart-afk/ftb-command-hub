@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T20:02:25-03:00",
+  "atualizado_em": "2026-12-20T23:02:00-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -52,15 +52,136 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "scr3w_x_fight",
+      "modo": "CTF",
+      "minutos_restantes": 7,
+      "jogadores_online": 8,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 3,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 61,
+          "deaths": 18,
+          "bandeiras": 4,
+          "ping": 145,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "CLA",
+          "kills": 33,
+          "deaths": 25,
+          "bandeiras": 1,
+          "ping": 70,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "FTB|Ze_Faquinha",
+          "time": "RVSF",
+          "kills": 31,
+          "deaths": 21,
+          "bandeiras": 0,
+          "ping": 136,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 6,
+          "nick": "mio",
+          "time": "RVSF",
+          "kills": 28,
+          "deaths": 26,
+          "bandeiras": 6,
+          "ping": 130,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 7,
+          "nick": "s0cio",
+          "time": "RVSF",
+          "kills": 22,
+          "deaths": 16,
+          "bandeiras": 0,
+          "ping": 85,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "RyansPrivates",
+          "time": "CLA",
+          "kills": 20,
+          "deaths": 22,
+          "bandeiras": 0,
+          "ping": 126,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 5,
+          "nick": "unarme",
+          "time": "RVSF",
+          "kills": 11,
+          "deaths": 15,
+          "bandeiras": 3,
+          "ping": 132,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 10,
+          "nick": "ShotGunWillie",
+          "time": "CLA",
+          "kills": 4,
+          "deaths": 34,
+          "bandeiras": 2,
+          "ping": 75,
+          "role": 0,
+          "state": 1
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Ze_Faquinha entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] mio entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] s0cio entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
+    },
+    {
+      "hora": "23:02:00",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ShotGunWillie entrou na partida."
+    },
     {
       "hora": "07:36:58",
       "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
@@ -188,38 +309,6 @@
     {
       "hora": "23:49:52",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "23:48:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:48:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SickJoe pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:47:46",
-      "texto": "[FURIA TATICA BRASIL - [BR]] BALDWIN' entrou na partida."
-    },
-    {
-      "hora": "23:47:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] [:|||:] pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "23:47:05",
-      "texto": "[FURIA TATICA BRASIL - [BR]] SickJoe pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:45:56",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:45:56",
-      "texto": "[FURIA TATICA BRASIL - [BR]] [:|||:] pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "23:44:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -229,7 +318,7 @@
       "deaths": 5532,
       "bandeiras": 683,
       "segundos": 8677,
-      "ultimo_visto_ts": "2026-12-19T23:57:58-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -256,7 +345,7 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2026-12-19T23:59:00-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -859,7 +948,7 @@
       "deaths": 360,
       "bandeiras": 14,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T20:20:59-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -868,7 +957,7 @@
       "deaths": 601,
       "bandeiras": 10,
       "segundos": 1200,
-      "ultimo_visto_ts": "2026-12-19T22:12:44-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -877,8 +966,8 @@
       "deaths": 461,
       "bandeiras": 130,
       "segundos": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "Celin",
@@ -958,7 +1047,7 @@
       "deaths": 1877,
       "bandeiras": 72,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-16T19:24:32-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1102,7 +1191,7 @@
       "deaths": 338,
       "bandeiras": 0,
       "segundos": 1020,
-      "ultimo_visto_ts": "2026-12-19T21:54:45-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1210,7 +1299,7 @@
       "deaths": 137,
       "bandeiras": 3,
       "segundos": 1665,
-      "ultimo_visto_ts": "2026-12-19T23:36:47-03:00",
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7487,7 +7576,80 @@
       "ultimo_visto_srv": ""
     }
   ],
-  "ranking_semanal": [],
+  "ranking_semanal": [
+    {
+      "nick": "FTB|CAMILO",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "FTB|M4Tr!X",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "FTB|Ze_Faquinha",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "mio",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "RyansPrivates",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "s0cio",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "ShotGunWillie",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "unarme",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    }
+  ],
   "vencedores_semanais": [
     {
       "edicao": 1,
@@ -7550,8 +7712,49 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "scr3w_x_fight",
+      "jogadores": {
+        "FTB|CAMILO": {
+          "kills": 61,
+          "deaths": 18,
+          "bandeiras": 4
+        },
+        "FTB|M4Tr!X": {
+          "kills": 33,
+          "deaths": 25,
+          "bandeiras": 1
+        },
+        "FTB|Ze_Faquinha": {
+          "kills": 31,
+          "deaths": 21,
+          "bandeiras": 0
+        },
+        "mio": {
+          "kills": 28,
+          "deaths": 26,
+          "bandeiras": 6
+        },
+        "s0cio": {
+          "kills": 22,
+          "deaths": 16,
+          "bandeiras": 0
+        },
+        "RyansPrivates": {
+          "kills": 20,
+          "deaths": 22,
+          "bandeiras": 0
+        },
+        "unarme": {
+          "kills": 11,
+          "deaths": 15,
+          "bandeiras": 3
+        },
+        "ShotGunWillie": {
+          "kills": 4,
+          "deaths": 34,
+          "bandeiras": 2
+        }
+      }
     }
   }
 }
