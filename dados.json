@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T15:35:49-03:00",
+  "atualizado_em": "2026-12-21T22:00:23-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -52,15 +52,46 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "douze_ctf",
+      "modo": "CTF",
+      "minutos_restantes": 4,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|CAMILO",
+          "time": "CLA",
+          "kills": 28,
+          "deaths": 18,
+          "bandeiras": 6,
+          "ping": 144,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 25,
+          "deaths": 20,
+          "bandeiras": 7,
+          "ping": 72,
+          "role": 0,
+          "state": 1
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "22:00:23",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
+    {
+      "hora": "22:00:23",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
     {
       "hora": "05:51:10",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
@@ -212,14 +243,6 @@
     {
       "hora": "23:53:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] weaon entrou na partida."
-    },
-    {
-      "hora": "23:53:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "23:53:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] lPinochol entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -229,7 +252,7 @@
       "deaths": 5532,
       "bandeiras": 683,
       "segundos": 8677,
-      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_ts": "2026-12-21T22:00:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -256,7 +279,7 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_ts": "2026-12-21T22:00:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7494,7 +7517,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_ts": "2026-12-21T22:00:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7503,7 +7526,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_ts": "2026-12-21T22:00:23-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7623,8 +7646,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "douze_ctf",
+      "jogadores": {
+        "FTB|CAMILO": {
+          "kills": 28,
+          "deaths": 18,
+          "bandeiras": 6
+        },
+        "FTB|M4Tr!X": {
+          "kills": 25,
+          "deaths": 20,
+          "bandeiras": 7
+        }
+      }
     }
   }
 }
