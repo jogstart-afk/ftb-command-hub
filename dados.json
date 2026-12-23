@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T04:13:30-03:00",
+  "atualizado_em": "2026-12-23T11:55:37-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -52,27 +52,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_gothic",
-      "modo": "Team Keep the Flag",
-      "minutos_restantes": 10,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|M4Tr!X",
-          "time": "RVSF",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 70,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "11:55:37",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
+    },
     {
       "hora": "04:13:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
@@ -228,10 +220,6 @@
     {
       "hora": "23:55:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] Barato pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "23:55:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] lPinochol saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -7635,14 +7623,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_gothic",
-      "jogadores": {
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
