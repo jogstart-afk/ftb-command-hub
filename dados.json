@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T17:27:38-03:00",
+  "atualizado_em": "2026-12-23T21:40:11-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -13,9 +13,10 @@
       "nome": "FURIA TATICA BRASIL - [USA] 1#",
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
-      "modo": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
       "jogadores_online": 0,
       "jogadores_max": 16,
       "jogadores": []
@@ -61,6 +62,10 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "21:40:11",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
+    },
     {
       "hora": "11:55:37",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
@@ -216,10 +221,6 @@
     {
       "hora": "23:55:47",
       "texto": "[FURIA TATICA BRASIL - [BR]] [:|||:] pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:55:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Barato pontuou +2 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -7601,7 +7602,7 @@
     "usa": {
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
-      "status": "offline",
+      "status": "online",
       "mapa": "-",
       "jogadores": {}
     },
