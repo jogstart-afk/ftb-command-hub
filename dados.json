@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T11:26:26-03:00",
+  "atualizado_em": "2026-12-24T17:09:04-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -53,71 +53,35 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_africa",
-      "modo": "CTF",
-      "minutos_restantes": 12,
-      "jogadores_online": 5,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 5,
-          "nick": "FTB|CAMILO",
-          "time": "CLA",
-          "kills": 15,
-          "deaths": 3,
-          "bandeiras": 6,
-          "ping": 147,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "TheGibber",
-          "time": "CLA",
-          "kills": 8,
-          "deaths": 7,
-          "bandeiras": 3,
-          "ping": 108,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "amogemini",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 14,
-          "bandeiras": 0,
-          "ping": 117,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "aIfQ",
-          "time": "RVSF",
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 0,
-          "ping": 104,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 0,
-          "nick": "Daku1923",
-          "time": "RVSF",
-          "kills": 2,
-          "deaths": 8,
-          "bandeiras": 0,
-          "ping": 308,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "17:09:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
+    },
+    {
+      "hora": "17:09:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TheGibber saiu da partida."
+    },
+    {
+      "hora": "17:09:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] amogemini saiu da partida."
+    },
+    {
+      "hora": "17:09:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] aIfQ saiu da partida."
+    },
+    {
+      "hora": "17:09:04",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Daku1923 saiu da partida."
+    },
     {
       "hora": "11:26:26",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_africa."
@@ -257,26 +221,6 @@
     {
       "hora": "23:02:00",
       "texto": "[FURIA TATICA BRASIL - [BR]] mio entrou na partida."
-    },
-    {
-      "hora": "23:02:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] s0cio entrou na partida."
-    },
-    {
-      "hora": "23:02:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates entrou na partida."
-    },
-    {
-      "hora": "23:02:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
-    },
-    {
-      "hora": "23:02:00",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ShotGunWillie entrou na partida."
-    },
-    {
-      "hora": "07:36:58",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Servidor ficou ONLINE."
     }
   ],
   "ranking_historico": [
@@ -7797,34 +7741,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ac_africa",
-      "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 15,
-          "deaths": 3,
-          "bandeiras": 6
-        },
-        "TheGibber": {
-          "kills": 8,
-          "deaths": 7,
-          "bandeiras": 3
-        },
-        "amogemini": {
-          "kills": 4,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        "aIfQ": {
-          "kills": 3,
-          "deaths": 2,
-          "bandeiras": 0
-        },
-        "Daku1923": {
-          "kills": 2,
-          "deaths": 8,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
