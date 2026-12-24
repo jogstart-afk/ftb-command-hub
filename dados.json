@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T21:40:11-03:00",
+  "atualizado_em": "2026-12-24T03:44:52-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -53,15 +53,91 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ftb_summer",
+      "modo": "CTF",
+      "minutos_restantes": 4,
+      "jogadores_online": 5,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 2,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 39,
+          "deaths": 33,
+          "bandeiras": 1,
+          "ping": 71,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 5,
+          "nick": "Levi|ZZ",
+          "time": "CLA",
+          "kills": 25,
+          "deaths": 12,
+          "bandeiras": 3,
+          "ping": 164,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 1,
+          "nick": "ddd",
+          "time": "CLA",
+          "kills": 24,
+          "deaths": 18,
+          "bandeiras": 2,
+          "ping": 232,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "you",
+          "time": "CLA",
+          "kills": 13,
+          "deaths": 17,
+          "bandeiras": 6,
+          "ping": 118,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "silos",
+          "time": "RVSF",
+          "kills": 5,
+          "deaths": 11,
+          "bandeiras": 1,
+          "ping": 427,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "03:44:52",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "03:44:52",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Levi|ZZ entrou na partida."
+    },
+    {
+      "hora": "03:44:52",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ddd entrou na partida."
+    },
+    {
+      "hora": "03:44:52",
+      "texto": "[FURIA TATICA BRASIL - [BR]] you entrou na partida."
+    },
+    {
+      "hora": "03:44:52",
+      "texto": "[FURIA TATICA BRASIL - [BR]] silos entrou na partida."
+    },
     {
       "hora": "21:40:11",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] Servidor ficou ONLINE."
@@ -201,26 +277,6 @@
     {
       "hora": "23:57:58",
       "texto": "[FURIA TATICA BRASIL - [BR]] SickJoe pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:57:58",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:57:58",
-      "texto": "[FURIA TATICA BRASIL - [BR]] weaon pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:56:46",
-      "texto": "[FURIA TATICA BRASIL - [BR]] CHUBBY pontuou +2 bandeira(s)!"
-    },
-    {
-      "hora": "23:56:46",
-      "texto": "[FURIA TATICA BRASIL - [BR]] [:|||:] pontuou +1 bandeira(s)!"
-    },
-    {
-      "hora": "23:55:47",
-      "texto": "[FURIA TATICA BRASIL - [BR]] [:|||:] pontuou +1 bandeira(s)!"
     }
   ],
   "ranking_historico": [
@@ -257,7 +313,7 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2026-12-23T04:13:30-03:00",
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -995,8 +1051,8 @@
       "deaths": 280,
       "bandeiras": 29,
       "segundos": 3716,
-      "ultimo_visto_ts": "2026-12-19T02:12:03-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "KimKardashian",
@@ -2282,8 +2338,8 @@
       "deaths": 25,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "mantis",
@@ -6840,6 +6896,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "silos",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "TADJOU005",
       "kills": 0,
       "deaths": 0,
@@ -6891,6 +6956,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-13T21:59:48.853301-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "you",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7490,6 +7564,15 @@
   ],
   "ranking_semanal": [
     {
+      "nick": "ddd",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|CAMILO",
       "kills": 0,
       "deaths": 0,
@@ -7504,7 +7587,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-23T04:13:30-03:00",
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7514,6 +7597,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Levi|ZZ",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7553,12 +7645,30 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "silos",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "unarme",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "you",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
       "ultimo_visto_srv": "[BR]"
     }
   ],
@@ -7624,8 +7734,34 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ftb_summer",
+      "jogadores": {
+        "FTB|M4Tr!X": {
+          "kills": 39,
+          "deaths": 33,
+          "bandeiras": 1
+        },
+        "Levi|ZZ": {
+          "kills": 25,
+          "deaths": 12,
+          "bandeiras": 3
+        },
+        "ddd": {
+          "kills": 24,
+          "deaths": 18,
+          "bandeiras": 2
+        },
+        "you": {
+          "kills": 13,
+          "deaths": 17,
+          "bandeiras": 6
+        },
+        "silos": {
+          "kills": 5,
+          "deaths": 11,
+          "bandeiras": 1
+        }
+      }
     }
   }
 }
