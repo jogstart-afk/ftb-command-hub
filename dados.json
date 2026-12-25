@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T16:32:53-03:00",
+  "atualizado_em": "2026-12-25T20:34:15-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -53,15 +53,31 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ftb_summer",
+      "modo": "CTF",
+      "minutos_restantes": 14,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|CAMILO",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 148,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "20:34:15",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
+    },
     {
       "hora": "16:32:53",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "05:51:10",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Ze_Faquinha saiu da partida."
-    },
-    {
-      "hora": "05:51:10",
-      "texto": "[FURIA TATICA BRASIL - [BR]] mio saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -230,7 +242,7 @@
       "deaths": 5532,
       "bandeiras": 683,
       "segundos": 8677,
-      "ultimo_visto_ts": "2026-12-24T21:13:58-03:00",
+      "ultimo_visto_ts": "2026-12-25T20:34:15-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7585,7 +7597,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-24T21:13:58-03:00",
+      "ultimo_visto_ts": "2026-12-25T20:34:15-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7759,8 +7771,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ftb_summer",
+      "jogadores": {
+        "FTB|CAMILO": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
