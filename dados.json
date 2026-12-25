@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T10:47:20-03:00",
+  "atualizado_em": "2026-12-25T16:32:53-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -53,27 +53,19 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ftb_summer",
-      "modo": "CTF",
-      "minutos_restantes": 1,
-      "jogadores_online": 1,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "FTB|buga",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 138,
-          "role": 2,
-          "state": 5
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "16:32:53",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
     {
       "hora": "10:47:20",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
@@ -229,10 +221,6 @@
     {
       "hora": "05:51:10",
       "texto": "[FURIA TATICA BRASIL - [BR]] mio saiu da partida."
-    },
-    {
-      "hora": "05:51:10",
-      "texto": "[FURIA TATICA BRASIL - [BR]] s0cio saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -7771,14 +7759,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ftb_summer",
-      "jogadores": {
-        "FTB|buga": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
