@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T03:11:43-03:00",
+  "atualizado_em": "2026-12-25T10:47:20-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -53,15 +53,31 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ftb_summer",
+      "modo": "CTF",
+      "minutos_restantes": 1,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|buga",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 138,
+          "role": 2,
+          "state": 5
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "10:47:20",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga entrou na partida."
+    },
     {
       "hora": "03:11:43",
       "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "05:51:10",
       "texto": "[FURIA TATICA BRASIL - [BR]] s0cio saiu da partida."
-    },
-    {
-      "hora": "05:51:10",
-      "texto": "[FURIA TATICA BRASIL - [BR]] RyansPrivates saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -239,7 +251,7 @@
       "deaths": 2165,
       "bandeiras": 99,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T22:45:03-03:00",
+      "ultimo_visto_ts": "2026-12-25T10:47:20-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7571,6 +7583,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "FTB|buga",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-25T10:47:20-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "FTB|CAMILO",
       "kills": 0,
       "deaths": 0,
@@ -7750,8 +7771,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ftb_summer",
+      "jogadores": {
+        "FTB|buga": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
