@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T07:28:15-03:00",
+  "atualizado_em": "2026-12-26T13:36:07-03:00",
   "semana_atual": {
     "id": "2026-12-20",
     "inicio_iso": "2026-12-20T00:00:00-03:00",
@@ -14,12 +14,35 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_gothic",
+      "modo": "Team Keep the Flag",
+      "minutos_restantes": 4,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 1,
+          "nick": "ash",
+          "time": "CLA",
+          "kills": 7,
+          "deaths": 4,
+          "bandeiras": 5,
+          "ping": 87,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "col",
+          "time": "RVSF",
+          "kills": 4,
+          "deaths": 7,
+          "bandeiras": 1,
+          "ping": 83,
+          "role": 0,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -62,6 +85,14 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "13:36:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ash entrou na partida."
+    },
+    {
+      "hora": "13:36:07",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] col entrou na partida."
+    },
     {
       "hora": "00:23:18",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
@@ -213,14 +244,6 @@
     {
       "hora": "22:00:23",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "05:51:10",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "05:51:10",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -6552,6 +6575,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ash",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-26T13:36:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "beet",
       "kills": 0,
       "deaths": 0,
@@ -6586,6 +6618,15 @@
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-19T22:25:45-03:00",
       "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "col",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-26T13:36:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Cowboy",
@@ -7553,6 +7594,24 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "ash",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-26T13:36:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
+      "nick": "col",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-26T13:36:07-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
+    },
+    {
       "nick": "Daku1923",
       "kills": 0,
       "deaths": 0,
@@ -7738,8 +7797,19 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_gothic",
+      "jogadores": {
+        "ash": {
+          "kills": 7,
+          "deaths": 4,
+          "bandeiras": 5
+        },
+        "col": {
+          "kills": 4,
+          "deaths": 7,
+          "bandeiras": 1
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
