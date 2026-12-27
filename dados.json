@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T01:14:19-03:00",
+  "atualizado_em": "2026-12-27T08:12:37-03:00",
   "semana_atual": {
     "id": "2026-12-27",
     "inicio_iso": "2026-12-27T00:00:00-03:00",
@@ -53,15 +53,31 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_favela",
+      "modo": "CTF",
+      "minutos_restantes": 3,
+      "jogadores_online": 1,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 91,
+          "role": 2,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "08:12:37",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
     {
       "hora": "17:28:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] ash saiu da partida."
@@ -217,10 +233,6 @@
     {
       "hora": "04:29:18",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "04:29:18",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -257,7 +269,7 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2026-12-24T21:13:58-03:00",
+      "ultimo_visto_ts": "2026-12-27T08:12:37-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7551,7 +7563,17 @@
       "ultimo_visto_srv": ""
     }
   ],
-  "ranking_semanal": [],
+  "ranking_semanal": [
+    {
+      "nick": "FTB|M4Tr!X",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-27T08:12:37-03:00",
+      "ultimo_visto_srv": "[BR]"
+    }
+  ],
   "vencedores_semanais": [
     {
       "edicao": 1,
@@ -7614,8 +7636,14 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_favela",
+      "jogadores": {
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
