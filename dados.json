@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T16:43:52-03:00",
+  "atualizado_em": "2026-12-28T23:37:34-03:00",
   "semana_atual": {
     "id": "2026-12-27",
     "inicio_iso": "2026-12-27T00:00:00-03:00",
@@ -53,15 +53,136 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_casa",
+      "modo": "CTF",
+      "minutos_restantes": 4,
+      "jogadores_online": 8,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 6,
+          "nick": "Wy6!Emoposer",
+          "time": "RVSF",
+          "kills": 54,
+          "deaths": 25,
+          "bandeiras": 4,
+          "ping": 20,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 1,
+          "nick": "A",
+          "time": "RVSF",
+          "kills": 42,
+          "deaths": 29,
+          "bandeiras": 3,
+          "ping": 333,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 7,
+          "nick": "NOh@CK",
+          "time": "CLA",
+          "kills": 30,
+          "deaths": 37,
+          "bandeiras": 1,
+          "ping": 40,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 3,
+          "nick": "Noobicus",
+          "time": "SPECTATOR",
+          "kills": 27,
+          "deaths": 31,
+          "bandeiras": 1,
+          "ping": 83,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 26,
+          "deaths": 21,
+          "bandeiras": 1,
+          "ping": 73,
+          "role": 2,
+          "state": 0
+        },
+        {
+          "cn": 8,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 24,
+          "deaths": 25,
+          "bandeiras": 3,
+          "ping": 108,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "Keettu",
+          "time": "CLA",
+          "kills": 21,
+          "deaths": 15,
+          "bandeiras": 1,
+          "ping": 55,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "ADLI",
+          "time": "CLA",
+          "kills": 0,
+          "deaths": 38,
+          "bandeiras": 0,
+          "ping": 270,
+          "role": 0,
+          "state": 0
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] A entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Noobicus entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Keettu entrou na partida."
+    },
+    {
+      "hora": "23:37:34",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ADLI entrou na partida."
+    },
     {
       "hora": "05:52:40",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
@@ -189,38 +310,6 @@
     {
       "hora": "21:13:58",
       "texto": "[FURIA TATICA BRASIL - [BR]] SoF.Joga.01 entrou na partida."
-    },
-    {
-      "hora": "21:13:58",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "21:13:58",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "17:09:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "17:09:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TheGibber saiu da partida."
-    },
-    {
-      "hora": "17:09:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] amogemini saiu da partida."
-    },
-    {
-      "hora": "17:09:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] aIfQ saiu da partida."
-    },
-    {
-      "hora": "17:09:04",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Daku1923 saiu da partida."
-    },
-    {
-      "hora": "11:26:26",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_africa."
     }
   ],
   "ranking_historico": [
@@ -257,7 +346,7 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -266,8 +355,8 @@
       "deaths": 1137,
       "bandeiras": 335,
       "segundos": 7385,
-      "ultimo_visto_ts": "2026-12-19T02:12:03-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|TATU",
@@ -446,7 +535,7 @@
       "deaths": 500,
       "bandeiras": 62,
       "segundos": 1854,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -509,7 +598,7 @@
       "deaths": 647,
       "bandeiras": 57,
       "segundos": 2392,
-      "ultimo_visto_ts": "2026-12-19T23:26:47-03:00",
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1346,7 +1435,7 @@
       "deaths": 122,
       "bandeiras": 4,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T20:52:44-03:00",
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1553,8 +1642,8 @@
       "deaths": 106,
       "bandeiras": 2,
       "segundos": 0,
-      "ultimo_visto_ts": "",
-      "ultimo_visto_srv": ""
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "kim",
@@ -6534,6 +6623,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "ADLI",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "aIfQ",
       "kills": 0,
       "deaths": 0,
@@ -6729,6 +6827,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-19T21:48:46-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Keettu",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7562,6 +7669,24 @@
   ],
   "ranking_semanal": [
     {
+      "nick": "A",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "ADLI",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "DiamondJoe",
       "kills": 0,
       "deaths": 0,
@@ -7594,7 +7719,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7607,12 +7732,39 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Keettu",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Mikii",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "NOh@CK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Noobicus",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7634,12 +7786,21 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "TrueHeart",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Wy6!Emoposer",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
       "ultimo_visto_srv": "[BR]"
     }
   ],
@@ -7705,8 +7866,49 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_casa",
+      "jogadores": {
+        "Wy6!Emoposer": {
+          "kills": 54,
+          "deaths": 25,
+          "bandeiras": 4
+        },
+        "A": {
+          "kills": 42,
+          "deaths": 29,
+          "bandeiras": 3
+        },
+        "NOh@CK": {
+          "kills": 30,
+          "deaths": 37,
+          "bandeiras": 1
+        },
+        "Noobicus": {
+          "kills": 27,
+          "deaths": 31,
+          "bandeiras": 1
+        },
+        "FTB|M4Tr!X": {
+          "kills": 26,
+          "deaths": 21,
+          "bandeiras": 1
+        },
+        "TrueHeart": {
+          "kills": 24,
+          "deaths": 25,
+          "bandeiras": 3
+        },
+        "Keettu": {
+          "kills": 21,
+          "deaths": 15,
+          "bandeiras": 1
+        },
+        "ADLI": {
+          "kills": 0,
+          "deaths": 38,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
