@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T15:38:24-03:00",
+  "atualizado_em": "2026-12-30T21:03:29-03:00",
   "semana_atual": {
     "id": "2026-12-27",
     "inicio_iso": "2026-12-27T00:00:00-03:00",
@@ -14,12 +14,35 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_gothic",
+      "modo": "CTF",
+      "minutos_restantes": 3,
+      "jogadores_online": 2,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 0,
+          "nick": "TrueHeart",
+          "time": "CLA",
+          "kills": 39,
+          "deaths": 22,
+          "bandeiras": 15,
+          "ping": 96,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 2,
+          "nick": "FTB|M4Tr!X",
+          "time": "RVSF",
+          "kills": 25,
+          "deaths": 32,
+          "bandeiras": 6,
+          "ping": 86,
+          "role": 2,
+          "state": 0
+        }
+      ]
     },
     {
       "id": "usa2",
@@ -53,141 +76,152 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ftb_gardenworld",
+      "mapa": "ac_favela",
       "modo": "CTF",
-      "minutos_restantes": 3,
-      "jogadores_online": 12,
+      "minutos_restantes": 11,
+      "jogadores_online": 13,
       "jogadores_max": 16,
       "jogadores": [
         {
-          "cn": 4,
-          "nick": "FTB|CAMILO",
-          "time": "RVSF",
-          "kills": 68,
-          "deaths": 35,
-          "bandeiras": 3,
-          "ping": 150,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 6,
-          "nick": "FTB|buga",
-          "time": "CLA",
-          "kills": 61,
-          "deaths": 30,
-          "bandeiras": 9,
-          "ping": 155,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 7,
-          "nick": "FTB|Mcjef",
-          "time": "CLA",
-          "kills": 58,
-          "deaths": 36,
-          "bandeiras": 2,
-          "ping": 145,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "femboy",
-          "time": "RVSF",
-          "kills": 38,
-          "deaths": 52,
-          "bandeiras": 4,
-          "ping": 137,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 8,
-          "nick": "notme",
+          "cn": 10,
+          "nick": "1337",
           "time": "RVSF",
           "kills": 33,
-          "deaths": 42,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 114,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 9,
-          "nick": "Zip-locked",
-          "time": "CLA",
-          "kills": 27,
-          "deaths": 32,
-          "bandeiras": 0,
-          "ping": 98,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "Putko",
-          "time": "RVSF",
-          "kills": 13,
-          "deaths": 24,
-          "bandeiras": 1,
-          "ping": 122,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 0,
-          "nick": "FTB|Shaders",
-          "time": "CLA",
-          "kills": 7,
-          "deaths": 40,
-          "bandeiras": 7,
-          "ping": 176,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 10,
-          "nick": "mio",
-          "time": "RVSF",
-          "kills": 4,
-          "deaths": 3,
-          "bandeiras": 2,
-          "ping": 154,
+          "ping": 258,
           "role": 0,
           "state": 0
         },
         {
           "cn": 5,
-          "nick": "Mor15",
-          "time": "RVSF",
-          "kills": 2,
-          "deaths": 1,
-          "bandeiras": 0,
-          "ping": 130,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "Abba",
+          "nick": "RozinhaK",
           "time": "CLA",
-          "kills": 2,
-          "deaths": 10,
+          "kills": 19,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 88,
+          "ping": 120,
           "role": 0,
           "state": 1
         },
         {
-          "cn": 11,
-          "nick": "RoboCop",
+          "cn": 14,
+          "nick": "FTB|Mcjef",
+          "time": "RVSF",
+          "kills": 16,
+          "deaths": 8,
+          "bandeiras": 0,
+          "ping": 141,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 4,
+          "nick": "kiteless",
+          "time": "RVSF",
+          "kills": 15,
+          "deaths": 5,
+          "bandeiras": 2,
+          "ping": 144,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 7,
+          "nick": "Nokia",
+          "time": "CLA",
+          "kills": 12,
+          "deaths": 13,
+          "bandeiras": 2,
+          "ping": 120,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 3,
+          "nick": "Oni",
+          "time": "CLA",
+          "kills": 12,
+          "deaths": 18,
+          "bandeiras": 0,
+          "ping": 110,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 8,
+          "nick": "DiamondJoe",
+          "time": "SPECTATOR",
+          "kills": 11,
+          "deaths": 8,
+          "bandeiras": 1,
+          "ping": 114,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 1,
+          "nick": "EUA_Genocida",
+          "time": "RVSF",
+          "kills": 9,
+          "deaths": 14,
+          "bandeiras": 2,
+          "ping": 162,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 2,
+          "nick": "Sloba_------",
+          "time": "CLA",
+          "kills": 9,
+          "deaths": 16,
+          "bandeiras": 0,
+          "ping": 120,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 0,
+          "nick": "CH|femboy",
+          "time": "CLA",
+          "kills": 7,
+          "deaths": 9,
+          "bandeiras": 0,
+          "ping": 123,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 6,
+          "nick": "FTB|Shaders",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 169,
+          "role": 0,
+          "state": 5
+        },
+        {
+          "cn": 13,
+          "nick": "CHUCHODEFRIO",
+          "time": "RVSF",
+          "kills": 0,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 166,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 12,
+          "nick": "Redwood",
           "time": "CLA",
           "kills": 0,
-          "deaths": 7,
+          "deaths": 8,
           "bandeiras": 0,
-          "ping": 98,
+          "ping": 64,
           "role": 0,
           "state": 1
         }
@@ -195,6 +229,102 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para ac_favela."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] 1337 entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RozinhaK entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] kiteless entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Nokia entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Oni entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] DiamondJoe entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] EUA_Genocida entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Sloba_------ entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] CH|femboy entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] CHUCHODEFRIO entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Redwood entrou na partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|buga saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] femboy saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] notme saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Zip-locked saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Putko saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] mio saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mor15 saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Abba saiu da partida."
+    },
+    {
+      "hora": "21:03:29",
+      "texto": "[FURIA TATICA BRASIL - [BR]] RoboCop saiu da partida."
+    },
     {
       "hora": "15:38:24",
       "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
@@ -258,102 +388,6 @@
     {
       "hora": "07:01:35",
       "texto": "[FURIA TATICA BRASIL - [BR]] Noobicus saiu da partida."
-    },
-    {
-      "hora": "07:01:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "07:01:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "07:01:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Keettu saiu da partida."
-    },
-    {
-      "hora": "07:01:35",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ADLI saiu da partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] A entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] NOh@CK entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Noobicus entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] TrueHeart entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Keettu entrou na partida."
-    },
-    {
-      "hora": "23:37:34",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ADLI entrou na partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Redwood saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Juan.Moreira saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] eveready saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Mikii saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] ShotGunWillie saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] DiamondJoe saiu da partida."
-    },
-    {
-      "hora": "05:52:40",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Wy6!Emoposer saiu da partida."
-    },
-    {
-      "hora": "22:42:50",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
-    },
-    {
-      "hora": "22:42:50",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|CAMILO entrou na partida."
-    },
-    {
-      "hora": "22:42:50",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Redwood entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -381,7 +415,7 @@
       "deaths": 3451,
       "bandeiras": 182,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T15:38:24-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -390,8 +424,8 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "TrueHeart",
@@ -399,8 +433,8 @@
       "deaths": 1137,
       "bandeiras": 335,
       "segundos": 7385,
-      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|TATU",
@@ -534,7 +568,7 @@
       "deaths": 418,
       "bandeiras": 17,
       "segundos": 545,
-      "ultimo_visto_ts": "2026-12-19T23:59:00-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -543,7 +577,7 @@
       "deaths": 732,
       "bandeiras": 63,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -822,7 +856,7 @@
       "deaths": 376,
       "bandeiras": 41,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-17T20:42:46-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -912,7 +946,7 @@
       "deaths": 502,
       "bandeiras": 35,
       "segundos": 1729,
-      "ultimo_visto_ts": "2026-12-19T22:32:45-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1038,7 +1072,7 @@
       "deaths": 430,
       "bandeiras": 19,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6649,6 +6683,15 @@
       "ultimo_visto_srv": ""
     },
     {
+      "nick": "1337",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "1X09",
       "kills": 0,
       "deaths": 0,
@@ -6748,6 +6791,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "CH|femboy",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "col",
       "kills": 0,
       "deaths": 0,
@@ -6772,6 +6824,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-24T11:26:26-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "EUA_Genocida",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6816,7 +6877,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T15:38:24-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6982,6 +7043,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Nokia",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Noleas",
       "kills": 0,
       "deaths": 0,
@@ -7054,6 +7124,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "RozinhaK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "saim",
       "kills": 0,
       "deaths": 0,
@@ -7087,6 +7166,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-24T03:44:52-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "Sloba_------",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7758,6 +7846,15 @@
   ],
   "ranking_semanal": [
     {
+      "nick": "1337",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "A",
       "kills": 0,
       "deaths": 0,
@@ -7785,12 +7882,39 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "CHUCHODEFRIO",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "CH|femboy",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "DiamondJoe",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "EUA_Genocida",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7835,8 +7959,8 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "FTB|Mcjef",
@@ -7844,7 +7968,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T15:38:24-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7853,7 +7977,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T15:38:24-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7872,6 +7996,15 @@
       "bandeiras": 0,
       "segundos": 0,
       "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "kiteless",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7911,6 +8044,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Nokia",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Noobicus",
       "kills": 0,
       "deaths": 0,
@@ -7929,6 +8071,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Oni",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Putko",
       "kills": 0,
       "deaths": 0,
@@ -7943,7 +8094,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-27T22:42:50-03:00",
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7956,6 +8107,15 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "RozinhaK",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "ShotGunWillie",
       "kills": 0,
       "deaths": 0,
@@ -7965,13 +8125,22 @@
       "ultimo_visto_srv": "[BR]"
     },
     {
+      "nick": "Sloba_------",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "TrueHeart",
       "kills": 0,
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-28T23:37:34-03:00",
-      "ultimo_visto_srv": "[BR]"
+      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_srv": "[USA] 1#"
     },
     {
       "nick": "Wy6!Emoposer",
@@ -8033,8 +8202,19 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_gothic",
+      "jogadores": {
+        "TrueHeart": {
+          "kills": 39,
+          "deaths": 22,
+          "bandeiras": 15
+        },
+        "FTB|M4Tr!X": {
+          "kills": 25,
+          "deaths": 32,
+          "bandeiras": 6
+        }
+      }
     },
     "usa2": {
       "ip": "51.81.49.151",
@@ -8054,66 +8234,71 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "ftb_gardenworld",
+      "mapa": "ac_favela",
       "jogadores": {
-        "FTB|CAMILO": {
-          "kills": 68,
-          "deaths": 35,
-          "bandeiras": 3
+        "1337": {
+          "kills": 33,
+          "deaths": 8,
+          "bandeiras": 0
         },
-        "FTB|buga": {
-          "kills": 61,
-          "deaths": 30,
-          "bandeiras": 9
+        "RozinhaK": {
+          "kills": 19,
+          "deaths": 8,
+          "bandeiras": 0
         },
         "FTB|Mcjef": {
-          "kills": 58,
-          "deaths": 36,
+          "kills": 16,
+          "deaths": 8,
+          "bandeiras": 0
+        },
+        "kiteless": {
+          "kills": 15,
+          "deaths": 5,
           "bandeiras": 2
         },
-        "femboy": {
-          "kills": 38,
-          "deaths": 52,
-          "bandeiras": 4
+        "Nokia": {
+          "kills": 12,
+          "deaths": 13,
+          "bandeiras": 2
         },
-        "notme": {
-          "kills": 33,
-          "deaths": 42,
+        "Oni": {
+          "kills": 12,
+          "deaths": 18,
           "bandeiras": 0
         },
-        "Zip-locked": {
-          "kills": 27,
-          "deaths": 32,
-          "bandeiras": 0
-        },
-        "Putko": {
-          "kills": 13,
-          "deaths": 24,
+        "DiamondJoe": {
+          "kills": 11,
+          "deaths": 8,
           "bandeiras": 1
         },
-        "FTB|Shaders": {
-          "kills": 7,
-          "deaths": 40,
-          "bandeiras": 7
-        },
-        "mio": {
-          "kills": 4,
-          "deaths": 3,
+        "EUA_Genocida": {
+          "kills": 9,
+          "deaths": 14,
           "bandeiras": 2
         },
-        "Mor15": {
-          "kills": 2,
-          "deaths": 1,
+        "Sloba_------": {
+          "kills": 9,
+          "deaths": 16,
           "bandeiras": 0
         },
-        "Abba": {
-          "kills": 2,
-          "deaths": 10,
+        "CH|femboy": {
+          "kills": 7,
+          "deaths": 9,
           "bandeiras": 0
         },
-        "RoboCop": {
+        "FTB|Shaders": {
           "kills": 0,
-          "deaths": 7,
+          "deaths": 0,
+          "bandeiras": 0
+        },
+        "CHUCHODEFRIO": {
+          "kills": 0,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "Redwood": {
+          "kills": 0,
+          "deaths": 8,
           "bandeiras": 0
         }
       }
