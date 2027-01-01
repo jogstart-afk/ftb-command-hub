@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T14:38:30-03:00",
+  "atualizado_em": "2027-01-01T19:53:06-03:00",
   "semana_atual": {
     "id": "2026-12-27",
     "inicio_iso": "2026-12-27T00:00:00-03:00",
@@ -53,15 +53,106 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "modo": "TDM",
-      "minutos_restantes": null,
-      "jogadores_online": 0,
+      "mapa": "ac_village",
+      "modo": "CTF",
+      "minutos_restantes": 15,
+      "jogadores_online": 7,
       "jogadores_max": 16,
-      "jogadores": []
+      "jogadores": [
+        {
+          "cn": 2,
+          "nick": "unarme",
+          "time": "RVSF",
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 132,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 8,
+          "nick": "USB",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0,
+          "ping": 114,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 4,
+          "nick": "FTB|Shaders",
+          "time": "CLA",
+          "kills": 3,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 168,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 9,
+          "nick": "Atrimos",
+          "time": "RVSF",
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0,
+          "ping": 63,
+          "role": 0,
+          "state": 1
+        },
+        {
+          "cn": 10,
+          "nick": "EUA_Genocida",
+          "time": "RVSF",
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0,
+          "ping": 157,
+          "role": 0,
+          "state": 0
+        },
+        {
+          "cn": 0,
+          "nick": "FTB|M4Tr!X",
+          "time": "SPECTATOR",
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0,
+          "ping": 65,
+          "role": 2,
+          "state": 1
+        }
+      ]
     }
   ],
   "eventos": [
+    {
+      "hora": "19:53:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] unarme entrou na partida."
+    },
+    {
+      "hora": "19:53:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] USB entrou na partida."
+    },
+    {
+      "hora": "19:53:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Shaders entrou na partida."
+    },
+    {
+      "hora": "19:53:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Atrimos entrou na partida."
+    },
+    {
+      "hora": "19:53:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] EUA_Genocida entrou na partida."
+    },
+    {
+      "hora": "19:53:06",
+      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|M4Tr!X entrou na partida."
+    },
     {
       "hora": "14:38:30",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] PyroClasticFlow saiu da partida."
@@ -197,30 +288,6 @@
     {
       "hora": "11:48:29",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] mothvox saiu da partida."
-    },
-    {
-      "hora": "11:48:29",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Mapa alterado para douze_ctf."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] Aruzen entrou na partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] CH|femboy entrou na partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [USA] 1#] mothvox entrou na partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] 1337 saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -257,8 +324,8 @@
       "deaths": 3217,
       "bandeiras": 160,
       "segundos": 8111,
-      "ultimo_visto_ts": "2027-01-01T06:16:24-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "TrueHeart",
@@ -761,8 +828,8 @@
       "deaths": 283,
       "bandeiras": 47,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-16T14:34:07-03:00",
-      "ultimo_visto_srv": "[UK]"
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "wombat",
@@ -869,7 +936,7 @@
       "deaths": 601,
       "bandeiras": 10,
       "segundos": 1200,
-      "ultimo_visto_ts": "2026-12-20T23:02:00-03:00",
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -1058,7 +1125,7 @@
       "deaths": 172,
       "bandeiras": 20,
       "segundos": 1561,
-      "ultimo_visto_ts": "2026-12-19T22:17:47-03:00",
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6683,7 +6750,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -6728,7 +6795,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7805,6 +7872,15 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "Atrimos",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "A|A",
       "kills": 0,
       "deaths": 0,
@@ -7855,7 +7931,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -7900,8 +7976,8 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2027-01-01T06:16:24-03:00",
-      "ultimo_visto_srv": "[USA] 1#"
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
+      "ultimo_visto_srv": "[BR]"
     },
     {
       "nick": "FTB|Mcjef",
@@ -7918,7 +7994,7 @@
       "deaths": 0,
       "bandeiras": 0,
       "segundos": 0,
-      "ultimo_visto_ts": "2026-12-30T21:03:29-03:00",
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
       "ultimo_visto_srv": "[BR]"
     },
     {
@@ -8165,6 +8241,24 @@
       "ultimo_visto_srv": "[USA] 1#"
     },
     {
+      "nick": "unarme",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
+      "nick": "USB",
+      "kills": 0,
+      "deaths": 0,
+      "bandeiras": 0,
+      "segundos": 0,
+      "ultimo_visto_ts": "2027-01-01T19:53:06-03:00",
+      "ultimo_visto_srv": "[BR]"
+    },
+    {
       "nick": "Wy6!Emoposer",
       "kills": 0,
       "deaths": 0,
@@ -8254,8 +8348,39 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "-",
-      "jogadores": {}
+      "mapa": "ac_village",
+      "jogadores": {
+        "unarme": {
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "USB": {
+          "kills": 3,
+          "deaths": 2,
+          "bandeiras": 0
+        },
+        "FTB|Shaders": {
+          "kills": 3,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "Atrimos": {
+          "kills": 2,
+          "deaths": 1,
+          "bandeiras": 0
+        },
+        "EUA_Genocida": {
+          "kills": 1,
+          "deaths": 3,
+          "bandeiras": 0
+        },
+        "FTB|M4Tr!X": {
+          "kills": 0,
+          "deaths": 0,
+          "bandeiras": 0
+        }
+      }
     }
   }
 }
