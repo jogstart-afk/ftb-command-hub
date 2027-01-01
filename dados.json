@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T06:16:24-03:00",
+  "atualizado_em": "2027-01-01T14:38:30-03:00",
   "semana_atual": {
     "id": "2026-12-27",
     "inicio_iso": "2026-12-27T00:00:00-03:00",
@@ -14,68 +14,12 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_casa",
-      "modo": "CTF",
-      "minutos_restantes": 12,
-      "jogadores_online": 5,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "PyroClasticFlow",
-          "time": "RVSF",
-          "kills": 12,
-          "deaths": 8,
-          "bandeiras": 1,
-          "ping": 458,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 3,
-          "nick": "JIMY",
-          "time": "CLA",
-          "kills": 6,
-          "deaths": 6,
-          "bandeiras": 3,
-          "ping": 151,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 4,
-          "nick": "ThisI'm",
-          "time": "CLA",
-          "kills": 2,
-          "deaths": 6,
-          "bandeiras": 0,
-          "ping": 128,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 2,
-          "nick": "FTB|M4Tr!X",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 83,
-          "role": 2,
-          "state": 5
-        },
-        {
-          "cn": 1,
-          "nick": "TrueHeart",
-          "time": "SPECTATOR",
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0,
-          "ping": 95,
-          "role": 0,
-          "state": 5
-        }
-      ]
+      "jogadores": []
     },
     {
       "id": "usa2",
@@ -118,6 +62,26 @@
     }
   ],
   "eventos": [
+    {
+      "hora": "14:38:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] PyroClasticFlow saiu da partida."
+    },
+    {
+      "hora": "14:38:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] JIMY saiu da partida."
+    },
+    {
+      "hora": "14:38:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] ThisI'm saiu da partida."
+    },
+    {
+      "hora": "14:38:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] FTB|M4Tr!X saiu da partida."
+    },
+    {
+      "hora": "14:38:30",
+      "texto": "[FURIA TATICA BRASIL - [USA] 1#] TrueHeart saiu da partida."
+    },
     {
       "hora": "06:16:24",
       "texto": "[FURIA TATICA BRASIL - [USA] 1#] PyroClasticFlow entrou na partida."
@@ -257,26 +221,6 @@
     {
       "hora": "03:16:30",
       "texto": "[FURIA TATICA BRASIL - [BR]] 1337 saiu da partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] RozinhaK saiu da partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] FTB|Mcjef saiu da partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] kiteless saiu da partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Nokia saiu da partida."
-    },
-    {
-      "hora": "03:16:30",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Oni saiu da partida."
     }
   ],
   "ranking_historico": [
@@ -8289,34 +8233,8 @@
       "ip": "diamond.craftyservers.com",
       "porta": 30557,
       "status": "online",
-      "mapa": "ac_casa",
-      "jogadores": {
-        "PyroClasticFlow": {
-          "kills": 12,
-          "deaths": 8,
-          "bandeiras": 1
-        },
-        "JIMY": {
-          "kills": 6,
-          "deaths": 6,
-          "bandeiras": 3
-        },
-        "ThisI'm": {
-          "kills": 2,
-          "deaths": 6,
-          "bandeiras": 0
-        },
-        "FTB|M4Tr!X": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        },
-        "TrueHeart": {
-          "kills": 0,
-          "deaths": 0,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     },
     "usa2": {
       "ip": "51.81.49.151",
