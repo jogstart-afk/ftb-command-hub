@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-02T00:04:21-03:00",
+  "atualizado_em": "2027-01-02T07:19:27-03:00",
   "semana_atual": {
     "id": "2026-12-27",
     "inicio_iso": "2026-12-27T00:00:00-03:00",
@@ -53,60 +53,31 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "scr3w_x_fight",
-      "modo": "CTF",
-      "minutos_restantes": 12,
-      "jogadores_online": 4,
+      "mapa": "-",
+      "modo": "TDM",
+      "minutos_restantes": null,
+      "jogadores_online": 0,
       "jogadores_max": 16,
-      "jogadores": [
-        {
-          "cn": 0,
-          "nick": "UltraTweaking",
-          "time": "CLA",
-          "kills": 39,
-          "deaths": 8,
-          "bandeiras": 3,
-          "ping": 98,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 2,
-          "nick": "Mondalizer",
-          "time": "RVSF",
-          "kills": 12,
-          "deaths": 14,
-          "bandeiras": 0,
-          "ping": 94,
-          "role": 0,
-          "state": 1
-        },
-        {
-          "cn": 10,
-          "nick": "[:|||:]",
-          "time": "CLA",
-          "kills": 7,
-          "deaths": 13,
-          "bandeiras": 3,
-          "ping": 118,
-          "role": 0,
-          "state": 0
-        },
-        {
-          "cn": 1,
-          "nick": "ZZ|ShootMup",
-          "time": "RVSF",
-          "kills": 3,
-          "deaths": 5,
-          "bandeiras": 0,
-          "ping": 31,
-          "role": 0,
-          "state": 0
-        }
-      ]
+      "jogadores": []
     }
   ],
   "eventos": [
+    {
+      "hora": "07:19:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] UltraTweaking saiu da partida."
+    },
+    {
+      "hora": "07:19:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] Mondalizer saiu da partida."
+    },
+    {
+      "hora": "07:19:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] [:|||:] saiu da partida."
+    },
+    {
+      "hora": "07:19:27",
+      "texto": "[FURIA TATICA BRASIL - [BR]] ZZ|ShootMup saiu da partida."
+    },
     {
       "hora": "00:04:21",
       "texto": "[FURIA TATICA BRASIL - [BR]] Mapa alterado para scr3w_x_fight."
@@ -250,22 +221,6 @@
     {
       "hora": "22:54:54",
       "texto": "[FURIA TATICA BRASIL - [BR]] MCNNM|ElviS saiu da partida."
-    },
-    {
-      "hora": "22:54:54",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Bahea96 saiu da partida."
-    },
-    {
-      "hora": "18:11:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] A|A entrou na partida."
-    },
-    {
-      "hora": "18:11:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Marcelin entrou na partida."
-    },
-    {
-      "hora": "18:11:32",
-      "texto": "[FURIA TATICA BRASIL - [BR]] Microsoft_$ucks entrou na partida."
     }
   ],
   "ranking_historico": [
@@ -8380,29 +8335,8 @@
       "ip": "84.75.130.143",
       "porta": 2312,
       "status": "online",
-      "mapa": "scr3w_x_fight",
-      "jogadores": {
-        "UltraTweaking": {
-          "kills": 39,
-          "deaths": 8,
-          "bandeiras": 3
-        },
-        "Mondalizer": {
-          "kills": 12,
-          "deaths": 14,
-          "bandeiras": 0
-        },
-        "[:|||:]": {
-          "kills": 7,
-          "deaths": 13,
-          "bandeiras": 3
-        },
-        "ZZ|ShootMup": {
-          "kills": 3,
-          "deaths": 5,
-          "bandeiras": 0
-        }
-      }
+      "mapa": "-",
+      "jogadores": {}
     }
   }
 }
